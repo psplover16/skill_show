@@ -1,0 +1,228 @@
+{
+  "id": "elf4",
+  "name": "夜梟",
+  "family": "elf",
+  "role": "ranged",
+  "tier": "weak",
+  "frameSize": 384,
+  "points": 4,
+  "notes": "真貓頭鷹怪：大型夜梟、灰紫羽毛、月光青眼瞳、銀色爪飾、彎月額飾。4點＝移動、死亡、暗月庇護（共用護盾特效）、普通攻擊羽刃射擊。移動三候選A振翅飛行/B展翼滑翔/C低空撲翼暫定A、未選保留。羽刃射擊三版交付：怪物動作版釋放格5（0.35秒）羽刃完整在格內、收招無羽刃；投射物版旋轉羽刃向右；組合版僅供預覽。死亡為墜落倒地，末格不回站姿。",
+  "selectedMove": {
+    "key": "A",
+    "label": "振翅飛行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態懸停呼吸",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "懸停中立・雙翼半展水平",
+        "雙翼微抬・身體微升胸羽膨起",
+        "雙翼抬至最高・身體最高眼瞳最亮",
+        "雙翼開始下壓・身體微降",
+        "雙翼下壓最低・身體最低",
+        "雙翼回升・身體回升",
+        "近中立・呼吸收勢",
+        "回懸停中立"
+      ]
+    },
+    "move": {
+      "name": "移動A振翅飛行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "雙翼高舉過背",
+        "雙翼向下拍擊一半",
+        "雙翼拍至水平下壓・身體上升",
+        "雙翼壓至最低・貼近身體下方",
+        "雙翼開始回抬",
+        "雙翼抬至水平",
+        "雙翼抬高",
+        "回雙翼高舉"
+      ]
+    },
+    "move-a": {
+      "name": "移動A振翅飛行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "雙翼高舉過背",
+        "雙翼向下拍擊一半",
+        "雙翼拍至水平下壓・身體上升",
+        "雙翼壓至最低・貼近身體下方",
+        "雙翼開始回抬",
+        "雙翼抬至水平",
+        "雙翼抬高",
+        "回雙翼高舉"
+      ]
+    },
+    "move-b": {
+      "name": "移動B展翼滑翔",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "雙翼完全平展滑翔・尾羽展開",
+        "翼尖微上翹・身體微升",
+        "左傾滑翔・近翼微壓",
+        "回平展・頭部前探",
+        "右傾滑翔・近翼微抬",
+        "翼尖微下彎・身體微降",
+        "尾羽扇動調整・回正",
+        "回雙翼平展滑翔"
+      ]
+    },
+    "move-c": {
+      "name": "移動C低空撲翼",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "身體低伏水平・雙翼高舉準備撲翼",
+        "雙翼快速下撲一半",
+        "雙翼撲至最低・身體前衝",
+        "雙翼快速回抬至水平",
+        "雙翼再次高舉",
+        "雙翼第二次下撲",
+        "雙翼撲低・尾羽上揚平衡",
+        "回低伏撲翼起勢"
+      ]
+    },
+    "attack": {
+      "name": "普通攻擊羽刃射擊（怪物動作版）",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "懸停中立",
+        "近翼向後收攏蓄勢・一枚羽刃在翼尖凝聚",
+        "近翼高舉・羽刃清晰附在翼尖",
+        "近翼向前甩動・羽刃將離翼",
+        "釋放・羽刃完整脫離在身體前方格內旋轉",
+        "收招・雙翼收回・無羽刃",
+        "雙翼回半展・無羽刃",
+        "回懸停中立・無羽刃"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          300,
+          160
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "羽刃投射物版",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "羽刃水平朝右旋轉0度",
+        "羽刃旋轉45度",
+        "羽刃旋轉90度",
+        "羽刃旋轉135度",
+        "羽刃旋轉180度",
+        "羽刃旋轉225度",
+        "羽刃旋轉270度",
+        "羽刃旋轉315度"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          300,
+          160
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-combined": {
+      "name": "羽刃射擊組合版預覽",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "懸停中立",
+        "近翼向後收攏蓄勢",
+        "近翼高舉",
+        "近翼向前甩動",
+        "釋放・羽刃出生",
+        "羽刃向右飛離・怪物收招",
+        "羽刃持續飛離",
+        "羽刃飛遠・怪物回懸停"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.588,
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          160
+        ]
+      },
+      "projectile": {
+        "spawn": [
+          300,
+          160
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "death": {
+      "name": "死亡墜落倒地",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "受擊後仰・雙翼亂張",
+        "身體傾斜開始下墜",
+        "翻滾下墜・雙翼收攏",
+        "頭下尾上墜落",
+        "接近地面・一翼拖曳",
+        "撞地側倒・羽毛飛散",
+        "倒地側臥・一翼攤開",
+        "身體抽動・頭微抬",
+        "頭垂下・眼瞳變暗",
+        "靜止側臥・散落羽毛",
+        "眼瞳熄滅・身體放鬆",
+        "靜止遺體・羽毛散落"
+      ],
+      "idleFirst": false
+    }
+  }
+}

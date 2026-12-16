@@ -1,0 +1,35 @@
+{
+  "id": "elf-shield",
+  "name": "暗月庇護",
+  "family": "elf",
+  "role": "racial-effect",
+  "tier": "effect",
+  "frameSize": 384,
+  "points": 0,
+  "slug": "elf-moon-shield",
+  "notes": "種族技能暗月庇護共用護盾特效：彎月護盾，月光青半透明弧面加銀色月牙邊框，中心留空可疊加角色，12格循環。荊棘守衛除外，其餘墮落精靈共用。",
+  "actions": {
+    "shield": {
+      "name": "暗月庇護彎月護盾",
+      "atlas": "atlas-shield-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": true,
+      "align": "center",
+      "phases": [
+        "護盾浮現・彎月邊框亮起",
+        "弧面擴展",
+        "月光青光暈增強",
+        "銀色月牙邊框閃爍",
+        "護盾最完整明亮",
+        "光點沿弧面流動",
+        "弧面微微收縮",
+        "邊框光澤流轉",
+        "護盾再次擴展",
+        "月光粒子升起",
+        "光暈柔和減弱",
+        "回到浮現狀態循環"
+      ]
+    }
+  }
+}

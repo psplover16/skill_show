@@ -1,0 +1,217 @@
+{
+  "id": "elf1",
+  "name": "墮落斥候",
+  "family": "elf",
+  "role": "ranged",
+  "tier": "weak",
+  "frameSize": 384,
+  "points": 4,
+  "slug": "elf-scout",
+  "notes": "灰紫膚、黑紫輕甲、銀飾、短弓、單邊銀色彎月耳飾固定在可見耳。點數4：移動、死亡、暗月庇護、普通攻擊短弓暗影箭（遠距三版合算1點）。移動A/B/C三候選，暫定A。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A輕步疾走",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "待機站姿・短弓垂持",
+        "呼吸起伏・肩膀微升",
+        "抬頭警戒・耳飾輕晃",
+        "身體微沉",
+        "重心微移・髮尾擺動",
+        "回升・弓身微晃",
+        "收勢",
+        "回待機站姿"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A輕步疾走）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "前腿前伸著地",
+        "重心前移",
+        "擺腿通過",
+        "蹬地推進",
+        "換腳跨步",
+        "重心前移",
+        "擺腿通過",
+        "回跨步"
+      ]
+    },
+    "move-a": {
+      "name": "移動A輕步疾走",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "前腿前伸著地",
+        "重心前移",
+        "擺腿通過",
+        "蹬地推進",
+        "換腳跨步",
+        "重心前移",
+        "擺腿通過",
+        "回跨步"
+      ]
+    },
+    "move-b": {
+      "name": "移動B低身潛行",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "低身前腿探步",
+        "重心下沉前移",
+        "後腿收攏通過",
+        "最低潛行姿前探",
+        "換腳探步",
+        "重心下沉前移",
+        "後腿收攏通過",
+        "回探步"
+      ]
+    },
+    "move-c": {
+      "name": "移動C側移跳步",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "屈膝蓄勢",
+        "蹬地側跳起",
+        "騰空收腿",
+        "騰空前伸落地腿",
+        "屈膝落地",
+        "再次蓄勢",
+        "二次側跳",
+        "回屈膝蓄勢"
+      ]
+    },
+    "attack": {
+      "name": "短弓暗影箭（怪物動作版）",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "舉短弓搭暗影箭",
+        "拉弓蓄力",
+        "滿弓瞄準",
+        "釋放・暗影箭完整離弦在格內",
+        "收招・弓上無箭",
+        "放下短弓・無箭",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "暗影箭（投射物版）",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "暗影箭向右飛・紫黑尾跡起",
+        "尾跡拉長",
+        "箭身微振",
+        "尾跡粒子散開",
+        "箭身最亮",
+        "尾跡收束",
+        "粒子拖尾",
+        "回飛行起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-combined": {
+      "name": "短弓暗影箭（組合版預覽）",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "舉短弓搭暗影箭",
+        "拉弓蓄力",
+        "滿弓瞄準",
+        "釋放・暗影箭離弦",
+        "暗影箭飛離・收招無箭",
+        "暗影箭持續飛離",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.588,
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          165
+        ]
+      }
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "受擊後仰・捂胸",
+        "膝蓋發軟下沉",
+        "跪倒・短弓垂地",
+        "側倒撐地",
+        "倒地側臥",
+        "身體蜷縮不動",
+        "紫黑暗影粒子升起",
+        "身形開始消散",
+        "四肢化為暗影碎片",
+        "軀幹與短弓化為暗影碎片",
+        "碎片散開，短弓隨之消散",
+        "畫面完全清空"
+      ]
+    }
+  }
+}

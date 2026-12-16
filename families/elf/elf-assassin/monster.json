@@ -1,0 +1,160 @@
+{
+  "id": "elf2",
+  "name": "暗影刺客",
+  "family": "elf",
+  "role": "assassin",
+  "tier": "weak",
+  "frameSize": 384,
+  "points": 4,
+  "notes": "深色兜帽、灰紫膚、黑紫服裝、銀飾，單邊銀色彎月耳飾固定在可見耳同一側（另一耳無耳飾），雙手各持一把彎刃匕首全程不消失不換手。種族技能暗月庇護共用護盾特效獨立交付（1點），移動A/B/C合算1點，總計4點。普通攻擊雙匕首連斬接觸格6、0.6秒、接觸時間0.375秒。移動暫選A碎步疾跑（provisional），B貼地滑步、C影步閃移保留候選不刪除。",
+  "selectedMove": {
+    "key": "A",
+    "label": "碎步疾跑",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "待機站姿，雙匕首低垂",
+        "呼吸微沉，肩膀放鬆",
+        "兜帽微晃，單邊耳飾輕擺",
+        "雙匕首微抬警戒",
+        "呼吸起伏，胸口上提",
+        "重心微移，膝蓋微彎",
+        "收勢放鬆，雙匕首垂回",
+        "回待機站姿"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "move": {
+      "name": "移動A 碎步疾跑",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "碎步疾跑：前腳小步跨出",
+        "碎步疾跑：後腳蹬地前送",
+        "碎步疾跑：雙腳快速交替騰空",
+        "碎步疾跑：身體前傾壓低",
+        "碎步疾跑：換腳小步跨出",
+        "碎步疾跑：後腳蹬地前送",
+        "碎步疾跑：雙腳快速交替騰空",
+        "碎步疾跑：身體前傾壓低"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "move-a": {
+      "name": "移動A 碎步疾跑",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "碎步疾跑：前腳小步跨出",
+        "碎步疾跑：後腳蹬地前送",
+        "碎步疾跑：雙腳快速交替騰空",
+        "碎步疾跑：身體前傾壓低",
+        "碎步疾跑：換腳小步跨出",
+        "碎步疾跑：後腳蹬地前送",
+        "碎步疾跑：雙腳快速交替騰空",
+        "碎步疾跑：身體前傾壓低"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "move-b": {
+      "name": "移動B 貼地滑步",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "貼地滑步：身體壓至最低，前腳貼地前滑",
+        "貼地滑步：後腳拖地跟進",
+        "貼地滑步：低身滑行，兜帽貼背",
+        "貼地滑步：雙手雙匕首貼近地面平衡",
+        "貼地滑步：換腳貼地前滑",
+        "貼地滑步：後腳拖地跟進",
+        "貼地滑步：低身滑行，衣擺拖曳",
+        "貼地滑步：雙手雙匕首貼近地面平衡"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "move-c": {
+      "name": "移動C 影步閃移",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "影步閃移：身體前傾蓄勢",
+        "影步閃移：瞬間前竄，衣擺拉長",
+        "影步閃移：半透明殘影拖尾",
+        "影步閃移：落地現身，膝蓋微彎",
+        "影步閃移：再次前傾蓄勢",
+        "影步閃移：瞬間前竄，兜帽後掀",
+        "影步閃移：半透明殘影拖尾",
+        "影步閃移：落地現身，雙匕首護身"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "attack": {
+      "name": "雙匕首連斬",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": false,
+      "phases": [
+        "待機站姿，雙匕首低垂",
+        "雙匕首後引蓄勢",
+        "身體扭轉蓄力",
+        "踏步前壓，右手匕首揮出",
+        "左手匕首跟進連斬",
+        "接觸：雙匕首交叉斬擊，紫色弧光",
+        "收刀回勢，雙匕首護身",
+        "回待機站姿"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 0.613
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "待機站姿（受擊前，建置以idle首格對齊）",
+        "受擊後仰踉蹌，雙匕首垂落",
+        "膝蓋發軟，身體下沉",
+        "單膝跪倒",
+        "雙手撐地，匕首仍在手中",
+        "側身倒下",
+        "仰躺，兜帽散開",
+        "身體逐漸化為紫黑影霧",
+        "影霧擴散，輪廓模糊",
+        "兜帽與雙匕首化為影霧碎片",
+        "影霧漸散，雙匕首隨之消散",
+        "畫面完全清空"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    }
+  }
+}

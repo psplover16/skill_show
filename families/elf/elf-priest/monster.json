@@ -1,0 +1,355 @@
+{
+  "id": "elf6",
+  "name": "暗月祭司",
+  "family": "elf",
+  "role": "healer",
+  "tier": "lesser",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "elf-priest",
+  "notes": "蒼白膚、銀白長髮、尖耳、黑紫祭司長袍銀色彎月飾邊、月光青點綴，彎月法杖（銀色彎月杖頭＋月光青寶石）全程不消失不換手，單邊銀色彎月耳飾固定可見耳。點數6：移動、死亡、暗月庇護（共用護盾特效獨立交付）、普通攻擊月光束（遠距三版合算1點，怪物動作版只瞄準釋放姿態＋杖端光暈，完整光束為投射物版）、技能暗月治療（施放動作＋治療特效分開交付）、技能月影束縛（遠距三版合算1點）。移動A/B/C三候選合算1點，暫定A緩步前行。",
+  "selectedMove": {
+    "key": "A",
+    "label": "緩步前行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "待機站姿・法杖垂持身側",
+        "呼吸起伏・肩膀微升",
+        "抬頭祈禱・耳飾輕晃",
+        "身體微沉・袍角微擺",
+        "重心微移・髮尾擺動",
+        "回升・杖頭寶石微亮",
+        "收勢",
+        "回待機站姿"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A緩步前行）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "緩步前行：前腳輕踏、長袍下襬微揚",
+        "重心前移、法杖輕點",
+        "後腳跟進、裙擺流動",
+        "雙腳交錯、身體微沉",
+        "換腳輕踏前行",
+        "重心前移、髮絲擺動",
+        "後腳跟進、袍角飄起",
+        "回緩步起始"
+      ]
+    },
+    "move-a": {
+      "name": "移動A緩步前行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "緩步前行：前腳輕踏、長袍下襬微揚",
+        "重心前移、法杖輕點",
+        "後腳跟進、裙擺流動",
+        "雙腳交錯、身體微沉",
+        "換腳輕踏前行",
+        "重心前移、髮絲擺動",
+        "後腳跟進、袍角飄起",
+        "回緩步起始"
+      ]
+    },
+    "move-b": {
+      "name": "移動B裙擺漂移",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "裙擺漂移：身體微浮、袍角向後飄",
+        "滑行前移、腳尖輕點",
+        "裙擺波浪漂移、法杖斜持",
+        "漂移至最高、髮絲飛揚",
+        "身體微降、袍角回捲",
+        "再次滑行前移",
+        "裙擺二次波浪",
+        "回漂移起始"
+      ]
+    },
+    "move-c": {
+      "name": "移動C側移祈禱步",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "側移祈禱步：雙手近胸祈禱、側身踏步",
+        "交叉步前移、頭微低",
+        "祈禱姿保持、袍角擺動",
+        "側移收腳、法杖靠肩",
+        "換腳側踏祈禱步",
+        "交叉步前移",
+        "收腳微沉",
+        "回祈禱步起始"
+      ]
+    },
+    "attack": {
+      "name": "月光束（怪物動作版）",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.54,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "舉杖瞄準前方",
+        "杖頭凝聚月光青光暈",
+        "瞄準蓄力・光暈增強",
+        "釋放姿態・杖端光暈爆亮（無完整光束）",
+        "收招・光暈消退無光束",
+        "放下法杖・無光束",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.77,
+      "projectile": {
+        "spawn": [
+          300,
+          150
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "月光束本體（投射物版）",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "月光束向右射出・束身成形",
+        "光束脈動增強",
+        "束身粒子流動",
+        "光暈擴散",
+        "光束最亮",
+        "脈動收束",
+        "粒子拖尾",
+        "回光束起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          300,
+          150
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-combined": {
+      "name": "月光束（組合版預覽）",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.94,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "舉杖瞄準前方",
+        "杖頭凝聚光暈",
+        "瞄準蓄力",
+        "釋放・月光束射出",
+        "光束飛離・收招無光束",
+        "光束持續飛離",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.778,
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          150
+        ]
+      }
+    },
+    "skill-heal": {
+      "name": "暗月治療（施放動作）",
+      "atlas": "atlas-skill-heal-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "雙手握杖抬起",
+        "舉杖過頭祈禱",
+        "閉眼吟唱・袍角微揚",
+        "杖頭月光凝聚",
+        "吟唱高峰・髮絲飄起",
+        "月光灑落姿態保持",
+        "緩緩降杖",
+        "雙手近胸祈禱",
+        "身體微沉收勢",
+        "法杖垂回身側",
+        "回待機站姿"
+      ]
+    },
+    "skill-heal-effect": {
+      "name": "暗月治療特效（獨立特效）",
+      "atlas": "atlas-skill-heal-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "上方月光初現",
+        "月光柱落下",
+        "光柱擴散・銀光點升起",
+        "銀色光點上升增多",
+        "月光最盛・光點環繞",
+        "光點持續上升",
+        "光柱漸弱",
+        "銀光點散開",
+        "殘光微粒",
+        "光點漸稀",
+        "最後微光",
+        "特效消散"
+      ],
+      "align": "center"
+    },
+    "skill-bind": {
+      "name": "月影束縛（怪物動作版）",
+      "atlas": "atlas-skill-bind-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "舉杖指向前方",
+        "杖頭凝聚紫黑影光",
+        "揮杖蓄力",
+        "法杖前推瞄準",
+        "釋放・月影鎖鏈完整在格內射出",
+        "收招・鎖鏈已飛離不在格內",
+        "法杖回抽・無鎖鏈",
+        "身體回正・無鎖鏈",
+        "降杖收勢",
+        "法杖垂回身側",
+        "回待機站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.706,
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-bind-projectile": {
+      "name": "月影鎖鏈（投射物版）",
+      "atlas": "atlas-skill-bind-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "紫黑鎖鏈向右飛・彎月墜飾在前端",
+        "鎖鏈波動",
+        "墜飾微晃・紫黑粒子尾跡",
+        "鎖鏈拉直",
+        "墜飾最亮",
+        "波動收束",
+        "粒子拖尾",
+        "回飛行起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-bind-combined": {
+      "name": "月影束縛（組合版預覽）",
+      "atlas": "atlas-skill-bind-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 3.15,
+      "loop": false,
+      "phases": [
+        "待機站姿",
+        "舉杖指向前方",
+        "杖頭凝聚紫黑影光",
+        "揮杖蓄力",
+        "法杖前推瞄準",
+        "釋放・月影鎖鏈射出",
+        "鎖鏈飛離・收招無鎖鏈",
+        "鎖鏈持續飛離",
+        "鎖鏈遠飛",
+        "降杖收勢",
+        "法杖垂回身側",
+        "回待機站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.735,
+      "combined": {
+        "action": "skill-bind",
+        "projectile": "skill-bind-projectile",
+        "releaseFrame": 6,
+        "spawn": [
+          300,
+          165
+        ]
+      }
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "待機站姿（受擊前）",
+        "受擊後仰・捂胸",
+        "膝蓋發軟下沉・法杖垂地",
+        "跪倒・長袍散開",
+        "側倒撐地",
+        "倒地側臥・法杖倒旁",
+        "紫黑暗影粒子升起",
+        "身形開始消散",
+        "四肢化為暗影碎片",
+        "軀幹與法杖化為暗影碎片",
+        "暗影碎片散開，法杖隨之消散",
+        "畫面完全清空"
+      ]
+    }
+  }
+}

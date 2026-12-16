@@ -1,0 +1,183 @@
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "contactTimeSec": 0.706,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": false,
+      "name": "旋身刃舞",
+      "phases": [
+        "待機站姿，雙短刃低垂",
+        "雙短刃後引，腰身扭轉蓄勢",
+        "踮腳起旋，裙擺揚起",
+        "旋轉加速，雙刃展開",
+        "旋身半圈，髮絲裙擺飛揚",
+        "接觸：旋身刃舞雙刃環斬，月光青銀白弧光環完整在格內",
+        "旋轉收勢，雙刃護身",
+        "回待機站姿"
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "待機站姿（受擊前，建置以idle首格對齊）",
+        "受擊後仰踉蹌，雙短刃垂落",
+        "膝蓋發軟，身體下沉，裙擺垂落",
+        "單膝跪倒，髮絲散落",
+        "雙手撐地，短刃仍在手中",
+        "側身倒下，裙擺攤開",
+        "趴臥倒地，雙短刃在身側",
+        "趴臥屍體開始化為紫黑粒子",
+        "趴姿維持，身體碎裂消散",
+        "裙擺與雙短刃化為影霧碎片",
+        "粒子升起散開，雙短刃隨之消散",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "舞者待機站姿，雙短刃低垂，裙擺靜止",
+        "呼吸微沉，肩膀放鬆，髮絲輕晃",
+        "重心微移，裙擺輕擺",
+        "雙短刃微抬警戒，踮腳",
+        "呼吸起伏，胸口上提",
+        "腰身輕扭，髮絲擺動",
+        "收勢放鬆，雙短刃垂回",
+        "回待機站姿"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 旋步",
+      "phases": [
+        "旋步：踮腳前跨，裙擺揚起",
+        "旋步：身體旋轉半圈，髮絲飛揚",
+        "旋步：交叉落腳，雙刃護身",
+        "旋步：旋身完成，前腳點地",
+        "旋步：踮腳再跨，裙擺揚起",
+        "旋步：身體再旋半圈，髮絲飛揚",
+        "旋步：交叉落腳，雙刃護身",
+        "旋步：旋身完成，前腳點地"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 旋步",
+      "phases": [
+        "旋步：踮腳前跨，裙擺揚起",
+        "旋步：身體旋轉半圈，髮絲飛揚",
+        "旋步：交叉落腳，雙刃護身",
+        "旋步：旋身完成，前腳點地",
+        "旋步：踮腳再跨，裙擺揚起",
+        "旋步：身體再旋半圈，髮絲飛揚",
+        "旋步：交叉落腳，雙刃護身",
+        "旋步：旋身完成，前腳點地"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B 交叉步",
+      "phases": [
+        "交叉步：右腳交叉到左腳前",
+        "交叉步：左腳側跨跟進，裙擺擺動",
+        "交叉步：右腳再交叉前跨",
+        "交叉步：雙腳並攏踮腳，雙刃護身",
+        "交叉步：右腳交叉到左腳前",
+        "交叉步：左腳側跨跟進，髮絲擺動",
+        "交叉步：右腳再交叉前跨",
+        "交叉步：雙腳並攏踮腳，雙刃護身"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C 躍步",
+      "phases": [
+        "躍步：屈膝蓄勢，裙擺垂落",
+        "躍步：蹬地躍起，雙腿前後分開",
+        "躍步：空中騰躍，髮絲裙擺飛揚",
+        "躍步：前腳落地，膝蓋微彎",
+        "躍步：屈膝再蓄勢",
+        "躍步：蹬地再躍起，雙刃護身",
+        "躍步：空中騰躍，裙擺飛揚",
+        "躍步：前腳落地，踮腳平衡"
+      ]
+    },
+    "skill-shadow-stab": {
+      "atlas": "atlas-skill-shadow-stab-4608x384.png",
+      "contactFrame": 7,
+      "contactTimeSec": 0.84,
+      "durationSec": 1.68,
+      "frames": 12,
+      "loop": false,
+      "name": "影分身背刺",
+      "phases": [
+        "待機站姿，雙短刃低垂",
+        "身體微晃，紫黑影霧自腳邊升起",
+        "半透明紫黑影分身殘影與本體重疊分離",
+        "本體開始淡化消失，影分身殘影留在原地",
+        "本體幾乎消失，只剩半透明影分身剪影",
+        "影分身殘影消散，背後位置紫黑影霧凝聚",
+        "接觸：本體在影霧中現身，雙短刃向前背刺刺擊",
+        "刺擊貫穿姿勢，裙擺髮絲前揚",
+        "抽刃後躍，影霧殘跡",
+        "落地踮腳，雙刃護身",
+        "收勢站穩，髮絲裙擺落下",
+        "回待機站姿"
+      ]
+    }
+  },
+  "family": "elf",
+  "frameSize": 384,
+  "id": "elf8",
+  "name": "影舞者",
+  "notes": "舞者服飾黑紫、灰紫膚、銀飾、長髮絲與分層裙擺隨動作擺動，雙手各持一把短刃全程不消失不換手。種族技能暗月庇護共用護盾特效獨立交付（1點），移動A/B/C合算1點，總計5點。普通攻擊旋身刃舞接觸格6、0.65秒、接觸時間0.41秒；技能影分身背刺接觸格7、1.0秒、接觸時間0.5秒，影分身為半透明紫黑剪影畫在同一圖集。移動暫選A旋步（provisional），B交叉步、C躍步保留候選不刪除。",
+  "points": 5,
+  "role": "assassin",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "旋步",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "tier": "lesser"
+}

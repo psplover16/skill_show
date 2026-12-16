@@ -1,0 +1,656 @@
+{
+  "id": "elf11",
+  "name": "墮落精靈女王",
+  "family": "elf",
+  "role": "boss",
+  "tier": "boss",
+  "frameSize": 384,
+  "points": 9,
+  "slug": "elf-queen",
+  "notes": "女王長袍黑紫、蒼白膚、彎月權杖、銀色冠飾、尖耳、銀白長髮，權杖與冠飾全程不消失不換手。9點BOSS不變身（無形態轉變動畫）：移動、死亡、暗月庇護（共用護盾特效獨立交付）、普通攻擊月杖法球（遠距三版合算1點）、技能月墜彈幕（遠距三版+落點預警特效，合算1點）、技能荊棘召喚（施放+特效分開交付）、技能暗月領域（施放+特效分開交付）、條件技能月蝕爆發（HP首次低於50%自動觸發一次，之後不再施放，施放+衝擊波特效+組合預覽）、條件技能夜梟群襲（HP低於50%後解鎖可重複施放，夜梟群為投射物群非召喚物，遠距三版合算1點）。取代變身2點的2個條件技能須HP<50%後才能使用。移動A/B/C三候選合算1點，暫定A威儀緩步，未選保留。",
+  "selectedMove": {
+    "key": "A",
+    "label": "威儀緩步",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "威儀站姿・權杖垂持",
+        "呼吸起伏・肩微升",
+        "抬頭睥睨・冠飾微亮",
+        "身體微沉・裙擺微擺",
+        "重心微移・髮尾擺動",
+        "回升・杖頭寶石微亮",
+        "收勢",
+        "回威儀站姿"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A威儀緩步）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "威儀緩步：前腳輕踏、長袍下襬微揚",
+        "重心前移、權杖輕點",
+        "後腳跟進、裙擺流動",
+        "雙腳交錯、身體微沉",
+        "換腳輕踏",
+        "重心前移、髮絲擺動",
+        "後腳跟進、袍角飄起",
+        "回緩步起始"
+      ]
+    },
+    "move-a": {
+      "name": "移動A威儀緩步",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "威儀緩步：前腳輕踏、長袍下襬微揚",
+        "重心前移、權杖輕點",
+        "後腳跟進、裙擺流動",
+        "雙腳交錯、身體微沉",
+        "換腳輕踏",
+        "重心前移、髮絲擺動",
+        "後腳跟進、袍角飄起",
+        "回緩步起始"
+      ]
+    },
+    "move-b": {
+      "name": "移動B漂浮滑行",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "漂浮滑行：身體微浮、裙擺向後飄",
+        "滑行前移、腳尖離地",
+        "裙擺波浪、權杖斜持",
+        "漂浮至最高、髮絲飛揚",
+        "身體微降、袍角回捲",
+        "再次滑行",
+        "裙擺二次波浪",
+        "回漂浮起始"
+      ]
+    },
+    "move-c": {
+      "name": "移動C裙擺旋移",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "裙擺旋移：側身踏步、裙擺旋開",
+        "交叉步、裙擺旋轉",
+        "權杖靠肩、髮絲旋動",
+        "收腳微沉、裙擺回捲",
+        "換腳旋移",
+        "交叉步旋轉",
+        "收腳",
+        "回旋移起始"
+      ]
+    },
+    "attack": {
+      "name": "月杖法球（怪物動作版）",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.54,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖瞄準前方",
+        "杖頭凝聚月光法球",
+        "揮杖蓄力・法球增強",
+        "釋放・月光法球完整在格內",
+        "收招・無法球",
+        "放下權杖・無法球",
+        "回威儀站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.77,
+      "projectile": {
+        "spawn": [
+          300,
+          155
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "月光法球（投射物版）",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "月光法球向右旋轉",
+        "法球脈動",
+        "粒子拖尾",
+        "光暈擴散",
+        "法球最亮",
+        "脈動收束",
+        "粒子拖尾",
+        "回起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          300,
+          155
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-combined": {
+      "name": "月杖法球（組合版預覽）",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.94,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖瞄準",
+        "凝聚法球",
+        "揮杖蓄力",
+        "釋放・法球出生",
+        "法球飛離・收招",
+        "法球持續飛離",
+        "回站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.778,
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          155
+        ]
+      },
+      "projectile": {
+        "spawn": [
+          300,
+          155
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-barrage": {
+      "name": "月墜彈幕（怪物動作版）",
+      "atlas": "atlas-skill-barrage-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖向上",
+        "權杖高舉召喚",
+        "杖頭月光凝聚",
+        "召喚蓄力・髮絲飄起",
+        "釋放・舉杖召喚月彈（月彈在上方格內）",
+        "收招・無月彈",
+        "降杖・無月彈",
+        "身體回正",
+        "權杖垂回",
+        "收勢",
+        "回站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.872,
+      "projectile": {
+        "spawn": [
+          330,
+          60
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-barrage-projectile": {
+      "name": "墜落月彈（投射物版）",
+      "atlas": "atlas-skill-barrage-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "墜落月彈向下墜落感・尾跡向上",
+        "月彈脈動",
+        "粒子拖尾向上",
+        "光暈擴散",
+        "月彈最亮",
+        "脈動收束",
+        "拖尾",
+        "回起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          330,
+          60
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-barrage-warning": {
+      "name": "月墜彈幕落點預警特效",
+      "atlas": "atlas-skill-barrage-warning-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": false,
+      "phases": [
+        "地面彎月預警圈初現",
+        "預警圈擴大",
+        "彎月紋亮起",
+        "圈內紫光脈動",
+        "預警最亮",
+        "脈動收束",
+        "彎月紋閃爍",
+        "光圈收縮",
+        "殘光",
+        "漸弱",
+        "微光",
+        "消散"
+      ],
+      "align": "center"
+    },
+    "skill-barrage-combined": {
+      "name": "月墜彈幕（組合版預覽）",
+      "atlas": "atlas-skill-barrage-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 3.57,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖向上",
+        "高舉召喚",
+        "凝聚",
+        "蓄力",
+        "釋放・月彈出生",
+        "月彈墜落・收招",
+        "月彈持續墜落",
+        "月彈墜落",
+        "降杖",
+        "收勢",
+        "回站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.918,
+      "combined": {
+        "action": "skill-barrage",
+        "projectile": "skill-barrage-projectile",
+        "releaseFrame": 6,
+        "spawn": [
+          330,
+          60
+        ],
+        "vy": 55
+      },
+      "projectile": {
+        "spawn": [
+          330,
+          60
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-thorn": {
+      "name": "荊棘召喚（施放動作）",
+      "atlas": "atlas-skill-thorn-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖",
+        "揮杖指向地面",
+        "杖頭毒綠月光凝聚",
+        "指向地面蓄力",
+        "施放・權杖頓向地面",
+        "保持指向",
+        "緩緩抬杖",
+        "身體回正",
+        "降杖",
+        "收勢",
+        "回站姿"
+      ]
+    },
+    "skill-thorn-effect": {
+      "name": "荊棘召喚特效",
+      "atlas": "atlas-skill-thorn-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "地面裂光初現",
+        "藤蔓尖刺竄出",
+        "荊棘升高",
+        "尖刺展開",
+        "荊棘最盛",
+        "藤蔓纏繞",
+        "尖刺微晃",
+        "開始回縮",
+        "藤蔓下降",
+        "尖刺收回",
+        "殘留藤蔓",
+        "消散"
+      ],
+      "align": "baseline",
+      "idleFirst": false
+    },
+    "skill-domain": {
+      "name": "暗月領域（施放動作）",
+      "atlas": "atlas-skill-domain-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.31,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "雙手展開起勢",
+        "雙臂向兩側展開",
+        "權杖高舉、另一手展開",
+        "領域展開蓄力・髮絲飄起",
+        "雙手完全展開・袍角揚起",
+        "保持展開",
+        "緩緩收臂",
+        "雙手近胸",
+        "降杖",
+        "收勢",
+        "回站姿"
+      ]
+    },
+    "skill-domain-effect": {
+      "name": "暗月領域特效",
+      "atlas": "atlas-skill-domain-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": false,
+      "phases": [
+        "地面彎月法陣初現",
+        "法陣擴大",
+        "彎月紋亮起",
+        "紫黑粒子升起",
+        "法陣最盛・粒子環繞",
+        "粒子持續上升",
+        "法陣脈動",
+        "粒子散開",
+        "法陣漸弱",
+        "殘光粒子",
+        "微光",
+        "消散"
+      ],
+      "align": "center"
+    },
+    "skill-eclipse": {
+      "name": "月蝕爆發（條件技能施放動作）",
+      "atlas": "atlas-skill-eclipse-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖起勢",
+        "權杖高舉過頭",
+        "月蝕光凝聚",
+        "爆發蓄力・髮絲袍角揚起",
+        "爆發・舉杖釋放月蝕光環",
+        "保持高舉・光環擴散",
+        "緩緩降杖",
+        "身體微沉",
+        "權杖垂回",
+        "收勢",
+        "回站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.875,
+      "condition": "HP首次低於50%自動觸發一次，之後不再施放",
+      "projectile": {
+        "spawn": [
+          192,
+          192
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      },
+      "idleFirst": false
+    },
+    "skill-eclipse-effect": {
+      "name": "月蝕爆發衝擊波特效",
+      "atlas": "atlas-skill-eclipse-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": false,
+      "phases": [
+        "月蝕光核初現",
+        "光環擴散",
+        "衝擊波擴大",
+        "彎月光環最亮",
+        "光環持續擴散",
+        "粒子飛散",
+        "光環變薄",
+        "擴散至最大",
+        "殘光",
+        "漸弱",
+        "微光",
+        "消散"
+      ],
+      "align": "center"
+    },
+    "skill-eclipse-combined": {
+      "name": "月蝕爆發（組合版預覽）",
+      "atlas": "atlas-skill-eclipse-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 2.73,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖",
+        "高舉",
+        "凝聚",
+        "蓄力",
+        "爆發・衝擊波出生",
+        "衝擊波擴散",
+        "持續擴散",
+        "降杖",
+        "收勢",
+        "回正",
+        "回站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.853,
+      "condition": "HP首次低於50%自動觸發一次，之後不再施放",
+      "combined": {
+        "action": "skill-eclipse",
+        "projectile": "skill-eclipse-effect",
+        "releaseFrame": 6,
+        "spawn": [
+          192,
+          192
+        ]
+      },
+      "projectile": {
+        "spawn": [
+          192,
+          192
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-owls": {
+      "name": "夜梟群襲（條件技能怪物動作版）",
+      "atlas": "atlas-skill-owls-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖",
+        "揮杖蓄勢",
+        "杖頭紫光凝聚",
+        "揮杖向前",
+        "釋放・夜梟群完整在格內飛出",
+        "收招・無夜梟",
+        "降杖・無夜梟",
+        "身體回正",
+        "權杖垂回",
+        "收勢",
+        "回站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.79,
+      "condition": "HP低於50%後解鎖，可重複施放；夜梟群為投射物群，非召喚物",
+      "projectile": {
+        "spawn": [
+          300,
+          140
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-owls-projectile": {
+      "name": "夜梟群飛行（投射物版）",
+      "atlas": "atlas-skill-owls-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "多隻小夜梟向右飛行・振翅",
+        "夜梟群振翅下壓",
+        "群體前衝",
+        "翅膀回抬",
+        "再次振翅",
+        "下壓",
+        "前衝",
+        "回起始"
+      ],
+      "align": "center",
+      "condition": "HP低於50%後解鎖，可重複施放；投射物群非召喚物",
+      "projectile": {
+        "spawn": [
+          300,
+          140
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-owls-combined": {
+      "name": "夜梟群襲（組合版預覽）",
+      "atlas": "atlas-skill-owls-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 3.15,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "舉杖",
+        "揮杖蓄勢",
+        "凝聚",
+        "揮杖",
+        "釋放・夜梟群出生",
+        "夜梟群飛離・收招",
+        "持續飛離",
+        "飛遠",
+        "降杖",
+        "收勢",
+        "回站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.763,
+      "condition": "HP低於50%後解鎖，可重複施放；夜梟群為投射物群，非召喚物",
+      "combined": {
+        "action": "skill-owls",
+        "projectile": "skill-owls-projectile",
+        "releaseFrame": 6,
+        "spawn": [
+          300,
+          140
+        ]
+      },
+      "projectile": {
+        "spawn": [
+          300,
+          140
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "威儀站姿（受擊前）",
+        "受擊後仰・捂胸",
+        "膝軟下沉・權杖垂地",
+        "跪倒・長袍散開冠飾歪斜",
+        "側倒撐地",
+        "倒地側臥・權杖倒旁",
+        "紫黑暗影粒子升起",
+        "身形消散",
+        "四肢化為暗影碎片",
+        "軀幹、權杖與冠飾化為暗影碎片",
+        "暗影碎片散開，權杖隨之消散",
+        "畫面完全清空"
+      ],
+      "idleFirst": false
+    }
+  }
+}

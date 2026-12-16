@@ -1,0 +1,231 @@
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "contactTimeSec": 0.875,
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": false,
+      "name": "長槍衝鋒",
+      "phases": [
+        "靜態站姿（建置以idle首格對齊）",
+        "夢魘馬低頭蓄勢、騎士收槍",
+        "後蹄蹬地開始衝鋒",
+        "疾馳前衝、騎士伏身",
+        "長槍平舉指向前方",
+        "接觸：長槍全力刺出、槍尖月光青閃光",
+        "收槍、馬步放緩",
+        "回靜態站姿"
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "靜態站姿（受擊前，建置以idle首格對齊）",
+        "夢魘馬踉蹌、騎士身形晃動",
+        "前蹄發軟跪下、長槍垂落",
+        "馬身側傾、騎士伏倒馬頸",
+        "騎士與馬一同側倒",
+        "倒臥地面、鬃毛火焰竄起",
+        "紫黑火焰包覆騎士與馬",
+        "身形在火焰中逐漸消散",
+        "只剩馬與騎士模糊輪廓",
+        "火焰碎片升起散開，長槍隨之消散",
+        "殘焰與少量紫黑粒子",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "騎士持槍端坐、夢魘馬站立",
+        "馬頭微低、火焰鬃毛飄動",
+        "騎士呼吸起伏、長槍微晃",
+        "馬蹄輕刨地面",
+        "馬頭抬起、月光青眼注視前方",
+        "尾焰搖曳、騎士挺直",
+        "收勢、鬃毛火焰回落",
+        "回靜態站姿"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.26,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 夢魘小跑",
+      "phases": [
+        "夢魘小跑：對角前後蹄抬起",
+        "夢魘小跑：騰空、鬃毛火焰後飄",
+        "夢魘小跑：對角蹄落地",
+        "夢魘小跑：身體微沉、騎士隨步起伏",
+        "夢魘小跑：另一組對角蹄抬起",
+        "夢魘小跑：騰空、尾焰搖曳",
+        "夢魘小跑：對角蹄落地",
+        "夢魘小跑：身體微沉回起始"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.26,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 夢魘小跑",
+      "phases": [
+        "夢魘小跑：對角前後蹄抬起",
+        "夢魘小跑：騰空、鬃毛火焰後飄",
+        "夢魘小跑：對角蹄落地",
+        "夢魘小跑：身體微沉、騎士隨步起伏",
+        "夢魘小跑：另一組對角蹄抬起",
+        "夢魘小跑：騰空、尾焰搖曳",
+        "夢魘小跑：對角蹄落地",
+        "夢魘小跑：身體微沉回起始"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B 衝鋒疾馳",
+      "phases": [
+        "衝鋒疾馳：後蹄蹬地、身體前傾",
+        "衝鋒疾馳：四蹄伸展騰空",
+        "衝鋒疾馳：前蹄前伸落地",
+        "衝鋒疾馳：身體壓低、騎士伏身持槍",
+        "衝鋒疾馳：後蹄跟進蹬地",
+        "衝鋒疾馳：再次騰空、鬃毛火焰拉長",
+        "衝鋒疾馳：前蹄落地",
+        "衝鋒疾馳：身體回彈回起始"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C 側踏迴旋",
+      "phases": [
+        "側踏迴旋：前蹄交叉側踏",
+        "側踏迴旋：馬身微轉、騎士扭腰持槍",
+        "側踏迴旋：後蹄跟進側移",
+        "側踏迴旋：鬃毛火焰旋起",
+        "側踏迴旋：另一側前蹄交叉",
+        "側踏迴旋：馬身回轉",
+        "側踏迴旋：後蹄收回",
+        "側踏迴旋：回起始側踏姿"
+      ]
+    },
+    "skill-neigh": {
+      "atlas": "atlas-skill-neigh-4608x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.89,
+      "frames": 12,
+      "loop": false,
+      "name": "夢魘嘶鳴（施放動作）",
+      "phases": [
+        "靜態站姿（建置以idle首格對齊）",
+        "夢魘馬吸氣、馬頭微揚",
+        "前蹄微抬、騎士開始舉槍",
+        "馬首高揚張口嘶鳴",
+        "嘶鳴高峰、騎士長槍舉至最高",
+        "鬃毛火焰爆燃、馬首保持高揚",
+        "嘶鳴持續、騎士挺身",
+        "馬首緩緩降下",
+        "前蹄落地、騎士降槍",
+        "收勢、火焰鬃毛回落",
+        "騎士收槍端坐",
+        "回靜態站姿"
+      ]
+    },
+    "skill-neigh-effect": {
+      "align": "center",
+      "atlas": "atlas-skill-neigh-effect-4608x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.89,
+      "frames": 12,
+      "loop": false,
+      "name": "夢魘嘶鳴聲波特效（獨立特效）",
+      "phases": [
+        "中心紫黑音波初現",
+        "第一圈音波環擴散",
+        "雙層音波環擴散",
+        "音波環擴大、月光青邊緣",
+        "音波環持續擴散",
+        "音波環最大、粒子飛散",
+        "外環開始消散",
+        "內環擴散跟進",
+        "音波環變淡",
+        "殘餘波紋",
+        "最後微光粒子",
+        "特效消散"
+      ]
+    },
+    "skill-trample": {
+      "atlas": "atlas-skill-trample-4608x384.png",
+      "contactFrame": 7,
+      "contactTimeSec": 0.945,
+      "durationSec": 1.89,
+      "frames": 12,
+      "loop": false,
+      "name": "夢魘踐踏衝鋒",
+      "phases": [
+        "靜態站姿（建置以idle首格對齊）",
+        "夢魘馬揚起前蹄、騎士舉槍",
+        "前蹄高揚、鬃毛火焰爆燃",
+        "前蹄落下開始衝鋒",
+        "加速疾馳、身體壓低",
+        "騰空躍起、前蹄收起蓄勢踐踏",
+        "接觸：雙前蹄重重踐踏落地、紫黑衝擊",
+        "衝擊擴散、馬身前傾",
+        "收步站穩、騎士收槍",
+        "馬頭抬起、鬃毛火焰回落",
+        "騎士端坐收勢",
+        "回靜態站姿"
+      ]
+    }
+  },
+  "family": "elf",
+  "frameSize": 384,
+  "id": "elf10",
+  "name": "夢魘騎士",
+  "notes": "黑甲墮落精靈騎士持長槍騎夢魘馬，騎士與坐騎視為一體、比例全程一致；馬身紫黑火焰鬃毛與尾焰、月光青眼、黑紫馬甲銀飾、騎士黑甲銀色彎月飾、長槍全程不消失不換手。點數6：移動（A/B/C合算1點）、死亡、暗月庇護（共用護盾特效獨立交付）、普通攻擊長槍衝鋒（接觸格6、0.8秒、接觸時間0.5秒）、技能夢魘踐踏衝鋒（接觸格7、1.1秒、接觸時間0.55秒）、技能夢魘嘶鳴（施放動作＋聲波特效分開交付、各1.1秒同步）。移動暫選A夢魘小跑（provisional），B衝鋒疾馳、C側踏迴旋保留候選不刪除。",
+  "points": 6,
+  "role": "charger",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "夢魘小跑",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "slug": "elf-nightmare-knight",
+  "tier": "strong"
+}
