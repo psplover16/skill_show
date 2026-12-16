@@ -1,0 +1,696 @@
+{
+  "slime": [
+    {
+      "id": "J",
+      "name": "小史萊姆",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "甲",
+      "name": "史萊姆王",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "goblin": [
+    {
+      "id": "B",
+      "name": "哥布林槍手",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "goblin4",
+      "name": "哥布林投石手",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "goblin5",
+      "name": "哥布林小賊",
+      "role": "assassin",
+      "tier": "weak"
+    },
+    {
+      "id": "goblin6",
+      "name": "哥布林吹箭手",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "A",
+      "name": "哥布林刀手",
+      "role": "melee",
+      "tier": "lesser"
+    },
+    {
+      "id": "C",
+      "name": "哥布林盾兵",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "goblin7",
+      "name": "哥布林馴狼者",
+      "role": "charger",
+      "tier": "lesser"
+    },
+    {
+      "id": "goblin8",
+      "name": "哥布林薩滿",
+      "role": "healer",
+      "tier": "lesser"
+    },
+    {
+      "id": "goblin9",
+      "name": "哥布林狂戰士",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "goblin10",
+      "name": "哥布林暗殺者",
+      "role": "assassin",
+      "tier": "strong"
+    },
+    {
+      "id": "乙",
+      "name": "哥布林軍閥",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "undead": [
+    {
+      "id": "E",
+      "name": "幽靈",
+      "role": "ghost",
+      "tier": "weak"
+    },
+    {
+      "id": "undead4",
+      "name": "骷髏弓手",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "undead5",
+      "name": "殭屍",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "undead6",
+      "name": "食屍鬼",
+      "role": "charger",
+      "tier": "weak"
+    },
+    {
+      "id": "D",
+      "name": "骷髏劍士",
+      "role": "melee",
+      "tier": "lesser"
+    },
+    {
+      "id": "F",
+      "name": "亡靈法師",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "undead7",
+      "name": "亡靈騎士",
+      "role": "charger",
+      "tier": "lesser"
+    },
+    {
+      "id": "undead8",
+      "name": "怨靈",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "undead9",
+      "name": "骸骨巨像",
+      "role": "tank",
+      "tier": "strong"
+    },
+    {
+      "id": "undead10",
+      "name": "死亡騎士",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "丙",
+      "name": "巫妖",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "demon": [
+    {
+      "id": "demon4",
+      "name": "小惡魔",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "demon5",
+      "name": "惡魔弓手",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "demon6",
+      "name": "地獄犬",
+      "role": "charger",
+      "tier": "weak"
+    },
+    {
+      "id": "demon7",
+      "name": "惡魔術士",
+      "role": "mage",
+      "tier": "weak"
+    },
+    {
+      "id": "H",
+      "name": "狙擊惡魔",
+      "role": "sniper",
+      "tier": "lesser"
+    },
+    {
+      "id": "I",
+      "name": "惡魔祭司",
+      "role": "healer",
+      "tier": "lesser"
+    },
+    {
+      "id": "demon8",
+      "name": "魅魔",
+      "role": "healer",
+      "tier": "lesser"
+    },
+    {
+      "id": "demon9",
+      "name": "惡魔炮手",
+      "role": "turret",
+      "tier": "lesser"
+    },
+    {
+      "id": "G",
+      "name": "重裝騎士",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "demon10",
+      "name": "深淵魔將",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "丁",
+      "name": "惡魔君王",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "mech": [
+    {
+      "id": "K",
+      "name": "自爆滾輪",
+      "role": "bomber",
+      "tier": "weak"
+    },
+    {
+      "id": "mech4",
+      "name": "巡邏機",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "mech5",
+      "name": "電擊機",
+      "role": "mage",
+      "tier": "weak"
+    },
+    {
+      "id": "mech6",
+      "name": "維修機",
+      "role": "healer",
+      "tier": "weak"
+    },
+    {
+      "id": "L",
+      "name": "懸浮炮塔機",
+      "role": "turret",
+      "tier": "lesser"
+    },
+    {
+      "id": "M",
+      "name": "磁力機",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "mech7",
+      "name": "重錘機",
+      "role": "brute",
+      "tier": "lesser"
+    },
+    {
+      "id": "mech8",
+      "name": "導彈機",
+      "role": "turret",
+      "tier": "lesser"
+    },
+    {
+      "id": "mech9",
+      "name": "泰坦機甲",
+      "role": "tank",
+      "tier": "strong"
+    },
+    {
+      "id": "mech10",
+      "name": "殲滅者",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "戊",
+      "name": "鋼鐵巨像",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "orc": [
+    {
+      "id": "orc1",
+      "name": "獸人苦工",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "orc2",
+      "name": "獸人投斧手",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "orc3",
+      "name": "獸人獵犬",
+      "role": "charger",
+      "tier": "weak"
+    },
+    {
+      "id": "orc4",
+      "name": "獸人鼓手",
+      "role": "healer",
+      "tier": "weak"
+    },
+    {
+      "id": "orc5",
+      "name": "獸人勇士",
+      "role": "melee",
+      "tier": "lesser"
+    },
+    {
+      "id": "orc6",
+      "name": "獸人薩滿",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "orc7",
+      "name": "獸人弩手",
+      "role": "sniper",
+      "tier": "lesser"
+    },
+    {
+      "id": "orc8",
+      "name": "獸人盾衛",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "orc9",
+      "name": "獸人狂怒者",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "orc10",
+      "name": "獸人戰爭領主",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "己",
+      "name": "獸人酋長",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "elf": [
+    {
+      "id": "elf1",
+      "name": "墮落斥候",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "elf2",
+      "name": "暗影刺客",
+      "role": "assassin",
+      "tier": "weak"
+    },
+    {
+      "id": "elf3",
+      "name": "毒藤妖",
+      "role": "mage",
+      "tier": "weak"
+    },
+    {
+      "id": "elf4",
+      "name": "夜梟",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "elf5",
+      "name": "墮落劍士",
+      "role": "melee",
+      "tier": "lesser"
+    },
+    {
+      "id": "elf6",
+      "name": "暗月祭司",
+      "role": "healer",
+      "tier": "lesser"
+    },
+    {
+      "id": "elf7",
+      "name": "荊棘守衛",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "elf8",
+      "name": "影舞者",
+      "role": "assassin",
+      "tier": "lesser"
+    },
+    {
+      "id": "elf9",
+      "name": "墮落遊俠",
+      "role": "sniper",
+      "tier": "strong"
+    },
+    {
+      "id": "elf10",
+      "name": "夢魘騎士",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "庚",
+      "name": "墮落精靈女王",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "dragon": [
+    {
+      "id": "dragon1",
+      "name": "幼龍",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "dragon2",
+      "name": "龍人斥候",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "dragon3",
+      "name": "熔火蜥",
+      "role": "bomber",
+      "tier": "weak"
+    },
+    {
+      "id": "dragon4",
+      "name": "龍翼蝠",
+      "role": "charger",
+      "tier": "weak"
+    },
+    {
+      "id": "dragon5",
+      "name": "龍人槍兵",
+      "role": "melee",
+      "tier": "lesser"
+    },
+    {
+      "id": "dragon6",
+      "name": "龍語法師",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "dragon7",
+      "name": "龍鱗衛",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "dragon8",
+      "name": "雙足飛龍",
+      "role": "ranged",
+      "tier": "lesser"
+    },
+    {
+      "id": "dragon9",
+      "name": "成年巨龍",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "dragon10",
+      "name": "龍血騎士",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "辛",
+      "name": "古龍",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "deepsea": [
+    {
+      "id": "sea1",
+      "name": "小魚人",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "sea2",
+      "name": "水母",
+      "role": "mage",
+      "tier": "weak"
+    },
+    {
+      "id": "sea3",
+      "name": "寄居蟹",
+      "role": "tank",
+      "tier": "weak"
+    },
+    {
+      "id": "sea4",
+      "name": "海蛇",
+      "role": "charger",
+      "tier": "weak"
+    },
+    {
+      "id": "sea5",
+      "name": "魚人獵手",
+      "role": "ranged",
+      "tier": "lesser"
+    },
+    {
+      "id": "sea6",
+      "name": "深海女巫",
+      "role": "healer",
+      "tier": "lesser"
+    },
+    {
+      "id": "sea7",
+      "name": "巨鉗蟹",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "sea8",
+      "name": "電鰻",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "sea9",
+      "name": "虎鯊戰士",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "sea10",
+      "name": "克拉肯幼體",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "壬",
+      "name": "深海主宰",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "lava": [
+    {
+      "id": "lava1",
+      "name": "熔岩蟲",
+      "role": "bomber",
+      "tier": "weak"
+    },
+    {
+      "id": "lava2",
+      "name": "火元素",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "lava3",
+      "name": "灰燼小鬼",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "lava4",
+      "name": "熔岩蝙蝠",
+      "role": "charger",
+      "tier": "weak"
+    },
+    {
+      "id": "lava5",
+      "name": "熔岩衛士",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "lava6",
+      "name": "火焰術士",
+      "role": "mage",
+      "tier": "lesser"
+    },
+    {
+      "id": "lava7",
+      "name": "熔火射手",
+      "role": "sniper",
+      "tier": "lesser"
+    },
+    {
+      "id": "lava8",
+      "name": "黑曜騎士",
+      "role": "charger",
+      "tier": "lesser"
+    },
+    {
+      "id": "lava9",
+      "name": "熔岩巨人",
+      "role": "tank",
+      "tier": "strong"
+    },
+    {
+      "id": "lava10",
+      "name": "炎魔將軍",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "癸",
+      "name": "熔岩魔神",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ],
+  "void": [
+    {
+      "id": "void1",
+      "name": "虛空幼體",
+      "role": "melee",
+      "tier": "weak"
+    },
+    {
+      "id": "void2",
+      "name": "眼魔",
+      "role": "ranged",
+      "tier": "weak"
+    },
+    {
+      "id": "void3",
+      "name": "影子蟲",
+      "role": "assassin",
+      "tier": "weak"
+    },
+    {
+      "id": "void4",
+      "name": "虛空水母",
+      "role": "mage",
+      "tier": "weak"
+    },
+    {
+      "id": "void5",
+      "name": "虛空行者",
+      "role": "assassin",
+      "tier": "lesser"
+    },
+    {
+      "id": "void6",
+      "name": "星界祭司",
+      "role": "healer",
+      "tier": "lesser"
+    },
+    {
+      "id": "void7",
+      "name": "虛空守衛",
+      "role": "tank",
+      "tier": "lesser"
+    },
+    {
+      "id": "void8",
+      "name": "裂隙射手",
+      "role": "sniper",
+      "tier": "lesser"
+    },
+    {
+      "id": "void9",
+      "name": "虛空吞噬者",
+      "role": "brute",
+      "tier": "strong"
+    },
+    {
+      "id": "void10",
+      "name": "暗星騎士",
+      "role": "charger",
+      "tier": "strong"
+    },
+    {
+      "id": "虛",
+      "name": "虛空君王",
+      "role": "boss",
+      "tier": "boss"
+    }
+  ]
+}

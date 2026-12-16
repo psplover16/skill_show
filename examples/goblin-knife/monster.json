@@ -1,0 +1,12 @@
+{
+  "id": "A", "name": "哥布林刀手", "family": "goblin", "role": "melee", "tier": "lesser",
+  "frameSize": 384,
+  "actions": {
+    "idle":   {"atlas": "atlas-idle-3072x384.png",   "frames": 8,  "phases": ["肩扛大刀","身體微下沉","下沉最低","回升","上提","微晃","回正","回靜態"]},
+    "attack": {"atlas": "atlas-attack-3072x384.png", "frames": 8,  "contactFrame": 6,
+               "phases": ["肩扛大刀","右手握緊蓄力","右手舉刀","右手高舉過頭","下揮刀光","砍到底","收刀","放回肩膀"]},
+    "racial": {"name": "群起", "atlas": "atlas-racial-4608x384.png", "frames": 12,
+               "phases": ["靜態","左手伸向左腰","拔號角","舉號角","吹響","音波擴大","音波最大","音波淡出","放下號角","掛回左腰","恢復","回靜態"]}
+  },
+  "notes": "寬刃大刀肩扛、右手全程握刀、左腰黃銅號角尖端朝下"
+}
