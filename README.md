@@ -7,8 +7,8 @@
 ## 朋友快速接手（3 步）
 1. Clone 本 repo，用 Muse 開啟。
 2. 把 `PROMPT.md` 整段貼給你的 Muse。
-3. 你的 Muse 會先讀 `docs/SPEC.md` 與 `monster-data/monsters.json`，
-   摘要理解與第一個家族計畫，等你確認再開始。
+3. 你的 Muse 會先執行 `python3 tools/decode-assets.py` 還原哥布林圖集 PNG，
+   再讀規格與怪物名單，摘要理解與第一個家族計畫，等你確認再開始。
 
 ## 目錄
 - `PROMPT.md` — 貼給 Muse 的起始 prompt
@@ -16,6 +16,7 @@
 - `monster-data/monsters.json` — 全部家族怪物名單（id/名稱/角色/強弱）
 - `examples/goblin-knife/` — 已完成範例的 JSON 說明格式
 - `tools/` — 圖集製作與檢查工具範本
+- `families/goblin/` — 哥布林基準圖集（.png.b64，decode-assets.py 還原成 PNG）
 - `families/<family>/<monster-id>/` — 各家族交付（圖集 PNG + monster.json + 對照圖）
 
 ## 規則摘要
