@@ -1,1 +1,80 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","contactFrame":6,"frames":8,"phases":["佝僂蹲姿","壓低身體","蓄力蜷縮","蓄力頂點","飛撲騰空","接觸・雙爪撕咬","落地滑行","回佝僂蹲姿"]},"idle":{"atlas":"atlas-idle-3072x384.png","frames":8,"phases":["佝僂蹲姿","肩膀起伏","抬頭張口","開始下沉","低頭嗅聞","回升","收勢","回佝僂蹲姿"]},"move":{"atlas":"atlas-move-3072x384.png","frames":8,"phases":["四肢爬行","對角肢體交替","脊背起伏","低頭嗅聞前進","換肢爬行","對角肢體交替","脊背起伏","低頭嗅聞前進"],"variants":{"a":"atlas-move-a-3072x384.png","b":"atlas-move-b-3072x384.png","c":"atlas-move-c-3072x384.png"}},"racial":{"atlas":"atlas-racial-4608x384.png","frames":12,"name":"復活","phases":["佝僂蹲姿","肢體發軟下沉","倒向地面","側倒崩塌","屍堆","靈魂火火星","靈魂火升起","軀幹被拉起","軀幹接合懸空","蹲姿落地","起身","回佝僂蹲姿"]}},"family":"undead","frameSize":384,"id":"undead6","name":"食屍鬼","notes":"佝僂瘦長、四肢長爪、獠牙、鏽鐵頸圈、深青腰布、深紫腰帶。移動三種方式供挑選（A四肢著地爬行／B低伏疾走／C跳躍式蹦跳），atlas-move 暫用 A。攻擊蓄力飛撲，接觸格第6格。復活為自身倒下崩塌後由靈魂火重組，第9格軀幹接合懸空雙腿未成形、第10格蹲姿落地。","role":"charger","slug":"undead-ghoul","tier":"weak"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "frames": 8,
+      "phases": [
+        "佝僂蹲姿",
+        "壓低身體",
+        "蓄力蜷縮",
+        "蓄力頂點",
+        "飛撲騰空",
+        "接觸・雙爪撕咬",
+        "落地滑行",
+        "回佝僂蹲姿"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "佝僂蹲姿",
+        "肩膀起伏",
+        "抬頭張口",
+        "開始下沉",
+        "低頭嗅聞",
+        "回升",
+        "收勢",
+        "回佝僂蹲姿"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "四肢爬行",
+        "對角肢體交替",
+        "脊背起伏",
+        "低頭嗅聞前進",
+        "換肢爬行",
+        "對角肢體交替",
+        "脊背起伏",
+        "低頭嗅聞前進"
+      ],
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "selected": "c"
+    },
+    "racial": {
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "name": "復活",
+      "phases": [
+        "佝僂蹲姿",
+        "肢體發軟下沉",
+        "倒向地面",
+        "側倒崩塌",
+        "屍堆",
+        "靈魂火火星",
+        "靈魂火升起",
+        "軀幹被拉起",
+        "軀幹接合懸空",
+        "蹲姿落地",
+        "起身",
+        "回佝僂蹲姿"
+      ]
+    }
+  },
+  "family": "undead",
+  "frameSize": 384,
+  "id": "undead6",
+  "name": "食屍鬼",
+  "notes": "佝僂瘦長、四肢長爪、獠牙、鏽鐵頸圈、深青腰布、深紫腰帶。移動三種方式供挑選（A四肢著地爬行／B低伏疾走／C跳躍式蹦跳），atlas-move 暫用 A。攻擊蓄力飛撲，接觸格第6格。復活為自身倒下崩塌後由靈魂火重組，第9格軀幹接合懸空雙腿未成形、第10格蹲姿落地。",
+  "role": "charger",
+  "slug": "undead-ghoul",
+  "tier": "weak"
+}
