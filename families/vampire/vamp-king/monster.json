@@ -1,0 +1,522 @@
+{
+  "id": "vamp11",
+  "name": "吸血鬼君王",
+  "family": "vampire",
+  "role": "boss",
+  "tier": "boss",
+  "frameSize": 384,
+  "points": 9,
+  "slug": "vamp-king",
+  "notes": "蒼白吸血鬼君王、黑紅長袍、金冠、巨型蝙蝠翼、紅眼、側面朝右、威儀。點數9：移動、死亡、血之渴望（共用血色光暈特效獨立交付）、普通攻擊君王血矛（遠距三版合算1點）、技能血雨（遠距三版合算1點，血滴彈幕為投射物群非召喚物）、技能僕從召喚（施放與法陣特效分開交付）、技能血之領域（施放與領域特效分開交付）、變身蝙蝠魔形態2點（含變身後靜態／移動／攻擊／死亡）。變身條件：HP低於50%觸發變身動畫，變成巨型蝙蝠魔形態；技能在兩種形態皆可施放，施放動畫以君王形態為準。移動A/B/C三候選，暫定A。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A威儀緩步",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "威儀站姿・金冠巨型蝠翼半展",
+        "呼吸起伏・肩膀微升",
+        "抬頭睥睨・紅眼微亮",
+        "身體微沉・長袍垂落",
+        "重心微移・袍襬與翼膜擺動",
+        "回升・蝠翼輕扇",
+        "收勢・長袍垂定",
+        "回威儀站姿"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A威儀緩步）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "前腿前伸著地・長袍拖曳",
+        "重心壓過前腿・袍襬擺動",
+        "後腿擺過站立腿・蝠翼微張",
+        "蹬地推進・身體回升",
+        "換腳前伸著地・威儀不減",
+        "重心壓過前腿・袍襬反向擺動",
+        "後腿擺過站立腿・翼膜波動",
+        "蹬地推進回緩步"
+      ]
+    },
+    "move-a": {
+      "name": "移動A威儀緩步",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "前腿前伸著地・長袍拖曳",
+        "重心壓過前腿・袍襬擺動",
+        "後腿擺過站立腿・蝠翼微張",
+        "蹬地推進・身體回升",
+        "換腳前伸著地・威儀不減",
+        "重心壓過前腿・袍襬反向擺動",
+        "後腿擺過站立腿・翼膜波動",
+        "蹬地推進回緩步"
+      ]
+    },
+    "move-b": {
+      "name": "移動B蝠翼漂浮滑行",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "雙腳離地漂浮・巨型蝠翼展開",
+        "蝠翼緩慢下壓・身體微升",
+        "蝠翼完全下壓・最高點長袍後拖",
+        "蝠翼後掃・向前滑行",
+        "蝠翼再展開・水平漂浮",
+        "蝠翼上舉・身體微沉",
+        "蝠翼完全上舉・長袍垂落",
+        "蝠翼下掃回漂浮滑行"
+      ]
+    },
+    "move-c": {
+      "name": "移動C血霧瞬移步",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "踏步前行・腳邊血霧初起",
+        "身形半化血霧・向前瞬移",
+        "血霧中段・輪廓模糊前移",
+        "血霧凝聚・身形重現朝右",
+        "再踏步・血霧再起",
+        "身形再半化血霧瞬移",
+        "血霧中段・輪廓前移",
+        "血霧凝聚回瞬移步"
+      ]
+    },
+    "attack": {
+      "name": "君王血矛（怪物動作版）",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.54,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "抬手凝聚血光・小型血矛初現",
+        "揮手蓄力・血矛變大",
+        "血矛成形・大型血矛懸浮瞄準前方",
+        "釋放・大型血矛完整在格內向右射出",
+        "收招・血矛消失手仍前伸",
+        "放下手臂・無血矛",
+        "回威儀站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.77,
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "大型血矛（投射物版）",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "大型深紅血矛向右飛・血翼尾跡起",
+        "尾跡拉長・血滴粒子散開",
+        "矛身微振・血翼尾跡展開",
+        "尾跡粒子迸散",
+        "矛身最亮・血光迸發",
+        "尾跡收束",
+        "血滴粒子拖尾",
+        "回飛行起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-combined": {
+      "name": "君王血矛（組合版預覽）",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.94,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "抬手凝聚血光",
+        "揮手蓄力・血矛變大",
+        "大型血矛懸浮瞄準前方",
+        "釋放・大型血矛離手飛出",
+        "血矛飛離・收招無矛",
+        "血矛持續飛離",
+        "回威儀站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.77,
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          165
+        ]
+      },
+      "projectile": {
+        "spawn": [
+          300,
+          165
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-rain": {
+      "name": "技能「血雨」（怪物動作版）",
+      "atlas": "atlas-skill-rain-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "單手緩緩舉起",
+        "手臂高舉・頭頂血光凝聚",
+        "雙手舉向天空・血雲初現",
+        "血雲擴大・少許血滴落下",
+        "釋放・血滴彈幕完整在格內墜落",
+        "血滴彈幕消失・雙手仍高舉",
+        "雙手緩降・無血滴",
+        "雙臂放鬆・長袍垂落",
+        "挺直姿態・蝠翼收攏",
+        "近威儀站姿",
+        "回威儀站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.875,
+      "projectile": {
+        "spawn": [
+          330,
+          60
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "down"
+      }
+    },
+    "skill-rain-projectile": {
+      "name": "墜落血滴彈幕（投射物版）",
+      "atlas": "atlas-skill-rain-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "血滴群向下墜落・尖端朝下",
+        "血滴拉長加速墜落",
+        "血滴群擴散・大小交錯",
+        "血滴拖尾拉長",
+        "血滴最亮・深紅迸光",
+        "血滴群收束",
+        "血滴粒子拖尾",
+        "回墜落起始"
+      ],
+      "align": "center",
+      "projectile": {
+        "spawn": [
+          330,
+          60
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "down"
+      }
+    },
+    "skill-rain-combined": {
+      "name": "技能「血雨」（組合版預覽）",
+      "atlas": "atlas-skill-rain-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 3.5,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "單手緩緩舉起",
+        "手臂高舉・血光凝聚",
+        "雙手舉向天空・血雲初現",
+        "血雲擴大・少許血滴落下",
+        "釋放・血滴彈幕墜落",
+        "血滴彈幕持續墜落・雙手仍高舉",
+        "血滴墜落漸遠・雙手緩降",
+        "雙臂放鬆・血滴遠去",
+        "挺直姿態",
+        "近威儀站姿",
+        "回威儀站姿"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.875,
+      "combined": {
+        "action": "skill-rain",
+        "projectile": "skill-rain-projectile",
+        "releaseFrame": 6,
+        "spawn": [
+          330,
+          60
+        ],
+        "vy": 55
+      },
+      "projectile": {
+        "spawn": [
+          330,
+          60
+        ],
+        "pivot": [
+          192,
+          192
+        ],
+        "direction": "down"
+      }
+    },
+    "skill-summon": {
+      "name": "技能「僕從召喚」施放",
+      "atlas": "atlas-skill-summon-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "單手前伸・掌心血光初現",
+        "揮手劃弧・血色光痕",
+        "雙手展開召喚・血霧升起",
+        "雙手下壓・召喚氣勢最盛",
+        "雙手完全展開・血霧迸散",
+        "收手・血霧漸散",
+        "雙臂緩降",
+        "雙臂放鬆・長袍垂落",
+        "挺直姿態・蝠翼收攏",
+        "近威儀站姿",
+        "回威儀站姿"
+      ]
+    },
+    "skill-summon-effect": {
+      "name": "技能「僕從召喚」召喚法陣特效",
+      "atlas": "atlas-skill-summon-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "地面血色法陣初現・微光",
+        "法陣紋路亮起・血霧升起",
+        "法陣旋轉・血霧加濃",
+        "法陣光芒增強・粒子上升",
+        "法陣完全展開・血霧柱升起",
+        "召喚氣勢最盛・血光迸發",
+        "法陣維持旋轉・血霧翻騰",
+        "光芒漸弱・粒子減少",
+        "法陣紋路轉暗",
+        "血霧散開",
+        "法陣殘光收束",
+        "少許血霧殘留"
+      ],
+      "align": "center"
+    },
+    "skill-domain": {
+      "name": "技能「血之領域」施放",
+      "atlas": "atlas-skill-domain-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.31,
+      "loop": false,
+      "phases": [
+        "威儀站姿",
+        "雙手緩緩展開",
+        "雙臂張開・掌心血光凝聚",
+        "蝠翼全展・血色氣場擴散",
+        "雙手上舉・領域展開",
+        "雙臂完全展開・氣勢最盛",
+        "雙手維持展開・血光環繞",
+        "雙手緩降・氣場收束",
+        "雙臂放鬆・長袍垂落",
+        "挺直姿態・蝠翼收攏",
+        "近威儀站姿",
+        "回威儀站姿"
+      ]
+    },
+    "skill-domain-effect": {
+      "name": "技能「血之領域」領域特效",
+      "atlas": "atlas-skill-domain-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "地面血滴法陣初現",
+        "法陣紋路亮起・深紅粒子上升",
+        "法陣旋轉・粒子增多",
+        "血滴法陣完全展開",
+        "粒子上升最盛・血光迸發",
+        "法陣維持・粒子旋繞",
+        "粒子擴散邊緣漸淡",
+        "法陣光芒脈動",
+        "粒子減少回聚",
+        "法陣紋路轉暗",
+        "粒子縮小轉暗",
+        "少許深紅粒子殘留"
+      ],
+      "align": "center"
+    },
+    "transform": {
+      "name": "變身「蝙蝠魔形態」",
+      "atlas": "atlas-transform-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.31,
+      "loop": false,
+      "phases": [
+        "君王抱身蜷縮・金冠長袍",
+        "蝠翼暴長包覆全身",
+        "翼膜完全包覆・身形膨脹",
+        "翼繭膨脹・利爪初現",
+        "巨型蝙蝠魔破繭而出",
+        "蝠魔雙翼展開・身形完全膨脹",
+        "蝠魔仰頭咆哮・紅眼迸光",
+        "蝠魔振翅・血霧迸散",
+        "蝠魔收翼落地",
+        "蝠魔挺立威嚇",
+        "近蝠魔靜態",
+        "蝠魔靜態站姿"
+      ],
+      "idleFirst": false,
+      "condition": "HP低於50%觸發變身，變成巨型蝙蝠魔形態"
+    },
+    "form-idle": {
+      "name": "變身後靜態（巨型蝙蝠魔）",
+      "atlas": "atlas-form-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "蝠魔站姿・巨翼半展",
+        "呼吸起伏・胸膛鼓起",
+        "抬頭睥睨・紅眼微亮",
+        "身體微沉・利爪垂落",
+        "重心微移・翼膜擺動",
+        "回升・巨翼輕扇",
+        "收勢・翼膜垂定",
+        "回蝠魔站姿"
+      ],
+      "idleFirst": false
+    },
+    "form-move": {
+      "name": "變身後移動（振翅滑行）",
+      "atlas": "atlas-form-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "身體前傾・巨翼後舉",
+        "強力振翅下壓",
+        "巨翼壓至前下方・向前滑行",
+        "振翅回升",
+        "巨翼再次後舉",
+        "強力振翅下壓",
+        "巨翼壓至前下方",
+        "回滑行姿勢"
+      ],
+      "idleFirst": false
+    },
+    "form-attack": {
+      "name": "變身後攻擊「魔爪撕裂」",
+      "atlas": "atlas-form-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "蝠魔站姿・利爪垂落",
+        "右爪後引蓄力",
+        "右爪高舉過頭",
+        "利爪向前揮出",
+        "右爪下揮撕裂弧光",
+        "接觸・魔爪完全伸展撕裂血光",
+        "收爪・右臂放下",
+        "回蝠魔站姿"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 0.7,
+      "idleFirst": false
+    },
+    "form-death": {
+      "name": "變身後死亡",
+      "atlas": "atlas-form-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "受擊後仰・巨翼失衡",
+        "膝蓋發軟下沉・低頭",
+        "跪倒・巨翼垂地",
+        "向後倒下・翼膜飛揚",
+        "仰躺倒地・頭左腳右巨翼攤開",
+        "仰躺屍體不動",
+        "血霧粒子自身體升起",
+        "翼緣與利爪化血霧",
+        "身形半化血霧",
+        "僅剩仰躺血霧輪廓",
+        "血霧殘縷散開",
+        "畫面完全清空"
+      ],
+      "idleFirst": false
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "受擊後仰・捂胸金冠歪斜",
+        "膝蓋發軟下沉・低頭",
+        "跪倒・長袍堆疊蝠翼垂落",
+        "向後倒下・長袍飛揚",
+        "仰躺倒地・頭左腳右金冠在旁",
+        "仰躺屍體不動",
+        "血霧粒子自身體與長袍升起",
+        "袍緣與蝠翼化血霧",
+        "身形與金冠半化血霧",
+        "僅剩仰躺血霧輪廓",
+        "血霧殘縷散開",
+        "畫面完全清空"
+      ]
+    }
+  }
+}

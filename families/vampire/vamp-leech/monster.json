@@ -1,0 +1,149 @@
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "contactTimeSec": 0.7,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": false,
+      "name": "吸血咬擊",
+      "phases": [
+        "待機拱身・口器微張",
+        "前身抬起後仰・口器張大",
+        "壓縮蓄勢・口器大張",
+        "撲出・身體斜向拉長",
+        "撲咬延伸・口器大張",
+        "接觸・口器全開撲咬吸血",
+        "回收・口器閉合血囊飽滿",
+        "回待機姿"
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "待機拱身",
+        "受擊蜷縮・頭部下垂",
+        "蜷成C形・頭部降低",
+        "塌陷壓扁・頭右尾左",
+        "躺平低伏・血囊黯淡",
+        "躺平不動・頭右尾左",
+        "血霧自身體升起",
+        "血霧漸濃・身體半透明",
+        "身形化為血霧消散",
+        "僅剩躺平輪廓與血霧",
+        "血霧粒子散開",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "拱身待機・口器微張",
+        "身體膨起・血囊發亮",
+        "頭部抬高・口器張大",
+        "身體微沉",
+        "輕晃・尾尖捲起",
+        "血囊再次脈動",
+        "頭部微降",
+        "回待機姿"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動（暫定A蠕動前進）",
+      "phases": [
+        "身體拉長低伏前伸",
+        "頭部著地・中段拱起",
+        "中段高拱・身體縮短",
+        "拱波前移・前半放下",
+        "再次拉長前伸",
+        "頭部著地・後段抬起",
+        "中段高拱・身體縮短",
+        "放下拱波前伸"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A蠕動前進",
+      "phases": [
+        "身體拉長低伏前伸",
+        "頭部著地・中段拱起",
+        "中段高拱・身體縮短",
+        "拱波前移・前半放下",
+        "再次拉長前伸",
+        "頭部著地・後段抬起",
+        "中段高拱・身體縮短",
+        "放下拱波前伸"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B伸縮彈跳",
+      "phases": [
+        "壓縮蓄勢・身體縮短",
+        "壓低蓄力",
+        "彈射起跳・斜上拉長",
+        "騰空拱身",
+        "斜下墜落拉長",
+        "落地壓扁",
+        "回彈壓縮",
+        "回壓縮蓄勢"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C側身翻滾",
+      "phases": [
+        "拱身開始蜷曲",
+        "蜷成深C形・頭部下彎",
+        "捲成環形・頭在下方",
+        "翻滾・頭轉至左側",
+        "翻滾・頭轉至上方",
+        "翻滾・頭轉至右側",
+        "展開環形・頭部右擺",
+        "回拱身姿"
+      ]
+    }
+  },
+  "family": "vampire",
+  "frameSize": 384,
+  "id": "vamp4",
+  "name": "血蛭魔",
+  "notes": "巨型血蛭怪、暗紅環節蟲身、頭部朝右圓形吸盤口器、背部半透明血囊、金色小環飾。點數4：移動、死亡、血之渴望（共用血色光暈特效獨立交付）、普通攻擊吸血咬擊。移動A/B/C三候選，暫定A。",
+  "points": 4,
+  "role": "melee",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A蠕動前進",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "slug": "vamp-leech",
+  "tier": "weak"
+}

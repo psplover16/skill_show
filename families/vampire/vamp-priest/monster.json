@@ -1,0 +1,260 @@
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": false,
+      "name": "血咒彈（怪物動作版）",
+      "phases": [
+        "待機站姿・權杖垂持右手",
+        "舉起權杖・杖尖血光凝聚",
+        "揮杖蓄力・金色咒紋浮現",
+        "權杖前指・血咒彈成形",
+        "釋放・完整血咒彈離杖在格內",
+        "收招・法球消失權杖下垂",
+        "放下權杖・無詛咒光",
+        "回待機站姿"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          300,
+          165
+        ]
+      },
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7
+    },
+    "attack-combined": {
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          165
+        ]
+      },
+      "durationSec": 2.8,
+      "frames": 8,
+      "loop": false,
+      "name": "血咒彈（組合版預覽）",
+      "phases": [
+        "待機站姿・權杖垂持右手",
+        "舉起權杖・杖尖血光凝聚",
+        "揮杖蓄力・金色咒紋浮現",
+        "權杖前指・血咒彈成形",
+        "釋放・血咒彈離杖",
+        "血咒彈飛離・收招無法球",
+        "血咒彈持續飛離",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7
+    },
+    "attack-projectile": {
+      "align": "center",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "durationSec": 0.7,
+      "frames": 8,
+      "loop": true,
+      "name": "血咒彈（投射物版）",
+      "phases": [
+        "深紅法球向右飛・金色咒紋旋轉",
+        "咒紋流轉・血滴尾跡拉長",
+        "法球微振・金光閃爍",
+        "尾跡粒子散開",
+        "法球最亮・咒紋完整",
+        "尾跡收束",
+        "金色粒子拖尾",
+        "回飛行起始"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          300,
+          165
+        ]
+      }
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "待機站姿・權杖在右手",
+        "膝蓋發軟下沉・面紗垂落",
+        "跪倒・權杖垂地",
+        "向後倒下・祭袍展開",
+        "仰躺倒地・頭左腳右權杖橫身側",
+        "仰躺屍體不動",
+        "血霧粒子自屍身與權杖升起",
+        "祭袍邊緣化為血霧",
+        "身形與權杖半化血霧",
+        "血霧殘片散落地面",
+        "血霧散盡・畫面清空",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "待機站姿・權杖垂持右手",
+        "呼吸起伏・肩膀微升",
+        "抬頭凝視・面紗輕晃",
+        "身體微沉・祭袍下襬擺動",
+        "重心微移・金飾輕晃",
+        "回升・權杖微晃",
+        "收勢下沉",
+        "回待機站姿"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動（暫定A祭袍緩步）",
+      "phases": [
+        "前腳緩步前伸・祭袍下襬前擺",
+        "重心前移・權杖輕點",
+        "後腳收攏通過・袍襬波動",
+        "雙腳交錯・身體微升",
+        "換腳緩步前伸",
+        "重心前移・面紗後飄",
+        "後腳收攏通過",
+        "回緩步跨步"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A祭袍緩步",
+      "phases": [
+        "前腳緩步前伸・祭袍下襬前擺",
+        "重心前移・權杖輕點",
+        "後腳收攏通過・袍襬波動",
+        "雙腳交錯・身體微升",
+        "換腳緩步前伸",
+        "重心前移・面紗後飄",
+        "後腳收攏通過",
+        "回緩步跨步"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B漂浮滑行",
+      "phases": [
+        "離地漂浮前傾・祭袍下襬後飄",
+        "滑行加速・面紗與長髮後揚",
+        "身體微升・權杖前指",
+        "滑行最高點・袍襬展開",
+        "身體微降・持續前滑",
+        "滑行減速・袍襬收束",
+        "低空掠行・髮尾波動",
+        "回漂浮前傾"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C碎步跟隨",
+      "phases": [
+        "小步前踏・祭袍下襬輕晃",
+        "碎步跟進・身體微傾",
+        "雙腳快速交錯",
+        "小步蹬地・面紗輕飄",
+        "換腳小步前踏",
+        "碎步跟進・權杖輕晃",
+        "雙腳快速交錯",
+        "回小步前踏"
+      ]
+    },
+    "skill-blessing": {
+      "atlas": "atlas-skill-blessing-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "技能「血之祝福」施放",
+      "phases": [
+        "待機站姿・權杖垂持右手",
+        "雙手握杖・低頭祈禱",
+        "緩緩舉杖過頭",
+        "雙手高舉權杖・面紗後飄",
+        "仰頭吟唱・杖尖血光綻放",
+        "金色咒紋環繞權杖",
+        "祝福光芒最盛・祭袍下襬揚起",
+        "維持祈禱・光點灑落",
+        "緩緩放下權杖",
+        "雙手握杖胸前・低頭",
+        "右手持杖垂放",
+        "回待機站姿"
+      ]
+    },
+    "skill-blessing-effect": {
+      "align": "center",
+      "atlas": "atlas-skill-blessing-effect-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "技能「血之祝福」治療特效",
+      "phases": [
+        "血色光點自上方初現",
+        "血色光雨開始落下",
+        "光雨加密・金色光點上升",
+        "血色光柱成形",
+        "光雨最盛・金點環繞上升",
+        "光柱擴散・金色光暈",
+        "光雨漸疏・金點持續上升",
+        "血色光芒柔和擴散",
+        "光雨收尾・金點飄散",
+        "殘光漸淡",
+        "最後金色光點上升",
+        "特效消散"
+      ]
+    }
+  },
+  "family": "vampire",
+  "frameSize": 384,
+  "id": "vamp8",
+  "name": "血之祭司",
+  "notes": "蒼白女性吸血鬼祭司、黑紅祭司袍、金色血滴權杖固定右手、面紗、金飾、紅眼、側面朝右。點數5：移動、死亡、血之渴望（共用血色光暈特效獨立交付）、普通攻擊血咒彈（遠距三版合算1點）、技能血之祝福（施放動作與治療特效分開交付）。移動A/B/C三候選，暫定A。",
+  "points": 5,
+  "role": "healer",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A祭袍緩步",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "slug": "vamp-priest",
+  "tier": "lesser"
+}

@@ -1,0 +1,258 @@
+{
+  "id": "vamp10",
+  "name": "血獸",
+  "family": "vampire",
+  "role": "elite",
+  "tier": "strong",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "vamp-beast",
+  "notes": "巨型血色野獸四足、暗紅毛皮、骨刺背脊、血色鬃毛、獠牙紅眼、側面朝右。點數6（菁英，種族技能例外）：移動、死亡、普通攻擊撕咬、技能狂暴衝撞、技能血怒咆哮、技能血怒狂暴；無種族技能血之渴望，釋放點數改配血怒狂暴。移動A/B/C三候選，暫定A。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A四足奔襲",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "四足站立・低頭警戒",
+        "呼吸起伏・胸廓擴張",
+        "鬃毛輕晃・尾巴微擺",
+        "頭部微抬・紅眼凝視",
+        "身體微沉・骨刺聳動",
+        "呼氣・鬃毛垂落",
+        "重心微移",
+        "回四足站立"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A四足奔襲）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "四足奔襲・前肢前伸後肢蹬地",
+        "騰空收攏四肢",
+        "前肢著地承重",
+        "身體前衝・鬃毛後揚",
+        "後肢前擺超越",
+        "再次騰空伸展",
+        "前肢落地緩衝",
+        "回奔襲起始姿"
+      ]
+    },
+    "move-a": {
+      "name": "移動A四足奔襲",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "四足奔襲・前肢前伸後肢蹬地",
+        "騰空收攏四肢",
+        "前肢著地承重",
+        "身體前衝・鬃毛後揚",
+        "後肢前擺超越",
+        "再次騰空伸展",
+        "前肢落地緩衝",
+        "回奔襲起始姿"
+      ]
+    },
+    "move-b": {
+      "name": "移動B低身潛行",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "低身貼地・前爪探步",
+        "重心下沉前移",
+        "後肢收攏跟進",
+        "腹部貼近地面・尾巴低垂",
+        "換前爪探步",
+        "重心下沉前移",
+        "後肢收攏跟進",
+        "回低身探步"
+      ]
+    },
+    "move-c": {
+      "name": "移動C跳躍撲進",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "屈肢蓄勢下蹲",
+        "後肢蹬地躍起",
+        "騰空前伸前爪",
+        "騰空最高點・鬃毛飛揚",
+        "俯衝下落",
+        "前爪落地緩衝",
+        "後肢跟進著地",
+        "回屈肢蓄勢"
+      ]
+    },
+    "attack": {
+      "name": "撕咬",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "四足站立警戒",
+        "低頭蓄勢・獠牙微露",
+        "張口後仰蓄力",
+        "猛然前撲張口",
+        "獠牙逼近目標",
+        "撕咬接觸・上下顎咬合",
+        "甩頭撕扯收勢",
+        "回四足站立"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 0.7
+    },
+    "skill-charge": {
+      "name": "狂暴衝撞",
+      "atlas": "atlas-skill-charge-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "phases": [
+        "四足站立警戒",
+        "低頭刨地蓄力",
+        "前爪刨地・塵血飛濺",
+        "身體後沉蓄勢",
+        "低頭加速衝出",
+        "全速衝撞・鬃毛後揚",
+        "頭肩撞擊接觸",
+        "衝勢未止前壓",
+        "減速煞停",
+        "甩頭回身",
+        "喘息收勢",
+        "回四足站立"
+      ],
+      "contactFrame": 7,
+      "contactTimeSec": 0.84
+    },
+    "skill-roar": {
+      "name": "血怒咆哮（施放動作）",
+      "atlas": "atlas-skill-roar-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "四足站立警戒",
+        "深吸氣・胸廓擴張",
+        "頭部後仰蓄勢",
+        "仰頭張口",
+        "咆哮爆發・鬃毛炸開",
+        "咆哮持續・獠牙全露",
+        "咆哮最強・身體震顫",
+        "聲浪漸弱",
+        "閉口喘息",
+        "頭部緩降",
+        "鬃毛垂落收勢",
+        "回四足站立"
+      ]
+    },
+    "skill-roar-effect": {
+      "name": "血怒咆哮（聲波特效）",
+      "atlas": "atlas-skill-roar-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "深紅音波環初現",
+        "音波環擴散",
+        "雙重音波環擴散",
+        "音波環擴大・血滴粒子",
+        "音波環最強",
+        "音波環持續擴散",
+        "外環淡化",
+        "內環再起",
+        "音波環擴散",
+        "音波環漸弱",
+        "音波完全消散",
+        "畫面清空"
+      ],
+      "align": "center"
+    },
+    "skill-frenzy": {
+      "name": "血怒狂暴（施放動作）",
+      "atlas": "atlas-skill-frenzy-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.47,
+      "loop": false,
+      "phases": [
+        "四足站立警戒",
+        "低頭喘息・血氣升起",
+        "身體繃緊顫抖",
+        "挺身前肢離地",
+        "仰頭怒吼・鬃毛炸開",
+        "前肢揮爪怒吼",
+        "落地重踏",
+        "血氣沸騰・紅眼發亮",
+        "低頭獠牙全露",
+        "狂暴姿態維持",
+        "喘息收勢",
+        "回四足站立・血氣未散"
+      ]
+    },
+    "skill-frenzy-effect": {
+      "name": "血怒狂暴（狂暴特效）",
+      "atlas": "atlas-skill-frenzy-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": false,
+      "phases": [
+        "血色蒸氣初升",
+        "紅光暈擴散",
+        "血氣蒸騰加劇",
+        "蒸氣覆蓋成團",
+        "紅光最強・血滴粒子",
+        "蒸氣翻湧",
+        "紅光脈動",
+        "蒸氣持續升騰",
+        "血氣漸濃",
+        "紅光再脈動",
+        "蒸氣維持",
+        "回蒸氣初升循環"
+      ],
+      "align": "center"
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "受擊踉蹌・頭部下垂",
+        "前肢發軟跪倒",
+        "身體側傾倒下",
+        "側躺倒地・四肢伸直",
+        "側躺不動・鬃毛垂落",
+        "血霧自身體升起",
+        "身形開始化為血霧",
+        "四肢骨刺消散",
+        "軀幹化為血霧碎片",
+        "血霧碎片散開",
+        "血霧完全消散・畫面清空",
+        "畫面完全清空"
+      ]
+    }
+  }
+}
