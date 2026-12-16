@@ -2805,19 +2805,22 @@ function buildEntries(){
   return entries.filter(function(e){return removedGroups.indexOf(e.group)<0;});
 }
 
-var LAZY_CHUNKS={'goblin-hd':'assets/goblin.js','undead-new-sheet':'assets/friend-undead.js','demon-new-sheet':'assets/friend-demon.js','mech-new-sheet':'assets/friend-mech.js','orc-hd':'assets/hd-orc.js','elf-hd':'assets/hd-elf.js','dragon-hd':'assets/hd-dragon.js','deepsea-hd':'assets/hd-deepsea.js','lava-hd':'assets/hd-lava.js','void-hd':'assets/hd-void.js'};
+var LAZY_CHUNKS={'goblin-hd':'assets/goblin.js','undead-new-sheet':['assets/friend-undead-1.js','assets/friend-undead-2.js','assets/friend-undead-3.js'],'demon-new-sheet':['assets/friend-demon-1.js','assets/friend-demon-2.js','assets/friend-demon-3.js'],'mech-new-sheet':['assets/friend-mech-1.js','assets/friend-mech-2.js','assets/friend-mech-3.js','assets/friend-mech-4.js'],'orc-hd':'assets/hd-orc.js','elf-hd':'assets/hd-elf.js','dragon-hd':'assets/hd-dragon.js','deepsea-hd':'assets/hd-deepsea.js','lava-hd':'assets/hd-lava.js','void-hd':'assets/hd-void.js'};
 var lazyLoaded={},lazyLoading={};
 function ensureChunk(group,cb){
   var src=LAZY_CHUNKS[group];
   if(!src||lazyLoaded[group]){if(cb)cb();return;}
   if(lazyLoading[group]){lazyLoading[group].push(cb);return;}
   lazyLoading[group]=[cb];
-  var s=document.createElement('script');s.src=src;
-  s.onload=function(){lazyLoaded[group]=1;var q=lazyLoading[group];delete lazyLoading[group];
-    if(group==='goblin-hd'||/-hd$/.test(group)){entries=buildEntries();}
-    q.forEach(function(f){if(f)f();});renderList();};
-  s.onerror=function(){delete lazyLoading[group];};
-  document.head.appendChild(s);
+  var srcs=Array.isArray(src)?src.slice():[src];
+  (function next(){
+    if(!srcs.length){lazyLoaded[group]=1;var q=lazyLoading[group];delete lazyLoading[group];
+      if(group==='goblin-hd'||/-hd$/.test(group)){entries=buildEntries();}
+      q.forEach(function(f){if(f)f();});renderList();return;}
+    var s=document.createElement('script');s.src=srcs.shift();
+    s.onload=next;s.onerror=function(){delete lazyLoading[group];};
+    document.head.appendChild(s);
+  })();
 }
 var entries=buildEntries();
 var current=entries[0], currentAction=current.actions[0];
