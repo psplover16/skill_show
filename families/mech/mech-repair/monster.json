@@ -182,6 +182,32 @@
       "frames": 8,
       "name": "move-c（過載）",
       "overload": true
+    },
+    "attack-projectile": {
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "name": "攻擊發射物（延伸）",
+      "projectile": true,
+      "notes": "發射後延伸圖集（無角色），與攻擊動作分離組裝；原合併版保留"
+    },
+    "heal-projectile": {
+      "atlas": "atlas-heal-projectile-3072x384.png",
+      "frames": 8,
+      "name": "治癒光束發射物（延伸）",
+      "projectile": true,
+      "notes": "發射後延伸圖集（無角色），與攻擊動作分離組裝；原合併版保留"
+    },
+    "attack-projectile-overload": {
+      "atlas": "atlas-attack-projectile-overload-3072x384.png",
+      "frames": 8,
+      "name": "attack-projectile（過載）",
+      "overload": true
+    },
+    "heal-projectile-overload": {
+      "atlas": "atlas-heal-projectile-overload-3072x384.png",
+      "frames": 8,
+      "name": "heal-projectile（過載）",
+      "overload": true
     }
   },
   "family": "mech",

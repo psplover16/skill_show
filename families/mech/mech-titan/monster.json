@@ -296,6 +296,27 @@
         "換腳前擺回循環"
       ],
       "overload": true
+    },
+    "missile-lock-target": {
+      "atlas": "atlas-missile-lock-target-3072x384.png",
+      "frames": 8,
+      "name": "導彈鎖定瞄準框（獨立特效）",
+      "phases": [
+        "發射物/特效延伸第1格",
+        "發射物/特效延伸第2格",
+        "發射物/特效延伸第3格",
+        "發射物/特效延伸第4格",
+        "發射物/特效延伸第5格",
+        "發射物/特效延伸第6格",
+        "發射物/特效延伸第7格",
+        "發射物/特效延伸第8格"
+      ]
+    },
+    "missile-lock-target-overload": {
+      "atlas": "atlas-missile-lock-target-overload-3072x384.png",
+      "frames": 8,
+      "name": "missile-lock-target（過載）",
+      "overload": true
     }
   },
   "family": "mech",

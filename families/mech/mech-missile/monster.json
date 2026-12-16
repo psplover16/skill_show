@@ -215,6 +215,27 @@
         "回緩行姿"
       ],
       "overload": true
+    },
+    "attack-projectile": {
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "name": "攻擊導彈（發射物延伸）",
+      "phases": [
+        "發射物/特效延伸第1格",
+        "發射物/特效延伸第2格",
+        "發射物/特效延伸第3格",
+        "發射物/特效延伸第4格",
+        "發射物/特效延伸第5格",
+        "發射物/特效延伸第6格",
+        "發射物/特效延伸第7格",
+        "發射物/特效延伸第8格"
+      ]
+    },
+    "attack-projectile-overload": {
+      "atlas": "atlas-attack-projectile-overload-3072x384.png",
+      "frames": 8,
+      "name": "attack-projectile（過載）",
+      "overload": true
     }
   },
   "family": "mech",
