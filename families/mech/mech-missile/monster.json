@@ -49,24 +49,25 @@
       ]
     },
     "move": {
-      "atlas": "atlas-move-3072x384.png",
+      "atlas": "atlas-move-a-3072x384.png",
       "frames": 8,
       "phases": [
-        "A履帶穩進：輪轉塵尾",
-        "底盤下沉",
-        "回升、塵尾增大",
-        "車頭右傾",
-        "水平排氣",
+        "履帶輪轉、後方小塵",
+        "底盤下沉、艙微後晃",
+        "回升、塵尾 trailing 左",
+        "車頭向右下傾、天線左彎",
+        "水平、排氣向左",
         "下沉",
-        "回升",
-        "回穩進"
+        "回升、塵尾向左",
+        "回穩進姿"
       ],
-      "selected": "a",
-      "variants": {
-        "a": "atlas-move-a-3072x384.png",
-        "b": "atlas-move-b-3072x384.png",
-        "c": "atlas-move-c-3072x384.png"
-      }
+      "selectedCandidate": "A",
+      "selectedLabel": "履帶穩進",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a": {
       "atlas": "atlas-move-a-3072x384.png",
@@ -147,7 +148,7 @@
       "overload": true
     },
     "move-overload": {
-      "atlas": "atlas-move-overload-3072x384.png",
+      "atlas": "atlas-move-a-overload-3072x384.png",
       "frames": 8,
       "phases": [
         "A履帶穩進：輪轉塵尾",
@@ -166,7 +167,13 @@
         "c": "atlas-move-c-3072x384.png"
       },
       "name": "move（過載）",
-      "overload": true
+      "overload": true,
+      "selectedCandidate": "A",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a-overload": {
       "atlas": "atlas-move-a-overload-3072x384.png",
@@ -242,8 +249,20 @@
   "frameSize": 384,
   "id": "mech8",
   "name": "導彈機",
-  "notes": "履帶底盤、雙肩多管導彈發射艙（近艙六管銀彈紅環、遠艙在後上）、青藍核心眼、單一紅警示燈與天線、槍灰鐵鏽金屬、黃黑警示條紋。移動三種供挑選（A履帶穩進／B過載衝刺／C重型緩行掃描），atlas-move暫用A，皆明確往右、塵尾與天線向左。攻擊炮口轉向抬升追蹤三連射、射速高、12度追蹤，釋放格第5格三枚導彈離艙，導彈只在釋放格出現、不飛回，第6格空管冒煙。死亡冒煙火花、崩解爆炸成扁平廢鐵，末格不回站姿。",
+  "notes": "履帶底盤、雙肩多管導彈發射艙（近艙六管銀彈紅環、遠艙在後上）、青藍核心眼、單一紅警示燈與天線、槍灰鐵鏽金屬、黃黑警示條紋。移動三種供挑選（A履帶穩進／B過載衝刺／C重型緩行掃描），atlas-move暫用A，皆明確往右、塵尾與天線向左。攻擊炮口轉向抬升追蹤三連射、射速高、12度追蹤，釋放格第5格三枚導彈離艙，導彈只在釋放格出現、不飛回，第6格空管冒煙。死亡冒煙火花、崩解爆炸成扁平廢鐵，末格不回站姿。 移動方式已選 A｜履帶穩進，move 引用該候選作為遊戲素材；未選 A/B/C 候選全部保留，不刪除。",
   "role": "turret",
   "slug": "mech-missile",
-  "tier": "lesser"
+  "tier": "lesser",
+  "selectedMove": {
+    "key": "A",
+    "label": "履帶穩進",
+    "atlas": "atlas-move-a-3072x384.png",
+    "gameMaterial": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "使用者於 2026-12-16 選定；未選候選保留在 GitHub，不刪除。"
+  }
 }

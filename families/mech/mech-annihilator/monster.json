@@ -70,25 +70,25 @@
       ]
     },
     "move": {
-      "atlas": "atlas-move-3072x384.png",
+      "atlas": "atlas-move-c-3072x384.png",
       "frames": 8,
-      "name": "移動",
       "phases": [
-        "大步前跨",
-        "騰空伸展",
-        "落地吸收",
-        "蹲伏通過",
-        "換腳大步",
-        "騰空伸展",
-        "落地吸收",
-        "蹲伏通過"
+        "蹲伏蓄力核心亮起火花",
+        "起跳前躍殘影拖後",
+        "躍至最高點雙殘影",
+        "下落前進殘影消退",
+        "落地蹲伏腳邊火花",
+        "蹲伏蓄力",
+        "再次躍起殘影拖後",
+        "落地蹲伏"
       ],
-      "selected": "a",
-      "variants": {
-        "a": "atlas-move-a-3072x384.png",
-        "b": "atlas-move-b-3072x384.png",
-        "c": "atlas-move-c-3072x384.png"
-      }
+      "selectedCandidate": "C",
+      "selectedLabel": "跳躍殘影",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a": {
       "atlas": "atlas-move-a-3072x384.png",
@@ -189,7 +189,7 @@
       "overload": true
     },
     "move-overload": {
-      "atlas": "atlas-move-overload-3072x384.png",
+      "atlas": "atlas-move-c-overload-3072x384.png",
       "frames": 8,
       "name": "移動（過載）",
       "phases": [
@@ -208,7 +208,13 @@
         "b": "atlas-move-b-3072x384.png",
         "c": "atlas-move-c-3072x384.png"
       },
-      "overload": true
+      "overload": true,
+      "selectedCandidate": "C",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a-overload": {
       "atlas": "atlas-move-a-overload-3072x384.png",
@@ -284,8 +290,20 @@
   "frameSize": 384,
   "id": "mech10",
   "name": "殲滅者",
-  "notes": "流線快速機體、長雷射炮臂、青藍電光核心、槍灰鐵鏽金屬、黃黑警示條紋、紅警示燈、後掠鰭片、爪足反關節腿。攻擊中近距離直線雷射光束釋放格5；專屬電磁脈衝：機身蓄電火花漸強、擴散電圈擴大範圍電擊後消退，CD14秒、暈眩1.5秒。種族技能過載：HP低時火花四濺、攻速與移速提升持續4秒。",
+  "notes": "流線快速機體、長雷射炮臂、青藍電光核心、槍灰鐵鏽金屬、黃黑警示條紋、紅警示燈、後掠鰭片、爪足反關節腿。攻擊中近距離直線雷射光束釋放格5；專屬電磁脈衝：機身蓄電火花漸強、擴散電圈擴大範圍電擊後消退，CD14秒、暈眩1.5秒。種族技能過載：HP低時火花四濺、攻速與移速提升持續4秒。 移動方式已選 C｜跳躍殘影，move 引用該候選作為遊戲素材；未選 A/B/C 候選全部保留，不刪除。",
   "role": "charger",
   "slug": "mech-annihilator",
-  "tier": "strong"
+  "tier": "strong",
+  "selectedMove": {
+    "key": "C",
+    "label": "跳躍殘影",
+    "atlas": "atlas-move-c-3072x384.png",
+    "gameMaterial": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "使用者於 2026-12-16 選定；未選候選保留在 GitHub，不刪除。"
+  }
 }

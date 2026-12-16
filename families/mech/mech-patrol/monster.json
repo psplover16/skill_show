@@ -49,24 +49,25 @@
       ]
     },
     "move": {
-      "atlas": "atlas-move-3072x384.png",
+      "atlas": "atlas-move-b-3072x384.png",
       "frames": 8,
       "phases": [
-        "A重型巡邏步：前腳跨出踏地",
-        "A重型巡邏步：重心前移下沉",
-        "A重型巡邏步：後腳擺盪穿過",
-        "A重型巡邏步：換腳踏地、軀幹搖擺",
-        "A重型巡邏步：重心前移、砍刀後盪",
-        "A重型巡邏步：拖行腳擺盪穿過",
-        "A重型巡邏步：踏地、紅燈晃動",
-        "A重型巡邏步：回起始步（B衝鋒疾走／C低身液壓滑步見move-b/move-c圖集）"
+        "衝鋒疾走・第1格",
+        "衝鋒疾走・第2格",
+        "衝鋒疾走・第3格",
+        "衝鋒疾走・第4格",
+        "衝鋒疾走・第5格",
+        "衝鋒疾走・第6格",
+        "衝鋒疾走・第7格",
+        "衝鋒疾走・第8格"
       ],
-      "selected": "a",
-      "variants": {
-        "a": "atlas-move-a-3072x384.png",
-        "b": "atlas-move-b-3072x384.png",
-        "c": "atlas-move-c-3072x384.png"
-      }
+      "selectedCandidate": "B",
+      "selectedLabel": "衝鋒疾走",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "attack-overload": {
       "atlas": "atlas-attack-overload-3072x384.png",
@@ -102,7 +103,7 @@
       "overload": true
     },
     "move-overload": {
-      "atlas": "atlas-move-overload-3072x384.png",
+      "atlas": "atlas-move-b-overload-3072x384.png",
       "frames": 8,
       "phases": [
         "A重型巡邏步：前腳跨出踏地",
@@ -121,7 +122,13 @@
         "c": "atlas-move-c-3072x384.png"
       },
       "name": "move（過載）",
-      "overload": true
+      "overload": true,
+      "selectedCandidate": "B",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a-overload": {
       "atlas": "atlas-move-a-overload-3072x384.png",
@@ -140,14 +147,68 @@
       "frames": 8,
       "name": "move-c（過載）",
       "overload": true
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "A重型巡邏步：前腳跨出踏地",
+        "A重型巡邏步：重心前移下沉",
+        "A重型巡邏步：後腳擺盪穿過",
+        "A重型巡邏步：換腳踏地、軀幹搖擺",
+        "A重型巡邏步：重心前移、砍刀後盪",
+        "A重型巡邏步：拖行腳擺盪穿過",
+        "A重型巡邏步：踏地、紅燈晃動",
+        "A重型巡邏步：回起始步（B衝鋒疾走／C低身液壓滑步見move-b/move-c圖集）"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "衝鋒疾走・第1格",
+        "衝鋒疾走・第2格",
+        "衝鋒疾走・第3格",
+        "衝鋒疾走・第4格",
+        "衝鋒疾走・第5格",
+        "衝鋒疾走・第6格",
+        "衝鋒疾走・第7格",
+        "衝鋒疾走・第8格"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "低身液壓滑步・第1格",
+        "低身液壓滑步・第2格",
+        "低身液壓滑步・第3格",
+        "低身液壓滑步・第4格",
+        "低身液壓滑步・第5格",
+        "低身液壓滑步・第6格",
+        "低身液壓滑步・第7格",
+        "低身液壓滑步・第8格"
+      ]
     }
   },
   "family": "mech",
   "frameSize": 384,
   "id": "mech4",
   "name": "巡邏機",
-  "notes": "槍灰鐵鏽重裝甲、黃黑警示條紋、胸口青藍核心、青藍面甲縫、頭頂單顆紅警示燈天線。警示條紋大肩甲與巨大前臂僅前手（持刀手）一邊，後手細瘦無條紋爪手；警示脛甲僅前腿。巨大砍刀永遠在前手、不消失不換手。移動三種方式供挑選（A重型巡邏步／B衝鋒疾走／C低身液壓滑步），atlas-move暫用A。攻擊機械臂揮砍扇形弧光，接觸格第6格。死亡冒煙火花崩解成廢鐵堆，末格只剩廢鐵與砍刀不回站姿。",
+  "notes": "槍灰鐵鏽重裝甲、黃黑警示條紋、胸口青藍核心、青藍面甲縫、頭頂單顆紅警示燈天線。警示條紋大肩甲與巨大前臂僅前手（持刀手）一邊，後手細瘦無條紋爪手；警示脛甲僅前腿。巨大砍刀永遠在前手、不消失不換手。移動三種方式供挑選（A重型巡邏步／B衝鋒疾走／C低身液壓滑步），atlas-move暫用A。攻擊機械臂揮砍扇形弧光，接觸格第6格。死亡冒煙火花崩解成廢鐵堆，末格只剩廢鐵與砍刀不回站姿。 移動方式已選 B｜衝鋒疾走，move 引用該候選作為遊戲素材；未選 A/B/C 候選全部保留，不刪除。",
   "role": "melee",
   "slug": "mech-patrol",
-  "tier": "weak"
+  "tier": "weak",
+  "selectedMove": {
+    "key": "B",
+    "label": "衝鋒疾走",
+    "atlas": "atlas-move-b-3072x384.png",
+    "gameMaterial": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "使用者於 2026-12-16 選定；未選候選保留在 GitHub，不刪除。"
+  }
 }

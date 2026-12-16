@@ -68,24 +68,25 @@
       ]
     },
     "move": {
-      "atlas": "atlas-move-3072x384.png",
+      "atlas": "atlas-move-b-3072x384.png",
       "frames": 8,
       "phases": [
-        "右腳向前重踏",
-        "重心前移・左腳抬起",
-        "左腿擺過右腿",
-        "左腳向前重踏",
-        "重心前移・右腳抬起",
-        "右腿擺過左腿",
-        "右腳向前重踏",
-        "擺腿通過回循環"
+        "磁力懸浮滑行・第1格",
+        "磁力懸浮滑行・第2格",
+        "磁力懸浮滑行・第3格",
+        "磁力懸浮滑行・第4格",
+        "磁力懸浮滑行・第5格",
+        "磁力懸浮滑行・第6格",
+        "磁力懸浮滑行・第7格",
+        "磁力懸浮滑行・第8格"
       ],
-      "selected": "a",
-      "variants": {
-        "a": "atlas-move-a-3072x384.png",
-        "b": "atlas-move-b-3072x384.png",
-        "c": "atlas-move-c-3072x384.png"
-      }
+      "selectedCandidate": "B",
+      "selectedLabel": "磁力懸浮滑行",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "attack-overload": {
       "atlas": "atlas-attack-overload-3072x384.png",
@@ -142,7 +143,7 @@
       "overload": true
     },
     "move-overload": {
-      "atlas": "atlas-move-overload-3072x384.png",
+      "atlas": "atlas-move-b-overload-3072x384.png",
       "frames": 8,
       "phases": [
         "右腳向前重踏",
@@ -161,7 +162,13 @@
         "c": "atlas-move-c-3072x384.png"
       },
       "name": "move（過載）",
-      "overload": true
+      "overload": true,
+      "selectedCandidate": "B",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a-overload": {
       "atlas": "atlas-move-a-overload-3072x384.png",
@@ -193,14 +200,68 @@
       "frames": 8,
       "name": "attack-projectile（過載）",
       "overload": true
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "右腳向前重踏",
+        "重心前移・左腳抬起",
+        "左腿擺過右腿",
+        "左腳向前重踏",
+        "重心前移・右腳抬起",
+        "右腿擺過左腿",
+        "右腳向前重踏",
+        "擺腿通過回循環"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "磁力懸浮滑行・第1格",
+        "磁力懸浮滑行・第2格",
+        "磁力懸浮滑行・第3格",
+        "磁力懸浮滑行・第4格",
+        "磁力懸浮滑行・第5格",
+        "磁力懸浮滑行・第6格",
+        "磁力懸浮滑行・第7格",
+        "磁力懸浮滑行・第8格"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "搖擺拖步・第1格",
+        "搖擺拖步・第2格",
+        "搖擺拖步・第3格",
+        "搖擺拖步・第4格",
+        "搖擺拖步・第5格",
+        "搖擺拖步・第6格",
+        "搖擺拖步・第7格",
+        "搖擺拖步・第8格"
+      ]
     }
   },
   "family": "mech",
   "frameSize": 384,
   "id": "M",
   "name": "磁力機",
-  "notes": "尖帽兜帽、黑面紅眼、雙肩紅銀U型磁鐵、警示黃黑條紋、青藍電光核心與環繞電弧、破爛長袍、右側電磁線圈砲臂（銅線圈青藍砲口）。移動三種方式供挑選（A重踏行軍／B磁力懸浮滑行・腳下電弧圈／C搖擺拖步・腳尖火花），atlas-move 暫用 A。攻擊為電磁砲（間隔長、傷害高），釋放格第5格，光束只在該格出現。專屬被動範圍靈氣12格循環：青藍電弧靈氣圈擴散至第6格最大再收縮（玩家投射物反轉±30°）。死亡為冒煙火花、跪倒崩解爆炸成廢鐵，最後只剩廢鐵與破磁鐵、砲管。種族技能過載：HP低時火花四濺、攻速與移速提升4秒。",
+  "notes": "尖帽兜帽、黑面紅眼、雙肩紅銀U型磁鐵、警示黃黑條紋、青藍電光核心與環繞電弧、破爛長袍、右側電磁線圈砲臂（銅線圈青藍砲口）。移動三種方式供挑選（A重踏行軍／B磁力懸浮滑行・腳下電弧圈／C搖擺拖步・腳尖火花），atlas-move 暫用 A。攻擊為電磁砲（間隔長、傷害高），釋放格第5格，光束只在該格出現。專屬被動範圍靈氣12格循環：青藍電弧靈氣圈擴散至第6格最大再收縮（玩家投射物反轉±30°）。死亡為冒煙火花、跪倒崩解爆炸成廢鐵，最後只剩廢鐵與破磁鐵、砲管。種族技能過載：HP低時火花四濺、攻速與移速提升4秒。 移動方式已選 B｜磁力懸浮滑行，move 引用該候選作為遊戲素材；未選 A/B/C 候選全部保留，不刪除。",
   "role": "mage",
   "slug": "mech-magnet",
-  "tier": "lesser"
+  "tier": "lesser",
+  "selectedMove": {
+    "key": "B",
+    "label": "磁力懸浮滑行",
+    "atlas": "atlas-move-b-3072x384.png",
+    "gameMaterial": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "使用者於 2026-12-16 選定；未選候選保留在 GitHub，不刪除。"
+  }
 }

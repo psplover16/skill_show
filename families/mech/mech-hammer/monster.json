@@ -51,25 +51,25 @@
       ]
     },
     "move": {
-      "atlas": "atlas-move-3072x384.png",
+      "atlas": "atlas-move-c-3072x384.png",
       "frames": 8,
-      "name": "移動",
       "phases": [
-        "抬腳前踏錘拖地火花",
-        "重踏落地",
-        "重心前移",
-        "換腳前擺",
-        "抬腳前踏",
-        "重踏落地",
-        "重心前移",
-        "換腳前擺"
+        "前傾拄錘於前後腳蹬地",
+        "身體拉向前腳跟上",
+        "雙腳收攏提錘",
+        "錘前擺再拄地",
+        "前傾拄錘後腳蹬地",
+        "身體拉向前腳跟上",
+        "雙腳收攏提錘",
+        "錘前擺再拄地"
       ],
-      "selected": "a",
-      "variants": {
-        "a": "atlas-move-a-3072x384.png",
-        "b": "atlas-move-b-3072x384.png",
-        "c": "atlas-move-c-3072x384.png"
-      }
+      "selectedCandidate": "C",
+      "selectedLabel": "拄錘拖行",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a": {
       "atlas": "atlas-move-a-3072x384.png",
@@ -150,7 +150,7 @@
       "overload": true
     },
     "move-overload": {
-      "atlas": "atlas-move-overload-3072x384.png",
+      "atlas": "atlas-move-c-overload-3072x384.png",
       "frames": 8,
       "name": "移動（過載）",
       "phases": [
@@ -169,7 +169,13 @@
         "b": "atlas-move-b-3072x384.png",
         "c": "atlas-move-c-3072x384.png"
       },
-      "overload": true
+      "overload": true,
+      "selectedCandidate": "C",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a-overload": {
       "atlas": "atlas-move-a-overload-3072x384.png",
@@ -224,8 +230,20 @@
   "frameSize": 384,
   "id": "mech7",
   "name": "重錘機",
-  "notes": "魁梧重甲機體、槍灰鐵鏽金屬、黃黑警示條紋肩甲與錘頭、胸口青藍核心、紅眼、巨錘拖地。移動慢。攻擊高舉重錘扇形/圓形紅圈重擊150%傷害CD7秒，紅圈預警在砸下前出現，接觸格6錘砸地紅圈衝擊。種族技能過載：HP低時火花四濺、攻速與移速提升持續4秒。死亡冒煙火花崩解爆炸成廢鐵。",
+  "notes": "魁梧重甲機體、槍灰鐵鏽金屬、黃黑警示條紋肩甲與錘頭、胸口青藍核心、紅眼、巨錘拖地。移動慢。攻擊高舉重錘扇形/圓形紅圈重擊150%傷害CD7秒，紅圈預警在砸下前出現，接觸格6錘砸地紅圈衝擊。種族技能過載：HP低時火花四濺、攻速與移速提升持續4秒。死亡冒煙火花崩解爆炸成廢鐵。 移動方式已選 C｜拄錘拖行，move 引用該候選作為遊戲素材；未選 A/B/C 候選全部保留，不刪除。",
   "role": "brute",
   "slug": "mech-hammer",
-  "tier": "lesser"
+  "tier": "lesser",
+  "selectedMove": {
+    "key": "C",
+    "label": "拄錘拖行",
+    "atlas": "atlas-move-c-3072x384.png",
+    "gameMaterial": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "使用者於 2026-12-16 選定；未選候選保留在 GitHub，不刪除。"
+  }
 }

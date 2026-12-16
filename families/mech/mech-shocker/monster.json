@@ -49,24 +49,25 @@
       ]
     },
     "move": {
-      "atlas": "atlas-move-3072x384.png",
+      "atlas": "atlas-move-b-3072x384.png",
       "frames": 8,
       "phases": [
-        "緩慢漂浮前進・斗篷後飄",
-        "上升漂移",
-        "最高點・電弧拖曳",
-        "下沉・前手伸出",
-        "最低點・推進器加強",
-        "回升・斗篷波動",
-        "趨平",
-        "緩慢漂浮前進・斗篷後飄"
+        "電弧閃爍滑移・第1格",
+        "電弧閃爍滑移・第2格",
+        "電弧閃爍滑移・第3格",
+        "電弧閃爍滑移・第4格",
+        "電弧閃爍滑移・第5格",
+        "電弧閃爍滑移・第6格",
+        "電弧閃爍滑移・第7格",
+        "電弧閃爍滑移・第8格"
       ],
-      "selected": "a",
-      "variants": {
-        "a": "atlas-move-a-3072x384.png",
-        "b": "atlas-move-b-3072x384.png",
-        "c": "atlas-move-c-3072x384.png"
-      }
+      "selectedCandidate": "B",
+      "selectedLabel": "電弧閃爍滑移",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "attack-overload": {
       "atlas": "atlas-attack-overload-3072x384.png",
@@ -102,7 +103,7 @@
       "overload": true
     },
     "move-overload": {
-      "atlas": "atlas-move-overload-3072x384.png",
+      "atlas": "atlas-move-b-overload-3072x384.png",
       "frames": 8,
       "phases": [
         "緩慢漂浮前進・斗篷後飄",
@@ -121,7 +122,13 @@
         "c": "atlas-move-c-3072x384.png"
       },
       "name": "move（過載）",
-      "overload": true
+      "overload": true,
+      "selectedCandidate": "B",
+      "retainedCandidates": [
+        "A",
+        "B",
+        "C"
+      ]
     },
     "move-a-overload": {
       "atlas": "atlas-move-a-overload-3072x384.png",
@@ -153,14 +160,68 @@
       "frames": 8,
       "name": "attack-projectile（過載）",
       "overload": true
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "緩慢漂浮前進・斗篷後飄",
+        "上升漂移",
+        "最高點・電弧拖曳",
+        "下沉・前手伸出",
+        "最低點・推進器加強",
+        "回升・斗篷波動",
+        "趨平",
+        "緩慢漂浮前進・斗篷後飄"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "電弧閃爍滑移・第1格",
+        "電弧閃爍滑移・第2格",
+        "電弧閃爍滑移・第3格",
+        "電弧閃爍滑移・第4格",
+        "電弧閃爍滑移・第5格",
+        "電弧閃爍滑移・第6格",
+        "電弧閃爍滑移・第7格",
+        "電弧閃爍滑移・第8格"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "俯衝漂移・第1格",
+        "俯衝漂移・第2格",
+        "俯衝漂移・第3格",
+        "俯衝漂移・第4格",
+        "俯衝漂移・第5格",
+        "俯衝漂移・第6格",
+        "俯衝漂移・第7格",
+        "俯衝漂移・第8格"
+      ]
     }
   },
   "family": "mech",
   "frameSize": 384,
   "id": "mech5",
   "name": "電擊機",
-  "notes": "無腿懸浮機械法師：槍灰鐵鏽鳥喙頭盔、青藍面甲眼縫、單顆紅警示燈、頭頂銅色特斯拉線圈天線末端藍光球、深藍破斗篷、黃黑條紋肩甲與裙甲、圓形胸腔青藍菱形核心、錐形懸浮推進器青藍光環。移動三種懸浮方式供挑選（A緩慢漂浮／B電弧閃爍滑移／C俯衝漂移），atlas-move 暫用 A。攻擊機身蓄電於掌上聚成藍白電球後射出，釋放格第5格，電球只在該格以投射物離手。死亡冒煙火花、墜落崩解成鏽蝕廢鐵堆。",
+  "notes": "無腿懸浮機械法師：槍灰鐵鏽鳥喙頭盔、青藍面甲眼縫、單顆紅警示燈、頭頂銅色特斯拉線圈天線末端藍光球、深藍破斗篷、黃黑條紋肩甲與裙甲、圓形胸腔青藍菱形核心、錐形懸浮推進器青藍光環。移動三種懸浮方式供挑選（A緩慢漂浮／B電弧閃爍滑移／C俯衝漂移），atlas-move 暫用 A。攻擊機身蓄電於掌上聚成藍白電球後射出，釋放格第5格，電球只在該格以投射物離手。死亡冒煙火花、墜落崩解成鏽蝕廢鐵堆。 移動方式已選 B｜電弧閃爍滑移，move 引用該候選作為遊戲素材；未選 A/B/C 候選全部保留，不刪除。",
   "role": "mage",
   "slug": "mech-shocker",
-  "tier": "weak"
+  "tier": "weak",
+  "selectedMove": {
+    "key": "B",
+    "label": "電弧閃爍滑移",
+    "atlas": "atlas-move-b-3072x384.png",
+    "gameMaterial": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ],
+    "note": "使用者於 2026-12-16 選定；未選候選保留在 GitHub，不刪除。"
+  }
 }
