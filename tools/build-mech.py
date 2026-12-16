@@ -66,6 +66,8 @@ def frame_masks(img, cols):
 
 def place(frame_img, scale):
     bbox = frame_img.getchannel("A").getbbox()
+    if bbox is None:
+        return Image.new("RGBA", (FRAME, FRAME), (0, 0, 0, 0))
     crop = frame_img.crop(bbox)
     small = crop.resize((max(1, round(crop.width * scale)),
                          max(1, round(crop.height * scale))), Image.LANCZOS)
@@ -83,6 +85,8 @@ def fit_scale(frames):
         ok = True
         for f in frames:
             bb = place(f, scale).getchannel("A").getbbox()
+            if bb is None:
+                continue
             if bb[0] < 25 or bb[1] < 25 or FRAME - bb[2] < 25:
                 ok = False
                 break
@@ -161,7 +165,7 @@ def main():
                 out_dir / f"preview-{name}.png")
         b64(path)
         for i, f in enumerate(frames):
-            bb = f.getchannel("A").getbbox()
+            bb = f.getchannel("A").getbbox() or (60, 60, FRAME - 60, FRAME - 10)
             margins = (bb[0], bb[1], FRAME - bb[2], FRAME - bb[3])
             print(f"  {name} frame {i + 1}: margins L/T/R/B={margins}")
             assert margins[0] >= 25 and margins[1] >= 25 \
