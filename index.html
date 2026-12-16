@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>skill_show — 怪物展示</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, "Noto Sans TC", sans-serif;
+         background: #141927; color: #e8ecf6; }
+  header { padding: 16px 20px 8px; }
+  h1 { margin: 0; font-size: 22px; }
+  header p { margin: 4px 0 0; color: #9aa6c2; font-size: 13px; }
+  main { display: flex; flex-wrap: wrap; gap: 16px; padding: 12px 20px 24px; }
+  .panel { background: #1c2336; border: 1px solid #2c3652; border-radius: 12px;
+           padding: 14px; }
+  .controls { width: 280px; display: flex; flex-direction: column; gap: 10px; }
+  label { font-size: 13px; color: #9aa6c2; display: flex;
+          flex-direction: column; gap: 4px; }
+  input, select, button { font: inherit; font-size: 14px; color: #e8ecf6;
+    background: #141927; border: 1px solid #39466b; border-radius: 8px;
+    padding: 7px 10px; }
+  button { cursor: pointer; }
+  button.active { background: #2e4a7a; border-color: #ffd24d; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .stage { flex: 1 1 420px; min-width: 320px; }
+  canvas { width: 100%; max-width: 576px; aspect-ratio: 1; display: block;
+           margin: 0 auto; image-rendering: pixelated;
+           background:
+             repeating-conic-gradient(#232c44 0% 25%, #1a2136 0% 50%)
+             0 0 / 32px 32px;
+           border: 1px solid #2c3652; border-radius: 12px; }
+  .phase { text-align: center; margin-top: 10px; font-size: 15px; }
+  .phase .contact { color: #ffd24d; font-weight: 700; }
+  .meta { color: #9aa6c2; font-size: 13px; line-height: 1.6; }
+  input[type="range"] { width: 100%; padding: 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>怪物展示</h1>
+  <p>每格 384x384・靜態 8 格／攻擊 8 格／種族技能 12 格・可直接給遊戲開發使用</p>
+</header>
+<main>
+  <section class="panel controls">
+    <label>搜尋怪物
+      <input id="search" type="search" placeholder="名稱 / id / slug / 家族">
+    </label>
+    <label>選擇怪物（依家族分組）
+      <select id="monster" size="8"></select>
+    </label>
+    <div class="row" id="actions">
+      <button data-action="idle" class="active">靜態</button>
+      <button data-action="move">移動</button>
+      <button data-action="attack">攻擊</button>
+      <button data-action="racial">種族技能</button>
+    </div>
+    <div class="row">
+      <button id="play">暫停</button>
+      <button id="step">下一格</button>
+      <button id="dir">方向：朝右</button>
+    </div>
+    <label>格數
+      <input id="frame" type="range" min="0" max="7" step="1" value="0">
+    </label>
+    <label>播放速度（每格毫秒）
+      <input id="speed" type="range" min="60" max="400" step="20" value="160">
+    </label>
+    <div class="meta" id="meta"></div>
+  </section>
+  <section class="panel stage">
+    <canvas id="view" width="384" height="384"></canvas>
+    <div class="phase" id="phase"></div>
+  </section>
+</main>
+<script>
+"use strict";
+/* 資料驅動：新增怪物時，把該隻 monster.json 的內容加上 dir 路徑
+   複製一筆進 MONSTERS 即可，舊家族保留供對比。 */
+const MONSTERS = [
+  {
+    id: "E", slug: "undead-ghost", name: "幽靈",
+    family: "undead", familyName: "亡靈", role: "ghost", tier: "weak",
+    dir: "families/undead/undead-ghost", frameSize: 384,
+    actions: {
+      idle: { label: "靜態", atlas: "atlas-idle-3072x384.png", frames: 8,
+        phases: ["基準漂浮","身體微沉","下沉最低・嘴張大","開始回升",
+                 "漂浮最高・眼火最亮","輕晃・前爪收攏","沉降收勢","回基準漂浮"] },
+      move: { label: "移動", atlas: "atlas-move-3072x384.png", frames: 8,
+        phases: ["漂浮前傾","斗篷與尾巴向後飄","低空滑行・前爪前伸","回升滑行",
+                 "高空滑行・眼火最亮","下沉滑行・雙爪後掃","收勢回正","回漂浮前傾"] },
+      attack: { label: "攻擊", atlas: "atlas-attack-3072x384.png", frames: 8,
+        contactFrame: 6,
+        phases: ["漂浮待機","後縮蓄力・張嘴","前爪舉起","前爪高舉・哀嚎",
+                 "下揮・爪光弧","爪擊到底・接觸格","收爪回防","回漂浮待機"] },
+      racial: { label: "種族技能・復活", atlas: "atlas-racial-4608x384.png",
+        frames: 12,
+        phases: ["漂浮站姿","眼火熄弱・身形消散","縮小下沉","化作霧氣・鈴鐺掉落",
+                 "散成霧池・只剩鈴鐺","霧池冒出靈魂火","靈魂火增強・霧氣旋升",
+                 "頭部與兜帽重組","軀幹與雙爪接回・鈴鐺升起","身形大致回復",
+                 "回升至漂浮高度","回漂浮站姿"] }
+    },
+    notes: "蒼白薄荷色漂浮幽靈、深青破損兜帽斗篷、頸前深紫繩鏽銅鈴鐺、" +
+           "雙長爪、霧狀尾巴，無腿無腳無武器。"
+  },
+  {
+    id: "D", slug: "undead-skeleton-swordsman", name: "骷髏劍士",
+    family: "undead", familyName: "亡靈", role: "melee", tier: "lesser",
+    dir: "families/undead/undead-skeleton-swordsman", frameSize: 384,
+    actions: {
+      idle: { label: "靜態", atlas: "atlas-idle-3072x384.png", frames: 8,
+        phases: ["待機站姿", "膝蓋發軟下沉", "跪倒撐地", "骨骼散落", "骨堆", "靈魂火火星", "靈魂火升起", "骨骼浮起重組", "軀幹接合", "蹲姿落地", "起身", "回待機站姿"] },
+      move: { label: "移動", atlas: "atlas-move-3072x384.png", frames: 8,
+        phases: ["拖行跨步", "身體搖晃前移", "腳步拖地通過", "重心壓過支撐腳", "換腳拖行", "身體搖晃前移", "腳步拖地通過", "重心壓過支撐腳"] },
+      attack: { label: "攻擊", atlas: "atlas-attack-3072x384.png", frames: 8,
+        contactFrame: 6,
+        phases: ["低劍待機","屈膝蓄力・劍收至腰側","舉劍上抬","屈身高舉過頭",
+                 "下揮・劍光弧","砍到底・接觸格","收劍回防","回低劍待機"] },
+      racial: { label: "種族技能・復活", atlas: "atlas-racial-4608x384.png",
+        frames: 12,
+        phases: ["站姿","眼火熄弱・膝蓋發軟","跪倒撐劍","身體崩塌","散成骨堆",
+                 "骨堆冒出靈魂火","靈魂火增強","骨骼浮起重組","軀幹與頭骨接回",
+                 "起身握回長劍","佝僂站起・提起長劍","回站姿"] }
+    },
+    notes: "裂紋頭骨、青色眼窩靈火、破損深青罩袍、後肩單一鏽蝕肩甲；" +
+           "前手全程握缺口鏽蝕長劍，後手為空骨爪。"
+  }
+];
+
+const $ = id => document.getElementById(id);
+const state = { monster: MONSTERS[0], action: "idle", frame: 0,
+                playing: true, facing: 1, timer: null };
+const images = {};
+
+function atlasImage(monster, action) {
+  const key = monster.slug + "/" + action;
+  if (!images[key]) {
+    const img = new Image();
+    img.src = monster.dir + "/" + monster.actions[action].atlas;
+    img.onload = draw;
+    images[key] = img;
+  }
+  return images[key];
+}
+
+function current() {
+  return state.monster.actions[state.action] || state.monster.actions.idle;
+}
+
+function draw() {
+  const act = current();
+  const img = atlasImage(state.monster,
+    state.monster.actions[state.action] ? state.action : "idle");
+  const ctx = $("view").getContext("2d");
+  ctx.clearRect(0, 0, 384, 384);
+  if (img.complete && img.naturalWidth) {
+    ctx.save();
+    if (state.facing < 0) { ctx.translate(384, 0); ctx.scale(-1, 1); }
+    ctx.drawImage(img, state.frame * 384, 0, 384, 384, 0, 0, 384, 384);
+    ctx.restore();
+  }
+  const isContact = act.contactFrame === state.frame + 1;
+  $("phase").innerHTML =
+    `${state.monster.name}・${act.label}` +
+    (state.monster.actions[state.action] ? "" : "（移動尚未製作，顯示靜態）") +
+    `　第 ${state.frame + 1} / ${act.frames} 格` +
+    `　${act.phases[state.frame] || ""}` +
+    (isContact ? '　<span class="contact">接觸格</span>' : "");
+  $("frame").max = act.frames - 1;
+  $("frame").value = state.frame;
+}
+
+function restartTimer() {
+  clearInterval(state.timer);
+  if (!state.playing) return;
+  state.timer = setInterval(() => {
+    state.frame = (state.frame + 1) % current().frames;
+    draw();
+  }, Number($("speed").value));
+}
+
+function selectMonster(monster) {
+  state.monster = monster;
+  state.frame = 0;
+  $("meta").textContent =
+    `id ${monster.id}・${monster.familyName}家族・${monster.role}・` +
+    `${monster.tier}。${monster.notes || ""}`;
+  draw();
+}
+
+function rebuildList() {
+  const q = $("search").value.trim().toLowerCase();
+  const sel = $("monster");
+  sel.innerHTML = "";
+  const families = [...new Set(MONSTERS.map(m => m.family))];
+  for (const fam of families) {
+    const group = document.createElement("optgroup");
+    group.label = MONSTERS.find(m => m.family === fam).familyName +
+                  `（${fam}）`;
+    for (const m of MONSTERS.filter(m => m.family === fam)) {
+      const hay = `${m.name} ${m.id} ${m.slug} ${m.family} ${m.familyName}`
+        .toLowerCase();
+      if (q && !hay.includes(q)) continue;
+      const opt = document.createElement("option");
+      opt.value = m.slug;
+      opt.textContent = `${m.name}（${m.id}）`;
+      group.appendChild(opt);
+    }
+    if (group.children.length) sel.appendChild(group);
+  }
+  if (sel.options.length) {
+    sel.value = state.monster.slug;
+    if (!sel.value) sel.selectedIndex = 0;
+  }
+}
+
+$("search").addEventListener("input", rebuildList);
+$("monster").addEventListener("change", e => {
+  const m = MONSTERS.find(m => m.slug === e.target.value);
+  if (m) selectMonster(m);
+});
+$("actions").addEventListener("click", e => {
+  if (!e.target.dataset.action) return;
+  state.action = e.target.dataset.action;
+  state.frame = 0;
+  for (const b of $("actions").children)
+    b.classList.toggle("active", b === e.target);
+  draw();
+});
+$("play").addEventListener("click", () => {
+  state.playing = !state.playing;
+  $("play").textContent = state.playing ? "暫停" : "播放";
+  restartTimer();
+});
+$("step").addEventListener("click", () => {
+  state.playing = false;
+  $("play").textContent = "播放";
+  restartTimer();
+  state.frame = (state.frame + 1) % current().frames;
+  draw();
+});
+$("dir").addEventListener("click", () => {
+  state.facing *= -1;
+  $("dir").textContent = state.facing > 0 ? "方向：朝右" : "方向：朝左";
+  draw();
+});
+$("frame").addEventListener("input", e => {
+  state.frame = Number(e.target.value);
+  draw();
+});
+$("speed").addEventListener("input", restartTimer);
+
+rebuildList();
+selectMonster(MONSTERS[0]);
+restartTimer();
+</script>
+</body>
+</html>
