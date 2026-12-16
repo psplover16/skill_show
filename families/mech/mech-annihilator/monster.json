@@ -134,6 +134,129 @@
         "再次躍起殘影拖後",
         "落地蹲伏"
       ]
+    },
+    "attack-overload": {
+      "atlas": "atlas-attack-overload-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "name": "攻擊（過載）",
+      "phases": [
+        "站姿",
+        "蹲伏架炮炮口微光蓄力",
+        "炮口光球漸大核心熾亮",
+        "細雷射光束自炮口射出",
+        "釋放格最粗最亮雷射光束後座最強",
+        "光束變細變短消退",
+        "光束消失炮口殘火花回復",
+        "回站姿"
+      ],
+      "overload": true
+    },
+    "emp-overload": {
+      "atlas": "atlas-emp-overload-4608x384.png",
+      "frames": 12,
+      "name": "電磁脈衝（過載）",
+      "phases": [
+        "站姿",
+        "蹲伏裝甲細電火花",
+        "鰭片間電弧核心漸亮",
+        "全身密集電弧核心熾亮",
+        "電圈開始擴散",
+        "電圈擴大閃電外射",
+        "電圈最大最亮範圍電擊",
+        "電圈仍大但變細減弱",
+        "電圈碎成殘弧消退",
+        "殘餘火花",
+        "近乎乾淨核心回復起身",
+        "回站姿"
+      ],
+      "overload": true
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "name": "靜態（過載）",
+      "phases": [
+        "站姿",
+        "機身微升核心漸亮",
+        "最高點核心最亮鰭片揚起",
+        "開始下沉核心漸暗",
+        "最低蹲伏核心最暗",
+        "回升",
+        "近站姿",
+        "回站姿"
+      ],
+      "overload": true
+    },
+    "move-overload": {
+      "atlas": "atlas-move-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動（過載）",
+      "phases": [
+        "大步前跨",
+        "騰空伸展",
+        "落地吸收",
+        "蹲伏通過",
+        "換腳大步",
+        "騰空伸展",
+        "落地吸收",
+        "蹲伏通過"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "overload": true
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動A疾走衝刺步（過載）",
+      "phases": [
+        "前腳大步前跨後腳蹬地",
+        "騰空雙腿前後伸展",
+        "前腳落地屈膝吸收",
+        "蹲伏通過雙腳收於身下",
+        "換腳大步前跨",
+        "騰空伸展",
+        "落地屈膝",
+        "蹲伏通過"
+      ],
+      "overload": true
+    },
+    "move-b-overload": {
+      "atlas": "atlas-move-b-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動B低伏滑步（過載）",
+      "phases": [
+        "深蹲低伏後腿後推",
+        "低伏滑行雙腿收攏",
+        "換腿後推機身微升",
+        "低伏滑行",
+        "深蹲後推",
+        "低伏滑行",
+        "換腿後推",
+        "低伏滑行"
+      ],
+      "overload": true
+    },
+    "move-c-overload": {
+      "atlas": "atlas-move-c-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動C跳躍閃爍前進（過載）",
+      "phases": [
+        "蹲伏蓄力核心亮起火花",
+        "起跳前躍殘影拖後",
+        "躍至最高點雙殘影",
+        "下落前進殘影消退",
+        "落地蹲伏腳邊火花",
+        "蹲伏蓄力",
+        "再次躍起殘影拖後",
+        "落地蹲伏"
+      ],
+      "overload": true
     }
   },
   "family": "mech",

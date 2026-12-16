@@ -71,6 +71,82 @@
         "煙霧上升、焦黑碎片落地",
         "煙霧漸散、只剩焦黑殘骸"
       ]
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "待機球體",
+        "微微左搖、紅燈漸亮",
+        "回正、紅燈最亮",
+        "微微右搖、紅燈漸暗",
+        "核心脈衝最亮",
+        "微微壓扁",
+        "回復圓形",
+        "回待機球體"
+      ],
+      "name": "idle（過載）",
+      "overload": true
+    },
+    "move-overload": {
+      "atlas": "atlas-move-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "A快速直線滾動：警示燈在頂、核心在右",
+        "A快速直線滾動：順時針滾轉45度、速度線",
+        "A快速直線滾動：警示燈在右、核心在下",
+        "A快速直線滾動：順時針滾轉135度",
+        "A快速直線滾動：警示燈在下、核心在左",
+        "A快速直線滾動：順時針滾轉225度、速度線",
+        "A快速直線滾動：警示燈在左、核心在上",
+        "A快速直線滾動：順時針滾轉315度（B彈跳滾動／C左右搖擺蛇行滾動見move-b/move-c圖集）"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "name": "move（過載）",
+      "overload": true
+    },
+    "self-destruct-overload": {
+      "atlas": "atlas-self-destruct-overload-4608x384.png",
+      "frames": 12,
+      "name": "自爆（過載）",
+      "phases": [
+        "倒數啟動、紅燈亮起、紅圈預警出現",
+        "紅燈漸亮、紅圈擴大",
+        "機體微膨脹、裂紋發光",
+        "紅燈閃爍加快、膨脹加劇、紅圈再擴大",
+        "裝甲板撐開透出火光、紅燈白閃",
+        "膨脹至極限、裂紋全亮、火花四濺",
+        "外殼爆裂、白黃閃光噴出",
+        "爆炸火球",
+        "火球擴大、碎片飛散",
+        "火球化為濃煙與餘燼",
+        "煙霧上升、焦黑碎片落地",
+        "煙霧漸散、只剩焦黑殘骸"
+      ],
+      "overload": true
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-a（過載）",
+      "overload": true
+    },
+    "move-b-overload": {
+      "atlas": "atlas-move-b-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-b（過載）",
+      "overload": true
+    },
+    "move-c-overload": {
+      "atlas": "atlas-move-c-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-c（過載）",
+      "overload": true
     }
   },
   "family": "mech",

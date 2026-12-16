@@ -1,125 +1,228 @@
 {
-    "actions": {
-        "attack": {
-            "atlas": "atlas-attack-3072x384.png",
-            "contactFrame": 5,
-            "frames": 8,
-            "phases": [
-                "\u5f85\u6a5f\u3001\u8259\u6c34\u5e73\u3001\u5f48\u982d\u5728\u7ba1\u5167",
-                "\u70ae\u5854\u8207\u96d9\u8259\u8f49\u5411\u62ac\u5347\u8ffd\u8e64\u53f3\u65b9",
-                "\u8259\u518d\u62ac\u3001\u5e95\u76e4\u4e0b\u6c89\u9396\u5b9a",
-                "\u6700\u9ad8\u7784\u6e96\u3001\u8259\u53e3\u6392\u6c23\u3001\u5f48\u4ecd\u5728\u7ba1\u5167",
-                "\u91cb\u653e\u30fb\u4e09\u679a\u5c0e\u5f48\u96e2\u8259\u5411\u53f3\u4e0a\u98db\u3001\u5c3e\u7130\u7159\u8de1\u3001\u8259\u5f8c\u5ea7",
-                "\u8259\u53e3\u7159\u6563\u3001\u7a7a\u7ba1\u3001\u7121\u7a7a\u4e2d\u5c0e\u5f48",
-                "\u8259\u4e0b\u964d\u56de\u6c34\u5e73\u3001\u5176\u9918\u5f48\u982d\u5728\u7ba1\u5167",
-                "\u56de\u5f85\u6a5f"
-            ]
-        },
-        "death": {
-            "atlas": "atlas-death-4608x384.png",
-            "frames": 12,
-            "name": "\u6b7b\u4ea1",
-            "phases": [
-                "\u53d7\u64ca\u3001\u6838\u5fc3\u773c\u9583\u720d\u3001\u7d05\u71c8\u9583",
-                "\u8fd1\u8259\u5192\u7159\u3001\u6a5f\u9ad4\u9707\u986b\u3001\u773c\u8f49\u6697",
-                "\u5e95\u76e4\u8d77\u706b\u3001\u8259\u4e0b\u5782\u3001\u5929\u7dda\u5f4e\u6298\u3001\u773c\u7184",
-                "\u70ae\u5854\u7206\u70b8\u9583\u5149\u3001\u88dd\u7532\u958b\u88c2\u3001\u96d9\u8259\u5782\u843d",
-                "\u706b\u7403\u3001\u982d\u90e8\u53f3\u4e0b\u5782\u3001\u5c65\u5e36\u8b8a\u5f62\u3001\u773c\u5168\u7184",
-                "\u5e95\u76e4\u5d29\u584c\u3001\u8259\u5074\u5012\u958b\u88c2\u3001\u706b\u7130\u6fc3\u7159",
-                "\u4f4e\u4f0f\u6b98\u9ab8\u3001\u982d\u90e8\u5012\u4e0b\u3001\u8259\u7834\u88c2\u3001\u706b\u52e2\u6e1b\u5c0f",
-                "\u71d2\u6bc0\u6b98\u9ab8\u3001\u5e95\u76e4\u58d3\u6f70\u3001\u9918\u71fc\u8584\u7159",
-                "\u5ee2\u9435\u5806\u3001\u65b7\u5c65\u5e36\u8207\u58d3\u6f70\u8259\u9ad4\u3001\u5c0f\u706b",
-                "\u6241\u5e73\u60b6\u71d2\u5ee2\u9435\u3001\u626d\u66f2\u88dd\u7532\u3001\u8584\u7159",
-                "\u51b7\u537b\u6697\u8272\u5ee2\u9435\u3001\u5fae\u9918\u71fc\u3001\u7159\u7e37",
-                "\u6241\u5e73\u71d2\u6bc0\u5ee2\u9435\u8207\u65b7\u5c65\u5e36\u3001\u7121\u5149\u7121\u706b\u3001 faint \u7159\u7e37"
-            ]
-        },
-        "idle": {
-            "atlas": "atlas-idle-3072x384.png",
-            "frames": 8,
-            "phases": [
-                "\u5f85\u6a5f\u3001\u767c\u5c04\u8259\u6c34\u5e73\u3001\u6838\u5fc3\u773c\u7a69\u5b9a",
-                "\u5e95\u76e4\u5fae\u6c89\u3001\u767c\u5c04\u8259\u5fae\u62ac",
-                "\u7d05\u8b66\u793a\u71c8\u9583\u4eae\u3001\u6838\u5fc3\u773c\u6700\u4eae",
-                "\u5fae\u5347\u3001\u767c\u5c04\u8259\u5fae\u964d",
-                "\u6838\u5fc3\u773c\u8f49\u6697",
-                "\u5e95\u76e4\u5fae\u9707\u3001\u8b66\u793a\u71c8\u5fae\u5149",
-                "\u6536\u52e2",
-                "\u56de\u5f85\u6a5f"
-            ]
-        },
-        "move": {
-            "atlas": "atlas-move-3072x384.png",
-            "frames": 8,
-            "phases": [
-                "A\u5c65\u5e36\u7a69\u9032\uff1a\u8f2a\u8f49\u5875\u5c3e",
-                "\u5e95\u76e4\u4e0b\u6c89",
-                "\u56de\u5347\u3001\u5875\u5c3e\u589e\u5927",
-                "\u8eca\u982d\u53f3\u50be",
-                "\u6c34\u5e73\u6392\u6c23",
-                "\u4e0b\u6c89",
-                "\u56de\u5347",
-                "\u56de\u7a69\u9032"
-            ],
-            "selected": "a",
-            "variants": {
-                "a": "atlas-move-a-3072x384.png",
-                "b": "atlas-move-b-3072x384.png",
-                "c": "atlas-move-c-3072x384.png"
-            }
-        },
-        "move-a": {
-            "atlas": "atlas-move-a-3072x384.png",
-            "frames": 8,
-            "name": "\u79fb\u52d5A\u5c65\u5e36\u7a69\u9032",
-            "phases": [
-                "\u5c65\u5e36\u8f2a\u8f49\u3001\u5f8c\u65b9\u5c0f\u5875",
-                "\u5e95\u76e4\u4e0b\u6c89\u3001\u8259\u5fae\u5f8c\u6643",
-                "\u56de\u5347\u3001\u5875\u5c3e trailing \u5de6",
-                "\u8eca\u982d\u5411\u53f3\u4e0b\u50be\u3001\u5929\u7dda\u5de6\u5f4e",
-                "\u6c34\u5e73\u3001\u6392\u6c23\u5411\u5de6",
-                "\u4e0b\u6c89",
-                "\u56de\u5347\u3001\u5875\u5c3e\u5411\u5de6",
-                "\u56de\u7a69\u9032\u59ff"
-            ]
-        },
-        "move-b": {
-            "atlas": "atlas-move-b-3072x384.png",
-            "frames": 8,
-            "name": "\u79fb\u52d5B\u904e\u8f09\u885d\u523a",
-            "phases": [
-                "\u524d\u50be\u53f3\u885d\u3001\u5875\u7206\u5f8c\u65b9",
-                "\u6df1\u524d\u50be\u3001\u5875\u6d6a\u62c9\u9577",
-                "\u5f48\u8df3\u4e0a\u5347\u3001\u5875\u96f2\u5f8c\u65b9",
-                "\u58d3\u4f4e\u3001\u8eca\u982d\u6700\u53f3\u50be\u3001\u7d05\u71c8\u6700\u4eae",
-                "\u56de\u5f48\u3001\u5c65\u5e36\u9ad8\u901f\u6a21\u7cca",
-                "\u4f4e\u59ff\u524d\u50be\u3001\u5875\u6d41\u5411\u5de6",
-                "\u5f48\u8df3\u3001\u5929\u7dda\u5de6\u7529",
-                "\u56de\u885d\u523a\u59ff"
-            ]
-        },
-        "move-c": {
-            "atlas": "atlas-move-c-3072x384.png",
-            "frames": 8,
-            "name": "\u79fb\u52d5C\u91cd\u578b\u7de9\u884c\u6383\u63cf",
-            "phases": [
-                "\u8eca\u982d\u5fae\u62ac\u3001\u8259\u6c34\u5e73",
-                "\u8eca\u982d\u53f3\u50be\u3001\u8259\u62ac\u5347\u6383\u63cf",
-                "\u8259\u6700\u9ad8\u3001\u5c65\u5e36\u5c0f\u6b65\u8f49",
-                "\u8eca\u982d\u62ac\u3001\u8259\u56de\u6c34\u5e73",
-                "\u8eca\u982d\u53f3\u50be\u3001\u8259\u4e0b\u58d3\u6383\u63cf",
-                "\u8259\u6700\u4f4e\u3001\u5c65\u5e36\u5c0f\u6b65\u8f49",
-                "\u8eca\u982d\u62ac\u3001\u8259\u56de\u6c34\u5e73\u3001\u7d05\u71c8\u5fae\u9583",
-                "\u56de\u7de9\u884c\u59ff"
-            ]
-        }
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "phases": [
+        "待機、艙水平、彈頭在管內",
+        "炮塔與雙艙轉向抬升追蹤右方",
+        "艙再抬、底盤下沉鎖定",
+        "最高瞄準、艙口排氣、彈仍在管內",
+        "釋放・三枚導彈離艙向右上飛、尾焰煙跡、艙後座",
+        "艙口煙散、空管、無空中導彈",
+        "艙下降回水平、其餘彈頭在管內",
+        "回待機"
+      ]
     },
-    "family": "mech",
-    "frameSize": 384,
-    "id": "mech8",
-    "name": "\u5c0e\u5f48\u6a5f",
-    "notes": "\u5c65\u5e36\u5e95\u76e4\u3001\u96d9\u80a9\u591a\u7ba1\u5c0e\u5f48\u767c\u5c04\u8259\uff08\u8fd1\u8259\u516d\u7ba1\u9280\u5f48\u7d05\u74b0\u3001\u9060\u8259\u5728\u5f8c\u4e0a\uff09\u3001\u9752\u85cd\u6838\u5fc3\u773c\u3001\u55ae\u4e00\u7d05\u8b66\u793a\u71c8\u8207\u5929\u7dda\u3001\u69cd\u7070\u9435\u93fd\u91d1\u5c6c\u3001\u9ec3\u9ed1\u8b66\u793a\u689d\u7d0b\u3002\u79fb\u52d5\u4e09\u7a2e\u4f9b\u6311\u9078\uff08A\u5c65\u5e36\u7a69\u9032\uff0fB\u904e\u8f09\u885d\u523a\uff0fC\u91cd\u578b\u7de9\u884c\u6383\u63cf\uff09\uff0catlas-move\u66ab\u7528A\uff0c\u7686\u660e\u78ba\u5f80\u53f3\u3001\u5875\u5c3e\u8207\u5929\u7dda\u5411\u5de6\u3002\u653b\u64ca\u70ae\u53e3\u8f49\u5411\u62ac\u5347\u8ffd\u8e64\u4e09\u9023\u5c04\u3001\u5c04\u901f\u9ad8\u300112\u5ea6\u8ffd\u8e64\uff0c\u91cb\u653e\u683c\u7b2c5\u683c\u4e09\u679a\u5c0e\u5f48\u96e2\u8259\uff0c\u5c0e\u5f48\u53ea\u5728\u91cb\u653e\u683c\u51fa\u73fe\u3001\u4e0d\u98db\u56de\uff0c\u7b2c6\u683c\u7a7a\u7ba1\u5192\u7159\u3002\u6b7b\u4ea1\u5192\u7159\u706b\u82b1\u3001\u5d29\u89e3\u7206\u70b8\u6210\u6241\u5e73\u5ee2\u9435\uff0c\u672b\u683c\u4e0d\u56de\u7ad9\u59ff\u3002",
-    "role": "turret",
-    "slug": "mech-missile",
-    "tier": "lesser"
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "name": "死亡",
+      "phases": [
+        "受擊、核心眼閃爍、紅燈閃",
+        "近艙冒煙、機體震顫、眼轉暗",
+        "底盤起火、艙下垂、天線彎折、眼熄",
+        "炮塔爆炸閃光、裝甲開裂、雙艙垂落",
+        "火球、頭部右下垂、履帶變形、眼全熄",
+        "底盤崩塌、艙側倒開裂、火焰濃煙",
+        "低伏殘骸、頭部倒下、艙破裂、火勢減小",
+        "燒毀殘骸、底盤壓潰、餘燼薄煙",
+        "廢鐵堆、斷履帶與壓潰艙體、小火",
+        "扁平悶燒廢鐵、扭曲裝甲、薄煙",
+        "冷卻暗色廢鐵、微餘燼、煙縷",
+        "扁平燒毀廢鐵與斷履帶、無光無火、 faint 煙縷"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "待機、發射艙水平、核心眼穩定",
+        "底盤微沉、發射艙微抬",
+        "紅警示燈閃亮、核心眼最亮",
+        "微升、發射艙微降",
+        "核心眼轉暗",
+        "底盤微震、警示燈微光",
+        "收勢",
+        "回待機"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "A履帶穩進：輪轉塵尾",
+        "底盤下沉",
+        "回升、塵尾增大",
+        "車頭右傾",
+        "水平排氣",
+        "下沉",
+        "回升",
+        "回穩進"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      }
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "name": "移動A履帶穩進",
+      "phases": [
+        "履帶輪轉、後方小塵",
+        "底盤下沉、艙微後晃",
+        "回升、塵尾 trailing 左",
+        "車頭向右下傾、天線左彎",
+        "水平、排氣向左",
+        "下沉",
+        "回升、塵尾向左",
+        "回穩進姿"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "name": "移動B過載衝刺",
+      "phases": [
+        "前傾右衝、塵爆後方",
+        "深前傾、塵浪拉長",
+        "彈跳上升、塵雲後方",
+        "壓低、車頭最右傾、紅燈最亮",
+        "回彈、履帶高速模糊",
+        "低姿前傾、塵流向左",
+        "彈跳、天線左甩",
+        "回衝刺姿"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "name": "移動C重型緩行掃描",
+      "phases": [
+        "車頭微抬、艙水平",
+        "車頭右傾、艙抬升掃描",
+        "艙最高、履帶小步轉",
+        "車頭抬、艙回水平",
+        "車頭右傾、艙下壓掃描",
+        "艙最低、履帶小步轉",
+        "車頭抬、艙回水平、紅燈微閃",
+        "回緩行姿"
+      ]
+    },
+    "attack-overload": {
+      "atlas": "atlas-attack-overload-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "phases": [
+        "待機、艙水平、彈頭在管內",
+        "炮塔與雙艙轉向抬升追蹤右方",
+        "艙再抬、底盤下沉鎖定",
+        "最高瞄準、艙口排氣、彈仍在管內",
+        "釋放・三枚導彈離艙向右上飛、尾焰煙跡、艙後座",
+        "艙口煙散、空管、無空中導彈",
+        "艙下降回水平、其餘彈頭在管內",
+        "回待機"
+      ],
+      "name": "attack（過載）",
+      "overload": true
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "待機、發射艙水平、核心眼穩定",
+        "底盤微沉、發射艙微抬",
+        "紅警示燈閃亮、核心眼最亮",
+        "微升、發射艙微降",
+        "核心眼轉暗",
+        "底盤微震、警示燈微光",
+        "收勢",
+        "回待機"
+      ],
+      "name": "idle（過載）",
+      "overload": true
+    },
+    "move-overload": {
+      "atlas": "atlas-move-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "A履帶穩進：輪轉塵尾",
+        "底盤下沉",
+        "回升、塵尾增大",
+        "車頭右傾",
+        "水平排氣",
+        "下沉",
+        "回升",
+        "回穩進"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "name": "move（過載）",
+      "overload": true
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動A履帶穩進（過載）",
+      "phases": [
+        "履帶輪轉、後方小塵",
+        "底盤下沉、艙微後晃",
+        "回升、塵尾 trailing 左",
+        "車頭向右下傾、天線左彎",
+        "水平、排氣向左",
+        "下沉",
+        "回升、塵尾向左",
+        "回穩進姿"
+      ],
+      "overload": true
+    },
+    "move-b-overload": {
+      "atlas": "atlas-move-b-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動B過載衝刺（過載）",
+      "phases": [
+        "前傾右衝、塵爆後方",
+        "深前傾、塵浪拉長",
+        "彈跳上升、塵雲後方",
+        "壓低、車頭最右傾、紅燈最亮",
+        "回彈、履帶高速模糊",
+        "低姿前傾、塵流向左",
+        "彈跳、天線左甩",
+        "回衝刺姿"
+      ],
+      "overload": true
+    },
+    "move-c-overload": {
+      "atlas": "atlas-move-c-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動C重型緩行掃描（過載）",
+      "phases": [
+        "車頭微抬、艙水平",
+        "車頭右傾、艙抬升掃描",
+        "艙最高、履帶小步轉",
+        "車頭抬、艙回水平",
+        "車頭右傾、艙下壓掃描",
+        "艙最低、履帶小步轉",
+        "車頭抬、艙回水平、紅燈微閃",
+        "回緩行姿"
+      ],
+      "overload": true
+    }
+  },
+  "family": "mech",
+  "frameSize": 384,
+  "id": "mech8",
+  "name": "導彈機",
+  "notes": "履帶底盤、雙肩多管導彈發射艙（近艙六管銀彈紅環、遠艙在後上）、青藍核心眼、單一紅警示燈與天線、槍灰鐵鏽金屬、黃黑警示條紋。移動三種供挑選（A履帶穩進／B過載衝刺／C重型緩行掃描），atlas-move暫用A，皆明確往右、塵尾與天線向左。攻擊炮口轉向抬升追蹤三連射、射速高、12度追蹤，釋放格第5格三枚導彈離艙，導彈只在釋放格出現、不飛回，第6格空管冒煙。死亡冒煙火花、崩解爆炸成扁平廢鐵，末格不回站姿。",
+  "role": "turret",
+  "slug": "mech-missile",
+  "tier": "lesser"
 }

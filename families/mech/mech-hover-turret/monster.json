@@ -1,1 +1,152 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","contactFrame":5,"frames":8,"phases":["懸浮待機・炮口朝右","炮塔轉向瞄準・紅燈亮起","炮口蓄力漸亮","蓄滿・炮口熾亮噴焰增強","釋放・三連射曳光炮口火光後座","後座收勢・炮口冒煙","炮口回正・餘煙漸散","回懸浮待機"]},"death":{"atlas":"atlas-death-4608x384.png","frames":12,"phases":["懸浮姿態","火花竄起・眼窗閃爍","噴焰不穩・冒黑煙傾斜","墜落・炮口下垂","燃燒墜落・機體起火","墜地前崩解・碎片飛散","墜地殘骸・冒煙","殘骸癱塌・餘火","壓扁廢鐵堆・炮管橫躺","廢鐵堆・煙霧漸散","廢鐵堆・最後煙縷","熄滅・廢鐵與炮管"]},"idle":{"atlas":"atlas-idle-3072x384.png","frames":8,"phases":["懸浮中位","緩緩上升","最高點・噴焰最長紅燈亮","緩緩下降","最低點・噴焰縮短","再上升","回中位","回懸浮中位"]},"move":{"atlas":"atlas-move-3072x384.png","frames":8,"phases":["緩慢漂浮・微前傾","漂浮上升","漂浮高點","漂浮下降","漂浮低點","再上升","回中位","緩慢漂浮・微前傾"],"selected":"a","variants":{"a":"atlas-move-a-3072x384.png","b":"atlas-move-b-3072x384.png","c":"atlas-move-c-3072x384.png"}}},"family":"mech","frameSize":384,"id":"L","name":"懸浮炮塔機","notes":"槍灰鐵鏽懸浮炮塔、無腿圓盤懸浮底座、青藍噴焰、長炮管朝右八角炮口、青藍眼窗、黃黑警示條紋、紅色警示燈與天線。移動三種方式供挑選（A緩慢漂浮微前傾／B噴焰加速滑行前傾後拖焰／C忽高忽低波浪漂移），atlas-move 暫用 A。攻擊炮口轉向瞄準蓄力後三連射曳光，釋放格第5格，曳光只在該格出現，CD 2.8秒。死亡火花冒煙墜落崩解成廢鐵，炮管橫躺保留至熄滅。","role":"turret","slug":"mech-hover-turret","tier":"lesser"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "phases": [
+        "懸浮待機・炮口朝右",
+        "炮塔轉向瞄準・紅燈亮起",
+        "炮口蓄力漸亮",
+        "蓄滿・炮口熾亮噴焰增強",
+        "釋放・三連射曳光炮口火光後座",
+        "後座收勢・炮口冒煙",
+        "炮口回正・餘煙漸散",
+        "回懸浮待機"
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "phases": [
+        "懸浮姿態",
+        "火花竄起・眼窗閃爍",
+        "噴焰不穩・冒黑煙傾斜",
+        "墜落・炮口下垂",
+        "燃燒墜落・機體起火",
+        "墜地前崩解・碎片飛散",
+        "墜地殘骸・冒煙",
+        "殘骸癱塌・餘火",
+        "壓扁廢鐵堆・炮管橫躺",
+        "廢鐵堆・煙霧漸散",
+        "廢鐵堆・最後煙縷",
+        "熄滅・廢鐵與炮管"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "懸浮中位",
+        "緩緩上升",
+        "最高點・噴焰最長紅燈亮",
+        "緩緩下降",
+        "最低點・噴焰縮短",
+        "再上升",
+        "回中位",
+        "回懸浮中位"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "緩慢漂浮・微前傾",
+        "漂浮上升",
+        "漂浮高點",
+        "漂浮下降",
+        "漂浮低點",
+        "再上升",
+        "回中位",
+        "緩慢漂浮・微前傾"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      }
+    },
+    "attack-overload": {
+      "atlas": "atlas-attack-overload-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "phases": [
+        "懸浮待機・炮口朝右",
+        "炮塔轉向瞄準・紅燈亮起",
+        "炮口蓄力漸亮",
+        "蓄滿・炮口熾亮噴焰增強",
+        "釋放・三連射曳光炮口火光後座",
+        "後座收勢・炮口冒煙",
+        "炮口回正・餘煙漸散",
+        "回懸浮待機"
+      ],
+      "name": "attack（過載）",
+      "overload": true
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "懸浮中位",
+        "緩緩上升",
+        "最高點・噴焰最長紅燈亮",
+        "緩緩下降",
+        "最低點・噴焰縮短",
+        "再上升",
+        "回中位",
+        "回懸浮中位"
+      ],
+      "name": "idle（過載）",
+      "overload": true
+    },
+    "move-overload": {
+      "atlas": "atlas-move-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "緩慢漂浮・微前傾",
+        "漂浮上升",
+        "漂浮高點",
+        "漂浮下降",
+        "漂浮低點",
+        "再上升",
+        "回中位",
+        "緩慢漂浮・微前傾"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "name": "move（過載）",
+      "overload": true
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-a（過載）",
+      "overload": true
+    },
+    "move-b-overload": {
+      "atlas": "atlas-move-b-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-b（過載）",
+      "overload": true
+    },
+    "move-c-overload": {
+      "atlas": "atlas-move-c-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-c（過載）",
+      "overload": true
+    }
+  },
+  "family": "mech",
+  "frameSize": 384,
+  "id": "L",
+  "name": "懸浮炮塔機",
+  "notes": "槍灰鐵鏽懸浮炮塔、無腿圓盤懸浮底座、青藍噴焰、長炮管朝右八角炮口、青藍眼窗、黃黑警示條紋、紅色警示燈與天線。移動三種方式供挑選（A緩慢漂浮微前傾／B噴焰加速滑行前傾後拖焰／C忽高忽低波浪漂移），atlas-move 暫用 A。攻擊炮口轉向瞄準蓄力後三連射曳光，釋放格第5格，曳光只在該格出現，CD 2.8秒。死亡火花冒煙墜落崩解成廢鐵，炮管橫躺保留至熄滅。",
+  "role": "turret",
+  "slug": "mech-hover-turret",
+  "tier": "lesser"
+}

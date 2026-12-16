@@ -115,6 +115,109 @@
         "雙腳收攏提錘",
         "錘前擺再拄地"
       ]
+    },
+    "attack-overload": {
+      "atlas": "atlas-attack-overload-3072x384.png",
+      "contactFrame": 6,
+      "frames": 8,
+      "name": "攻擊（過載）",
+      "phases": [
+        "站姿錘拖地",
+        "雙手舉錘紅圈預警出現",
+        "高舉過頭紅圈變亮",
+        "蓄力頂點紅圈最亮",
+        "重錘下砸至紅圈",
+        "接觸格錘砸地紅圈衝擊碎地火花",
+        "拔錘煙塵碎坑",
+        "回站姿"
+      ],
+      "overload": true
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "name": "靜態（過載）",
+      "phases": [
+        "站姿錘拖地",
+        "核心亮起肩升",
+        "垂頭紅眼發亮",
+        "肩沉核心轉暗",
+        "站姿",
+        "核心脈衝電光",
+        "身體微晃",
+        "回站姿"
+      ],
+      "overload": true
+    },
+    "move-overload": {
+      "atlas": "atlas-move-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動（過載）",
+      "phases": [
+        "抬腳前踏錘拖地火花",
+        "重踏落地",
+        "重心前移",
+        "換腳前擺",
+        "抬腳前踏",
+        "重踏落地",
+        "重心前移",
+        "換腳前擺"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "overload": true
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動A沉重踏步拖錘（過載）",
+      "phases": [
+        "抬腳前踏錘拖地火花",
+        "重踏落地",
+        "重心前移",
+        "換腳前擺",
+        "抬腳前踏",
+        "重踏落地",
+        "重心前移",
+        "換腳前擺"
+      ],
+      "overload": true
+    },
+    "move-b-overload": {
+      "atlas": "atlas-move-b-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動B左右搖晃小步（過載）",
+      "phases": [
+        "身體左傾右腳前踏",
+        "雙腳站定回正",
+        "身體右傾左腳前踏",
+        "雙腳站定回正",
+        "身體左傾右腳前踏",
+        "雙腳站定回正",
+        "身體右傾左腳前踏",
+        "雙腳站定回正"
+      ],
+      "overload": true
+    },
+    "move-c-overload": {
+      "atlas": "atlas-move-c-overload-3072x384.png",
+      "frames": 8,
+      "name": "移動C前傾拄錘拖行（過載）",
+      "phases": [
+        "前傾拄錘於前後腳蹬地",
+        "身體拉向前腳跟上",
+        "雙腳收攏提錘",
+        "錘前擺再拄地",
+        "前傾拄錘後腳蹬地",
+        "身體拉向前腳跟上",
+        "雙腳收攏提錘",
+        "錘前擺再拄地"
+      ],
+      "overload": true
     }
   },
   "family": "mech",

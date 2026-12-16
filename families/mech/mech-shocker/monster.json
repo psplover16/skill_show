@@ -1,1 +1,153 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","contactFrame":5,"frames":8,"phases":["待機懸浮・掌上小電球","舉掌蓄電・電弧匯聚","電球變大・線圈放電","蓄滿・巨大藍白電球","釋放・電球離手射出","收勢・手掌已空火花消散","垂手・電弧平息","回待機懸浮"]},"death":{"atlas":"atlas-death-4608x384.png","frames":12,"name":"死亡","phases":["待機懸浮","機身顫抖・冒煙火花","傾斜下沉・推進器熄火","墜落・裝甲鬆脫","撞地崩解・零件飛散","機體塌陷・核心閃爍","裝甲剝落・線圈折斷","廢鐵堆・濃煙火花","廢鐵堆・煙勢漸小","廢鐵・核心熄滅","冷卻廢鐵・餘煙","只剩鏽蝕廢鐵堆"]},"idle":{"atlas":"atlas-idle-3072x384.png","frames":8,"phases":["待機懸浮・掌上小電球","上升・核心漸亮","最高點・線圈電弧最盛","開始下沉","最低點・核心轉暗","回升・斗篷擺動","收勢","回待機懸浮"]},"move":{"atlas":"atlas-move-3072x384.png","frames":8,"phases":["緩慢漂浮前進・斗篷後飄","上升漂移","最高點・電弧拖曳","下沉・前手伸出","最低點・推進器加強","回升・斗篷波動","趨平","緩慢漂浮前進・斗篷後飄"],"selected":"a","variants":{"a":"atlas-move-a-3072x384.png","b":"atlas-move-b-3072x384.png","c":"atlas-move-c-3072x384.png"}}},"family":"mech","frameSize":384,"id":"mech5","name":"電擊機","notes":"無腿懸浮機械法師：槍灰鐵鏽鳥喙頭盔、青藍面甲眼縫、單顆紅警示燈、頭頂銅色特斯拉線圈天線末端藍光球、深藍破斗篷、黃黑條紋肩甲與裙甲、圓形胸腔青藍菱形核心、錐形懸浮推進器青藍光環。移動三種懸浮方式供挑選（A緩慢漂浮／B電弧閃爍滑移／C俯衝漂移），atlas-move 暫用 A。攻擊機身蓄電於掌上聚成藍白電球後射出，釋放格第5格，電球只在該格以投射物離手。死亡冒煙火花、墜落崩解成鏽蝕廢鐵堆。","role":"mage","slug":"mech-shocker","tier":"weak"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "phases": [
+        "待機懸浮・掌上小電球",
+        "舉掌蓄電・電弧匯聚",
+        "電球變大・線圈放電",
+        "蓄滿・巨大藍白電球",
+        "釋放・電球離手射出",
+        "收勢・手掌已空火花消散",
+        "垂手・電弧平息",
+        "回待機懸浮"
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "name": "死亡",
+      "phases": [
+        "待機懸浮",
+        "機身顫抖・冒煙火花",
+        "傾斜下沉・推進器熄火",
+        "墜落・裝甲鬆脫",
+        "撞地崩解・零件飛散",
+        "機體塌陷・核心閃爍",
+        "裝甲剝落・線圈折斷",
+        "廢鐵堆・濃煙火花",
+        "廢鐵堆・煙勢漸小",
+        "廢鐵・核心熄滅",
+        "冷卻廢鐵・餘煙",
+        "只剩鏽蝕廢鐵堆"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "待機懸浮・掌上小電球",
+        "上升・核心漸亮",
+        "最高點・線圈電弧最盛",
+        "開始下沉",
+        "最低點・核心轉暗",
+        "回升・斗篷擺動",
+        "收勢",
+        "回待機懸浮"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "緩慢漂浮前進・斗篷後飄",
+        "上升漂移",
+        "最高點・電弧拖曳",
+        "下沉・前手伸出",
+        "最低點・推進器加強",
+        "回升・斗篷波動",
+        "趨平",
+        "緩慢漂浮前進・斗篷後飄"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      }
+    },
+    "attack-overload": {
+      "atlas": "atlas-attack-overload-3072x384.png",
+      "contactFrame": 5,
+      "frames": 8,
+      "phases": [
+        "待機懸浮・掌上小電球",
+        "舉掌蓄電・電弧匯聚",
+        "電球變大・線圈放電",
+        "蓄滿・巨大藍白電球",
+        "釋放・電球離手射出",
+        "收勢・手掌已空火花消散",
+        "垂手・電弧平息",
+        "回待機懸浮"
+      ],
+      "name": "attack（過載）",
+      "overload": true
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "待機懸浮・掌上小電球",
+        "上升・核心漸亮",
+        "最高點・線圈電弧最盛",
+        "開始下沉",
+        "最低點・核心轉暗",
+        "回升・斗篷擺動",
+        "收勢",
+        "回待機懸浮"
+      ],
+      "name": "idle（過載）",
+      "overload": true
+    },
+    "move-overload": {
+      "atlas": "atlas-move-overload-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "緩慢漂浮前進・斗篷後飄",
+        "上升漂移",
+        "最高點・電弧拖曳",
+        "下沉・前手伸出",
+        "最低點・推進器加強",
+        "回升・斗篷波動",
+        "趨平",
+        "緩慢漂浮前進・斗篷後飄"
+      ],
+      "selected": "a",
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "name": "move（過載）",
+      "overload": true
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-a（過載）",
+      "overload": true
+    },
+    "move-b-overload": {
+      "atlas": "atlas-move-b-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-b（過載）",
+      "overload": true
+    },
+    "move-c-overload": {
+      "atlas": "atlas-move-c-overload-3072x384.png",
+      "frames": 8,
+      "name": "move-c（過載）",
+      "overload": true
+    }
+  },
+  "family": "mech",
+  "frameSize": 384,
+  "id": "mech5",
+  "name": "電擊機",
+  "notes": "無腿懸浮機械法師：槍灰鐵鏽鳥喙頭盔、青藍面甲眼縫、單顆紅警示燈、頭頂銅色特斯拉線圈天線末端藍光球、深藍破斗篷、黃黑條紋肩甲與裙甲、圓形胸腔青藍菱形核心、錐形懸浮推進器青藍光環。移動三種懸浮方式供挑選（A緩慢漂浮／B電弧閃爍滑移／C俯衝漂移），atlas-move 暫用 A。攻擊機身蓄電於掌上聚成藍白電球後射出，釋放格第5格，電球只在該格以投射物離手。死亡冒煙火花、墜落崩解成鏽蝕廢鐵堆。",
+  "role": "mage",
+  "slug": "mech-shocker",
+  "tier": "weak"
+}
