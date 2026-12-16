@@ -12,3 +12,4 @@
 - 動作挑選等全部家族完成後再統一進行；之前保留全部候選。
 - 每完成一隻本地 commit 一次，不 push；push 等作者指示批次執行（圖集先量化壓縮、拆批約 3.4MB）。
 - Push 方式（2026-12-16 起）：用作者的 GitHub PAT（Secure Vault，custom.github-pat）經 Git Data API 直接 push，不用連接器拆批、不跳同意卡；指令 `python3 ~/workspace/custom-connectors/custom.github-pat/bin/github_pat.py push ~/workspace/skill_show psplover16 skill_show main`。SSH 在本機網路被代理擋住，不可用。
+- Push 前先唯讀驗證 `python3 ~/workspace/custom-connectors/custom.github-pat/bin/github_pat.py verify psplover16 skill_show main ~/workspace/skill_show`，並可用 `push ... --dry-run` 先看變更檔案清單；未經作者指示不 push。
