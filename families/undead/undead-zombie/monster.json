@@ -1,1 +1,80 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","contactFrame":6,"frames":8,"phases":["佝僂站姿","壓低蓄力","舉爪張口","蓄力頂點","雙爪前撲","接觸・雙爪撕抓","踉蹌收勢","回佝僂站姿"]},"idle":{"atlas":"atlas-idle-3072x384.png","frames":8,"phases":["佝僂站姿","身體搖晃","眼火最亮","開始下沉","低頭垂手","回升","收勢","回佝僂站姿"]},"move":{"atlas":"atlas-move-3072x384.png","frames":8,"phases":["拖腳跨步","重心搖晃前移","腳尖刮地通過","身體壓過支撐腳","換腳拖行","重心搖晃前移","腳尖刮地通過","身體壓過支撐腳"],"variants":{"a":"atlas-move-a-3072x384.png","b":"atlas-move-b-3072x384.png","c":"atlas-move-c-3072x384.png"}},"racial":{"atlas":"atlas-racial-4608x384.png","frames":12,"name":"復活","phases":["佝僂站姿","膝蓋發軟下沉","跪倒撐地","倒地崩塌","屍堆","靈魂火火星","靈魂火升起","軀幹被拉起","軀幹接合懸空","蹲姿落地","起身","回佝僂站姿"]}},"family":"undead","frameSize":384,"id":"undead5","name":"殭屍","notes":"腐爛灰綠皮膚、深紫亂髮、破爛深青衣物、深紫腰帶、雙爪。移動三種方式供挑選（A拖腳搖晃／B沉重蹣跚／C踉蹌前撲步），atlas-move 暫用 A。攻擊雙爪撲抓，接觸格第6格。復活為自身倒下崩塌後由靈魂火重組，第9格軀幹接合懸空雙腿未成形、第10格蹲姿落地。","role":"melee","slug":"undead-zombie","tier":"weak"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "frames": 8,
+      "phases": [
+        "佝僂站姿",
+        "壓低蓄力",
+        "舉爪張口",
+        "蓄力頂點",
+        "雙爪前撲",
+        "接觸・雙爪撕抓",
+        "踉蹌收勢",
+        "回佝僂站姿"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "佝僂站姿",
+        "身體搖晃",
+        "眼火最亮",
+        "開始下沉",
+        "低頭垂手",
+        "回升",
+        "收勢",
+        "回佝僂站姿"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "phases": [
+        "拖腳跨步",
+        "重心搖晃前移",
+        "腳尖刮地通過",
+        "身體壓過支撐腳",
+        "換腳拖行",
+        "重心搖晃前移",
+        "腳尖刮地通過",
+        "身體壓過支撐腳"
+      ],
+      "variants": {
+        "a": "atlas-move-a-3072x384.png",
+        "b": "atlas-move-b-3072x384.png",
+        "c": "atlas-move-c-3072x384.png"
+      },
+      "selected": "c"
+    },
+    "racial": {
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "name": "復活",
+      "phases": [
+        "佝僂站姿",
+        "膝蓋發軟下沉",
+        "跪倒撐地",
+        "倒地崩塌",
+        "屍堆",
+        "靈魂火火星",
+        "靈魂火升起",
+        "軀幹被拉起",
+        "軀幹接合懸空",
+        "蹲姿落地",
+        "起身",
+        "回佝僂站姿"
+      ]
+    }
+  },
+  "family": "undead",
+  "frameSize": 384,
+  "id": "undead5",
+  "name": "殭屍",
+  "notes": "腐爛灰綠皮膚、深紫亂髮、破爛深青衣物、深紫腰帶、雙爪。移動三種方式供挑選（A拖腳搖晃／B沉重蹣跚／C踉蹌前撲步），atlas-move 暫用 A。攻擊雙爪撲抓，接觸格第6格。復活為自身倒下崩塌後由靈魂火重組，第9格軀幹接合懸空雙腿未成形、第10格蹲姿落地。",
+  "role": "melee",
+  "slug": "undead-zombie",
+  "tier": "weak"
+}
