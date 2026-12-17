@@ -3,11 +3,11 @@
   "name": "雙足飛龍",
   "family": "dragon",
   "role": "ranged",
-  "tier": "lesser",
+  "tier": "medium",
   "frameSize": 384,
   "points": 7,
   "slug": "dragon-wyvern",
-  "notes": "中等7點：基礎包5+焰息噴吐+俯衝抓擊。懸停死亡墜落。",
+  "notes": "v2華麗重做（批次C）：中等7點基礎包5+焰息噴吐+俯衝抓擊。懸停影子y=374、身體底約348；普攻釋放5、焰息釋放6後投射物消失交彈道；死亡墜地消散。龍鱗/龍嘯共用拆解特效Phase0交付。移動A定版、B/C未選保留。",
   "actions": {
     "idle": {
       "name": "靜態",
@@ -192,8 +192,8 @@
       "releaseTimeSec": 0.63,
       "projectile": {
         "spawn": [
-          330,
-          150
+          315,
+          190
         ],
         "pivot": [
           0.5,
@@ -263,8 +263,8 @@
       "releaseTimeSec": 0.7,
       "projectile": {
         "spawn": [
-          330,
-          150
+          315,
+          190
         ],
         "pivot": [
           0.5,
@@ -317,13 +317,13 @@
   },
   "selectedMove": {
     "key": "A",
-    "label": "移動A 振翅懸停滑行",
+    "label": "移動A 振翅懸停滑行（定版）",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
-      "A",
-      "B",
-      "C"
+      "A（定版）",
+      "B（未選）",
+      "C（未選）"
     ]
   }
 }

@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 5,
   "slug": "dragon-wing-bat",
-  "notes": "弱小5點：移動、死亡、龍鱗、俯衝撕咬（取代龍嘯）、撲咬。懸停死亡墜落。",
+  "notes": "v2重做：弱小5點；懸停影子y=374、身體底部約354，撲咬/俯衝接觸格降至判定高度；死亡墜落地面消散；龍鱗金光拆解特效屬Phase 0共用，施放動作不帶光環污染。移動A定版、B/C未選保留。",
   "actions": {
     "idle": {
       "name": "靜態",
@@ -109,6 +109,10 @@
         "龍鱗施放",
         "龍鱗施放",
         "龍鱗施放"
+      ],
+      "effectAnchor": [
+        192,
+        240
       ]
     },
     "attack": {
@@ -177,13 +181,31 @@
   },
   "selectedMove": {
     "key": "A",
-    "label": "移動A 振翅懸停滑行",
+    "label": "移動A 振翅懸停滑行（定版）",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
       "A",
       "B",
       "C"
     ]
+  },
+  "build": {
+    "hover": true,
+    "anchorBand": [
+      0.32,
+      0.82,
+      0.35,
+      0.88
+    ],
+    "oldShardFrames": [
+      8,
+      9,
+      10
+    ],
+    "moveAKeepLast": false,
+    "headROI": null,
+    "shardMaxArea": 120,
+    "shardCountMul": 1.6
   }
 }

@@ -3,11 +3,11 @@
   "name": "龍鱗衛",
   "family": "dragon",
   "role": "tank",
-  "tier": "lesser",
+  "tier": "medium",
   "frameSize": 384,
   "points": 6,
   "slug": "dragon-scale-guard",
-  "notes": "中等6點：基礎包5+鱗盾格擋（近遠都擋）。",
+  "notes": "v2華麗重做（批次C）：中等6點基礎包5+鱗盾格擋（近遠都擋）。塔盾不裁切、格擋短斧全程可見不消失；block-effect為新增拆解格擋弧光（舊版無此檔，整合可選用）；龍鱗/龍嘯共用拆解特效Phase0交付，施放不帶污染。移動A定版、B/C未選保留。",
   "actions": {
     "idle": {
       "name": "靜態",
@@ -188,17 +188,48 @@
         "死亡",
         "死亡"
       ]
+    },
+    "block-effect": {
+      "name": "鱗盾格擋 弧光特效（拆解，新增）",
+      "atlas": "atlas-block-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "align": "center",
+      "phases": [
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）",
+        "鱗盾格擋 弧光特效（拆解，新增）"
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        205
+      ],
+      "merge": "以anchor對齊角色中心、弧光朝右疊加於盾面播放"
     }
   },
   "selectedMove": {
     "key": "A",
-    "label": "移動A 持盾步行",
+    "label": "移動A 持盾步行（定版）",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
-      "A",
-      "B",
-      "C"
+      "A（定版）",
+      "B（未選）",
+      "C（未選）"
     ]
   }
 }

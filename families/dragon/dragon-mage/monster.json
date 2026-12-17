@@ -3,11 +3,11 @@
   "name": "龍語法師",
   "family": "dragon",
   "role": "mage",
-  "tier": "lesser",
+  "tier": "medium",
   "frameSize": 384,
   "points": 7,
   "slug": "dragon-mage",
-  "notes": "中等7點：基礎包5+金焰彈幕+龍語束縛。瑕疵：普攻釋放後第6-8格火焰再現、持杖側與basic不一致。",
+  "notes": "v2華麗重做（批次C）：中等7點基礎包5+金焰彈幕+龍語束縛。杖持握手全程一致；普攻釋放格5後火焰消失（修正舊版6-8格再現）；彈幕釋放4/6/8；法陣拆解特效pivot/anchor見bind-effect；龍鱗/龍嘯共用拆解特效由Phase0交付，施放動作不帶光環/聲波污染。移動A定版、B/C未選保留。",
   "actions": {
     "idle": {
       "name": "靜態",
@@ -190,7 +190,16 @@
         "龍語束縛 法陣特效（拆解）",
         "龍語束縛 法陣特效（拆解）"
       ],
-      "align": "center"
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        300
+      ],
+      "merge": "以anchor對齊目標腳下法陣中心疊加播放"
     },
     "attack": {
       "name": "普通攻擊 金焰彈",
@@ -212,8 +221,8 @@
       "releaseTimeSec": 0.63,
       "projectile": {
         "spawn": [
-          330,
-          150
+          300,
+          175
         ],
         "pivot": [
           0.5,
@@ -283,15 +292,25 @@
       "releaseTimeSec": 0.42,
       "projectile": {
         "spawn": [
-          330,
-          150
+          300,
+          175
         ],
         "pivot": [
           0.5,
           0.5
         ],
         "direction": "right"
-      }
+      },
+      "releaseFrames": [
+        4,
+        6,
+        8
+      ],
+      "releaseTimesSec": [
+        0.42,
+        0.7,
+        0.98
+      ]
     },
     "barrage-combined": {
       "name": "金焰彈幕 組合版預覽",
@@ -337,13 +356,13 @@
   },
   "selectedMove": {
     "key": "A",
-    "label": "移動A 持杖步行",
+    "label": "移動A 持杖步行（定版）",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
-      "A",
-      "B",
-      "C"
+      "A（定版）",
+      "B（未選）",
+      "C（未選）"
     ]
   }
 }

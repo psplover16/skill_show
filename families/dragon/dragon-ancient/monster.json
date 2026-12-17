@@ -27,7 +27,7 @@
       ]
     },
     "move-a": {
-      "name": "人形移動A 威儀步行",
+      "name": "人形移動A 威儀步行（定版）",
       "atlas": "atlas-move-a-3072x384.png",
       "frames": 8,
       "durationSec": 1.26,
@@ -44,7 +44,7 @@
       ]
     },
     "move-b": {
-      "name": "人形移動B 持槍推進步",
+      "name": "人形移動B 持槍推進步（未選）",
       "atlas": "atlas-move-b-3072x384.png",
       "frames": 8,
       "durationSec": 1.26,
@@ -61,7 +61,7 @@
       ]
     },
     "move-c": {
-      "name": "人形移動C 披風飄動滑步",
+      "name": "人形移動C 披風飄動滑步（未選）",
       "atlas": "atlas-move-c-3072x384.png",
       "frames": 8,
       "durationSec": 1.26,
@@ -78,7 +78,7 @@
       ]
     },
     "move": {
-      "name": "移動（暫定A）",
+      "name": "移動（定版A）",
       "atlas": "atlas-move-3072x384.png",
       "frames": 8,
       "durationSec": 1.26,
@@ -298,8 +298,8 @@
         "龍形技能 龍尾橫掃",
         "龍形技能 龍尾橫掃"
       ],
-      "contactFrame": 7,
-      "contactTimeSec": 0.84
+      "contactFrame": 6,
+      "contactTimeSec": 0.7
     },
     "wing-storm": {
       "name": "龍形技能 龍翼風暴",
@@ -342,7 +342,15 @@
         "龍翼風暴 彈幕特效（拆解）",
         "龍翼風暴 彈幕特效（拆解）"
       ],
-      "align": "center"
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        120,
+        196
+      ]
     },
     "death": {
       "name": "人形死亡",
@@ -410,7 +418,7 @@
       "releaseTimeSec": 0.583,
       "projectile": {
         "spawn": [
-          330,
+          300,
           150
         ],
         "pivot": [
@@ -485,8 +493,8 @@
       "releaseTimeSec": 0.583,
       "projectile": {
         "spawn": [
-          330,
-          150
+          310,
+          160
         ],
         "pivot": [
           0.5,
@@ -542,8 +550,8 @@
       "releaseTimeSec": 1.348,
       "projectile": {
         "spawn": [
-          330,
-          150
+          300,
+          170
         ],
         "pivot": [
           0.5,
@@ -616,11 +624,94 @@
     "key": "A",
     "label": "人形移動A 威儀步行",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
       "A",
       "B",
       "C"
     ]
+  },
+  "v2": {
+    "batch": "D",
+    "groups": {
+      "human": {
+        "scale": 0.53,
+        "anchor_x": 175.8,
+        "hover": false
+      },
+      "dragon": {
+        "scale": 0.63,
+        "anchor_x": 183.7,
+        "hover": true
+      },
+      "transform": {
+        "scale": 0.576,
+        "anchor_x": 183.7,
+        "hover": false
+      }
+    },
+    "frameSize": 384,
+    "baselineY": 374,
+    "minMarginPx": 25,
+    "detachableEffects": {
+      "scale-effect": {
+        "note": "Phase 0 共用龍鱗金光，施放動作不帶光環",
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      },
+      "roar-effect": {
+        "note": "Phase 0 共用龍嘯聲波環，施放動作不帶聲波",
+        "pivot": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "deaths": {
+      "death": {
+        "head_roi": [
+          240,
+          270,
+          355,
+          365
+        ],
+        "old_shard_pool": 122,
+        "canon_head": {
+          "bbox": [
+            240,
+            292,
+            321,
+            365
+          ],
+          "centroid": [
+            267.5,
+            335.3
+          ]
+        }
+      },
+      "dragon-death": {
+        "head_roi": [
+          250,
+          270,
+          350,
+          360
+        ],
+        "old_shard_pool": 159,
+        "canon_head": {
+          "bbox": [
+            250,
+            285,
+            344,
+            360
+          ],
+          "centroid": [
+            287.2,
+            332.8
+          ]
+        }
+      }
+    }
   }
 }

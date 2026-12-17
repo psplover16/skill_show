@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 5,
   "slug": "dragon-lava-lizard",
-  "notes": "弱小5點：移動、死亡、龍鱗、熔核蓄爆（取代龍嘯）、熔核自爆。蓄爆秒數計畫未明定，暫用0.9待確認。龍鱗施放以蓄爆動作共用待補生成。",
+  "notes": "v2重做：弱小5點；橙色僅背脊熔紋；蓄爆0.9秒為暫定值（舊monster.json為準，計畫未明定）；龍鱗施放獨立生成不帶光環污染，龍鱗金光拆解特效屬Phase 0共用；爆炸特效拆解交付。移動A定版、B/C未選保留。",
   "actions": {
     "idle": {
       "name": "靜態",
@@ -109,7 +109,8 @@
         "取代技能 熔核蓄爆",
         "取代技能 熔核蓄爆",
         "取代技能 熔核蓄爆"
-      ]
+      ],
+      "durationProvisional": true
     },
     "attack": {
       "name": "普通攻擊 熔核自爆",
@@ -154,7 +155,16 @@
         "爆炸特效（拆解）",
         "爆炸特效（拆解）"
       ],
-      "align": "center"
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        300
+      ],
+      "merge": "以anchor對齊熔火蜥身體中心疊加播放（拆解特效）"
     },
     "death": {
       "name": "死亡",
@@ -183,7 +193,6 @@
       "frames": 8,
       "durationSec": 0.8,
       "loop": false,
-      "align": "center",
       "phases": [
         "龍鱗施放",
         "龍鱗施放",
@@ -193,18 +202,39 @@
         "龍鱗施放",
         "龍鱗施放",
         "龍鱗施放"
+      ],
+      "effectAnchor": [
+        192,
+        300
       ]
     }
   },
   "selectedMove": {
     "key": "A",
-    "label": "移動A 四足爬行",
+    "label": "移動A 四足爬行（定版）",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
       "A",
       "B",
       "C"
     ]
+  },
+  "build": {
+    "hover": false,
+    "anchorBand": [
+      0.25,
+      0.78,
+      0.3,
+      0.78
+    ],
+    "oldShardFrames": [
+      8,
+      9,
+      10
+    ],
+    "moveAKeepLast": false,
+    "headROI": null,
+    "shardCountMul": 1.25
   }
 }

@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 6,
   "slug": "dragon-spearman",
-  "notes": "中等6點：基礎包5+槍陣突進。瑕疵：突進前段帶音波污染、龍嘯持槍側不一致。",
+  "notes": "v2樣張整合：中等6點；移動A v1步態定版、B/C未選保留，移動C斜持長槍且雙腿交替；loop/非loop統一框架錨點；龍鱗/龍嘯拆解特效屬Phase 0共用不在此重複，anchor註記保留於scale/roar。",
   "actions": {
     "idle": {
       "name": "靜態",
@@ -128,7 +128,12 @@
         "龍鱗施放",
         "龍鱗施放",
         "龍鱗施放"
-      ]
+      ],
+      "effectAnchor": [
+        192,
+        205
+      ],
+      "effectNote": "龍鱗金光拆解特效Phase 0共用，pivot(0.5,0.5)，以anchor對齊角色中心"
     },
     "roar": {
       "name": "龍嘯施放",
@@ -145,7 +150,12 @@
         "龍嘯施放",
         "龍嘯施放",
         "龍嘯施放"
-      ]
+      ],
+      "effectAnchor": [
+        188,
+        168
+      ],
+      "effectNote": "龍嘯聲波拆解特效Phase 0共用，pivot(0.5,0.5)，以anchor對齊嘴部"
     },
     "charge": {
       "name": "技能 槍陣突進",
@@ -194,13 +204,35 @@
   },
   "selectedMove": {
     "key": "A",
-    "label": "移動A 持槍步行",
+    "label": "移動A 持槍步行（定版）",
     "atlas": "atlas-move-a-3072x384.png",
-    "provisional": true,
+    "provisional": false,
     "retainedCandidates": [
       "A",
       "B",
       "C"
     ]
+  },
+  "build": {
+    "hover": false,
+    "anchorBand": [
+      0.18,
+      0.52,
+      0.25,
+      0.85
+    ],
+    "oldShardFrames": [
+      6,
+      7,
+      9
+    ],
+    "moveAKeepLast": true,
+    "headROI": [
+      238,
+      260,
+      340,
+      345
+    ],
+    "spearmanClears": true
   }
 }
