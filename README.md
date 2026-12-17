@@ -26,7 +26,7 @@
 - `monster-data/monsters.json` — 全部家族怪物名單（id/名稱/角色/強弱）
 - `index.html` + `assets/` — 目前怪物展示（延遲載入版）
 - `families/<family>/<monster-id>/` — 各家族原始交付（圖集、monster.json、對照圖與候選版本）
-- `tools/` — 圖集製作與檢查工具範本
+- `tools/` — 圖集製作與檢查工具範本；單一家族展示頁用 `tools/build-<家族>-showcase.py` 產生（墮落精靈為範例，見 `docs/SDD_WORKFLOW.md`），不要自創版式或每次重作
 
 ## 規則摘要
 一次一個家族、逐隻做、確認一隻再下一隻；每格 384；
