@@ -1,0 +1,57 @@
+{
+  "id": "dragon-effects",
+  "name": "龍鱗金光＋龍嘯聲波環",
+  "family": "dragon",
+  "role": "racial-effect",
+  "tier": "effect",
+  "frameSize": 384,
+  "points": 0,
+  "slug": "dragon-effects",
+  "notes": "雙種族技能共用拆解特效，疊加播放，不畫死在角色圖集。龍鱗金光弱中強三檔以亮度區分。",
+  "actions": {
+    "scale-glow": {
+      "name": "龍鱗金光特效",
+      "atlas": "atlas-scale-glow-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": true,
+      "align": "center",
+      "phases": [
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效",
+        "龍鱗金光特效"
+      ]
+    },
+    "roar-ring": {
+      "name": "龍嘯聲波環特效",
+      "atlas": "atlas-roar-ring-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": true,
+      "align": "center",
+      "phases": [
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效",
+        "龍嘯聲波環特效"
+      ]
+    }
+  }
+}

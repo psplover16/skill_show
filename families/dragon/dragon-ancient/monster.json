@@ -1,0 +1,626 @@
+{
+  "id": "dragon11",
+  "name": "古龍",
+  "family": "dragon",
+  "role": "boss",
+  "tier": "boss",
+  "frameSize": 384,
+  "points": 13,
+  "slug": "dragon-ancient",
+  "notes": "BOSS 13點體質以11點計：基礎包5+變身2+人形技能2+龍形技能4。HP<50%變身，完成接龍嘯。人形近距追貼身，龍形遠距靠推開技能維持距離。",
+  "actions": {
+    "idle": {
+      "name": "人形靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "人形靜態",
+        "人形靜態",
+        "人形靜態",
+        "人形靜態",
+        "人形靜態",
+        "人形靜態",
+        "人形靜態",
+        "人形靜態"
+      ]
+    },
+    "move-a": {
+      "name": "人形移動A 威儀步行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行",
+        "人形移動A 威儀步行"
+      ]
+    },
+    "move-b": {
+      "name": "人形移動B 持槍推進步",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步",
+        "人形移動B 持槍推進步"
+      ]
+    },
+    "move-c": {
+      "name": "人形移動C 披風飄動滑步",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步",
+        "人形移動C 披風飄動滑步"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A）",
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）"
+      ]
+    },
+    "attack": {
+      "name": "人形普通攻擊 龍槍刺擊",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊",
+        "人形普通攻擊 龍槍刺擊"
+      ],
+      "contactFrame": 5,
+      "contactTimeSec": 0.56
+    },
+    "scale": {
+      "name": "人形龍鱗施放",
+      "atlas": "atlas-scale-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": false,
+      "phases": [
+        "人形龍鱗施放",
+        "人形龍鱗施放",
+        "人形龍鱗施放",
+        "人形龍鱗施放",
+        "人形龍鱗施放",
+        "人形龍鱗施放",
+        "人形龍鱗施放",
+        "人形龍鱗施放"
+      ]
+    },
+    "roar": {
+      "name": "人形龍嘯施放",
+      "atlas": "atlas-roar-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.9,
+      "loop": false,
+      "phases": [
+        "人形龍嘯施放",
+        "人形龍嘯施放",
+        "人形龍嘯施放",
+        "人形龍嘯施放",
+        "人形龍嘯施放",
+        "人形龍嘯施放",
+        "人形龍嘯施放",
+        "人形龍嘯施放"
+      ]
+    },
+    "thrust": {
+      "name": "人形技能 龍槍突刺",
+      "atlas": "atlas-thrust-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺",
+        "人形技能 龍槍突刺"
+      ],
+      "contactFrame": 8,
+      "contactTimeSec": 0.817
+    },
+    "transform": {
+      "name": "變身（HP<50%）",
+      "atlas": "atlas-transform-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.31,
+      "loop": false,
+      "phases": [
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）",
+        "變身（HP<50%）"
+      ]
+    },
+    "dragon-idle": {
+      "name": "龍形靜態",
+      "atlas": "atlas-dragon-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "龍形靜態",
+        "龍形靜態",
+        "龍形靜態",
+        "龍形靜態",
+        "龍形靜態",
+        "龍形靜態",
+        "龍形靜態",
+        "龍形靜態"
+      ]
+    },
+    "dragon-move": {
+      "name": "龍形移動 振翅懸停滑行",
+      "atlas": "atlas-dragon-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行",
+        "龍形移動 振翅懸停滑行"
+      ]
+    },
+    "dragon-scale": {
+      "name": "龍形龍鱗施放",
+      "atlas": "atlas-dragon-scale-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": false,
+      "phases": [
+        "龍形龍鱗施放",
+        "龍形龍鱗施放",
+        "龍形龍鱗施放",
+        "龍形龍鱗施放",
+        "龍形龍鱗施放",
+        "龍形龍鱗施放",
+        "龍形龍鱗施放",
+        "龍形龍鱗施放"
+      ]
+    },
+    "dragon-roar": {
+      "name": "龍形龍嘯施放",
+      "atlas": "atlas-dragon-roar-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.9,
+      "loop": false,
+      "phases": [
+        "龍形龍嘯施放",
+        "龍形龍嘯施放",
+        "龍形龍嘯施放",
+        "龍形龍嘯施放",
+        "龍形龍嘯施放",
+        "龍形龍嘯施放",
+        "龍形龍嘯施放",
+        "龍形龍嘯施放"
+      ]
+    },
+    "dragon-attack": {
+      "name": "龍形普通攻擊 真龍爪咬",
+      "atlas": "atlas-dragon-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬",
+        "龍形普通攻擊 真龍爪咬"
+      ],
+      "contactFrame": 5,
+      "contactTimeSec": 0.7
+    },
+    "tail": {
+      "name": "龍形技能 龍尾橫掃",
+      "atlas": "atlas-tail-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "phases": [
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃",
+        "龍形技能 龍尾橫掃"
+      ],
+      "contactFrame": 7,
+      "contactTimeSec": 0.84
+    },
+    "wing-storm": {
+      "name": "龍形技能 龍翼風暴",
+      "atlas": "atlas-wing-storm-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴",
+        "龍形技能 龍翼風暴"
+      ]
+    },
+    "wing-storm-effect": {
+      "name": "龍翼風暴 彈幕特效（拆解）",
+      "atlas": "atlas-wing-storm-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": false,
+      "phases": [
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）",
+        "龍翼風暴 彈幕特效（拆解）"
+      ],
+      "align": "center"
+    },
+    "death": {
+      "name": "人形死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡",
+        "人形死亡"
+      ]
+    },
+    "dragon-death": {
+      "name": "龍形死亡",
+      "atlas": "atlas-dragon-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡",
+        "龍形死亡"
+      ]
+    },
+    "orb": {
+      "name": "人形技能 金焰彈",
+      "atlas": "atlas-orb-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈",
+        "人形技能 金焰彈"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.583,
+      "projectile": {
+        "spawn": [
+          330,
+          150
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "orb-projectile": {
+      "name": "金焰彈 投射物版",
+      "atlas": "atlas-orb-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "金焰彈 投射物版",
+        "金焰彈 投射物版",
+        "金焰彈 投射物版",
+        "金焰彈 投射物版",
+        "金焰彈 投射物版",
+        "金焰彈 投射物版",
+        "金焰彈 投射物版",
+        "金焰彈 投射物版"
+      ],
+      "align": "center"
+    },
+    "orb-combined": {
+      "name": "金焰彈 組合版預覽",
+      "atlas": "atlas-orb-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 2.8,
+      "loop": false,
+      "phases": [
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽",
+        "金焰彈 組合版預覽"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 1.167
+    },
+    "dragon-orb": {
+      "name": "龍形技能 金焰彈",
+      "atlas": "atlas-dragon-orb-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈",
+        "龍形技能 金焰彈"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.583,
+      "projectile": {
+        "spawn": [
+          330,
+          150
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "dragon-orb-combined": {
+      "name": "龍形金焰彈 組合版預覽",
+      "atlas": "atlas-dragon-orb-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 2.8,
+      "loop": false,
+      "phases": [
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽",
+        "龍形金焰彈 組合版預覽"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 1.167
+    },
+    "breath": {
+      "name": "龍形技能 金焰吐息",
+      "atlas": "atlas-breath-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.31,
+      "loop": false,
+      "phases": [
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息",
+        "龍形技能 金焰吐息"
+      ],
+      "releaseFrame": 8,
+      "releaseTimeSec": 1.348,
+      "projectile": {
+        "spawn": [
+          330,
+          150
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "breath-combined": {
+      "name": "金焰吐息 組合版預覽",
+      "atlas": "atlas-breath-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 3.71,
+      "loop": false,
+      "phases": [
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽",
+        "金焰吐息 組合版預覽"
+      ],
+      "releaseFrame": 8,
+      "releaseTimeSec": 2.164
+    },
+    "dragon-orb-projectile": {
+      "name": "龍形金焰彈 投射物版",
+      "atlas": "atlas-dragon-orb-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "align": "center",
+      "phases": [
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版",
+        "龍形金焰彈 投射物版"
+      ]
+    },
+    "breath-projectile": {
+      "name": "金焰吐息 投射物版",
+      "atlas": "atlas-breath-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "align": "center",
+      "phases": [
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版",
+        "金焰吐息 投射物版"
+      ]
+    }
+  },
+  "selectedMove": {
+    "key": "A",
+    "label": "人形移動A 威儀步行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+}

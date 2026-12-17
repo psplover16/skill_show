@@ -1,0 +1,68 @@
+{
+  "id": "B",
+  "name": "哥布林槍手",
+  "family": "goblin",
+  "role": "",
+  "tier": "weak",
+  "frameSize": 384,
+  "points": 0,
+  "slug": "goblin-gunner-sheet",
+  "notes": "膚色 B 深綠修正（2026-12-17）。",
+  "actions": {
+    "atlas-768x96": {
+      "name": "atlas-768x96",
+      "atlas": "atlas-768x96.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "atlas-768x96",
+        "atlas-768x96",
+        "atlas-768x96",
+        "atlas-768x96",
+        "atlas-768x96",
+        "atlas-768x96",
+        "atlas-768x96",
+        "atlas-768x96"
+      ]
+    },
+    "rally": {
+      "name": "rally",
+      "atlas": "atlas-rally-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally"
+      ]
+    },
+    "shoot": {
+      "name": "shoot",
+      "atlas": "atlas-shoot-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "shoot",
+        "shoot",
+        "shoot",
+        "shoot",
+        "shoot",
+        "shoot",
+        "shoot",
+        "shoot"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "A",
+  "name": "哥布林刀手",
+  "family": "goblin",
+  "role": "",
+  "tier": "lesser",
+  "frameSize": 384,
+  "points": 0,
+  "slug": "goblin-knife-sheet",
+  "notes": "膚色 B 深綠修正（2026-12-17）。",
+  "actions": {
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "attack"
+      ]
+    },
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle"
+      ]
+    },
+    "rally": {
+      "name": "rally",
+      "atlas": "atlas-rally-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally",
+        "rally"
+      ]
+    }
+  }
+}

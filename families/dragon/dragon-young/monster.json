@@ -1,0 +1,231 @@
+{
+  "id": "dragon1",
+  "name": "幼龍",
+  "family": "dragon",
+  "role": "ranged",
+  "tier": "weak",
+  "frameSize": 384,
+  "points": 5,
+  "slug": "dragon-young",
+  "notes": "弱小5點：移動、死亡、龍鱗、龍嘯、小金焰彈。懸停，影子落基準線，死亡墜落消散。",
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 振翅懸停滑行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行",
+        "移動A 振翅懸停滑行"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 上下浮動振翅",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅",
+        "移動B 上下浮動振翅"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 前傾加速滑行",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行",
+        "移動C 前傾加速滑行"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A）",
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）"
+      ]
+    },
+    "scale": {
+      "name": "龍鱗施放",
+      "atlas": "atlas-scale-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": false,
+      "phases": [
+        "龍鱗施放",
+        "龍鱗施放",
+        "龍鱗施放",
+        "龍鱗施放",
+        "龍鱗施放",
+        "龍鱗施放",
+        "龍鱗施放",
+        "龍鱗施放"
+      ]
+    },
+    "roar": {
+      "name": "龍嘯施放",
+      "atlas": "atlas-roar-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.9,
+      "loop": false,
+      "phases": [
+        "龍嘯施放",
+        "龍嘯施放",
+        "龍嘯施放",
+        "龍嘯施放",
+        "龍嘯施放",
+        "龍嘯施放",
+        "龍嘯施放",
+        "龍嘯施放"
+      ]
+    },
+    "attack": {
+      "name": "普通攻擊 小金焰彈",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈",
+        "普通攻擊 小金焰彈"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          330,
+          150
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "小金焰彈 投射物版",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版",
+        "小金焰彈 投射物版"
+      ],
+      "align": "center"
+    },
+    "attack-combined": {
+      "name": "小金焰彈 組合版預覽",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽",
+        "小金焰彈 組合版預覽"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 1.26
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡",
+        "死亡"
+      ]
+    }
+  },
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 振翅懸停滑行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+}
