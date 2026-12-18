@@ -1,0 +1,172 @@
+{
+  "id": "lava3",
+  "name": "灰燼小鬼",
+  "family": "lava",
+  "role": "melee",
+  "tier": "weak",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "lava-ash-imp",
+  "notes": "弱小6點=基礎包5+技能灰燼撲擊。右手(近側)爪擊、左手下垂。護甲/光環Phase0共用。移動A暫定定版B/C未選。2026-12-19 step1高度修正:各動作整支歸一身體高中位260px,最大寬高基底單一縮放g=0.753,最終身體高中位約196px,邊距>=40,底y=373。 step2質心修正:質心格子中間下面(alpha質心x=192,底y=373),普攻灰燼爪擊/技能灰燼撲擊逐格底部對齊;死亡屍體不移。 step3胸膛錨修正:爪擊/撲擊胸膛錨對齊靜態x=182逐格平移(不用alpha質心,爪光火焰不推身體),撲擊第3-6格騰空上移保留拋物線第7格落地,錨相鄰位移<=3px,邊距>=40。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A（暫定定版）",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A（暫定定版）",
+      "B（未選）",
+      "C（未選）"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態",
+        "靜態"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 奔跑（暫定定版）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）",
+        "移動A 奔跑（暫定定版）"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 低身潛行（未選）",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）",
+        "移動B 低身潛行（未選）"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 疾衝（未選）",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）",
+        "移動C 疾衝（未選）"
+      ]
+    },
+    "attack": {
+      "name": "普通攻擊 灰燼爪擊",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": false,
+      "phases": [
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊",
+        "普通攻擊 灰燼爪擊"
+      ],
+      "contactFrame": 5,
+      "contactTimeSec": 0.49
+    },
+    "skill-pounce": {
+      "name": "技能 灰燼撲擊",
+      "atlas": "atlas-skill-pounce-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "phases": [
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊",
+        "技能 灰燼撲擊"
+      ],
+      "contactFrame": 7,
+      "contactTimeSec": 0.84
+    },
+    "death": {
+      "name": "死亡 前趴消散",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散",
+        "死亡 前趴消散"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A）",
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）"
+      ]
+    }
+  }
+}
