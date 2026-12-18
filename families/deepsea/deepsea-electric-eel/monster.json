@@ -1,0 +1,373 @@
+{
+  "id": "sea8",
+  "name": "電鰻",
+  "family": "deepsea",
+  "role": "mage",
+  "tier": "lesser",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "deepsea-electric-eel",
+  "notes": "深海Phase8 lesser/mage 6點=移動+死亡+泡泡護盾(Phase0共用拆解特效,不在此重複)+普通攻擊電弧彈+技能連鎖閃電+技能電場領域。定妝深藏青鰻身、螢光青電紋光帶、頭部發電光點,無手頭部放電,懸浮盤身。共用縮放0.56(被連鎖閃電釋放格寬595限制),主框架錨點x=180,attack錨點175.8、skill-chain錨點163.8(釋放投射物右伸,框架左移),move-a錨點y=212.5其餘235;錨點區排除尾巴(左25%)與頭(右40%),逐格平移修正後本體動作錨點最大步移<=0.68px,邊距>=25(死亡落地底緣y=374例外)。attack釋放格5電球完整在格內(電弧與頭相連,spawn[314,144]為亮部估計)、6-8格消失;skill-chain釋放格6閃電完整在格內spawn[317,148]、7格後消失;組合預覽768寬投射物縮放對齊釋放尺寸。電場特效程式4x超取樣拆解交付pivot(0.5,0.5)anchor[192,292],合成預覽僅GIF/逐格圖skill-field-preview。死亡沉降盤臥、頭鎖定(第7格頭質心[267.8,325.4],8-11格身體取樣碎片混螢光青往左上消散,頭部本體質心位移<=0.36px)、末格全空。移動A定版、B/C未選保留,move=move-a。已知瑕疵:角色寬約237px偏小(共用縮放取捨);move-a與idle同為S形盤身構圖、水平伸展不足;move-b為C形弧滑行與A區分度中等;move-c第5格身徑較細;skill-chain釋放閃電偏小(與投射物版尺寸差,組合預覽已縮放對齊);attack電球與頭部電弧相連非完全分離;death第4->5格塌陷盤臥較突然;電場特效為程式法陣,華麗度低於生成投射物。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 蜿蜒游動（定版）",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": false,
+    "retainedCandidates": [
+      "A（定版）",
+      "B（未選）",
+      "C（未選）"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態 懸浮盤身",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.68,
+      "loop": true,
+      "phases": [
+        "懸浮S形盤身",
+        "頭微抬",
+        "電紋增亮",
+        "頭微仰",
+        "盤身微鬆",
+        "頭微降",
+        "頭部光點最亮微火花",
+        "回靜態盤身"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 蜿蜒游動（定版）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "蜿蜒游動",
+        "蜿蜒游動",
+        "蜿蜒游動",
+        "蜿蜒游動",
+        "蜿蜒游動",
+        "蜿蜒游動",
+        "蜿蜒游動",
+        "蜿蜒游動"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 電光滑行（未選）",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "電光滑行",
+        "電光滑行",
+        "電光滑行",
+        "電光滑行",
+        "電光滑行",
+        "電光滑行",
+        "電光滑行",
+        "電光滑行"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 盤身彈射（未選）",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "盤身蓄勢",
+        "盤身壓縮充電",
+        "最大壓縮",
+        "彈射前撲",
+        "滑行尾部火花",
+        "重新盤身",
+        "盤身回復",
+        "回蓄勢盤身"
+      ]
+    },
+    "move": {
+      "name": "移動（暫定A）",
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）",
+        "移動（暫定A）"
+      ]
+    },
+    "attack": {
+      "name": "普通攻擊 電弧彈（動作版）",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "懸浮盤身",
+        "頭後縮蓄電",
+        "口前電球凝聚",
+        "頭前探電球增大",
+        "釋放・電弧彈完整在格內",
+        "頭後縮・電球已離開",
+        "盤身放鬆無電球",
+        "回懸浮盤身"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          314,
+          144
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-projectile": {
+      "name": "普通攻擊 電弧彈（投射物版）",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左",
+        "電球向右飛・電弧尾跡在左"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "projectile": {
+        "spawn": [
+          314,
+          144
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "attack-combined": {
+      "name": "普通攻擊 電弧彈（組合預覽）",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "懸浮盤身",
+        "頭後縮蓄電",
+        "口前電球凝聚",
+        "頭前探電球增大",
+        "釋放・電弧彈射出",
+        "電球飛離",
+        "電球持續飛離",
+        "回懸浮盤身"
+      ],
+      "frameWidth": 768,
+      "releaseFrame": 5,
+      "releaseTimeSec": 1.26,
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          314,
+          144
+        ]
+      }
+    },
+    "skill-chain": {
+      "name": "技能 連鎖閃電（動作版）",
+      "atlas": "atlas-skill-chain-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "phases": [
+        "懸浮盤身",
+        "盤身收緊電紋增亮",
+        "頭抬起全身電弧",
+        "身體弓起光點熾亮",
+        "頭後縮閃電成形",
+        "釋放・閃電完整在格內",
+        "頭後縮・閃電已離開",
+        "盤身放鬆殘弧消退",
+        "頭降低",
+        "近靜態盤身",
+        "靜態微火花",
+        "回懸浮盤身"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.7,
+      "projectile": {
+        "spawn": [
+          317,
+          148
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-chain-projectile": {
+      "name": "技能 連鎖閃電（投射物版）",
+      "atlas": "atlas-skill-chain-projectile-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "閃電束向右飛",
+        "閃電束向右飛",
+        "閃電束向右飛",
+        "閃電束向右飛",
+        "閃電束向右飛",
+        "閃電束向右飛",
+        "閃電束向右飛",
+        "閃電束向右飛"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "projectile": {
+        "spawn": [
+          317,
+          148
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "skill-chain-combined": {
+      "name": "技能 連鎖閃電（組合預覽）",
+      "atlas": "atlas-skill-chain-combined-9216x384.png",
+      "frames": 12,
+      "durationSec": 3.08,
+      "loop": false,
+      "phases": [
+        "懸浮盤身",
+        "盤身收緊",
+        "頭抬起電弧",
+        "身體弓起",
+        "閃電成形",
+        "釋放・閃電射出",
+        "閃電飛離",
+        "閃電持續飛離",
+        "閃電遠飛",
+        "盤身放鬆",
+        "近靜態",
+        "回懸浮盤身"
+      ],
+      "frameWidth": 768,
+      "releaseFrame": 6,
+      "releaseTimeSec": 1.283,
+      "combined": {
+        "action": "skill-chain",
+        "projectile": "skill-chain-projectile",
+        "releaseFrame": 6,
+        "spawn": [
+          317,
+          148
+        ]
+      }
+    },
+    "skill-field": {
+      "name": "技能 電場領域（施放動作）",
+      "atlas": "atlas-skill-field-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.89,
+      "loop": false,
+      "phases": [
+        "懸浮盤身",
+        "盤身降低收緊",
+        "盤成螺旋頭抬高",
+        "螺旋盤身電紋增亮",
+        "仰頭張口全身電弧",
+        "放電高峰",
+        "維持放電",
+        "維持放電弧光稍緩",
+        "頭降低弧光消退",
+        "盤身放鬆",
+        "近靜態盤身",
+        "回懸浮盤身"
+      ]
+    },
+    "skill-field-effect": {
+      "name": "技能 電場領域特效（拆解特效）",
+      "atlas": "atlas-skill-field-effect-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "電場法陣展開",
+        "法陣擴大",
+        "法陣全開電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍",
+        "電弧跳躍"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        292
+      ]
+    },
+    "death": {
+      "name": "死亡 沉降消散",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "懸浮盤身",
+        "頭垂下電紋閃爍",
+        "身體下沉",
+        "沉降頭朝右下",
+        "盤臥落地",
+        "屍體定格光芒微弱",
+        "屍體定格",
+        "消散開始",
+        "消散",
+        "消散",
+        "消散殆盡",
+        "全空"
+      ]
+    }
+  }
+}
