@@ -4,6 +4,23 @@
       "atlas": "atlas-attack-3072x384.png",
       "contactFrame": 6,
       "frames": 8,
+      "name": "attack1",
+      "phases": [
+        "待機站姿",
+        "後拉蓄力",
+        "舉劍過頭",
+        "蓄力頂點",
+        "揮劍下劈",
+        "接觸・斬擊到底",
+        "收劍回勢",
+        "回待機站姿"
+      ]
+    },
+    "attack2": {
+      "atlas": "atlas-attack2-3072x384.png",
+      "contactFrame": 6,
+      "frames": 8,
+      "name": "attack2",
       "phases": [
         "待機站姿",
         "後拉蓄力",
@@ -63,25 +80,25 @@
       ]
     },
     "death": {
-      "name": "純死亡",
       "atlas": "atlas-death-3072x384.png",
-      "frames": 8,
       "durationSec": 1.4,
-      "loop": false
+      "frames": 8,
+      "loop": false,
+      "name": "純死亡"
     },
     "revive": {
-      "name": "純復活",
       "atlas": "atlas-revive-3072x384.png",
-      "frames": 8,
       "durationSec": 1.8,
-      "loop": false
+      "frames": 8,
+      "loop": false,
+      "name": "純復活"
     },
     "death-revive": {
-      "name": "死亡＋復活（連續）",
       "atlas": "atlas-death-revive-6144x384.png",
-      "frames": 16,
       "durationSec": 3.2,
-      "loop": false
+      "frames": 16,
+      "loop": false,
+      "name": "死亡＋復活（連續）"
     }
   },
   "family": "undead",
