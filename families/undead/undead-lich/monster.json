@@ -55,8 +55,8 @@
       ]
     },
     "idle": {
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
+      "atlas": "atlas-idle-2688x384.png",
+      "frames": 7,
       "phases": [
         "飄浮待機",
         "緩緩上升",
@@ -147,6 +147,41 @@
         "漩渦消散",
         "回飄浮待機"
       ]
+    },
+    "attack-action": {
+      "name": "法球連射（純動作）",
+      "atlas": "atlas-attack-action-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false
+    },
+    "attack-orb": {
+      "name": "法球連射（光球）",
+      "atlas": "atlas-attack-orb-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false
+    },
+    "death": {
+      "name": "純死亡",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false
+    },
+    "revive": {
+      "name": "純復活",
+      "atlas": "atlas-revive-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.8,
+      "loop": false
+    },
+    "death-revive": {
+      "name": "死亡＋復活（連續）",
+      "atlas": "atlas-death-revive-6144x384.png",
+      "frames": 16,
+      "durationSec": 3.2,
+      "loop": false
     }
   },
   "family": "undead",

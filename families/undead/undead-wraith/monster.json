@@ -67,6 +67,27 @@
         "起身・眼火轉亮",
         "回待機漂浮"
       ]
+    },
+    "death": {
+      "name": "純死亡",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false
+    },
+    "revive": {
+      "name": "純復活",
+      "atlas": "atlas-revive-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.8,
+      "loop": false
+    },
+    "death-revive": {
+      "name": "死亡＋復活（連續）",
+      "atlas": "atlas-death-revive-6144x384.png",
+      "frames": 16,
+      "durationSec": 3.2,
+      "loop": false
     }
   },
   "family": "undead",

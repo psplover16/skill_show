@@ -50,8 +50,8 @@
       "selected": "c"
     },
     "racial": {
-      "atlas": "atlas-racial-4608x384.png",
-      "frames": 12,
+      "atlas": "atlas-racial-4224x384.png",
+      "frames": 11,
       "name": "復活",
       "phases": [
         "待機站姿",
@@ -67,6 +67,34 @@
         "起身",
         "回待機站姿"
       ]
+    },
+    "attack-orb": {
+      "name": "attack光球",
+      "atlas": "atlas-attack-orb-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true
+    },
+    "death": {
+      "name": "純死亡",
+      "atlas": "atlas-death-2688x384.png",
+      "frames": 7,
+      "durationSec": 1.4,
+      "loop": false
+    },
+    "revive": {
+      "name": "純復活",
+      "atlas": "atlas-revive-2688x384.png",
+      "frames": 7,
+      "durationSec": 1.8,
+      "loop": false
+    },
+    "death-revive": {
+      "name": "死亡＋復活（連續）",
+      "atlas": "atlas-death-revive-5760x384.png",
+      "frames": 15,
+      "durationSec": 3.2,
+      "loop": false
     }
   },
   "family": "undead",
