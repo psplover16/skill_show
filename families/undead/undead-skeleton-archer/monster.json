@@ -85,15 +85,15 @@
     },
     "death": {
       "name": "純死亡",
-      "atlas": "atlas-death-3072x384.png",
-      "frames": 8,
+      "atlas": "atlas-death-2304x384.png",
+      "frames": 6,
       "durationSec": 1.4,
       "loop": false
     },
     "revive": {
       "name": "純復活",
-      "atlas": "atlas-revive-3072x384.png",
-      "frames": 8,
+      "atlas": "atlas-revive-2688x384.png",
+      "frames": 7,
       "durationSec": 1.8,
       "loop": false
     },
