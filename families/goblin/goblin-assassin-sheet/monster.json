@@ -45,8 +45,8 @@
     },
     "rally": {
       "name": "rally",
-      "atlas": "atlas-rally-4608x384.png",
-      "frames": 12,
+      "atlas": "atlas-rally-3456x384.png",
+      "frames": 9,
       "durationSec": 2.1,
       "loop": false,
       "phases": [
