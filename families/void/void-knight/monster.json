@@ -39,8 +39,8 @@
     },
     "move-a": {
       "name": "移動A 疾行（暫定定版）",
-      "atlas": "atlas-move-a-3072x384.png",
-      "frames": 8,
+      "atlas": "atlas-move-a-2688x384.png",
+      "frames": 7,
       "durationSec": 1.26,
       "loop": true,
       "phases": [
@@ -56,8 +56,8 @@
     },
     "move-b": {
       "name": "移動B（未選）",
-      "atlas": "atlas-move-b-3072x384.png",
-      "frames": 8,
+      "atlas": "atlas-move-b-1536x384.png",
+      "frames": 4,
       "durationSec": 1.26,
       "loop": true,
       "phases": [
@@ -109,8 +109,8 @@
     },
     "skill-charge": {
       "name": "技能 暗星衝鋒",
-      "atlas": "atlas-skill-charge-4608x384.png",
-      "frames": 12,
+      "atlas": "atlas-skill-charge-2688x384.png",
+      "frames": 7,
       "durationSec": 1.26,
       "loop": false,
       "phases": [
@@ -132,8 +132,8 @@
     },
     "skill-throw": {
       "name": "技能 裂隙槍投擲（動作版）",
-      "atlas": "atlas-skill-throw-4608x384.png",
-      "frames": 12,
+      "atlas": "atlas-skill-throw-3456x384.png",
+      "frames": 9,
       "durationSec": 1.26,
       "loop": false,
       "phases": [
@@ -177,8 +177,8 @@
     },
     "skill-stomp": {
       "name": "技能 星光踐踏",
-      "atlas": "atlas-skill-stomp-4608x384.png",
-      "frames": 12,
+      "atlas": "atlas-skill-stomp-4224x384.png",
+      "frames": 11,
       "durationSec": 1.4,
       "loop": false,
       "phases": [
@@ -230,8 +230,8 @@
     },
     "skill-domain": {
       "name": "技能 暗星領域（施法動作）",
-      "atlas": "atlas-skill-domain-6144x384.png",
-      "frames": 16,
+      "atlas": "atlas-skill-domain-4992x384.png",
+      "frames": 13,
       "durationSec": 1.68,
       "loop": false,
       "phases": [

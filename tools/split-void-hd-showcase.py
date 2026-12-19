@@ -21,7 +21,7 @@ body{background:#22242c;color:#eee;font-family:sans-serif;margin:16px}
 .mon{border:1px solid #444;border-radius:10px;padding:12px;margin:14px 0}
 .grid{display:flex;flex-wrap:wrap;gap:12px}.card{text-align:center;max-width:100%;min-width:0}
 canvas{background:#2c2f38;border-radius:8px;width:384px;height:auto;aspect-ratio:1/1;max-width:100%;display:block;image-rendering:auto}input{width:64px}
-.frame-count{font-variant-numeric:tabular-nums;margin:2px 0}
+.frame-count{font-variant-numeric:tabular-nums;margin:2px 6px;display:inline-block}
 button{cursor:pointer}</style></head><body>
 <h1>__TITLE__</h1><button id="copy">複製本頁秒數</button>
 <div id="app"></div><script>
@@ -31,8 +31,10 @@ DATA.forEach(m=>{
  const div=document.createElement('div');div.className='mon';
  div.innerHTML='<h2>'+m.name+'（'+m.tier+'・'+m.points+'點）</h2>';
  const grid=document.createElement('div');grid.className='grid';div.appendChild(grid);
+ let fullRow=false;
  m.actions.forEach(a=>{
-  const card=document.createElement('div');card.className='card';
+  if(a.label.includes('暗星領域（施法動作）'))fullRow=true;
+  const card=document.createElement('div');card.className='card';if(fullRow)card.style.flexBasis='100%';
   const cv=document.createElement('canvas');cv.width=a.fw;cv.height=384;
   const img=new Image();img.src=a.src;
   let dur=a.dur,playing=true,start=performance.now();
@@ -42,11 +44,18 @@ DATA.forEach(m=>{
   const inp=document.createElement('input');inp.type='number';inp.step='0.01';inp.value=dur;
   inp.dataset.name=m.name+' '+a.label;
   inp.onchange=()=>{dur=parseFloat(inp.value)||a.dur;start=performance.now();};
+  const prev=document.createElement('button');prev.textContent='◀ 前一格';
+  const next=document.createElement('button');next.textContent='後一格 ▶';
+  const drawFrame=f=>{shownFrame=(f+a.frames)%a.frames;frameCount.textContent=(shownFrame+1)+'/'+a.frames;
+   const ctx=cv.getContext('2d');ctx.clearRect(0,0,a.fw,384);
+   ctx.drawImage(img,shownFrame*a.fw,0,a.fw,384,0,0,a.fw,384);};
+  prev.onclick=()=>{playing=false;btn.textContent='播放';drawFrame(shownFrame-1);};
+  next.onclick=()=>{playing=false;btn.textContent='播放';drawFrame(shownFrame+1);};
   const btn=document.createElement('button');btn.textContent='暫停';
   btn.onclick=()=>{playing=!playing;btn.textContent=playing?'暫停':'播放';start=performance.now();};
   const replay=document.createElement('button');replay.textContent='重新播放';
   replay.onclick=()=>{playing=true;btn.textContent='暫停';start=performance.now();};
-  card.append(cv,label,frameCount,inp,document.createTextNode(' 秒 '),btn,document.createTextNode(' '),replay);grid.appendChild(card);
+  card.append(cv,label,prev,frameCount,next,inp,document.createTextNode(' 秒 '),btn,document.createTextNode(' '),replay);grid.appendChild(card);
   timers.push(()=>{if(!playing||!img.complete)return;
    const t=((performance.now()-start)/1000)%dur;
    const f=Math.min(a.frames-1,Math.floor(t/dur*a.frames));
