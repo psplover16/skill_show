@@ -34,7 +34,7 @@ DATA.forEach(m=>{
  let fullRow=false;
  m.actions.forEach(a=>{
   if(a.label.includes('暗星領域（施法動作）'))fullRow=true;
-  const card=document.createElement('div');card.className='card';if(fullRow)card.style.flexBasis='100%';
+  const card=document.createElement('div');card.className='card';card.style.flexBasis='100%';
   const cv=document.createElement('canvas');cv.width=a.fw;cv.height=384;
   const img=new Image();img.src=a.src;
   let dur=a.dur,playing=true,start=performance.now();

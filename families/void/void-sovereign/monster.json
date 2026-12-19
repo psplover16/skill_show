@@ -282,8 +282,8 @@
     },
     "skill-roar": {
       "name": "技能 君王威壓（施法動作）",
-      "atlas": "atlas-skill-roar-6144x384.png",
-      "frames": 16,
+      "atlas": "atlas-skill-roar-5376x384.png",
+      "frames": 14,
       "durationSec": 1.68,
       "loop": false,
       "phases": [
@@ -374,8 +374,8 @@
     },
     "form-idle": {
       "name": "變身後 靜態",
-      "atlas": "atlas-form-idle-3072x384.png",
-      "frames": 8,
+      "atlas": "atlas-form-idle-2304x384.png",
+      "frames": 6,
       "durationSec": 1.4,
       "loop": true,
       "phases": [
