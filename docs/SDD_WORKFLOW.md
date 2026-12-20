@@ -63,3 +63,6 @@ Lin 確認這種展示「超清楚、抓 bug」，之後所有怪物驗收展示
 - 深海：藏青深藍＋螢光青生物光，少量珊瑚粉點綴；與亡靈（淺而灰）及龍族（青綠＋金）區隔。
 - 熔岩：黑曜石黑灰岩殼＋熔岩橙黃裂紋，身上不出現正紅；與惡魔／吸血鬼的紅皮膚紅布料區隔。
 - 虛空：近黑靛紫星雲＋銀白星光，白紫裂隙特效，不用洋紅；與墮落精靈的飽和紫＋洋紅區隔。
+
+## 顯示比例與錨點（畫質第一）
+圖集保留原圖像素。monster.json 動作可含 displayScale、frameScales、anchor、frameAnchors；GitHub Page 與遊戲端都必須照此繪製：scale=frameScales[frame]||displayScale||1，繪製起點=(anchor.x-frameAnchors[frame][0]*scale, anchor.y-frameAnchors[frame][1]*scale)，尺寸=384*scale。如此 Page 看到的即遊戲內畫質與成果。

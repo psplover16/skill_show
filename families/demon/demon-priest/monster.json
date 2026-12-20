@@ -89,6 +89,22 @@
         "c": "atlas-move-c-3072x384.png"
       },
       "selected": "c"
+    },
+    "attack-beam": {
+      "name": "attack光束",
+      "atlas": "atlas-attack-beam-3072x384.png",
+      "frames": 8,
+      "seconds": 0.8,
+      "phases": [
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝"
+      ]
     }
   },
   "family": "demon",

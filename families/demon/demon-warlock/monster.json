@@ -67,6 +67,22 @@
         "c": "atlas-move-c-3072x384.png"
       },
       "selected": "c"
+    },
+    "attack-fireball": {
+      "name": "attack火球",
+      "atlas": "atlas-attack-fireball-3072x384.png",
+      "frames": 8,
+      "seconds": 0.8,
+      "phases": [
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝",
+        "脈衝"
+      ]
     }
   },
   "family": "demon",
