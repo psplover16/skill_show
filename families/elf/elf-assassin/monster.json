@@ -21,14 +21,13 @@
   "actions": {
     "idle": {
       "name": "靜態",
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.4,
+      "atlas": "atlas-idle-2688x384.png",
+      "frames": 7,
+      "durationSec": 1.225,
       "loop": true,
       "phases": [
         "待機站姿，雙匕首低垂",
         "呼吸微沉，肩膀放鬆",
-        "兜帽微晃，單邊耳飾輕擺",
         "雙匕首微抬警戒",
         "呼吸起伏，胸口上提",
         "重心微移，膝蓋微彎",

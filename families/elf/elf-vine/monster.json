@@ -1,1 +1,305 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","durationSec":1.4,"frames":8,"loop":false,"name":"普通攻擊 毒藤法球（怪物動作版）","phases":["待機站姿","抬起藤蔓手臂・掌心微光","掌心凝聚小毒綠法球","法球變大蓄滿","釋放・完整法球離手在格內","收招・手掌已空無球","垂手無球","回待機站姿無球"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[295,170]},"releaseFrame":5,"releaseTimeSec":0.7},"attack-combined":{"atlas":"atlas-attack-combined-6144x384.png","combined":{"action":"attack","projectile":"attack-projectile","releaseFrame":5,"spawn":[295,170]},"durationSec":2.8,"frames":8,"loop":false,"name":"普通攻擊 毒藤法球（組合版預覽）","phases":["待機站姿","抬手凝聚","小法球","法球蓄滿","釋放","法球飛離1","法球飛離2","法球飛離3"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[295,170]},"releaseFrame":5,"releaseTimeSec":0.7},"attack-projectile":{"align":"center","atlas":"atlas-attack-projectile-3072x384.png","durationSec":0.7,"frames":8,"loop":true,"name":"普通攻擊 毒藤法球（投射物版）","phases":["毒藤法球旋轉1","毒藤法球旋轉2","毒藤法球旋轉3","毒藤法球旋轉4","毒藤法球旋轉5","毒藤法球旋轉6","毒藤法球旋轉7","毒藤法球旋轉8"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[295,170]}},"death":{"atlas":"atlas-death-4608x384.png","durationSec":2.1,"frames":12,"loop":false,"name":"死亡","phases":["待機站姿","踉蹌・藤蔓鬆脫","跪倒・髮絲垂落","伏倒・身體枯萎","倒地・藤蔓蔓延","身體崩解成藤蔓","藤蔓枯萎收縮","只剩藤蔓堆","藤蔓堆乾枯","葉片凋落","殘藤靜止","只剩枯藤殘骸"]},"idle":{"atlas":"atlas-idle-3072x384.png","durationSec":1.4,"frames":8,"loop":true,"name":"靜態","phases":["待機站姿・藤蔓垂落","胸膛起伏・髮絲微動","毒綠眼瞳最亮・藤蔓抬起","身體微沉","低頭・藤蔓搖曳","回升","收勢","回待機站姿"]},"move":{"atlas":"atlas-move-a-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動（藤蔓拖行）","phases":["藤蔓拖行起步","藤蔓手臂撐地前拉","身體前移","根鬚拖過地面","換側藤蔓撐地","身體前移","破布與髮絲擺動","回起步姿勢"]},"move-a":{"atlas":"atlas-move-a-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動A 藤蔓拖行","phases":["藤蔓拖行起步","藤蔓手臂撐地前拉","身體前移","根鬚拖過地面","換側藤蔓撐地","身體前移","破布與髮絲擺動","回起步姿勢"]},"move-b":{"atlas":"atlas-move-b-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動B 根鬚蠕行","phases":["根鬚蠕行起步","下身根鬚收縮","根鬚向前伸展","身體被拉前","根鬚波浪蠕動","身體前移","髮絲與破布擺動","回起步姿勢"]},"move-c":{"atlas":"atlas-move-c-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動C 漂浮搖曳","phases":["漂浮起步・藤蔓垂落","身體上浮搖曳","向前漂移","藤蔓如觸手擺動","身體下沉搖曳","向前漂移","破布飄動","回起步姿勢"]}},"family":"elf","frameSize":384,"id":"elf3","name":"毒藤妖","notes":"藤蔓纏繞人形、蒼白綠灰膚、毒綠髮絲與藤蔓手臂、黑紫破布。4點：移動、死亡、暗月庇護、普通攻擊毒藤法球。移動A藤蔓拖行暫定（provisional），保留A/B/C候選。攻擊釋放格5，法球完整在格內，收招無球；投射物為旋轉毒藤法球帶毒綠粒子尾跡，向右飛行。","points":4,"role":"mage","selectedMove":{"atlas":"atlas-move-a-3072x384.png","key":"A","label":"藤蔓拖行","provisional":true,"retainedCandidates":["A","B","C"]},"tier":"weak"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": false,
+      "name": "普通攻擊 毒藤法球（怪物動作版）",
+      "phases": [
+        "待機站姿",
+        "抬起藤蔓手臂・掌心微光",
+        "掌心凝聚小毒綠法球",
+        "法球變大蓄滿",
+        "釋放・完整法球離手在格內",
+        "收招・手掌已空無球",
+        "垂手無球",
+        "回待機站姿無球"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          295,
+          170
+        ]
+      },
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7,
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 152.0,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          152.0,
+          374
+        ],
+        [
+          158.0,
+          374
+        ],
+        [
+          152.0,
+          374
+        ],
+        [
+          156.5,
+          374
+        ],
+        [
+          153.5,
+          374
+        ],
+        [
+          152.5,
+          374
+        ],
+        [
+          148.0,
+          374
+        ],
+        [
+          152.5,
+          374
+        ]
+      ]
+    },
+    "attack-combined": {
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          295,
+          170
+        ]
+      },
+      "durationSec": 2.8,
+      "frames": 8,
+      "loop": false,
+      "name": "普通攻擊 毒藤法球（組合版預覽）",
+      "phases": [
+        "待機站姿",
+        "抬手凝聚",
+        "小法球",
+        "法球蓄滿",
+        "釋放",
+        "法球飛離1",
+        "法球飛離2",
+        "法球飛離3"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          295,
+          170
+        ]
+      },
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7
+    },
+    "attack-projectile": {
+      "align": "center",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "durationSec": 0.7,
+      "frames": 8,
+      "loop": true,
+      "name": "普通攻擊 毒藤法球（投射物版）",
+      "phases": [
+        "毒藤法球旋轉1",
+        "毒藤法球旋轉2",
+        "毒藤法球旋轉3",
+        "毒藤法球旋轉4",
+        "毒藤法球旋轉5",
+        "毒藤法球旋轉6",
+        "毒藤法球旋轉7",
+        "毒藤法球旋轉8"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          295,
+          170
+        ]
+      }
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "待機站姿",
+        "踉蹌・藤蔓鬆脫",
+        "跪倒・髮絲垂落",
+        "伏倒・身體枯萎",
+        "倒地・藤蔓蔓延",
+        "身體崩解成藤蔓",
+        "藤蔓枯萎收縮",
+        "只剩藤蔓堆",
+        "藤蔓堆乾枯",
+        "葉片凋落",
+        "殘藤靜止",
+        "只剩枯藤殘骸"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "待機站姿・藤蔓垂落",
+        "胸膛起伏・髮絲微動",
+        "毒綠眼瞳最亮・藤蔓抬起",
+        "身體微沉",
+        "低頭・藤蔓搖曳",
+        "回升",
+        "收勢",
+        "回待機站姿"
+      ],
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 152.0,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          152.0,
+          374
+        ],
+        [
+          150.0,
+          374
+        ],
+        [
+          151.5,
+          374
+        ],
+        [
+          154.0,
+          374
+        ],
+        [
+          143.5,
+          374
+        ],
+        [
+          151.5,
+          374
+        ],
+        [
+          149.5,
+          374
+        ],
+        [
+          152.0,
+          374
+        ]
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動（藤蔓拖行）",
+      "phases": [
+        "藤蔓拖行起步",
+        "藤蔓手臂撐地前拉",
+        "身體前移",
+        "根鬚拖過地面",
+        "換側藤蔓撐地",
+        "身體前移",
+        "破布與髮絲擺動",
+        "回起步姿勢"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 藤蔓拖行",
+      "phases": [
+        "藤蔓拖行起步",
+        "藤蔓手臂撐地前拉",
+        "身體前移",
+        "根鬚拖過地面",
+        "換側藤蔓撐地",
+        "身體前移",
+        "破布與髮絲擺動",
+        "回起步姿勢"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B 根鬚蠕行",
+      "phases": [
+        "根鬚蠕行起步",
+        "下身根鬚收縮",
+        "根鬚向前伸展",
+        "身體被拉前",
+        "根鬚波浪蠕動",
+        "身體前移",
+        "髮絲與破布擺動",
+        "回起步姿勢"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C 漂浮搖曳",
+      "phases": [
+        "漂浮起步・藤蔓垂落",
+        "身體上浮搖曳",
+        "向前漂移",
+        "藤蔓如觸手擺動",
+        "身體下沉搖曳",
+        "向前漂移",
+        "破布飄動",
+        "回起步姿勢"
+      ]
+    }
+  },
+  "family": "elf",
+  "frameSize": 384,
+  "id": "elf3",
+  "name": "毒藤妖",
+  "notes": "藤蔓纏繞人形、蒼白綠灰膚、毒綠髮絲與藤蔓手臂、黑紫破布。4點：移動、死亡、暗月庇護、普通攻擊毒藤法球。移動A藤蔓拖行暫定（provisional），保留A/B/C候選。攻擊釋放格5，法球完整在格內，收招無球；投射物為旋轉毒藤法球帶毒綠粒子尾跡，向右飛行。",
+  "points": 4,
+  "role": "mage",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "藤蔓拖行",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "tier": "weak"
+}

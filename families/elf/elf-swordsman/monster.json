@@ -1,1 +1,262 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","contactFrame":6,"contactTimeSec":0.706,"durationSec":1.12,"frames":8,"loop":false,"name":"彎月斬","phases":["待機站姿，右手彎刀低垂","彎刀後引蓄勢","身體扭轉蓄力，肩甲朝前","踏步前壓，彎刀開始橫斬","彎刀橫斬過半，月光青刀光初現","接觸：彎月形刀光弧完整斬出","收刀回勢，刀光消散","回待機站姿"]},"death":{"atlas":"atlas-death-4608x384.png","contactFrame":null,"contactTimeSec":null,"durationSec":2.1,"frames":12,"loop":false,"name":"死亡","phases":["待機站姿（受擊前，建置以idle首格對齊）","受擊後仰踉蹌，彎刀垂落","膝蓋發軟，身體下沉","單膝跪倒，彎刀拄地","雙手撐地，彎刀仍在右手","側身倒下","趴臥倒地，彎刀在身側","趴臥屍體開始化為紫黑粒子","趴姿維持，身體碎裂消散","肩甲與彎刀化為影霧碎片","粒子升起散開，彎刀隨之消散","畫面完全清空"]},"idle":{"atlas":"atlas-idle-3072x384.png","contactFrame":null,"contactTimeSec":null,"durationSec":1.4,"frames":8,"loop":true,"name":"靜態","phases":["待機站姿，右手彎刀低垂","呼吸微沉，肩膀放鬆","髮絲與衣擺微晃","彎刀微抬警戒","呼吸起伏，胸口上提","重心微移，膝蓋微彎","收勢放鬆，彎刀垂回","回待機站姿"]},"move":{"atlas":"atlas-move-a-3072x384.png","contactFrame":null,"contactTimeSec":null,"durationSec":1.12,"frames":8,"loop":true,"name":"移動A 穩步進逼","phases":["穩步進逼：右腳向前跨步","穩步進逼：重心前移，左腳跟進","穩步進逼：左腳向前跨步","穩步進逼：身體沉穩前壓，彎刀護身","穩步進逼：右腳再向前跨步","穩步進逼：重心前移，左腳跟進","穩步進逼：左腳向前跨步","穩步進逼：身體沉穩前壓"]},"move-a":{"atlas":"atlas-move-a-3072x384.png","contactFrame":null,"contactTimeSec":null,"durationSec":1.12,"frames":8,"loop":true,"name":"移動A 穩步進逼","phases":["穩步進逼：右腳向前跨步","穩步進逼：重心前移，左腳跟進","穩步進逼：左腳向前跨步","穩步進逼：身體沉穩前壓，彎刀護身","穩步進逼：右腳再向前跨步","穩步進逼：重心前移，左腳跟進","穩步進逼：左腳向前跨步","穩步進逼：身體沉穩前壓"]},"move-b":{"atlas":"atlas-move-b-3072x384.png","contactFrame":null,"contactTimeSec":null,"durationSec":1.12,"frames":8,"loop":true,"name":"移動B 側身滑步","phases":["側身滑步：身體側轉，前腳貼地前滑","側身滑步：後腳拖地跟進","側身滑步：低身滑行，彎刀護身","側身滑步：衣擺拖曳，肩甲朝前","側身滑步：換腳貼地前滑","側身滑步：後腳拖地跟進","側身滑步：低身滑行，髮絲後揚","側身滑步：滑行收勢，彎刀護身"]},"move-c":{"atlas":"atlas-move-c-3072x384.png","contactFrame":null,"contactTimeSec":null,"durationSec":1.12,"frames":8,"loop":true,"name":"移動C 突進步","phases":["突進步：蹲身蓄勢","突進步：後腳蹬地爆發","突進步：身體前傾疾衝，衣擺拉長","突進步：前腳落地煞住","突進步：再次蹲身蓄勢","突進步：後腳蹬地爆發","突進步：身體前傾疾衝，髮絲後揚","突進步：前腳落地，彎刀護身"]},"skill-moon-arc":{"atlas":"atlas-skill-moon-arc-4608x384.png","contactFrame":7,"contactTimeSec":0.84,"durationSec":1.68,"frames":12,"loop":false,"name":"月弧突進斬","phases":["待機站姿，右手彎刀低垂","蹲身蓄力，彎刀後引","深蹲蓄力，月光青微光聚於刀刃","後腳蹬地，開始突進","身體前傾疾衝，衣擺拉長","突進中揮刀起勢，刀光初現","接觸：大範圍月光青月弧斬完整斬出","斬擊延續，月弧刀光擴散","前腳落地煞住，刀光消散","收刀回勢","站直調息，彎刀護身","回待機站姿"]}},"family":"elf","frameSize":384,"id":"elf5","name":"墮落劍士","notes":"黑紫劍士服、灰紫膚、銀飾，右手持銀色彎刀全程不消失不換手，單邊肩甲固定同一側（另一肩無肩甲）。種族技能暗月庇護共用護盾特效獨立交付（1點），移動A/B/C合算1點，總計5點。普通攻擊彎月斬接觸格6、0.65秒、接觸時間0.41秒；技能月弧突進斬接觸格7、1.0秒、接觸時間0.5秒，月光青刀光弧完整留在格內。移動暫選A穩步進逼（provisional），B側身滑步、C突進步保留候選不刪除。","points":5,"role":"melee","selectedMove":{"atlas":"atlas-move-a-3072x384.png","key":"A","label":"穩步進逼","provisional":true,"retainedCandidates":["A","B","C"]},"tier":"lesser"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "contactTimeSec": 0.706,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": false,
+      "name": "彎月斬",
+      "phases": [
+        "待機站姿，右手彎刀低垂",
+        "彎刀後引蓄勢",
+        "身體扭轉蓄力，肩甲朝前",
+        "踏步前壓，彎刀開始橫斬",
+        "彎刀橫斬過半，月光青刀光初現",
+        "接觸：彎月形刀光弧完整斬出",
+        "收刀回勢，刀光消散",
+        "回待機站姿"
+      ],
+      "displayScale": 0.9,
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 65.55,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          115.0,
+          374
+        ],
+        [
+          116.5,
+          374
+        ],
+        [
+          94.5,
+          374
+        ],
+        [
+          78.5,
+          374
+        ],
+        [
+          59.0,
+          374
+        ],
+        [
+          51.5,
+          374
+        ],
+        [
+          51.0,
+          374
+        ],
+        [
+          114.0,
+          374
+        ]
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "待機站姿（受擊前，建置以idle首格對齊）",
+        "受擊後仰踉蹌，彎刀垂落",
+        "膝蓋發軟，身體下沉",
+        "單膝跪倒，彎刀拄地",
+        "雙手撐地，彎刀仍在右手",
+        "側身倒下",
+        "趴臥倒地，彎刀在身側",
+        "趴臥屍體開始化為紫黑粒子",
+        "趴姿維持，身體碎裂消散",
+        "肩甲與彎刀化為影霧碎片",
+        "粒子升起散開，彎刀隨之消散",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "待機站姿，右手彎刀低垂",
+        "呼吸微沉，肩膀放鬆",
+        "髮絲與衣擺微晃",
+        "彎刀微抬警戒",
+        "呼吸起伏，胸口上提",
+        "重心微移，膝蓋微彎",
+        "收勢放鬆，彎刀垂回",
+        "回待機站姿"
+      ],
+      "anchor": {
+        "point": "leftFootCenter",
+        "x": 192.5,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          176.5,
+          374
+        ],
+        [
+          179.0,
+          374
+        ],
+        [
+          192.5,
+          374
+        ],
+        [
+          179.5,
+          374
+        ],
+        [
+          184.5,
+          374
+        ],
+        [
+          182.5,
+          374
+        ],
+        [
+          187.0,
+          374
+        ],
+        [
+          176.5,
+          374
+        ]
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 穩步進逼",
+      "phases": [
+        "穩步進逼：右腳向前跨步",
+        "穩步進逼：重心前移，左腳跟進",
+        "穩步進逼：左腳向前跨步",
+        "穩步進逼：身體沉穩前壓，彎刀護身",
+        "穩步進逼：右腳再向前跨步",
+        "穩步進逼：重心前移，左腳跟進",
+        "穩步進逼：左腳向前跨步",
+        "穩步進逼：身體沉穩前壓"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 穩步進逼",
+      "phases": [
+        "穩步進逼：右腳向前跨步",
+        "穩步進逼：重心前移，左腳跟進",
+        "穩步進逼：左腳向前跨步",
+        "穩步進逼：身體沉穩前壓，彎刀護身",
+        "穩步進逼：右腳再向前跨步",
+        "穩步進逼：重心前移，左腳跟進",
+        "穩步進逼：左腳向前跨步",
+        "穩步進逼：身體沉穩前壓"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B 側身滑步",
+      "phases": [
+        "側身滑步：身體側轉，前腳貼地前滑",
+        "側身滑步：後腳拖地跟進",
+        "側身滑步：低身滑行，彎刀護身",
+        "側身滑步：衣擺拖曳，肩甲朝前",
+        "側身滑步：換腳貼地前滑",
+        "側身滑步：後腳拖地跟進",
+        "側身滑步：低身滑行，髮絲後揚",
+        "側身滑步：滑行收勢，彎刀護身"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C 突進步",
+      "phases": [
+        "突進步：蹲身蓄勢",
+        "突進步：後腳蹬地爆發",
+        "突進步：身體前傾疾衝，衣擺拉長",
+        "突進步：前腳落地煞住",
+        "突進步：再次蹲身蓄勢",
+        "突進步：後腳蹬地爆發",
+        "突進步：身體前傾疾衝，髮絲後揚",
+        "突進步：前腳落地，彎刀護身"
+      ]
+    },
+    "skill-moon-arc": {
+      "atlas": "atlas-skill-moon-arc-4608x384.png",
+      "contactFrame": 7,
+      "contactTimeSec": 0.84,
+      "durationSec": 1.68,
+      "frames": 12,
+      "loop": false,
+      "name": "月弧突進斬",
+      "phases": [
+        "待機站姿，右手彎刀低垂",
+        "蹲身蓄力，彎刀後引",
+        "深蹲蓄力，月光青微光聚於刀刃",
+        "後腳蹬地，開始突進",
+        "身體前傾疾衝，衣擺拉長",
+        "突進中揮刀起勢，刀光初現",
+        "接觸：大範圍月光青月弧斬完整斬出",
+        "斬擊延續，月弧刀光擴散",
+        "前腳落地煞住，刀光消散",
+        "收刀回勢",
+        "站直調息，彎刀護身",
+        "回待機站姿"
+      ]
+    }
+  },
+  "family": "elf",
+  "frameSize": 384,
+  "id": "elf5",
+  "name": "墮落劍士",
+  "notes": "黑紫劍士服、灰紫膚、銀飾，右手持銀色彎刀全程不消失不換手，單邊肩甲固定同一側（另一肩無肩甲）。種族技能暗月庇護共用護盾特效獨立交付（1點），移動A/B/C合算1點，總計5點。普通攻擊彎月斬接觸格6、0.65秒、接觸時間0.41秒；技能月弧突進斬接觸格7、1.0秒、接觸時間0.5秒，月光青刀光弧完整留在格內。移動暫選A穩步進逼（provisional），B側身滑步、C突進步保留候選不刪除。",
+  "points": 5,
+  "role": "melee",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "穩步進逼",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "tier": "lesser"
+}
