@@ -1,1 +1,505 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","durationSec":1.82,"frames":8,"loop":false,"name":"長弓蓄力箭（怪物動作版）","phases":["待機站姿","舉起長弓搭箭瞄準","拉弓蓄力、弓弦拉開","拉滿弓蓄力、箭尖月光青微亮","釋放・長箭完整在格內向右射出","收招・箭已飛離不在格內","放下長弓・無箭","回待機站姿"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[305,160]},"releaseFrame":5,"releaseTimeSec":0.91},"attack-combined":{"atlas":"atlas-attack-combined-6144x384.png","combined":{"action":"attack","projectile":"attack-projectile","releaseFrame":5,"spawn":[305,160]},"durationSec":3.22,"frames":8,"loop":false,"name":"長弓蓄力箭（組合版預覽）","phases":["待機站姿","舉起長弓搭箭瞄準","拉弓蓄力","拉滿弓蓄力","釋放・長箭射出","長箭飛離・收招無箭","長箭持續飛離","回待機站姿"],"releaseFrame":5,"releaseTimeSec":0.932},"attack-projectile":{"align":"center","atlas":"atlas-attack-projectile-3072x384.png","durationSec":0.7,"frames":8,"loop":true,"name":"長箭（投射物版）","phases":["長箭向右飛・月光青尾跡成形","尾跡拉長脈動","箭身光暈流動","尾跡粒子飄散","箭尖最亮","尾跡收束","粒子拖尾","回飛行起始"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[305,160]}},"death":{"atlas":"atlas-death-4608x384.png","durationSec":2.1,"frames":12,"loop":false,"name":"死亡","phases":["待機站姿（受擊前）","受擊後仰、長弓垂落","膝蓋發軟下沉、披風散開","跪倒、長弓撐地","側倒撐地、箭袋傾斜","倒地側臥、長弓倒旁","紫黑暗影粒子升起","身形開始消散","四肢化為暗影碎片","軀幹與長弓化為暗影碎片","暗影碎片散開，長弓隨之消散","畫面完全清空"]},"idle":{"atlas":"atlas-idle-3072x384.png","durationSec":1.4,"frames":8,"loop":true,"name":"靜態","phases":["待機站姿・長弓垂持身前","呼吸起伏・披風微擺","抬頭警戒・髮束輕晃","身體微沉・弓身微傾","重心微移・披風擺動","回升・銀飾微亮","收勢","回待機站姿"]},"move":{"atlas":"atlas-move-a-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動（暫定A疾走）","phases":["疾走：前腳跨步、披風向後飄","蹬地前衝、長弓斜持","雙腳交錯、身體前傾","騰空跨步、髮束飛揚","換腳跨步疾走","蹬地前衝、箭袋微晃","雙腳交錯收步","回疾走起始"]},"move-a":{"atlas":"atlas-move-a-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動A疾走","phases":["疾走：前腳跨步、披風向後飄","蹬地前衝、長弓斜持","雙腳交錯、身體前傾","騰空跨步、髮束飛揚","換腳跨步疾走","蹬地前衝、箭袋微晃","雙腳交錯收步","回疾走起始"]},"move-b":{"atlas":"atlas-move-b-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動B低身奔行","phases":["低身奔行：壓低身體前腳探步","低身蹬地、披風貼背飄","貼地交錯步、長弓低持","低身騰空跨步","換腳低身奔行","蹬地前衝、頭壓低","貼地收步","回低身奔行起始"]},"move-c":{"atlas":"atlas-move-c-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動C側跳","phases":["側跳：屈膝蓄力側身","蹬地側躍、披風揚起","騰空側移、長弓斜持","空中收腿、髮束飛揚","落地屈膝緩衝","再次蹬地側躍","騰空側移收勢","回側跳起始"]},"skill-piercing":{"atlas":"atlas-skill-piercing-4608x384.png","durationSec":2.31,"frames":12,"loop":false,"name":"貫月箭（怪物動作版）","phases":["待機站姿","後退半步舉起長弓","半跪搭箭瞄準","半跪拉弓蓄力","箭身凝聚月光青光芒","拉滿弓・月光凝聚最盛","釋放・大型發光貫月箭完整在格內向右射出","收招・貫月箭已飛離不在格內","半跪保持・無箭","起身收弓・無箭","長弓垂回身前","回待機站姿"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[305,175]},"releaseFrame":7,"releaseTimeSec":1.155},"skill-piercing-combined":{"atlas":"atlas-skill-piercing-combined-9216x384.png","combined":{"action":"skill-piercing","projectile":"skill-piercing-projectile","releaseFrame":7,"spawn":[305,175]},"durationSec":3.78,"frames":12,"loop":false,"name":"貫月箭（組合版預覽）","phases":["待機站姿","後退半步舉起長弓","半跪搭箭瞄準","半跪拉弓蓄力","箭身凝聚月光","拉滿弓月光最盛","釋放・貫月箭射出","貫月箭飛離・收招無箭","貫月箭持續飛離","起身收弓","長弓垂回身前","回待機站姿"],"releaseFrame":7,"releaseTimeSec":1.203},"skill-piercing-projectile":{"align":"center","atlas":"atlas-skill-piercing-projectile-3072x384.png","durationSec":0.7,"frames":8,"loop":true,"name":"貫月箭（投射物版）","phases":["大型發光貫月箭向右飛・月光青光暈","光暈脈動增強","箭身月光流動","光粒子尾跡飄散","貫月箭最亮","光暈收束","粒子拖尾","回飛行起始"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[305,175]}},"skill-shadow-step":{"atlas":"atlas-skill-shadow-step-4608x384.png","durationSec":1.47,"frames":12,"loop":false,"name":"影遁換位","phases":["待機站姿","身體下沉、腳下影子擴散","下半身沉入紫黑影子","大半身沉入影子、長弓仍可見","僅剩上身與弓尖露出影面","完全沉入・地面一灘紫黑影子","影子貼地向右滑行","影子滑行拉長、月光青邊緣","影子停下凝聚","上身自影子現身、長弓露出","全身現身、披風揚起","回待機站姿・影子消散"]}},"family":"elf","frameSize":384,"id":"elf9","name":"墮落遊俠","notes":"灰紫膚、尖耳、深紫長髮束起、黑紫獵裝銀飾、月光青點綴，長弓全程不消失不換手，背後箭袋，單邊披風固定同一側（背後左側垂落）。點數6（菁英）：移動、死亡、暗月庇護（共用護盾特效獨立交付）、普通攻擊長弓蓄力箭（遠距三版合算1點）、技能貫月箭（遠距三版合算1點，半跪蓄力箭身凝聚月光）、技能影遁換位。移動A/B/C三候選合算1點，暫定A疾走。","points":6,"role":"sniper","selectedMove":{"atlas":"atlas-move-a-3072x384.png","key":"A","label":"疾走","provisional":true,"retainedCandidates":["A","B","C"]},"slug":"elf-ranger","tier":"strong"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "durationSec": 1.82,
+      "frames": 8,
+      "loop": false,
+      "name": "長弓蓄力箭（怪物動作版）",
+      "phases": [
+        "待機站姿",
+        "舉起長弓搭箭瞄準",
+        "拉弓蓄力、弓弦拉開",
+        "拉滿弓蓄力、箭尖月光青微亮",
+        "釋放・長箭完整在格內向右射出",
+        "收招・箭已飛離不在格內",
+        "放下長弓・無箭",
+        "回待機站姿"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          305,
+          160
+        ]
+      },
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.91,
+      "anchor": {
+        "point": "leftFootCenter",
+        "x": 177.0,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          151.0,
+          374
+        ],
+        [
+          172.0,
+          374
+        ],
+        [
+          177.5,
+          374
+        ],
+        [
+          170.5,
+          374
+        ],
+        [
+          177.0,
+          374
+        ],
+        [
+          173.5,
+          374
+        ],
+        [
+          179.0,
+          374
+        ],
+        [
+          167.0,
+          374
+        ]
+      ]
+    },
+    "attack-combined": {
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          305,
+          160
+        ]
+      },
+      "durationSec": 3.22,
+      "frames": 8,
+      "loop": false,
+      "name": "長弓蓄力箭（組合版預覽）",
+      "phases": [
+        "待機站姿",
+        "舉起長弓搭箭瞄準",
+        "拉弓蓄力",
+        "拉滿弓蓄力",
+        "釋放・長箭射出",
+        "長箭飛離・收招無箭",
+        "長箭持續飛離",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.932
+    },
+    "attack-projectile": {
+      "align": "center",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "durationSec": 0.7,
+      "frames": 8,
+      "loop": true,
+      "name": "長箭（投射物版）",
+      "phases": [
+        "長箭向右飛・月光青尾跡成形",
+        "尾跡拉長脈動",
+        "箭身光暈流動",
+        "尾跡粒子飄散",
+        "箭尖最亮",
+        "尾跡收束",
+        "粒子拖尾",
+        "回飛行起始"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          305,
+          160
+        ]
+      }
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "待機站姿（受擊前）",
+        "受擊後仰、長弓垂落",
+        "膝蓋發軟下沉、披風散開",
+        "跪倒、長弓撐地",
+        "側倒撐地、箭袋傾斜",
+        "倒地側臥、長弓倒旁",
+        "紫黑暗影粒子升起",
+        "身形開始消散",
+        "四肢化為暗影碎片",
+        "軀幹與長弓化為暗影碎片",
+        "暗影碎片散開，長弓隨之消散",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "待機站姿・長弓垂持身前",
+        "呼吸起伏・披風微擺",
+        "抬頭警戒・髮束輕晃",
+        "身體微沉・弓身微傾",
+        "重心微移・披風擺動",
+        "回升・銀飾微亮",
+        "收勢",
+        "回待機站姿"
+      ],
+      "anchor": {
+        "point": "leftFootCenter",
+        "x": 165.5,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          151.0,
+          374
+        ],
+        [
+          169.0,
+          374
+        ],
+        [
+          177.0,
+          374
+        ],
+        [
+          161.0,
+          374
+        ],
+        [
+          173.0,
+          374
+        ],
+        [
+          168.5,
+          374
+        ],
+        [
+          165.5,
+          374
+        ],
+        [
+          151.0,
+          374
+        ]
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動（暫定A疾走）",
+      "phases": [
+        "疾走：前腳跨步、披風向後飄",
+        "蹬地前衝、長弓斜持",
+        "雙腳交錯、身體前傾",
+        "騰空跨步、髮束飛揚",
+        "換腳跨步疾走",
+        "蹬地前衝、箭袋微晃",
+        "雙腳交錯收步",
+        "回疾走起始"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A疾走",
+      "phases": [
+        "疾走：前腳跨步、披風向後飄",
+        "蹬地前衝、長弓斜持",
+        "雙腳交錯、身體前傾",
+        "騰空跨步、髮束飛揚",
+        "換腳跨步疾走",
+        "蹬地前衝、箭袋微晃",
+        "雙腳交錯收步",
+        "回疾走起始"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B低身奔行",
+      "phases": [
+        "低身奔行：壓低身體前腳探步",
+        "低身蹬地、披風貼背飄",
+        "貼地交錯步、長弓低持",
+        "低身騰空跨步",
+        "換腳低身奔行",
+        "蹬地前衝、頭壓低",
+        "貼地收步",
+        "回低身奔行起始"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C側跳",
+      "phases": [
+        "側跳：屈膝蓄力側身",
+        "蹬地側躍、披風揚起",
+        "騰空側移、長弓斜持",
+        "空中收腿、髮束飛揚",
+        "落地屈膝緩衝",
+        "再次蹬地側躍",
+        "騰空側移收勢",
+        "回側跳起始"
+      ]
+    },
+    "skill-piercing": {
+      "atlas": "atlas-skill-piercing-4608x384.png",
+      "durationSec": 2.31,
+      "frames": 12,
+      "loop": false,
+      "name": "貫月箭（怪物動作版）",
+      "phases": [
+        "待機站姿",
+        "後退半步舉起長弓",
+        "半跪搭箭瞄準",
+        "半跪拉弓蓄力",
+        "箭身凝聚月光青光芒",
+        "拉滿弓・月光凝聚最盛",
+        "釋放・大型發光貫月箭完整在格內向右射出",
+        "收招・貫月箭已飛離不在格內",
+        "半跪保持・無箭",
+        "起身收弓・無箭",
+        "長弓垂回身前",
+        "回待機站姿"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          305,
+          175
+        ]
+      },
+      "releaseFrame": 7,
+      "releaseTimeSec": 1.155,
+      "anchor": {
+        "point": "rightFootToe",
+        "x": 86,
+        "y": 368
+      },
+      "frameAnchors": [
+        [
+          118,
+          371
+        ],
+        [
+          125,
+          371
+        ],
+        [
+          120,
+          368
+        ],
+        [
+          118,
+          368
+        ],
+        [
+          122,
+          368
+        ],
+        [
+          120,
+          368
+        ],
+        [
+          86,
+          368
+        ],
+        [
+          115,
+          368
+        ],
+        [
+          116,
+          368
+        ],
+        [
+          118,
+          368
+        ],
+        [
+          134,
+          371
+        ],
+        [
+          134,
+          371
+        ]
+      ]
+    },
+    "skill-piercing-combined": {
+      "atlas": "atlas-skill-piercing-combined-9216x384.png",
+      "combined": {
+        "action": "skill-piercing",
+        "projectile": "skill-piercing-projectile",
+        "releaseFrame": 7,
+        "spawn": [
+          305,
+          175
+        ]
+      },
+      "durationSec": 3.78,
+      "frames": 12,
+      "loop": false,
+      "name": "貫月箭（組合版預覽）",
+      "phases": [
+        "待機站姿",
+        "後退半步舉起長弓",
+        "半跪搭箭瞄準",
+        "半跪拉弓蓄力",
+        "箭身凝聚月光",
+        "拉滿弓月光最盛",
+        "釋放・貫月箭射出",
+        "貫月箭飛離・收招無箭",
+        "貫月箭持續飛離",
+        "起身收弓",
+        "長弓垂回身前",
+        "回待機站姿"
+      ],
+      "releaseFrame": 7,
+      "releaseTimeSec": 1.203
+    },
+    "skill-piercing-projectile": {
+      "align": "center",
+      "atlas": "atlas-skill-piercing-projectile-3072x384.png",
+      "durationSec": 0.7,
+      "frames": 8,
+      "loop": true,
+      "name": "貫月箭（投射物版）",
+      "phases": [
+        "大型發光貫月箭向右飛・月光青光暈",
+        "光暈脈動增強",
+        "箭身月光流動",
+        "光粒子尾跡飄散",
+        "貫月箭最亮",
+        "光暈收束",
+        "粒子拖尾",
+        "回飛行起始"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          305,
+          175
+        ]
+      }
+    },
+    "skill-shadow-step": {
+      "atlas": "atlas-skill-shadow-step-4608x384.png",
+      "durationSec": 1.47,
+      "frames": 12,
+      "loop": false,
+      "name": "影遁換位",
+      "phases": [
+        "待機站姿",
+        "身體下沉、腳下影子擴散",
+        "下半身沉入紫黑影子",
+        "大半身沉入影子、長弓仍可見",
+        "僅剩上身與弓尖露出影面",
+        "完全沉入・地面一灘紫黑影子",
+        "影子貼地向右滑行",
+        "影子滑行拉長、月光青邊緣",
+        "影子停下凝聚",
+        "上身自影子現身、長弓露出",
+        "全身現身、披風揚起",
+        "回待機站姿・影子消散"
+      ]
+    },
+    "skill-shadow-step-before": {
+      "atlas": "atlas-skill-shadow-step-before-2304x384.png",
+      "durationSec": 0.735,
+      "frames": 6,
+      "loop": false,
+      "name": "影遁換位前特效",
+      "phases": [
+        "待機站姿",
+        "身體下沉、腳下影子擴散",
+        "下半身沉入紫黑影子",
+        "大半身沉入影子、長弓仍可見",
+        "僅剩上身與弓尖露出影面",
+        "完全沉入・地面一灘紫黑影子"
+      ]
+    },
+    "skill-shadow-step-mid": {
+      "atlas": "atlas-skill-shadow-step-mid-1152x384.png",
+      "durationSec": 0.3675,
+      "frames": 3,
+      "loop": false,
+      "name": "影遁換位中特效",
+      "phases": [
+        "影子貼地向右滑行",
+        "影子滑行拉長、月光青邊緣",
+        "影子停下凝聚"
+      ]
+    },
+    "skill-shadow-step-after": {
+      "atlas": "atlas-skill-shadow-step-after-1152x384.png",
+      "durationSec": 0.3675,
+      "frames": 3,
+      "loop": false,
+      "name": "影遁換位後特效",
+      "phases": [
+        "上身自影子現身、長弓露出",
+        "全身現身、披風揚起",
+        "回待機站姿・影子消散"
+      ]
+    }
+  },
+  "family": "elf",
+  "frameSize": 384,
+  "id": "elf9",
+  "name": "墮落遊俠",
+  "notes": "灰紫膚、尖耳、深紫長髮束起、黑紫獵裝銀飾、月光青點綴，長弓全程不消失不換手，背後箭袋，單邊披風固定同一側（背後左側垂落）。點數6（菁英）：移動、死亡、暗月庇護（共用護盾特效獨立交付）、普通攻擊長弓蓄力箭（遠距三版合算1點）、技能貫月箭（遠距三版合算1點，半跪蓄力箭身凝聚月光）、技能影遁換位。移動A/B/C三候選合算1點，暫定A疾走。",
+  "points": 6,
+  "role": "sniper",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "疾走",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "slug": "elf-ranger",
+  "tier": "strong"
+}
