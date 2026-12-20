@@ -1,23 +1,58 @@
 {
   "actions": {
     "attack": {
-      "atlas": "atlas-attack-3072x384.png",
-      "contactFrame": 6,
-      "frames": 8,
+      "atlas": "atlas-attack-2688x384.png",
+      "contactFrame": 5,
+      "frames": 7,
       "phases": [
         "待機站姿",
         "機械臂後引蓄勢",
         "砍刀高舉過頭蓄力",
-        "踏步前壓啟動揮砍",
         "砍刀下劈、弧光初現",
         "接觸・扇形弧光斬出",
         "收刀回勢、弧光消散",
         "回待機站姿"
+      ],
+      "displayScale": 0.9,
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 79.95,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          109.5,
+          374
+        ],
+        [
+          82.0,
+          374
+        ],
+        [
+          116.5,
+          374
+        ],
+        [
+          76.0,
+          374
+        ],
+        [
+          55.5,
+          374
+        ],
+        [
+          71.0,
+          374
+        ],
+        [
+          109.5,
+          374
+        ]
       ]
     },
     "death": {
-      "atlas": "atlas-death-4608x384.png",
-      "frames": 12,
+      "atlas": "atlas-death-4224x384.png",
+      "frames": 11,
       "name": "死亡",
       "phases": [
         "受擊後仰、核心火花迸濺",
@@ -27,7 +62,6 @@
         "前撲倒地、裝甲龜裂",
         "側倒成堆、手臂脫落火花四濺",
         "殘骸堆冒濃煙、核心近熄",
-        "裝甲崩解成廢鐵片",
         "廢鐵堆小火與餘燼",
         "火花熄滅、紅警示燈碎裂熄滅",
         "廢鐵堆餘煙裊裊",
@@ -70,21 +104,56 @@
       ]
     },
     "attack-overload": {
-      "atlas": "atlas-attack-overload-3072x384.png",
-      "contactFrame": 6,
-      "frames": 8,
+      "atlas": "atlas-attack-overload-2688x384.png",
+      "contactFrame": 5,
+      "frames": 7,
       "phases": [
         "待機站姿",
         "機械臂後引蓄勢",
         "砍刀高舉過頭蓄力",
-        "踏步前壓啟動揮砍",
         "砍刀下劈、弧光初現",
         "接觸・扇形弧光斬出",
         "收刀回勢、弧光消散",
         "回待機站姿"
       ],
       "name": "attack（過載）",
-      "overload": true
+      "overload": true,
+      "displayScale": 0.9,
+      "frameAnchors": [
+        [
+          109.5,
+          374
+        ],
+        [
+          82.0,
+          374
+        ],
+        [
+          100.5,
+          374
+        ],
+        [
+          76.0,
+          374
+        ],
+        [
+          55.5,
+          374
+        ],
+        [
+          71.0,
+          374
+        ],
+        [
+          109.5,
+          374
+        ]
+      ],
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 79.95,
+        "y": 374
+      }
     },
     "idle-overload": {
       "atlas": "atlas-idle-overload-3072x384.png",
