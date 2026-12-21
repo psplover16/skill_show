@@ -28,13 +28,11 @@
     },
     "move-a": {
       "name": "移動A 持槍步行",
-      "atlas": "atlas-move-a-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-move-a-2304x384.png",
+      "frames": 6,
+      "durationSec": 0.84,
       "loop": true,
       "phases": [
-        "移動A 持槍步行",
-        "移動A 持槍步行",
         "移動A 持槍步行",
         "移動A 持槍步行",
         "移動A 持槍步行",
@@ -79,13 +77,11 @@
     },
     "move": {
       "name": "移動（暫定A）",
-      "atlas": "atlas-move-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-move-2304x384.png",
+      "frames": 6,
+      "durationSec": 0.84,
       "loop": true,
       "phases": [
-        "移動（暫定A）",
-        "移動（暫定A）",
         "移動（暫定A）",
         "移動（暫定A）",
         "移動（暫定A）",
@@ -111,7 +107,56 @@
         "普通攻擊 長槍刺擊"
       ],
       "contactFrame": 5,
-      "contactTimeSec": 0.56
+      "contactTimeSec": 0.56,
+      "anchor": {
+        "point": "center",
+        "x": 192,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ]
+      ],
+      "frameScales": [
+        0.858268,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
     },
     "scale": {
       "name": "龍鱗施放",
@@ -133,7 +178,46 @@
         192,
         205
       ],
-      "effectNote": "龍鱗金光拆解特效Phase 0共用，pivot(0.5,0.5)，以anchor對齊角色中心"
+      "effectNote": "龍鱗金光拆解特效Phase 0共用，pivot(0.5,0.5)，以anchor對齊角色中心",
+      "anchor": {
+        "point": "rightFootToe",
+        "x": 180,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          184,
+          374
+        ],
+        [
+          198,
+          374
+        ],
+        [
+          198,
+          374
+        ],
+        [
+          198,
+          374
+        ],
+        [
+          180,
+          374
+        ],
+        [
+          195,
+          374
+        ],
+        [
+          183,
+          374
+        ],
+        [
+          183,
+          374
+        ]
+      ]
     },
     "roar": {
       "name": "龍嘯施放",
