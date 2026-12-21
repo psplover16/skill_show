@@ -11,29 +11,65 @@
   "actions": {
     "idle": {
       "name": "靜態",
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.4,
+      "atlas": "atlas-idle-2304x384.png",
+      "frames": 6,
+      "durationSec": 1.05,
       "loop": true,
       "phases": [
-        "靜態",
-        "靜態",
         "靜態",
         "靜態",
         "靜態",
         "靜態",
         "靜態",
         "靜態"
+      ],
+      "frameScales": [
+        1.016667,
+        1.00329,
+        0.998909,
+        0.994566,
+        1.049312,
+        1.049312
+      ],
+      "anchor": {
+        "point": "bodyCenter",
+        "x": 187.5,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          190.37,
+          374
+        ],
+        [
+          190.2,
+          374
+        ],
+        [
+          189.94,
+          374
+        ],
+        [
+          188.23,
+          374
+        ],
+        [
+          190.15,
+          374
+        ],
+        [
+          190.43,
+          374
+        ]
       ]
     },
     "move-a": {
       "name": "移動A 快速奔跑",
-      "atlas": "atlas-move-a-3072x384.png",
-      "frames": 8,
-      "durationSec": 0.98,
+      "atlas": "atlas-move-a-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.8575,
       "loop": true,
       "phases": [
-        "移動A 快速奔跑",
         "移動A 快速奔跑",
         "移動A 快速奔跑",
         "移動A 快速奔跑",
@@ -79,12 +115,11 @@
     },
     "move": {
       "name": "移動（暫定A）",
-      "atlas": "atlas-move-3072x384.png",
-      "frames": 8,
-      "durationSec": 0.98,
+      "atlas": "atlas-move-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.8575,
       "loop": true,
       "phases": [
-        "移動（暫定A）",
         "移動（暫定A）",
         "移動（暫定A）",
         "移動（暫定A）",
@@ -128,24 +163,63 @@
         "龍嘯施放"
       ]
     },
-    "attack": {
-      "name": "普通攻擊 短刀連斬",
-      "atlas": "atlas-attack-3072x384.png",
+    "attack-new": {
+      "name": "普通攻擊 短刀連斬(new)",
+      "atlas": "atlas-attack-new-3072x384.png",
       "frames": 8,
       "durationSec": 0.84,
       "loop": false,
       "phases": [
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬",
-        "普通攻擊 短刀連斬"
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)",
+        "普通攻擊 短刀連斬(new)"
       ],
-      "contactFrame": 4,
-      "contactTimeSec": 0.315
+      "contactFrame": 3,
+      "contactTimeSec": 0.21,
+      "anchor": {
+        "point": "rightFootToe",
+        "x": 114,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          127,
+          374
+        ],
+        [
+          149,
+          374
+        ],
+        [
+          86,
+          374
+        ],
+        [
+          114,
+          374
+        ],
+        [
+          149,
+          374
+        ],
+        [
+          119,
+          374
+        ],
+        [
+          117,
+          374
+        ],
+        [
+          127,
+          374
+        ]
+      ]
     },
     "death": {
       "name": "死亡",
@@ -172,7 +246,7 @@
   "selectedMove": {
     "key": "A",
     "label": "移動A 快速奔跑",
-    "atlas": "atlas-move-a-3072x384.png",
+    "atlas": "atlas-move-a-2688x384.png",
     "provisional": true,
     "retainedCandidates": [
       "A",
