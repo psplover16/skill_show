@@ -22,9 +22,9 @@
   "actions": {
     "idle": {
       "name": "靜態",
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.4,
+      "atlas": "atlas-idle-2688x384.png",
+      "frames": 7,
+      "durationSec": 1.225,
       "loop": true,
       "phases": [
         "四足站立・低頭警戒",
@@ -33,8 +33,42 @@
         "頭部微抬・紅眼凝視",
         "身體微沉・骨刺聳動",
         "呼氣・鬃毛垂落",
-        "重心微移",
         "回四足站立"
+      ],
+      "anchor": {
+        "point": "bodyCenter",
+        "x": 193.09,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          193.09,
+          374
+        ],
+        [
+          195.26,
+          374
+        ],
+        [
+          208.96,
+          374
+        ],
+        [
+          198.32,
+          374
+        ],
+        [
+          197.27,
+          374
+        ],
+        [
+          196.15,
+          374
+        ],
+        [
+          193.09,
+          374
+        ]
       ]
     },
     "move": {
@@ -107,18 +141,17 @@
     },
     "attack": {
       "name": "撕咬",
-      "atlas": "atlas-attack-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-attack-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.98,
       "loop": false,
       "phases": [
         "四足站立警戒",
         "低頭蓄勢・獠牙微露",
         "張口後仰蓄力",
         "猛然前撲張口",
-        "獠牙逼近目標",
+        "前腳落地・獠牙逼近",
         "撕咬接觸・上下顎咬合",
-        "甩頭撕扯收勢",
         "回四足站立"
       ],
       "contactFrame": 6,
@@ -146,6 +179,62 @@
       ],
       "contactFrame": 7,
       "contactTimeSec": 0.84
+    },
+    "skill-charge-before": {
+      "name": "狂暴衝撞(前)",
+      "atlas": "atlas-skill-charge-before-1536x384.png",
+      "frames": 4,
+      "durationSec": 0.56,
+      "loop": false,
+      "phases": [
+        "四足站立警戒",
+        "低頭刨地蓄力",
+        "前爪刨地・塵血飛濺",
+        "身體後沉蓄勢"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "skill-charge-mid-1": {
+      "name": "狂暴衝撞(中-1)",
+      "atlas": "atlas-skill-charge-mid-1-384x384.png",
+      "frames": 1,
+      "durationSec": 0.14,
+      "loop": false,
+      "phases": [
+        "低頭加速衝出"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "skill-charge-mid-2": {
+      "name": "狂暴衝撞(中-2)",
+      "atlas": "atlas-skill-charge-mid-2-384x384.png",
+      "frames": 1,
+      "durationSec": 0.14,
+      "loop": false,
+      "phases": [
+        "全速衝撞・鬃毛後揚"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
+    },
+    "skill-charge-after": {
+      "name": "狂暴衝撞(後)",
+      "atlas": "atlas-skill-charge-after-2304x384.png",
+      "frames": 6,
+      "durationSec": 0.84,
+      "loop": false,
+      "phases": [
+        "頭肩撞擊接觸",
+        "衝勢未止前壓",
+        "減速煞停",
+        "甩頭回身",
+        "喘息收勢",
+        "回四足站立"
+      ],
+      "contactFrame": null,
+      "contactTimeSec": null
     },
     "skill-roar": {
       "name": "血怒咆哮（施放動作）",
