@@ -22,15 +22,14 @@
   "actions": {
     "idle": {
       "name": "靜態",
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.4,
+      "atlas": "atlas-idle-2688x384.png",
+      "frames": 7,
+      "durationSec": 1.225,
       "loop": true,
       "phases": [
         "威儀站姿・權杖垂持",
         "呼吸起伏・肩微升",
         "抬頭睥睨・冠飾微亮",
-        "身體微沉・裙擺微擺",
         "重心微移・髮尾擺動",
         "回升・杖頭寶石微亮",
         "收勢",
@@ -421,9 +420,9 @@
     },
     "skill-eclipse": {
       "name": "月蝕爆發（條件技能施放動作）",
-      "atlas": "atlas-skill-eclipse-4608x384.png",
-      "frames": 12,
-      "durationSec": 2.1,
+      "atlas": "atlas-skill-eclipse-3840x384.png",
+      "frames": 10,
+      "durationSec": 1.75,
       "loop": false,
       "phases": [
         "威儀站姿",
@@ -434,8 +433,6 @@
         "爆發・舉杖釋放月蝕光環",
         "保持高舉・光環擴散",
         "緩緩降杖",
-        "身體微沉",
-        "權杖垂回",
         "收勢",
         "回站姿"
       ],
@@ -453,7 +450,66 @@
         ],
         "direction": "right"
       },
-      "idleFirst": false
+      "idleFirst": false,
+      "frameScales": [
+        1,
+        1.05,
+        1.06,
+        1.06,
+        1.06,
+        1.06,
+        1,
+        1,
+        1,
+        1
+      ],
+      "anchor": {
+        "point": "bottomCenter",
+        "x": 121.0,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          121.0,
+          374
+        ],
+        [
+          112.5,
+          374
+        ],
+        [
+          119.5,
+          374
+        ],
+        [
+          117.5,
+          374
+        ],
+        [
+          120.5,
+          374
+        ],
+        [
+          122.5,
+          374
+        ],
+        [
+          115.5,
+          374
+        ],
+        [
+          115.0,
+          374
+        ],
+        [
+          116.0,
+          374
+        ],
+        [
+          117.5,
+          374
+        ]
+      ]
     },
     "skill-eclipse-effect": {
       "name": "月蝕爆發衝擊波特效",
@@ -523,15 +579,14 @@
     },
     "skill-owls": {
       "name": "夜梟群襲（條件技能怪物動作版）",
-      "atlas": "atlas-skill-owls-4608x384.png",
-      "frames": 12,
-      "durationSec": 1.89,
+      "atlas": "atlas-skill-owls-4224x384.png",
+      "frames": 11,
+      "durationSec": 1.7325,
       "loop": false,
       "phases": [
         "威儀站姿",
         "舉杖",
         "揮杖蓄勢",
-        "杖頭紫光凝聚",
         "揮杖向前",
         "釋放・夜梟群完整在格內飛出",
         "收招・無夜梟",
@@ -541,7 +596,7 @@
         "收勢",
         "回站姿"
       ],
-      "releaseFrame": 6,
+      "releaseFrame": 5,
       "releaseTimeSec": 0.79,
       "condition": "HP低於50%後解鎖，可重複施放；夜梟群為投射物群，非召喚物",
       "projectile": {

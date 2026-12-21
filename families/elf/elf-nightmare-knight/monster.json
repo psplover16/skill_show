@@ -17,6 +17,45 @@
         "接觸：長槍全力刺出、槍尖月光青閃光",
         "收槍、馬步放緩",
         "回靜態站姿"
+      ],
+      "anchor": {
+        "point": "frameShift",
+        "x": 192,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          182,
+          374
+        ],
+        [
+          182,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          192,
+          374
+        ],
+        [
+          182,
+          374
+        ]
       ]
     },
     "death": {
@@ -59,6 +98,55 @@
         "尾焰搖曳、騎士挺直",
         "收勢、鬃毛火焰回落",
         "回靜態站姿"
+      ],
+      "anchor": {
+        "point": "horseRightHindHoofCenter",
+        "x": 110,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          111,
+          374
+        ],
+        [
+          112.5,
+          374
+        ],
+        [
+          110,
+          374
+        ],
+        [
+          106.5,
+          374
+        ],
+        [
+          111,
+          374
+        ],
+        [
+          117.5,
+          374
+        ],
+        [
+          111,
+          374
+        ],
+        [
+          111,
+          374
+        ]
+      ],
+      "frameScales": [
+        1,
+        0.995,
+        0.98,
+        0.997,
+        1.004,
+        0.98,
+        1.004,
+        1
       ]
     },
     "move": {
@@ -138,11 +226,11 @@
       ]
     },
     "skill-neigh": {
-      "atlas": "atlas-skill-neigh-4608x384.png",
+      "atlas": "atlas-skill-neigh-4224x384.png",
       "contactFrame": null,
       "contactTimeSec": null,
-      "durationSec": 1.89,
-      "frames": 12,
+      "durationSec": 1.7325,
+      "frames": 11,
       "loop": false,
       "name": "夢魘嘶鳴（施放動作）",
       "phases": [
@@ -155,7 +243,6 @@
         "嘶鳴持續、騎士挺身",
         "馬首緩緩降下",
         "前蹄落地、騎士降槍",
-        "收勢、火焰鬃毛回落",
         "騎士收槍端坐",
         "回靜態站姿"
       ]
@@ -199,6 +286,51 @@
         "前蹄落下開始衝鋒",
         "加速疾馳、身體壓低",
         "騰空躍起、前蹄收起蓄勢踐踏",
+        "接觸：雙前蹄重重踐踏落地、紫黑衝擊",
+        "衝擊擴散、馬身前傾",
+        "收步站穩、騎士收槍",
+        "馬頭抬起、鬃毛火焰回落",
+        "騎士端坐收勢",
+        "回靜態站姿"
+      ]
+    },
+    "skill-trample-before": {
+      "atlas": "atlas-skill-trample-before-1152x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.4725,
+      "frames": 3,
+      "loop": false,
+      "name": "夢魘踐踏衝鋒-前特效",
+      "phases": [
+        "靜態站姿（建置以idle首格對齊）",
+        "夢魘馬揚起前蹄、騎士舉槍",
+        "前蹄高揚、鬃毛火焰爆燃"
+      ]
+    },
+    "skill-trample-mid": {
+      "atlas": "atlas-skill-trample-mid-1152x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.4725,
+      "frames": 3,
+      "loop": false,
+      "name": "夢魘踐踏衝鋒-中特效",
+      "phases": [
+        "前蹄落下開始衝鋒",
+        "加速疾馳、身體壓低",
+        "騰空躍起、前蹄收起蓄勢踐踏"
+      ]
+    },
+    "skill-trample-after": {
+      "atlas": "atlas-skill-trample-after-2304x384.png",
+      "contactFrame": null,
+      "contactTimeSec": null,
+      "durationSec": 0.945,
+      "frames": 6,
+      "loop": false,
+      "name": "夢魘踐踏衝鋒-後特效",
+      "phases": [
         "接觸：雙前蹄重重踐踏落地、紫黑衝擊",
         "衝擊擴散、馬身前傾",
         "收步站穩、騎士收槍",
