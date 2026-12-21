@@ -1,1 +1,315 @@
-{"actions":{"attack":{"atlas":"atlas-attack-3072x384.png","durationSec":1.12,"frames":8,"loop":false,"name":"血彈（怪物動作版）","phases":["待機站姿","抬手掌心凝聚小血滴","血球成形蓄力","推掌瞄準・血球變大","釋放・完整深紅血球在掌前格內","收招・血球消失","放下手臂・無血球","回待機站姿"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[300,165]},"releaseFrame":5,"releaseTimeSec":0.56},"attack-combined":{"atlas":"atlas-attack-combined-6144x384.png","combined":{"action":"attack","projectile":"attack-projectile","releaseFrame":5,"spawn":[300,165]},"durationSec":2.52,"frames":8,"loop":false,"name":"血彈（組合版預覽）","phases":["待機站姿","抬手掌心凝聚小血滴","血球成形蓄力","推掌瞄準","釋放・血球離掌","血球飛離・收招無血球","血球持續飛離","回待機站姿"],"releaseFrame":5,"releaseTimeSec":0.588},"attack-projectile":{"align":"center","atlas":"atlas-attack-projectile-3072x384.png","durationSec":0.7,"frames":8,"loop":true,"name":"血彈（投射物版）","phases":["深紅血球向右飛・血滴尾跡起","血球旋轉・尾跡拉長","血滴粒子散開","血球最亮","尾跡收束","血球旋轉回正","粒子拖尾","回飛行起始"],"projectile":{"direction":"right","pivot":[192,192],"spawn":[300,165]}},"death":{"atlas":"atlas-death-4608x384.png","durationSec":2.1,"frames":12,"loop":false,"name":"死亡","phases":["受擊後仰・捂胸","膝蓋發軟下沉","跪倒撐地","側倒撐地","倒地側臥","身體蜷縮不動","深紅血霧粒子升起","身形開始消散成血霧","四肢化為血霧","軀幹化為血霧","血霧散開","畫面完全清空"]},"idle":{"atlas":"atlas-idle-3072x384.png","durationSec":1.4,"frames":8,"loop":true,"name":"靜態","phases":["待機站姿","呼吸起伏・肩膀微升","抬頭・蝠翼微張","身體微沉","重心微移・衣襬擺動","回升・蝠翼輕扇","收勢","回待機站姿"]},"move":{"atlas":"atlas-move-a-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動（暫定A輕步疾走）","phases":["前腿前伸著地","重心前移","擺腿通過","蹬地推進","換腳跨步","重心前移","擺腿通過","回跨步"]},"move-a":{"atlas":"atlas-move-a-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動A輕步疾走","phases":["前腿前伸著地","重心前移","擺腿通過","蹬地推進","換腳跨步","重心前移","擺腿通過","回跨步"]},"move-b":{"atlas":"atlas-move-b-3072x384.png","durationSec":1.12,"frames":8,"loop":true,"name":"移動B蝠翼滑行","phases":["雙腳離地滑行・蝠翼張開","蝠翼下扇推進","身體前傾加速","蝠翼收攏滑翔","雙腿後拖・衣襬飄揚","蝠翼再次下扇","滑翔回升","回滑行起始"]},"move-c":{"atlas":"atlas-move-c-3072x384.png","durationSec":0.98,"frames":8,"loop":true,"name":"移動C側移跳步","phases":["屈膝蓄勢","蹬地側跳起","騰空收腿・蝠翼微張","騰空前伸落地腿","屈膝落地","再次蓄勢","二次側跳","回屈膝蓄勢"]}},"family":"vampire","frameSize":384,"id":"vamp3","name":"新生吸血鬼","notes":"年輕蒼白吸血鬼、黑紅貴族便服、金飾、小蝙蝠翼、紅眼尖牙。點數4：移動、死亡、血之渴望、普通攻擊血彈（遠距三版合算1點）。移動A/B/C三候選，暫定A。","points":4,"role":"ranged","selectedMove":{"atlas":"atlas-move-a-3072x384.png","key":"A","label":"移動A輕步疾走","provisional":true,"retainedCandidates":["A","B","C"]},"slug":"vamp-newborn","tier":"weak"}
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": false,
+      "name": "血彈（怪物動作版）",
+      "phases": [
+        "待機站姿",
+        "抬手掌心凝聚小血滴",
+        "血球成形蓄力",
+        "推掌瞄準・血球變大",
+        "釋放・完整深紅血球在掌前格內",
+        "收招・血球消失",
+        "放下手臂・無血球",
+        "回待機站姿"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          300,
+          165
+        ]
+      },
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "frameScales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 135.5,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          125.0,
+          374
+        ],
+        [
+          133.0,
+          374
+        ],
+        [
+          133.5,
+          374
+        ],
+        [
+          133.0,
+          374
+        ],
+        [
+          136.5,
+          374
+        ],
+        [
+          138.5,
+          374
+        ],
+        [
+          135.5,
+          374
+        ],
+        [
+          126.5,
+          374
+        ]
+      ]
+    },
+    "attack-combined": {
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "combined": {
+        "action": "attack",
+        "projectile": "attack-projectile",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          165
+        ]
+      },
+      "durationSec": 2.52,
+      "frames": 8,
+      "loop": false,
+      "name": "血彈（組合版預覽）",
+      "phases": [
+        "待機站姿",
+        "抬手掌心凝聚小血滴",
+        "血球成形蓄力",
+        "推掌瞄準",
+        "釋放・血球離掌",
+        "血球飛離・收招無血球",
+        "血球持續飛離",
+        "回待機站姿"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.588
+    },
+    "attack-projectile": {
+      "align": "center",
+      "atlas": "atlas-attack-projectile-3072x384.png",
+      "durationSec": 0.7,
+      "frames": 8,
+      "loop": true,
+      "name": "血彈（投射物版）",
+      "phases": [
+        "深紅血球向右飛・血滴尾跡起",
+        "血球旋轉・尾跡拉長",
+        "血滴粒子散開",
+        "血球最亮",
+        "尾跡收束",
+        "血球旋轉回正",
+        "粒子拖尾",
+        "回飛行起始"
+      ],
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          192,
+          192
+        ],
+        "spawn": [
+          300,
+          165
+        ]
+      }
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "durationSec": 2.1,
+      "frames": 12,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "受擊後仰・捂胸",
+        "膝蓋發軟下沉",
+        "跪倒撐地",
+        "側倒撐地",
+        "倒地側臥",
+        "身體蜷縮不動",
+        "深紅血霧粒子升起",
+        "身形開始消散成血霧",
+        "四肢化為血霧",
+        "軀幹化為血霧",
+        "血霧散開",
+        "畫面完全清空"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "待機站姿・蝠翼收攏",
+        "呼吸起伏・肩膀微升",
+        "蝠翼半張・頭部平視",
+        "蝠翼全張・身體微沉",
+        "蝠翼半收・衣襬垂落",
+        "蝠翼將收・小幅抬起",
+        "收勢・微微下沉",
+        "回待機站姿"
+      ],
+      "frameScales": [
+        1.0,
+        1.0,
+        1.0,
+        1.033,
+        1.0,
+        1.0,
+        1.034,
+        1.0
+      ],
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 178.5,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          125.0,
+          374
+        ],
+        [
+          128.0,
+          374
+        ],
+        [
+          178.0,
+          374
+        ],
+        [
+          178.5,
+          374
+        ],
+        [
+          178.5,
+          374
+        ],
+        [
+          179.0,
+          374
+        ],
+        [
+          178.5,
+          374
+        ],
+        [
+          125.0,
+          374
+        ]
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動（暫定A輕步疾走）",
+      "phases": [
+        "前腿前伸著地",
+        "重心前移",
+        "擺腿通過",
+        "蹬地推進",
+        "換腳跨步",
+        "重心前移",
+        "擺腿通過",
+        "回跨步"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A輕步疾走",
+      "phases": [
+        "前腿前伸著地",
+        "重心前移",
+        "擺腿通過",
+        "蹬地推進",
+        "換腳跨步",
+        "重心前移",
+        "擺腿通過",
+        "回跨步"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B蝠翼滑行",
+      "phases": [
+        "雙腳離地滑行・蝠翼張開",
+        "蝠翼下扇推進",
+        "身體前傾加速",
+        "蝠翼收攏滑翔",
+        "雙腿後拖・衣襬飄揚",
+        "蝠翼再次下扇",
+        "滑翔回升",
+        "回滑行起始"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "durationSec": 0.98,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C側移跳步",
+      "phases": [
+        "屈膝蓄勢",
+        "蹬地側跳起",
+        "騰空收腿・蝠翼微張",
+        "騰空前伸落地腿",
+        "屈膝落地",
+        "再次蓄勢",
+        "二次側跳",
+        "回屈膝蓄勢"
+      ]
+    }
+  },
+  "family": "vampire",
+  "frameSize": 384,
+  "id": "vamp3",
+  "name": "新生吸血鬼",
+  "notes": "年輕蒼白吸血鬼、黑紅貴族便服、金飾、小蝙蝠翼、紅眼尖牙。點數4：移動、死亡、血之渴望、普通攻擊血彈（遠距三版合算1點）。移動A/B/C三候選，暫定A。",
+  "points": 4,
+  "role": "ranged",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A輕步疾走",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "slug": "vamp-newborn",
+  "tier": "weak"
+}
