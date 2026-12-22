@@ -49,7 +49,7 @@ let atlasCache={};
 async function loadMonsterData(mon){
   const file=mon.actions[0].dataFile;
   if(atlasCache[file])return atlasCache[file];
-  const txt=await (await fetch(file)).text();
+  const txt=await (await fetch(file+'?v='+Date.now())).text();
   atlasCache[file]=JSON.parse(txt.slice(txt.indexOf('=')+1).trim().replace(/;$/,''));return atlasCache[file];
 }
 async function loadAtlas(mon,act){
