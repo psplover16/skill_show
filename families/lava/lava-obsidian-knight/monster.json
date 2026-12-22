@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 7,
   "slug": "lava-obsidian-knight",
-  "notes": "中等7點=基礎包5+技能2(黑曜衝鋒/熔槍投擲)。右手持黑曜長槍(單槍尖槍尾鈍圓)、左手小盾。護甲/光環Phase0共用。移動A暫定定版B/C未選。 共用縮放基準scale0=0.696(idle中位332x480),各動作以idle面積校正;錨點x=192,基準y=374,邊距>=25。 2026-12-19 標準修正:先高度統一(整支歸一idle高,姿勢性變矮豁免上限),最大寬高基底單一縮放g=0.607邊距>=40,再質心身體核心錨點(alpha質量5-95%中心)對齊格子中間下面x=192底y=373。 2026-12-19 黑曜衝鋒第5/7格右側不明光點清除。 2026-12-19 Phase3質心(SDD+TDD):身體核心錨點y260-340帶x<260 idle cx183;普攻/黑曜衝鋒/熔槍投擲逐格水平平移對齊,相鄰位移<=3,組合預覽同步;槍尖格右邊距普攻第5/6格33/32、熔槍第5/7格28/28,身體對齊優先取捨;衝鋒第5/7格光點清除狀態保留。 2026-12-19 熔槍左腳質心(SDD+TDD):先逐格面積歸一大小一致(倍率0.97-1.03),再左腳(畫面右側前腳掌)對齊idle基準211.5,組合同步。",
+  "notes": "中等7點=基礎包5+技能2(黑曜衝鋒/熔槍投擲)。右手持黑曜長槍(單槍尖槍尾鈍圓)、左手小盾。護甲/光環Phase0共用。移動A暫定定版B/C未選。 共用縮放基準scale0=0.696(idle中位332x480),各動作以idle面積校正;錨點x=192,基準y=374,邊距>=25。 2026-12-19 標準修正:先高度統一(整支歸一idle高,姿勢性變矮豁免上限),最大寬高基底單一縮放g=0.607邊距>=40,再質心身體核心錨點(alpha質量5-95%中心)對齊格子中間下面x=192底y=373。 2026-12-19 黑曜衝鋒第5/7格右側不明光點清除。 2026-12-19 Phase3質心(SDD+TDD):身體核心錨點y260-340帶x<260 idle cx183;普攻/黑曜衝鋒/熔槍投擲逐格水平平移對齊,相鄰位移<=3,組合預覽同步;槍尖格右邊距普攻第5/6格33/32、熔槍第5/7格28/28,身體對齊優先取捨;衝鋒第5/7格光點清除狀態保留。 2026-12-19 熔槍左腳質心(SDD+TDD):先逐格面積歸一大小一致(倍率0.97-1.03),再左腳(畫面右側前腳掌)對齊idle基準211.5,組合同步。 | 2026-12-23 重生完成(使用者驗收都收納,全部保留含未選移動B/C):768格/本體500/邊距>=32/展示384;左手持槍右手持盾(舊notes寫反已更正);移動A/B照舊版動作含第2/6格交錯經過姿勢;普攻槍尖朝前第6格槍桿被身體遮擋;投擲水平投射槍尾無火花;護甲x1.0光環建議x0.85錨點對本體中心。",
   "selectedMove": {
     "key": "A",
     "label": "移動A（暫定定版）",
@@ -236,6 +236,132 @@
         "移動A 行軍（暫定定版）",
         "移動A 行軍（暫定定版）"
       ]
+    },
+    "idle-regen": {
+      "name": "靜態（重生）",
+      "atlas": "atlas-idle-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-a-regen": {
+      "name": "移動A 行軍（暫定定版）（重生）",
+      "atlas": "atlas-move-a-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-b-regen": {
+      "name": "移動B 舉盾推進（未選）（重生）",
+      "atlas": "atlas-move-b-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-c-regen": {
+      "name": "移動C 衝刺（未選）（重生）",
+      "atlas": "atlas-move-c-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-regen": {
+      "name": "普通攻擊 黑曜槍刺擊（重生）",
+      "atlas": "atlas-attack-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 5,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-charge-regen": {
+      "name": "技能 黑曜衝鋒（重生）",
+      "atlas": "atlas-skill-charge-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 7,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-throw-regen": {
+      "name": "技能 熔槍投擲（動作版）（重生）",
+      "atlas": "atlas-skill-throw-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 7,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-throw-projectile-regen": {
+      "name": "技能 熔槍投擲（投射物版）（重生）",
+      "atlas": "atlas-skill-throw-projectile-regen-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "frameSize": 384,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "death-regen": {
+      "name": "死亡 前趴消散（重生）",
+      "atlas": "atlas-death-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
     }
   }
 }

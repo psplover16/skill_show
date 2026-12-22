@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 7,
   "slug": "lava-archer",
-  "notes": "中等7點=基礎包5+技能2(熔核狙擊穿透/後跳射擊)。右手(遠側)持黑曜長弓、左手(近側)搭箭拉弦。護甲/光環Phase0共用。移動A暫定定版B/C未選。 共用縮放基準scale0=0.805(idle中位336x415),各動作以idle面積校正;錨點x=192,基準y=374,邊距>=25。 2026-12-19 標準修正:先高度統一(整支歸一idle高,姿勢性變矮豁免上限),最大寬高基底單一縮放g=0.616邊距>=40,再質心身體核心錨點(alpha質量5-95%中心)對齊格子中間下面x=192底y=373。 2026-12-19 後跳射擊格序:全體向後移一格,第12格變第1格,取消第13格,仍12格,釋放格5->6。 2026-12-19 後跳射擊格序重做(照順序:全體向後移,第12格即原11變第1格,取消第13格即原12),結果原[11,1,2,3,4,5,6,7,8,9,10]共11格,釋放格原5->新6。 2026-12-19 Phase2質心(SDD+TDD):身體核心錨點y200-300帶idle cx194.5;普攻瞄準格右移約14、狙擊格2-9右移約10-14、後跳格3-7右移約9(保留11格序與騰空),逐格平移不變形,組合預覽同步平移。 2026-12-19 左腳質心(SDD+TDD):左腳=畫面右側前腳掌中心idle基準225.25;普攻逐格平移-1~+7、狙擊-3~+29(格6後座左偏拉回),組合同步,不變形不縮放。",
+  "notes": "中等7點=基礎包5+技能2(熔核狙擊穿透/後跳射擊)。右手(遠側)持黑曜長弓、左手(近側)搭箭拉弦。護甲/光環Phase0共用。移動A暫定定版B/C未選。 共用縮放基準scale0=0.805(idle中位336x415),各動作以idle面積校正;錨點x=192,基準y=374,邊距>=25。 2026-12-19 標準修正:先高度統一(整支歸一idle高,姿勢性變矮豁免上限),最大寬高基底單一縮放g=0.616邊距>=40,再質心身體核心錨點(alpha質量5-95%中心)對齊格子中間下面x=192底y=373。 2026-12-19 後跳射擊格序:全體向後移一格,第12格變第1格,取消第13格,仍12格,釋放格5->6。 2026-12-19 後跳射擊格序重做(照順序:全體向後移,第12格即原11變第1格,取消第13格即原12),結果原[11,1,2,3,4,5,6,7,8,9,10]共11格,釋放格原5->新6。 2026-12-19 Phase2質心(SDD+TDD):身體核心錨點y200-300帶idle cx194.5;普攻瞄準格右移約14、狙擊格2-9右移約10-14、後跳格3-7右移約9(保留11格序與騰空),逐格平移不變形,組合預覽同步平移。 2026-12-19 左腳質心(SDD+TDD):左腳=畫面右側前腳掌中心idle基準225.25;普攻逐格平移-1~+7、狙擊-3~+29(格6後座左偏拉回),組合同步,不變形不縮放。 | 2026-12-23 重生完成(使用者驗收,全部保留含未選移動B/C):768格/本體500統一/邊距>=32/展示384;左手持弓右手拉弦(舊notes寫反);靜態胸口裂紋忽明忽暗不晃;狙擊照舊版動作弓弦完整連結,參考圖先去粉紅底換深灰+綠幕生成無粉紅輪廓;護甲x1.0光環x0.85。",
   "selectedMove": {
     "key": "A",
     "label": "移動A（暫定定版）",
@@ -277,6 +277,146 @@
         "移動A 奔跑（暫定定版）",
         "移動A 奔跑（暫定定版）"
       ]
+    },
+    "idle-regen": {
+      "name": "靜態（重生）",
+      "atlas": "atlas-idle-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-a-regen": {
+      "name": "移動A 奔跑（暫定定版）（重生）",
+      "atlas": "atlas-move-a-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-b-regen": {
+      "name": "移動B 潛行（未選）（重生）",
+      "atlas": "atlas-move-b-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-c-regen": {
+      "name": "移動C 瞄準推進（未選）（重生）",
+      "atlas": "atlas-move-c-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-regen": {
+      "name": "普通攻擊 熔核箭（動作版）（重生）",
+      "atlas": "atlas-attack-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-projectile-regen": {
+      "name": "普通攻擊 熔核箭（投射物版）（重生）",
+      "atlas": "atlas-attack-projectile-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-snipe-regen": {
+      "name": "技能 熔核狙擊（動作版）（重生）",
+      "atlas": "atlas-skill-snipe-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-snipe-projectile-regen": {
+      "name": "技能 熔核狙擊（投射物版）（重生）",
+      "atlas": "atlas-skill-snipe-projectile-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-backjump-regen": {
+      "name": "技能 後跳射擊（重生）",
+      "atlas": "atlas-skill-backjump-regen-6144x1536.png",
+      "frames": 11,
+      "durationSec": 1.54,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 6,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "death-regen": {
+      "name": "死亡 前趴消散（重生）",
+      "atlas": "atlas-death-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
     }
   }
 }

@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 6,
   "slug": "lava-ash-imp",
-  "notes": "弱小6點=基礎包5+技能灰燼撲擊。右手(近側)爪擊、左手下垂。護甲/光環Phase0共用。移動A暫定定版B/C未選。2026-12-19 step1高度修正:各動作整支歸一身體高中位260px,最大寬高基底單一縮放g=0.753,最終身體高中位約196px,邊距>=40,底y=373。 step2質心修正:質心格子中間下面(alpha質心x=192,底y=373),普攻灰燼爪擊/技能灰燼撲擊逐格底部對齊;死亡屍體不移。 step3胸膛錨修正:爪擊/撲擊胸膛錨對齊靜態x=182逐格平移(不用alpha質心,爪光火焰不推身體),撲擊第3-6格騰空上移保留拋物線第7格落地,錨相鄰位移<=3px,邊距>=40。",
+  "notes": "弱小6點=基礎包5+技能灰燼撲擊。右手(近側)爪擊、左手下垂。護甲/光環Phase0共用。移動A暫定定版B/C未選。2026-12-19 step1高度修正:各動作整支歸一身體高中位260px,最大寬高基底單一縮放g=0.753,最終身體高中位約196px,邊距>=40,底y=373。 step2質心修正:質心格子中間下面(alpha質心x=192,底y=373),普攻灰燼爪擊/技能灰燼撲擊逐格底部對齊;死亡屍體不移。 step3胸膛錨修正:爪擊/撲擊胸膛錨對齊靜態x=182逐格平移(不用alpha質心,爪光火焰不推身體),撲擊第3-6格騰空上移保留拋物線第7格落地,錨相鄰位移<=3px,邊距>=40。 | 2026-12-23 重生完成(使用者驗收,全部保留含未選移動B/C與普攻A/B/C三版):768格/本體500/邊距>=32/展示384/每列8格;身體大小一致;靜態有身體動作;普攻左手(頭後遠側臂)全程統一攻擊三版保留;撲擊第6格左手同第5格姿勢;護甲建議x1.05,光環x1.0畫本體後方。",
   "selectedMove": {
     "key": "A",
     "label": "移動A（暫定定版）",
@@ -167,6 +167,132 @@
         "移動（暫定A）",
         "移動（暫定A）"
       ]
+    },
+    "idle-regen": {
+      "name": "靜態（重生）",
+      "atlas": "atlas-idle-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-a-regen": {
+      "name": "移動A 奔跑（暫定定版）（重生）",
+      "atlas": "atlas-move-a-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-b-regen": {
+      "name": "移動B 低身潛行（未選）（重生）",
+      "atlas": "atlas-move-b-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-c-regen": {
+      "name": "移動C 疾衝（未選）（重生）",
+      "atlas": "atlas-move-c-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-regen-a": {
+      "name": "普攻灰燼爪擊A版大弧下劈（重生）",
+      "atlas": "atlas-attack-regen-a-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 5,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-regen-b": {
+      "name": "普攻灰燼爪擊B版橫掃（重生）",
+      "atlas": "atlas-attack-regen-b-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 5,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-regen-c": {
+      "name": "普攻灰燼爪擊C版跳劈前撲（重生）",
+      "atlas": "atlas-attack-regen-c-6144x768.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 5,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-pounce-regen": {
+      "name": "技能 灰燼撲擊（重生）",
+      "atlas": "atlas-skill-pounce-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 7,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "death-regen": {
+      "name": "死亡 前趴消散（重生）",
+      "atlas": "atlas-death-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
     }
   }
 }
