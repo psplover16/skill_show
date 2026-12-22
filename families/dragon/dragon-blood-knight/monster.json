@@ -24,16 +24,64 @@
         "靜態",
         "靜態",
         "靜態"
+      ],
+      "frameScales": [
+        1.016667,
+        1.004115,
+        1.0,
+        0.968254,
+        1.020921,
+        1.008264,
+        1.008264,
+        1.016667
+      ],
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 147.0,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          137.5,
+          374
+        ],
+        [
+          149.5,
+          374
+        ],
+        [
+          147.0,
+          374
+        ],
+        [
+          147.5,
+          373
+        ],
+        [
+          143.0,
+          374
+        ],
+        [
+          141.5,
+          374
+        ],
+        [
+          145.0,
+          374
+        ],
+        [
+          137.5,
+          374
+        ]
       ]
     },
     "move-a": {
       "name": "移動A 持槍步行（定版）",
-      "atlas": "atlas-move-a-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-move-a-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.98,
       "loop": true,
       "phases": [
-        "移動A 持槍步行",
         "移動A 持槍步行",
         "移動A 持槍步行",
         "移動A 持槍步行",
@@ -62,12 +110,11 @@
     },
     "move-c": {
       "name": "移動C 盾槍前指推進步（未選）",
-      "atlas": "atlas-move-c-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-move-c-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.98,
       "loop": true,
       "phases": [
-        "移動C 盾槍前指推進步",
         "移動C 盾槍前指推進步",
         "移動C 盾槍前指推進步",
         "移動C 盾槍前指推進步",
@@ -79,12 +126,11 @@
     },
     "move": {
       "name": "移動（定版A）",
-      "atlas": "atlas-move-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-move-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.98,
       "loop": true,
       "phases": [
-        "移動（暫定A）",
         "移動（暫定A）",
         "移動（暫定A）",
         "移動（暫定A）",
@@ -111,7 +157,46 @@
         "普通攻擊 騎槍刺擊"
       ],
       "contactFrame": 5,
-      "contactTimeSec": 0.56
+      "contactTimeSec": 0.56,
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 111.0,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          137.5,
+          374
+        ],
+        [
+          130.5,
+          374
+        ],
+        [
+          121.0,
+          374
+        ],
+        [
+          102.5,
+          374
+        ],
+        [
+          83.0,
+          374
+        ],
+        [
+          97.0,
+          374
+        ],
+        [
+          117.5,
+          374
+        ],
+        [
+          120.0,
+          374
+        ]
+      ]
     },
     "scale": {
       "name": "龍鱗施放",
@@ -128,6 +213,55 @@
         "龍鱗施放",
         "龍鱗施放",
         "龍鱗施放"
+      ],
+      "frameScales": [
+        1.066667,
+        1.094017,
+        1.0,
+        1.015873,
+        1.098712,
+        1.094017,
+        1.084746,
+        1.084746
+      ],
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 137.5,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          137.5,
+          374
+        ],
+        [
+          136.0,
+          374
+        ],
+        [
+          137.5,
+          374
+        ],
+        [
+          138.5,
+          374
+        ],
+        [
+          136.0,
+          374
+        ],
+        [
+          135.0,
+          374
+        ],
+        [
+          135.0,
+          374
+        ],
+        [
+          136.0,
+          374
+        ]
       ]
     },
     "roar": {
@@ -172,12 +306,11 @@
     },
     "fury": {
       "name": "技能 龍血狂怒",
-      "atlas": "atlas-fury-3072x384.png",
-      "frames": 8,
-      "durationSec": 0.98,
+      "atlas": "atlas-fury-2688x384.png",
+      "frames": 7,
+      "durationSec": 0.8575,
       "loop": false,
       "phases": [
-        "技能 龍血狂怒",
         "技能 龍血狂怒",
         "技能 龍血狂怒",
         "技能 龍血狂怒",
@@ -317,7 +450,7 @@
   "selectedMove": {
     "key": "A",
     "label": "移動A 持槍步行",
-    "atlas": "atlas-move-a-3072x384.png",
+    "atlas": "atlas-move-a-2688x384.png",
     "provisional": false,
     "retainedCandidates": [
       "A",
