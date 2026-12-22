@@ -11,12 +11,11 @@
   "actions": {
     "idle": {
       "name": "靜態",
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.4,
+      "atlas": "atlas-idle-2688x384.png",
+      "frames": 7,
+      "durationSec": 1.225,
       "loop": true,
       "phases": [
-        "靜態",
         "靜態",
         "靜態",
         "靜態",
@@ -111,7 +110,47 @@
         "普通攻擊 珊瑚短刀斬"
       ],
       "contactFrame": 6,
-      "contactTimeSec": 0.6125
+      "contactTimeSec": 0.6125,
+      "displayScale": 0.9,
+      "anchor": {
+        "point": "rightFootCenter",
+        "x": 88,
+        "y": 374
+      },
+      "frameAnchors": [
+        [
+          165,
+          374
+        ],
+        [
+          166.5,
+          374
+        ],
+        [
+          177,
+          374
+        ],
+        [
+          148,
+          374
+        ],
+        [
+          65,
+          374
+        ],
+        [
+          51,
+          374
+        ],
+        [
+          52,
+          374
+        ],
+        [
+          163,
+          374
+        ]
+      ]
     },
     "death": {
       "name": "死亡",

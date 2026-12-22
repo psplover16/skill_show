@@ -11,14 +11,11 @@
   "actions": {
     "idle": {
       "name": "靜態",
-      "atlas": "atlas-idle-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.4,
+      "atlas": "atlas-idle-1920x384.png",
+      "frames": 5,
+      "durationSec": 0.875,
       "loop": true,
       "phases": [
-        "靜態",
-        "靜態",
-        "靜態",
         "靜態",
         "靜態",
         "靜態",
@@ -96,22 +93,18 @@
     },
     "attack": {
       "name": "普通攻擊 螯鉗夾擊",
-      "atlas": "atlas-attack-3072x384.png",
-      "frames": 8,
-      "durationSec": 1.12,
+      "atlas": "atlas-attack-1536x384.png",
+      "frames": 4,
+      "durationSec": 0.56,
       "loop": false,
       "phases": [
         "普通攻擊 螯鉗夾擊",
         "普通攻擊 螯鉗夾擊",
         "普通攻擊 螯鉗夾擊",
-        "普通攻擊 螯鉗夾擊",
-        "普通攻擊 螯鉗夾擊",
-        "普通攻擊 螯鉗夾擊",
-        "普通攻擊 螯鉗夾擊",
         "普通攻擊 螯鉗夾擊"
       ],
-      "contactFrame": 6,
-      "contactTimeSec": 0.7
+      "contactFrame": 3,
+      "contactTimeSec": 0.28
     },
     "death": {
       "name": "死亡",
