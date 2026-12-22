@@ -65,4 +65,4 @@ Lin 確認這種展示「超清楚、抓 bug」，之後所有怪物驗收展示
 - 虛空：近黑靛紫星雲＋銀白星光，白紫裂隙特效，不用洋紅；與墮落精靈的飽和紫＋洋紅區隔。
 
 ## 顯示比例與錨點（畫質第一）
-圖集保留原圖像素。monster.json 動作可含 displayScale、frameScales、anchor、frameAnchors；GitHub Page 與遊戲端都必須照此繪製：scale=frameScales[frame]||displayScale||1，繪製起點=(anchor.x-frameAnchors[frame][0]*scale, anchor.y-frameAnchors[frame][1]*scale)，尺寸=384*scale。如此 Page 看到的即遊戲內畫質與成果。
+圖集保留原圖像素。monster.json 動作可含 displayScale、frameScales、anchor、frameAnchors；GitHub Page 與遊戲端都必須照此繪製：scale=(displayScale||1)*(frameScales[frame]||1)，繪製起點=(anchor.x-frameAnchors[frame][0]*scale, anchor.y-frameAnchors[frame][1]*scale)，尺寸=384*scale。如此 Page 看到的即遊戲內畫質與成果。
