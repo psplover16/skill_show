@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 8,
   "slug": "lava-general",
-  "notes": "菁英8點=基礎包5+技能3(炎浪斬扇形炎浪/熔火咆哮緩速畏懼施放不能移動攻擊/炎魔衝鋒)。紅金岩鎧(黑曜岩鎧+紅色熔岩裂紋+金邊)、雙手持熔岩大劍逐格雙手在柄。護甲/光環Phase0共用。移動A暫定定版B/C未選。 共用縮放基準scale0=0.692(idle中位340x483),各動作以idle面積校正;錨點x=192,基準y=374,邊距>=25。 2026-12-19 標準修正:先高度統一(整支歸一idle高,姿勢性變矮豁免上限),最大寬高基底單一縮放g=0.703邊距>=40,再質心身體核心錨點(alpha質量5-95%中心)對齊格子中間下面x=192底y=373。 2026-12-19 Phase5高度質心(SDD+TDD):全怪物單一縮放g=0.89支點(192,374),高中位idle210/move209-210/普攻203/炎浪210/咆哮210一致(衝鋒164前傾姿勢、死亡倒地同倍率);身體核心錨點=軀幹暗色像素平均x idle189,普攻/炎浪逐格平移對齊相鄰<=3邊距>=40,炎浪特效/組合預覽同步dx。 2026-12-19 普攻炎浪咆哮左腳質心(SDD+TDD):普攻/炎浪先逐格怪物右腳掌寬歸一idle30大小一致,再怪物左腳(畫面右側前腳)對齊idle基準216,咆哮只左腳對齊不縮放;炎浪特效/組合同步。",
+  "notes": "菁英8點=基礎包5+技能3(炎浪斬扇形炎浪/熔火咆哮緩速畏懼施放不能移動攻擊/炎魔衝鋒)。紅金岩鎧(黑曜岩鎧+紅色熔岩裂紋+金邊)、雙手持熔岩大劍逐格雙手在柄。護甲/光環Phase0共用。移動A暫定定版B/C未選。 共用縮放基準scale0=0.692(idle中位340x483),各動作以idle面積校正;錨點x=192,基準y=374,邊距>=25。 2026-12-19 標準修正:先高度統一(整支歸一idle高,姿勢性變矮豁免上限),最大寬高基底單一縮放g=0.703邊距>=40,再質心身體核心錨點(alpha質量5-95%中心)對齊格子中間下面x=192底y=373。 2026-12-19 Phase5高度質心(SDD+TDD):全怪物單一縮放g=0.89支點(192,374),高中位idle210/move209-210/普攻203/炎浪210/咆哮210一致(衝鋒164前傾姿勢、死亡倒地同倍率);身體核心錨點=軀幹暗色像素平均x idle189,普攻/炎浪逐格平移對齊相鄰<=3邊距>=40,炎浪特效/組合預覽同步dx。 2026-12-19 普攻炎浪咆哮左腳質心(SDD+TDD):普攻/炎浪先逐格怪物右腳掌寬歸一idle30大小一致,再怪物左腳(畫面右側前腳)對齊idle基準216,咆哮只左腳對齊不縮放;炎浪特效/組合同步。 | 2026-12-23 重生完成(使用者驗收):768格/本體500統一/腳底748/展示384;雙手持熔岩大劍逐格雙手在柄;普攻第3格劍左下至右上雙手疊握劍柄;炎浪特效保留顯示放大1.13查比例;殘留:衝鋒第8格劍帶火焰第9格偏小。",
   "selectedMove": {
     "key": "A",
     "label": "移動A（暫定定版）",
@@ -264,6 +264,132 @@
         "移動A 行軍（暫定定版）",
         "移動A 行軍（暫定定版）"
       ]
+    },
+    "idle-regen": {
+      "name": "靜態（重生）",
+      "atlas": "atlas-idle-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-a-regen": {
+      "name": "移動A 行軍（暫定定版）（重生）",
+      "atlas": "atlas-move-a-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-b-regen": {
+      "name": "移動B 持劍推進（未選保留）（重生）",
+      "atlas": "atlas-move-b-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-c-regen": {
+      "name": "移動C 疾行（未選保留）（重生）",
+      "atlas": "atlas-move-c-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "attack-regen": {
+      "name": "普攻 炎魔大劍斬（重生）",
+      "atlas": "atlas-attack-regen-6144x768.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 6,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-wave-regen": {
+      "name": "技能 炎浪斬 施放版（重生）",
+      "atlas": "atlas-skill-wave-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 7,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-roar-regen": {
+      "name": "技能 熔火咆哮（重生）",
+      "atlas": "atlas-skill-roar-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 6,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-charge-regen": {
+      "name": "技能 炎魔衝鋒（重生）",
+      "atlas": "atlas-skill-charge-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 8,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "death-regen": {
+      "name": "死亡 前趴消散（重生）",
+      "atlas": "atlas-death-regen-6144x1536.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
     }
   }
 }
