@@ -7,7 +7,7 @@
   "frameSize": 384,
   "points": 8,
   "slug": "void-archer",
-  "notes": "中等8點=基礎包5+技能3,單發傷害高。體質以7計。形象圖定版:弓在畫面右(怪物左手持弓),畫面左手拉弦搭箭,箭朝右。移動A暫定定版B/C未選。 整隻單一縮放scale=0.417(最大寬高基底,邊距>=40),身體核心錨點x=192,基準y=374,格數依難易度。左側游離箭矢2026-12-19清除:移動C第2/3格、普攻第3格、穿星狙擊第5格、星光箭雨第6格,只清連通殘片其餘格不動,組合預覽同步。",
+  "notes": "中等8點=基礎包5+技能3,單發傷害高。體質以7計。形象圖定版:弓在畫面右(怪物左手持弓),畫面左手拉弦搭箭,箭朝右。移動A暫定定版B/C未選。 整隻單一縮放scale=0.417(最大寬高基底,邊距>=40),身體核心錨點x=192,基準y=374,格數依難易度。左側游離箭矢2026-12-19清除:移動C第2/3格、普攻第3格、穿星狙擊第5格、星光箭雨第6格,只清連通殘片其餘格不動,組合預覽同步。 2026-12-23重生完成:768格本體高約500腳底y748,舊版保留,展示頁分(舊)/(新)。",
   "selectedMove": {
     "key": "A",
     "label": "移動A（暫定定版）",
@@ -365,6 +365,132 @@
         "移動（暫定A）",
         "移動（暫定A）"
       ]
+    },
+    "attack-regen": {
+      "name": "普通攻擊 裂隙箭（動作版）（重生）",
+      "atlas": "atlas-attack-regen-6144x1536.png.b64",
+      "frames": 10,
+      "durationSec": 1.26,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 6,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "death-regen": {
+      "name": "死亡 消散（重生）",
+      "atlas": "atlas-death-regen-6144x1536.png.b64",
+      "frames": 12,
+      "durationSec": 2.1,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "idle-regen": {
+      "name": "靜態（重生）",
+      "atlas": "atlas-idle-regen-6144x768.png.b64",
+      "frames": 8,
+      "durationSec": 1.4,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-a-regen": {
+      "name": "移動A 疾行（暫定定版）（重生）",
+      "atlas": "atlas-move-a-regen-6144x768.png.b64",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-b-regen": {
+      "name": "移動B（未選）（重生）",
+      "atlas": "atlas-move-b-regen-6144x768.png.b64",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "move-c-regen": {
+      "name": "移動C（未選）（重生）",
+      "atlas": "atlas-move-c-regen-6144x768.png.b64",
+      "frames": 8,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": null,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-backjump-regen": {
+      "name": "技能 裂隙後跳（重生）",
+      "atlas": "atlas-skill-backjump-regen-6144x1536.png.b64",
+      "frames": 12,
+      "durationSec": 1.12,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 7,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-rain-regen": {
+      "name": "技能 星光箭雨（動作版）（重生）",
+      "atlas": "atlas-skill-rain-regen-6144x1536.png.b64",
+      "frames": 16,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 8,
+      "anchor": {
+        "footY": 748
+      }
+    },
+    "skill-snipe-regen": {
+      "name": "技能 穿星狙擊（動作版）（重生）",
+      "atlas": "atlas-skill-snipe-regen-6144x1536.png.b64",
+      "frames": 16,
+      "durationSec": 1.68,
+      "frameSize": 768,
+      "framesPerRow": 8,
+      "bodyHeight": 500,
+      "regen": true,
+      "releaseFrame": 9,
+      "anchor": {
+        "footY": 748
+      }
     }
   }
 }
