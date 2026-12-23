@@ -53,7 +53,7 @@ async function loadMonsterData(mon){
   atlasCache[file]=JSON.parse(txt.slice(txt.indexOf('=')+1).trim().replace(/;$/,''));return atlasCache[file];
 }
 async function loadAtlas(mon,act){
-  let b64;if(act.cellW>384){b64=(await (await fetch(act.path+'?v='+Date.now())).text()).trim();}else{const data=await loadMonsterData(mon);b64=data[act.key];}
+  let b64;if(act.cellW>384||act.path.includes('-regen-')){b64=(await (await fetch(act.path+'?v='+Date.now())).text()).trim();}else{const data=await loadMonsterData(mon);b64=data[act.key];}
   const img=new Image();img.src='data:image/png;base64,'+b64;await img.decode();return img;
 }
 async function openMonster(fam,mon){
