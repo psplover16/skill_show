@@ -1,0 +1,124 @@
+{
+  "id": "goblin7",
+  "name": "哥布林馴狼者",
+  "family": "goblin",
+  "role": "charger",
+  "tier": "lesser",
+  "frameSize": 192,
+  "displayScale": 2,
+  "points": 5,
+  "slug": "goblin-wolf-tamer",
+  "notes": "定版取回（2026-12-25）：自封存 skill_show_20261218_backup/assets/goblin.js 的 gob-wolf-tamer2 六支 sheets 原樣抽取，192px webp 原圖位元組不動、未重生未修圖；顯示時 displayScale=2 放大至 384 格。右手持長矛（長槍）攻擊、左手握韁繩；群起吹號角時左手放掉韁繩、取左腰號角吹奏（第6–10格左手全程握號角、第11格放回左腰、第12格重握韁繩），右手全程握矛不放，左手永不碰矛。攻擊第6格刺到底接觸；衝鋒長槍平舉、野狼直線衝刺、撞擊第一個碰撞物停止（第7格撞擊煞停支撐為接觸格）；死亡為哥布林滑下狼背、長槍掉落、野狼倒地，第8格死亡定格（定版原樣，末格非全空）。",
+  "actions": {
+    "static": {
+      "name": "靜態",
+      "atlas": "atlas-static-1536x192.webp",
+      "frames": 8,
+      "durationSec": 2.4,
+      "loop": true,
+      "phases": [
+        "騎乘待機",
+        "野狼呼吸",
+        "哥布林微下沉",
+        "野狼耳朵微動",
+        "回到基準",
+        "長槍輕搖",
+        "尾巴擺動",
+        "接近基準"
+      ]
+    },
+    "move": {
+      "name": "移動",
+      "atlas": "atlas-move-1536x192.webp",
+      "frames": 8,
+      "durationSec": 2.4,
+      "loop": true,
+      "phases": [
+        "野狼小跑起步",
+        "前腿交替",
+        "身體上浮",
+        "後腿推進",
+        "落地",
+        "前腿再交替",
+        "騎手上下彈動",
+        "步態循環"
+      ]
+    },
+    "attack": {
+      "name": "攻擊：長槍刺捅",
+      "atlas": "atlas-attack-1536x192.webp",
+      "frames": 8,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "右手舉長槍待機",
+        "長槍後拉蓄力",
+        "槍尖轉向前方",
+        "身體前傾瞄準",
+        "長槍向前刺出",
+        "刺到底・接觸格",
+        "收回長槍",
+        "回到舉槍待機"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 1.5
+    },
+    "charge": {
+      "name": "技能：衝鋒",
+      "atlas": "atlas-charge-1536x192.webp",
+      "frames": 8,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "野狼下蹲蓄勢",
+        "長槍平舉如騎槍",
+        "野狼躍起衝刺",
+        "直線疾馳",
+        "長槍保持水平",
+        "衝刺延續",
+        "撞擊前煞停支撐",
+        "回到騎乘待機"
+      ],
+      "contactFrame": 7,
+      "contactTimeSec": 1.8
+    },
+    "rally": {
+      "name": "種族：群起吹號角",
+      "atlas": "atlas-rally-2304x192.webp",
+      "frames": 12,
+      "durationSec": 3.6,
+      "loop": false,
+      "phases": [
+        "左手握韁繩・號角掛左腰",
+        "左手放掉韁繩伸向左腰",
+        "左手抓住腰間號角",
+        "左手握住號角舉到腰旁",
+        "左手握住號角舉到胸前",
+        "左手握住號角吹奏・開口朝上",
+        "左手握住號角持續吹奏",
+        "左手握住號角用力吹奏",
+        "左手握住號角吹奏收尾",
+        "頭回正・左手仍握住號角",
+        "左手把號角放回左腰",
+        "號角回左腰・左手重握韁繩"
+      ]
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-1536x192.webp",
+      "frames": 8,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "騎乘待機",
+        "受擊後仰",
+        "身體前傾無力",
+        "野狼前腿跪倒",
+        "哥布林滑下狼背",
+        "哥布林落地・長槍掉落",
+        "野狼倒地",
+        "死亡定格"
+      ]
+    }
+  }
+}

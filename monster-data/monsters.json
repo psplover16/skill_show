@@ -285,70 +285,70 @@
       "tier": "boss"
     }
   ],
-  "orc": [
+  "vampire": [
     {
-      "id": "orc1",
-      "name": "獸人苦工",
+      "id": "vamp1",
+      "name": "血僕",
       "role": "melee",
       "tier": "weak"
     },
     {
-      "id": "orc2",
-      "name": "獸人投斧手",
+      "id": "vamp2",
+      "name": "蝙蝠眷屬",
       "role": "ranged",
       "tier": "weak"
     },
     {
-      "id": "orc3",
-      "name": "獸人獵犬",
-      "role": "charger",
+      "id": "vamp3",
+      "name": "新生吸血鬼",
+      "role": "ranged",
       "tier": "weak"
     },
     {
-      "id": "orc4",
-      "name": "獸人鼓手",
-      "role": "healer",
+      "id": "vamp4",
+      "name": "血蛭魔",
+      "role": "melee",
       "tier": "weak"
     },
     {
-      "id": "orc5",
-      "name": "獸人勇士",
+      "id": "vamp5",
+      "name": "血騎士",
       "role": "melee",
       "tier": "lesser"
     },
     {
-      "id": "orc6",
-      "name": "獸人薩滿",
+      "id": "vamp6",
+      "name": "夜行獵手",
+      "role": "assassin",
+      "tier": "lesser"
+    },
+    {
+      "id": "vamp7",
+      "name": "血法師",
       "role": "mage",
       "tier": "lesser"
     },
     {
-      "id": "orc7",
-      "name": "獸人弩手",
-      "role": "sniper",
+      "id": "vamp8",
+      "name": "血之祭司",
+      "role": "healer",
       "tier": "lesser"
     },
     {
-      "id": "orc8",
-      "name": "獸人盾衛",
-      "role": "tank",
-      "tier": "lesser"
-    },
-    {
-      "id": "orc9",
-      "name": "獸人狂怒者",
-      "role": "brute",
+      "id": "vamp9",
+      "name": "伯爵夫人",
+      "role": "elite",
       "tier": "strong"
     },
     {
-      "id": "orc10",
-      "name": "獸人戰爭領主",
-      "role": "charger",
+      "id": "vamp10",
+      "name": "血獸",
+      "role": "elite",
       "tier": "strong"
     },
     {
-      "id": "己",
-      "name": "獸人酋長",
+      "id": "vamp11",
+      "name": "吸血鬼君王",
       "role": "boss",
       "tier": "boss"
     }

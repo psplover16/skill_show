@@ -1,0 +1,23 @@
+{
+  "id": "J",
+  "name": "小史萊姆",
+  "role": "melee",
+  "tier": "weak",
+  "slug": "slime-small",
+  "family": "slime",
+  "renderer": "SlimeArt",
+  "rendering": "programmatic",
+  "notes": "綠色配色定版（本體 #6fce5e 系、分裂弱體 #8fe06a 系），程式繪製、無 sprite 圖集；renderer 為 families/slime/slime-art.js 的 SlimeArt（drawBody）。技能沿用最新版（封存 index newSlimeEntries）。",
+  "actions": {
+    "pounce": {
+      "name": "撲撞",
+      "durationSec": 2.6,
+      "notes": "蓄力壓扁 → 撲向玩家身體撞擊（真的撞上、接觸壓扁）→ 反作用力彈開"
+    },
+    "split": {
+      "name": "分裂",
+      "durationSec": 3.6,
+      "notes": "HP<50% 抖動施法 0.5 秒可打斷 → 身體從中間裂開、黏液絲拉開 → 1 慢慢變 2 弱史萊姆（弱史萊姆本身不掉寶）"
+    }
+  }
+}

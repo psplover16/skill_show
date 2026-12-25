@@ -1,0 +1,33 @@
+{
+  "id": "甲",
+  "name": "史萊姆王",
+  "role": "boss",
+  "tier": "boss",
+  "slug": "slime-king",
+  "family": "slime",
+  "renderer": "SlimeArt",
+  "rendering": "programmatic",
+  "notes": "綠色配色定版（王體 #57c94e→#2e8f3a 漸層＋王冠），程式繪製、無 sprite 圖集；renderer 為 families/slime/slime-art.js 的 SlimeArt（drawBody king:true、drawTongue 綠舌）。技能沿用最新版（封存 index newSlimeEntries）；王不會分裂。",
+  "actions": {
+    "tongue": {
+      "name": "舌頭攻擊",
+      "durationSec": 2.5,
+      "notes": "普通攻擊：張嘴伸出與身體同色調的綠色舌頭，中距離抽打玩家軀幹（1.2 倍速，TONGUE_DUR=2.5）"
+    },
+    "kingjump": {
+      "name": "跳躍撞擊",
+      "durationSec": 3.0,
+      "notes": "壓扁蓄力 → 躍起以身體撞向主角（真的撞上）→ 主角微微擊退 → 王反作用力彈開"
+    },
+    "kingslam": {
+      "name": "跳躍重擊",
+      "durationSec": 3.8,
+      "notes": "腳部變大蓄力＋落地紅圈預警 → 躍至玩家上方腳回復正常 → 泰山壓頂、衝擊波範圍擊退"
+    },
+    "summon": {
+      "name": "消耗生命召喚",
+      "durationSec": 3.4,
+      "notes": "消耗自身生命（身體縮小），身旁鼓起長出弱史萊姆（召喚體不掉寶）"
+    }
+  }
+}

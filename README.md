@@ -3,10 +3,10 @@
 2D Roguelike 槍戰打寶遊戲的怪物美術展示與圖集交付 repo。
 
 ## 目前進度（2026-12-18）
-- 已完成美術：史萊姆、哥布林、亡靈、惡魔、機械、墮落精靈、吸血鬼、龍族（v2 整族重做完成）、深海（115 Tasks 完成，種族技能泡泡護盾）。
+- 已完成美術：史萊姆、哥布林、亡靈、惡魔、機械、墮落精靈、吸血鬼、龍族（v2 整族重做完成）、深海（115 Tasks 完成，種族技能泡泡護盾）、熔岩、虛空（11 家族 112 種全數納入，含哥布林馴狼者定版取回、史萊姆程式繪製 SlimeArt）。
 - 怪物展示：根目錄 `index.html`，分家族延遲載入，圖集在 `assets/`。
-- 單檔展示頁（圖片內嵌、直接用瀏覽器開啟即可看，不需 server）：[深海](showcase/deepsea.html)、[龍族](showcase/dragon.html)、[哥布林](showcase/goblin.html)。
-- 尚未完成新版美術，依序為：熔岩、虛空。
+- 單檔展示頁（圖片內嵌、直接用瀏覽器開啟即可看，不需 server）：[史萊姆](showcase/slime.html)、[深海](showcase/deepsea.html)、[龍族](showcase/dragon.html)、[哥布林](showcase/goblin.html)、[熔岩](showcase/lava.html)、[虛空](showcase/void.html)。有新／舊兩版模型的怪物兩版都保留，新版標「新版（建議選用）」排前並加徽章，舊版標「舊版（保留參考）」，請選用新版。
+- 全部家族完成；虛空待逐隻驗收與移動定版（見 docs/STATUS.md）。
 - 吸血鬼已定案正式取代獸人，獸人移除、不再開發。
 - 墮落精靈與吸血鬼已完成，技能詳細、美術要求與全部 Tasks 見 `docs/ELF_SDD_PLAN.md`、`docs/VAMPIRE_SDD_PLAN.md`。
 - 已完成家族不要重做；只在負責人明確要求修正時才改。
@@ -27,7 +27,7 @@
 - `docs/亡靈死亡復活動畫串接規格.md` — 亡靈死亡／復活拆分與播放時間
 - `monster-data/monsters.json` — 全部家族怪物名單（id/名稱/角色/強弱）
 - `index.html` + `assets/` — 目前怪物展示（延遲載入版）
-- `showcase/` — 單家族單檔展示頁（圖片內嵌）：`deepsea.html`、`dragon.html`、`goblin.html`，clone 後直接開啟；由 `tools/build-<家族>-showcase.py` 產生，更新圖集後重跑 builder 並覆寫此處
+- `showcase/` — 單家族單檔展示頁（圖片內嵌）：`slime.html`、`deepsea.html`、`dragon.html`、`goblin.html`、`lava.html`、`void.html`，clone 後直接開啟；由 `tools/build-<家族>-showcase.py` 產生，更新圖集後重跑 builder 並覆寫此處
 - `families/<family>/<monster-id>/` — 各家族原始交付（圖集、monster.json、對照圖與候選版本）
 - `tools/` — 圖集製作與檢查工具範本；單一家族展示頁用 `tools/build-<家族>-showcase.py` 產生（墮落精靈為範例，見 `docs/SDD_WORKFLOW.md`），不要自創版式或每次重作
 
