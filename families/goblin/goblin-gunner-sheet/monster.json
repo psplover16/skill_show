@@ -24,7 +24,8 @@
         "atlas-768x96",
         "atlas-768x96",
         "atlas-768x96"
-      ]
+      ],
+      "unselected": true
     },
     "rally": {
       "name": "rally",
@@ -63,6 +64,74 @@
         "shoot",
         "shoot"
       ]
+    },
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle"
+      ]
+    },
+    "projectile-bullet": {
+      "name": "projectile-bullet",
+      "atlas": "atlas-projectile-bullet-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.5,
+      "loop": true,
+      "phases": [
+        "projectile-bullet",
+        "projectile-bullet",
+        "projectile-bullet",
+        "projectile-bullet",
+        "projectile-bullet",
+        "projectile-bullet",
+        "projectile-bullet",
+        "projectile-bullet"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "shoot-combined": {
+      "name": "shoot-combined",
+      "atlas": "atlas-shoot-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "shoot-combined",
+        "shoot-combined",
+        "shoot-combined",
+        "shoot-combined",
+        "shoot-combined",
+        "shoot-combined",
+        "shoot-combined",
+        "shoot-combined"
+      ],
+      "combined": {
+        "action": "shoot",
+        "projectile": "projectile-bullet",
+        "releaseFrame": 3,
+        "spawn": [
+          290,
+          150
+        ]
+      },
+      "releaseFrame": 3,
+      "pendingIntegration": true,
+      "notes": "combined待整合：shoot無src，builder無法重建shoot故跳過combined；待shoot src補齊或builder支援讀舊圖集後整合。"
     }
   }
 }

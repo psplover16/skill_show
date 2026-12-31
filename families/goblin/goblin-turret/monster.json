@@ -1,0 +1,77 @@
+{
+  "id": "goblin-turret",
+  "name": "哥布林炮台",
+  "family": "goblin",
+  "role": "子單位",
+  "tier": "子單位",
+  "frameSize": 384,
+  "points": 0,
+  "slug": "goblin-turret",
+  "notes": "哥布林工程師部署的子單位炮台：木鐵土棕小炮台、雙輪、短炮管朝右。固定不移動，持續15秒、最多2座。",
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "炮口朝右待機",
+        "炮口微抬",
+        "呼吸燈亮起",
+        "炮口微轉",
+        "炮口朝右待機",
+        "炮口微降",
+        "呼吸燈熄滅",
+        "炮口微轉回正"
+      ]
+    },
+    "attack": {
+      "name": "攻擊 開炮",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.84,
+      "loop": false,
+      "releaseFrame": 4,
+      "releaseTimeSec": 0.315,
+      "projectile": {
+        "spawn": [
+          320,
+          170
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      },
+      "phases": [
+        "炮口朝右待機",
+        "炮管後縮蓄力",
+        "炮管前推",
+        "開炮炮口火光",
+        "炮管後座",
+        "炮管回正冒煙",
+        "煙霧散去",
+        "炮口朝右待機"
+      ]
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.68,
+      "loop": false,
+      "phases": [
+        "炮台完好待機",
+        "冒煙受損",
+        "炮管下垂傾斜",
+        "整座傾倒",
+        "倒地冒煙消散",
+        "碎片往左上飄",
+        "只剩少量碎片",
+        "全空"
+      ]
+    }
+  }
+}

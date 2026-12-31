@@ -1,0 +1,206 @@
+{
+  "id": "goblin-flamer",
+  "name": "哥布林火焰兵",
+  "family": "goblin",
+  "role": "遠程（火）",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 7,
+  "slug": "goblin-flamer-sheet",
+  "notes": "高等7點。深綠不帶黃、土棕防火圍裙、背銅製燃料罐、雙手持火焰噴射槍、護目鏡。普攻噴小火球（釋放格5），技能火焰噴射扇形。rally左手號角右手扶噴槍。死亡前趴燃料罐冒煙消散不爆炸。",
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "站立",
+        "吸氣",
+        "胸起",
+        "吸滿",
+        "吐氣",
+        "肩落",
+        "呼盡",
+        "回正"
+      ]
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "跨步",
+        "承重",
+        "交會",
+        "前伸",
+        "換腳跨步",
+        "承重",
+        "交會",
+        "前伸"
+      ]
+    },
+    "move-b": {
+      "name": "move-b",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.64,
+      "loop": true,
+      "phases": [
+        "落地",
+        "壓縮",
+        "騰空抬膝",
+        "前伸",
+        "換腳落地",
+        "壓縮",
+        "騰空抬膝",
+        "前伸"
+      ]
+    },
+    "move-c": {
+      "name": "move-c",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.72,
+      "loop": true,
+      "phases": [
+        "負重短步",
+        "承重",
+        "碎步交會",
+        "前伸",
+        "換腳短步",
+        "承重",
+        "碎步交會",
+        "前伸"
+      ]
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.9,
+      "loop": false,
+      "phases": [
+        "站立",
+        "舉槍瞄準",
+        "引火",
+        "蓄壓",
+        "釋放小火球",
+        "後座收槍",
+        "放低噴槍",
+        "回站立"
+      ],
+      "releaseFrame": 5
+    },
+    "projectile-fireball": {
+      "name": "projectile-fireball",
+      "atlas": "atlas-projectile-fireball-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.6,
+      "loop": true,
+      "phases": [
+        "火球飛行",
+        "火舌上捲",
+        "拖尾",
+        "旋轉",
+        "火球飛行",
+        "火舌下捲",
+        "拖尾最長",
+        "收束"
+      ],
+      "align": "center"
+    },
+    "attack-combined": {
+      "name": "attack-combined",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 0.9,
+      "loop": false,
+      "phases": [
+        "站立",
+        "舉槍瞄準",
+        "引火",
+        "蓄壓",
+        "釋放小火球",
+        "火球飛行",
+        "火球飛行",
+        "火球飛行"
+      ],
+      "combined": {
+        "action": "attack",
+        "projectile": "projectile-fireball",
+        "releaseFrame": 5,
+        "spawn": [
+          290,
+          170
+        ]
+      }
+    },
+    "skill-flame": {
+      "name": "skill-flame",
+      "atlas": "atlas-skill-flame-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "站立",
+        "舉槍引火",
+        "點火",
+        "火焰變大",
+        "扇形展開",
+        "全開噴射",
+        "持續噴射",
+        "持續噴射",
+        "持續噴射",
+        "收火變小",
+        "殘焰冒煙",
+        "收槍"
+      ]
+    },
+    "rally": {
+      "name": "rally",
+      "atlas": "atlas-rally-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "站立持號角",
+        "舉號角",
+        "就口吸氣",
+        "鼓腮起吹",
+        "吹響",
+        "高潮吹奏",
+        "持續吹奏",
+        "持續吹奏",
+        "第二聲",
+        "放下號角",
+        "喘息",
+        "回站立"
+      ]
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.0,
+      "loop": false,
+      "phases": [
+        "站立",
+        "受擊踉蹌",
+        "前撲",
+        "跌倒",
+        "手膝觸地",
+        "趴倒",
+        "屍體冒煙",
+        "開始消散",
+        "半消散",
+        "碎片煙霧",
+        "殘煙",
+        "空"
+      ]
+    }
+  }
+}

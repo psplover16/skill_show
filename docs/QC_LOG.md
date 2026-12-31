@@ -174,3 +174,27 @@
 - Pages：index 131 條目，新增史萊姆家族 2 條目＋馴狼者；regen 新版 12 隻改「新版（建議選用）」排舊版前＋徽章，舊版「舊版（保留參考）」兩版保留；熔火射手 regen 補登、lava-archer／lava-obsidian-knight slug 重複修正；showcase lava／void／goblin／slime 同步標示與補齊。
 - 自我測試（本機 HTTP 實際載入）：index 131 條目 1497 動作、1491 張圖集 fetch＋解碼全過、0 失敗（史萊姆 6 動作為程式繪製，SlimeArt 載入驗證）；showcase goblin 45 圖、lava 153 圖、void 174 圖內嵌解碼全過、slime 單檔程式繪製。測試發現哥布林槍手 atlas-768x96 格尺寸誤標 384，已修 96 scale 至 384。
 - 誠實瑕疵：showcase/lava.html、void.html 新版條目只有標示＋徽章、未內嵌 regen 圖集（actions 空），新版實際圖請看 index 主展示或 repo regen 資料；史萊姆 monster.json 未寫 points／frameSize（程式繪製無格子規格）；馴狼者死亡末格非全空（定版原樣未改）。
+
+## 哥布林高等4隻＋補動作（2027-01-01，第1批第一家族）
+- 新增高等：工程師（idle/move-a/b/c/attack丟齒輪釋放格5/deploy部署炮台/rally/death12＋炮台子單位idle/attack釋放格4/death）、毒藥師（idle/move-a/b/c/attack釋放格5/skill-poison釋放格6/projectile-poison/combined/rally/death）、重錘手（idle/move-a/b/c/attack橫掃接觸格5/skill-hammer砸地接觸格6/rally/death）、火焰兵（idle/move-a/b/c/attack釋放格5/projectile-fireball/combined/skill-flame12扇形/rally/death）。深綠不帶黃、土棕服裝，移動A暫定定版B/C未選保留。
+- 補動作：槍手idle384重做（舊atlas-768x96保留標unselected）＋子彈投射物（shoot-combined待整合：shoot無src，monster.json已登錄pendingIntegration）、刀手旋風斬12、薩滿skill-totem＋圖騰子單位idle/death＋綠白粒子特效、投石手石頭、吹箭手普通/毒箭、小賊背刺消失12、盾兵黃盾圖示、狂戰士紅臉圖示；軍閥散彈投射物版既有核對登錄無誤。舊圖集md5 48檔未變動。
+- 量測：邊距L/T/R>=25 assert全過；anchor maxStep多數<=1px。超標：工程師attack4.6/death22.9、毒藥師skill6.4/death28.3、重錘move-b10.5/attack4.9/death5.4、火焰skill-flame32.5(含火焰質心)/death23.2、小賊backstab7.4(突刺位移)——多為釋放/跌倒/突刺姿勢位移或邊距夾限，屍體定格頭不動、末格全空。
+- 重生：毒藥師attack1/rally3/projectile2、重錘concept1/attack2/rally1/move-b1/skill1、火焰projectile1/move-b1、盾圖示1。
+- 誠實瑕疵：工程師號角在move/rally首末格不明顯、attack第3格兩支扳手、deploy炮口淡粉殘留、death第11格近空；毒藥師rally整體小idle約7-12%、move-b騰空不明顯；重錘attack第5/6格雙手同點、白殘影粉spill、death碎片方形帶粉、idle呼吸小；火焰skill-flame身體左移約10px略小、rally號角第2格才出現；圖示icon-shield/rage去背無法半透明為實心，遊戲端自設alpha；背刺第6格偏灰白；薩滿部署圖騰小尺寸示意。
+- 展示：showcase/goblin-*-v2-p1.html共14頁（384原尺寸、格數顯示、秒數input、暫停/重新播放、複製全部秒數、單頁<2.5MB），headless Chromium逐頁截圖實測14頁全開、動畫格數推進正常。builder tools/build-goblin.py（int32去背、錨點平移檢查）、tools/build-goblin-showcase.py。
+
+## 亡靈高等4隻＋補動作（2027-01-01，第1批第二家族）
+- 新增高等：縫合巨屍（idle/move-a/b/c/attack接觸格6/skill-heavy縫合重擊接觸格6/racial12＋derived純死亡8/純復活8/連續16）、骨獸騎兵（idle/move-a/b/c/attack骨槍刺接觸格6/skill-charge衝撞接觸格7/racial＋derived三支，右手槍左手韁）、屍爆者（idle/move-a/b/c/attack接觸格6/racial死亡1觸發重生12/death2粉身碎骨12末格全空/effect-explosion爆炸拆解12/explosion-combined合成＋derived三支）、骨龍幼體（idle/move-a/b/c/attack俯衝抓接觸格6/skill-bone-breath釋放格5/effect-bone-shards骨片拆解/bone-breath-combined三版/racial＋derived三支，飛行align center）。淺青藍＋灰白骨色，移動A暫定B/C未選保留。
+- 補動作核對（清單第5節亡靈）：怨靈吸魂新增effect-soul-wave半透明音波拆解8＋soul-drain-combined合成（attack共用）；骷髏劍士二連斬快速攻擊不補、亡靈法師靈魂彈共用不補、亡靈騎士槍衝共用move+普攻不補、骸骨巨像砸地用普攻不補、巫妖冰霜新星/賦予復活既有不補（冰凍異常表示身體淺藍+腳底冰結歸第7節，未在本批施工）。舊圖集md5 135檔未變動。
+- 量測：邊距L/T/R>=25 assert全過（合成預覽除外）；anchor maxStep多數<=1px。超標多為姿勢位移：縫合racial43.2（倒地/屍堆）、move-c1.9；騎兵attack18.3（刺擊格軀幹帶槍）、racial5.8；屍爆attack10.7（撲抓）、racial3.5；骨龍move-a/attack8.3（首格idle複製）、move-c15.6（俯衝）、skill24.4（仰頭）、racial24（重組散件）。
+- 重生：縫合idle1/move-c2/attack2/skill-heavy2；騎兵idle2/move-b1/racial1；屍爆death2 1；骨龍idle1/skill1(保留首版)/effect1/racial1。
+- 誠實瑕疵：縫合四臂遮擋——move-c第1/2格只見三臂、attack第6格下雙臂被軀幹遮、skill-heavy第2/5/6/7格三拳可數（四拳合併）、racial第5格完整趴屍非屍塊堆、第11格雙腳離地、胸口十字偏斜；騎兵attack首格(idle複製)較其他格大、idle呼吸細微、move-c左手握韁被斗篷遮、racial掉落骨槍尖微跨格；屍爆move-a左右交替感弱、racial第5格屍堆多顆頭骨、death2第7格消散慢；骨龍skill第5格骨片近格界、racial第7格分離頭骨第8格翼膜碎片；怨靈音波第8格火星去背後近空、合成第2格左邊距24（既有attack圖集原樣）。
+- 展示：showcase/undead-undead-*-v2-p1.html共5頁（縫合10招/騎兵10招/屍爆12招/骨龍12招/怨靈9招，384原尺寸、格數、秒數、暫停/重新播放、單頁<2.5MB），headless Chromium逐頁截圖+DOM實測5頁全開、格數推進正常。builder tools/build-undead-v2.py（derived死亡/復活拆分、overlay合成、--only補動作）、tools/build-undead-showcase.py。
+
+## 惡魔高等4隻（2027-01-01，第1批第三家族）
+- 新增高等：鎖鏈獄卒（idle/move-a/b/c/attack鎖鏈橫掃接觸格6/skill-chain拖拽釋放格5/projectile-chain/skill-chain-combined/racial地獄火12/death12）、夢魘魔（idle/move-a/b/c漂浮/attack暗影彈釋放格5/projectile-shadow/attack-combined/skill-gaze凝視12/effect-gaze拆解/racial/death）、地獄熔爐獸（idle/move-a/b/c四足/attack噴火球釋放格5/projectile-fireball/attack-combined/skill-summon熔爐召喚12/effect-summon噴火拆解/racial/death；小惡魔用既有demon-imp素材）、冥河擺渡魔（idle/move-a/b/c/attack冥燈光球釋放格5/projectile-lantern-orb/attack-combined/skill-vortex漩渦12/effect-vortex拆解/racial/death；右篙左燈定版）。正紅＋黑、骨白角爪，移動A暫定定版B/C未選保留。
+- 補動作核對（清單第5節惡魔）：中等/菁英/Boss技能模板全標既有，無補動作。預警格登錄（遊戲端跳過/不顯示、舊圖集不動）：深淵魔將arrow-rain落地紅圈、地獄犬attack第3格直線紅線、狙擊惡魔snipe第4-7格瞄準紅線、重裝騎士flame-charge路徑預警。舊圖集md5 118檔未變動。
+- 量測：邊距L/T/R>=25 assert全過（合成預覽除外）；anchor maxStep多數<=1px。超標多為姿勢位移/邊距夾限：獄卒attack20.5（接觸格右邊距25夾限左跳）、death20.9、move-b4.7；夢魘death25.7/skill-gaze17.3/attack14.7/move-c12.8（寬姿勢格左邊距夾限右偏）；熔爐獸racial15.9（第7-8格地面火寬、右邊距25夾限左跳約16px，兩次重生修錨點定妝變差棄用保留）；擺渡魔racial13.1（地面火入軀幹量測帶）、attack10.7（前撲）、death9.9。
+- 重生：獄卒move-a2/skill-chain2/attack1/projectile1；夢魘move-c2/projectile1/racial1/death1/move-a1；熔爐獸move-a1/move-c1/attack1/skill-summon1/effect1（racial試重生2棄用）；擺渡魔move-b1/projectile1/skill-vortex1/attack1/effect1。
+- 誠實瑕疵：獄卒移動三版近腿始終領先未真正交替、attack接觸格鐵鉤被火花蓋、death第11格全空消散提早、racial第4格垂鏈像小鉤、idle呼吸小；夢魘effect-gaze第10-12格全空收尾 abrupt、skill-gaze眼光暈粉紅被去背削弱、racial本體高idle約9%、combined霧彈大於手上霧彈；熔爐獸跨動作大小差約一成（idle大、move-c小）、combined第8格投射物飛出合成畫布裁切；擺渡魔death第11格全空、第4格撲跳感、racial/move-b冥燈框弱、move-a第7格小紅碎片、右手握篙多格被斗篷遮。
+- 展示：showcase/demon-demon-*-v2-p1.html共4頁（獄卒10招1.39MB/夢魘11招1.03MB/熔爐獸11招1.93MB/擺渡魔11招1.75MB，384原尺寸、格數、秒數、暫停/重新播放、單頁<2.5MB），headless Chromium逐頁截圖+DOM實測4頁全開、格數推進正常。builder tools/build-demon-v2.py、tools/build-demon-showcase.py。

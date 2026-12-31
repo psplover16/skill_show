@@ -1,0 +1,316 @@
+{
+  "id": "undead-corpse-bomber",
+  "name": "屍爆者",
+  "family": "undead",
+  "role": "近戰",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "undead-corpse-bomber",
+  "notes": "高等（火，近戰）。臃腫脹氣殭屍，灰白淺青藍屍皮、肚腹巨大脹起、皮膚火橙色裂紋透出內部火光、青色眼火、破爛深青布衣、雙臂垂落、無武器。被動屍爆：死亡爆炸半徑90造成自身最大生命80%範圍傷害，先爆炸再復活，復活後死亡不重複爆炸；巫妖賦予復活不給屍爆者（唯一例外）。三段動畫：racial死亡1觸發重生（爆炸本體不畫大特效，爆炸另拆effect-explosion疊加合成預覽explosion-combined）、death2粉身碎骨無法重生。普攻雙爪抓撲接觸格6。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 搖晃步行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "站立呼吸",
+        "吸氣肚腹脹大",
+        "肚腹脹至最大裂紋最亮",
+        "吐氣肚腹微縮",
+        "肚腹縮至最小上身前傾",
+        "吸氣肚腹脹大",
+        "肚腹脹至最大裂紋亮起",
+        "吐氣回站立"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 搖晃步行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "右腳前踏身體右搖",
+        "重心下沉雙腿交會",
+        "左腳前踏身體左搖",
+        "重心下沉雙腿交會",
+        "右腳前踏身體右搖",
+        "重心下沉雙腿交會",
+        "左腳前踏身體左搖",
+        "雙腿交會身體上抬"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 拖步前行",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.26,
+      "loop": true,
+      "phases": [
+        "上身前傾右腳拖步",
+        "重心前移雙腿交會",
+        "左腳拖步前伸",
+        "雙腿交會身體下沉",
+        "右腳拖步前伸",
+        "雙腿交會重心前移",
+        "左腳拖步前伸",
+        "雙腿交會身體微抬"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 小跑顛簸",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.84,
+      "loop": true,
+      "phases": [
+        "右腳落地顛簸下沉肚腹下晃",
+        "蹬地上抬雙腿交會肚腹上晃",
+        "左腳落地顛簸下沉",
+        "蹬地騰空雙腿交會",
+        "右腳落地顛簸下沉",
+        "蹬地上抬雙腿交會",
+        "左腳落地顛簸下沉",
+        "蹬地騰空"
+      ]
+    },
+    "attack": {
+      "name": "普攻 雙爪抓撲",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "contactFrame": 6,
+      "contactTimeSec": 0.7,
+      "phases": [
+        "站立準備",
+        "壓低蓄勢雙爪後拉",
+        "蓄勢頂點雙爪高舉",
+        "前傾雙爪撲出",
+        "雙爪全力前撲",
+        "接觸・雙爪抓撲最遠",
+        "踉蹌收勢",
+        "回站立"
+      ]
+    },
+    "racial": {
+      "name": "種族 死亡1觸發重生",
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "站立",
+        "顫抖肚腹脹大",
+        "跪倒裂紋亮起",
+        "倒地火光迸發",
+        "焦黑屍堆",
+        "靈魂火升起",
+        "屍塊浮起",
+        "半重組蹲姿",
+        "肚腹重脹",
+        "蹲姿落地",
+        "起身",
+        "站立"
+      ]
+    },
+    "death2": {
+      "name": "死亡2 粉身碎骨無法重生",
+      "atlas": "atlas-death2-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "站立",
+        "肚腹脹大",
+        "裂紋遍布",
+        "爆裂四散",
+        "碎塊飛散",
+        "碎塊落地",
+        "碎片消散",
+        "少量碎片",
+        "幾片碎片",
+        "零星火星",
+        "最後火星",
+        "全空"
+      ]
+    },
+    "effect-explosion": {
+      "name": "特效 爆炸",
+      "atlas": "atlas-effect-explosion-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.2,
+      "loop": false,
+      "effect": true,
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        192
+      ],
+      "phases": [
+        "火星聚集",
+        "小火球燃起",
+        "火球脹大碎骨飛出",
+        "火球膨脹",
+        "爆炸最大碎骨四散",
+        "火球破裂",
+        "火焰減弱碎片外飛",
+        "殘火碎骨散布",
+        "少量火舌火星",
+        "零星火星碎片",
+        "最後火星",
+        "全空"
+      ]
+    },
+    "death": {
+      "name": "死亡（derived）",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "phases": [
+        "站立",
+        "顫抖脹大",
+        "跪倒裂紋亮起",
+        "倒地火光迸發",
+        "焦黑屍堆",
+        "焦黑屍堆",
+        "焦黑屍堆",
+        "焦黑屍堆"
+      ]
+    },
+    "revive": {
+      "name": "復活（derived）",
+      "atlas": "atlas-revive-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.8,
+      "loop": false,
+      "derived": {
+        "from": "racial",
+        "order": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      },
+      "phases": [
+        "焦黑屍堆",
+        "靈魂火升起",
+        "屍塊浮起",
+        "半重組蹲姿",
+        "蹲姿落地",
+        "起身",
+        "站立",
+        "站立"
+      ]
+    },
+    "death-revive": {
+      "name": "死亡＋復活（連續 derived）",
+      "atlas": "atlas-death-revive-6144x384.png",
+      "frames": 16,
+      "durationSec": 3.2,
+      "loop": false,
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      },
+      "phases": [
+        "站立",
+        "顫抖脹大",
+        "跪倒裂紋亮起",
+        "倒地火光迸發",
+        "焦黑屍堆",
+        "焦黑屍堆",
+        "焦黑屍堆",
+        "焦黑屍堆",
+        "焦黑屍堆",
+        "靈魂火升起",
+        "屍塊浮起",
+        "半重組蹲姿",
+        "蹲姿落地",
+        "起身",
+        "站立",
+        "站立"
+      ]
+    },
+    "explosion-combined": {
+      "name": "屍爆合成預覽",
+      "atlas": "atlas-explosion-combined-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "combined": {
+        "type": "overlay",
+        "action": "racial",
+        "effect": "effect-explosion"
+      },
+      "phases": [
+        "站立",
+        "顫抖脹大",
+        "跪倒裂紋亮起",
+        "倒地火光迸發＋爆炸特效",
+        "焦黑屍堆",
+        "靈魂火升起",
+        "屍塊浮起",
+        "半重組蹲姿",
+        "肚腹重脹",
+        "蹲姿落地",
+        "起身",
+        "站立"
+      ]
+    }
+  }
+}

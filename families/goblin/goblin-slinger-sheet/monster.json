@@ -63,6 +63,28 @@
         "rally",
         "rally"
       ]
+    },
+    "projectile-stone": {
+      "name": "projectile-stone",
+      "atlas": "atlas-projectile-stone-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "projectile-stone",
+        "projectile-stone",
+        "projectile-stone",
+        "projectile-stone",
+        "projectile-stone",
+        "projectile-stone",
+        "projectile-stone",
+        "projectile-stone"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
     }
   }
 }

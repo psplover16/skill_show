@@ -80,6 +80,30 @@
         "walk",
         "walk"
       ]
+    },
+    "skill-backstab": {
+      "name": "skill-backstab",
+      "atlas": "atlas-skill-backstab-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.8,
+      "loop": false,
+      "phases": [
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab",
+        "skill-backstab"
+      ],
+      "contactFrame": 10,
+      "contactTimeSec": 1.35,
+      "idleFirst": false
     }
   }
 }

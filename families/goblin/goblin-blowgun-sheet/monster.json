@@ -63,6 +63,50 @@
         "rally",
         "rally"
       ]
+    },
+    "projectile-arrow": {
+      "name": "projectile-arrow",
+      "atlas": "atlas-projectile-arrow-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.5,
+      "loop": true,
+      "phases": [
+        "projectile-arrow",
+        "projectile-arrow",
+        "projectile-arrow",
+        "projectile-arrow",
+        "projectile-arrow",
+        "projectile-arrow",
+        "projectile-arrow",
+        "projectile-arrow"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "projectile-poison-arrow": {
+      "name": "projectile-poison-arrow",
+      "atlas": "atlas-projectile-poison-arrow-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.5,
+      "loop": true,
+      "phases": [
+        "projectile-poison-arrow",
+        "projectile-poison-arrow",
+        "projectile-poison-arrow",
+        "projectile-poison-arrow",
+        "projectile-poison-arrow",
+        "projectile-poison-arrow",
+        "projectile-poison-arrow",
+        "projectile-poison-arrow"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
     }
   }
 }

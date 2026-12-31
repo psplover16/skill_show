@@ -1,0 +1,172 @@
+{
+  "id": "goblin-hammer",
+  "name": "哥布林重錘手",
+  "family": "goblin",
+  "role": "近戰",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 7,
+  "slug": "goblin-hammer-sheet",
+  "notes": "高等土屬近戰。壯碩深綠哥布林、土棕皮甲、雙手持巨大石頭重錘（錘頭石材綁繩）、腰間號角。普攻橫掃接觸格5；技能重錘砸地接觸格6（180%傷害暈眩1.5秒）；種族rally單手扶錘左手吹號角。",
+  "actions": {
+    "idle": {
+      "name": "待機 扛錘呼吸",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "扛錘站立",
+        "吸氣胸起",
+        "肩膀微抬",
+        "吸氣最高",
+        "開始呼氣",
+        "肩膀下降",
+        "呼氣將盡",
+        "接近起始"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 扛錘步行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "右腳前踏",
+        "重心前移",
+        "雙腿交會",
+        "左腳前踏",
+        "右腳後蹬",
+        "雙腿交會",
+        "右腳前踏",
+        "回到起始步"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 拖錘小跑",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.96,
+      "loop": true,
+      "phases": [
+        "拖錘前傾起跑",
+        "右腳蹬地",
+        "騰空前衝",
+        "左腳落地",
+        "拖錘碎石",
+        "右腳落地",
+        "騰空前衝",
+        "回到起始步"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 抱錘快走",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.88,
+      "loop": true,
+      "phases": [
+        "抱錘右腳前踏",
+        "重心前移",
+        "雙腿交會",
+        "左腳前踏",
+        "抱錘晃動",
+        "雙腿交會",
+        "右腳前踏",
+        "回到起始步"
+      ]
+    },
+    "attack": {
+      "name": "普攻 橫掃",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.2,
+      "loop": false,
+      "phases": [
+        "扛錘起勢",
+        "扭腰後拉",
+        "蓄勢拉滿",
+        "開始橫掃",
+        "橫掃接觸",
+        "跟隨收勢",
+        "收回重錘",
+        "扛回肩上"
+      ],
+      "contactFrame": 5,
+      "contactTimeSec": 0.6
+    },
+    "skill-hammer": {
+      "name": "技能 重錘砸地",
+      "atlas": "atlas-skill-hammer-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "phases": [
+        "扛錘起勢",
+        "高舉過頭",
+        "蹲身蓄力",
+        "跳起最高",
+        "空中下砸",
+        "砸地接觸",
+        "震波碎石",
+        "拔錘起身"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 1.0
+    },
+    "rally": {
+      "name": "種族 群起吹號角",
+      "atlas": "atlas-rally-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "扶錘站立",
+        "左手取號角",
+        "舉號角近嘴",
+        "深吸一口氣",
+        "開始吹號角",
+        "號角聲擴散",
+        "用力吹響",
+        "聲波最強",
+        "持續吹號角",
+        "號角聲減弱",
+        "放下號角",
+        "扶錘站立"
+      ]
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "扛錘站立",
+        "踉蹌後退",
+        "單膝跪地",
+        "身體前傾",
+        "雙手撐地",
+        "向前趴倒",
+        "完全趴地錘落地",
+        "開始消散",
+        "碎片飄散",
+        "身體半消散",
+        "幾乎消失",
+        "完全消失"
+      ]
+    }
+  },
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 扛錘步行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+}

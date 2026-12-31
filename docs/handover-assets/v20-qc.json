@@ -1,0 +1,192 @@
+{
+ "cycle_start_frame": 46,
+ "cycle_end_frame_exclusive": 75,
+ "period_frames": 29,
+ "fps": 24,
+ "cycle_seconds": 1.2083,
+ "playback_note": "original slow-walk period 29 frames=1.2083s; GIF/page playback adjusted to normal 146ms/frame per instruction",
+ "samples": [
+  46,
+  50,
+  53,
+  57,
+  61,
+  64,
+  68,
+  71
+ ],
+ "ms_per_frame": 146,
+ "scale": 0.468,
+ "crop": [
+  90,
+  20,
+  630,
+  690
+ ],
+ "anchor_steps_px": [
+  0.19,
+  0.42,
+  0.6,
+  0.58,
+  0.36,
+  0.04,
+  0.45,
+  0.64
+ ],
+ "anchor_max_step_px": 0.64,
+ "frames_qc": [
+  {
+   "src_frame": 46,
+   "bbox_crop": [
+    62,
+    34,
+    501,
+    653
+   ],
+   "char_h_src": 620,
+   "char_w_src": 440,
+   "anchor_shift_x": -3,
+   "char_h": 290,
+   "char_w": 206,
+   "margin_l": 91,
+   "margin_r": 87,
+   "margin_t": 82,
+   "baseline_y": 371,
+   "anchor_x": 198.24
+  },
+  {
+   "src_frame": 50,
+   "bbox_crop": [
+    82,
+    30,
+    497,
+    647
+   ],
+   "char_h_src": 618,
+   "char_w_src": 416,
+   "anchor_shift_x": -4,
+   "char_h": 290,
+   "char_w": 195,
+   "margin_l": 99,
+   "margin_r": 90,
+   "margin_t": 80,
+   "baseline_y": 369,
+   "anchor_x": 198.43
+  },
+  {
+   "src_frame": 53,
+   "bbox_crop": [
+    75,
+    18,
+    493,
+    647
+   ],
+   "char_h_src": 630,
+   "char_w_src": 419,
+   "anchor_shift_x": -1,
+   "char_h": 296,
+   "char_w": 196,
+   "margin_l": 99,
+   "margin_r": 89,
+   "margin_t": 74,
+   "baseline_y": 369,
+   "anchor_x": 198.85
+  },
+  {
+   "src_frame": 57,
+   "bbox_crop": [
+    40,
+    20,
+    485,
+    643
+   ],
+   "char_h_src": 624,
+   "char_w_src": 446,
+   "anchor_shift_x": 0,
+   "char_h": 293,
+   "char_w": 209,
+   "margin_l": 84,
+   "margin_r": 91,
+   "margin_t": 75,
+   "baseline_y": 367,
+   "anchor_x": 198.25
+  },
+  {
+   "src_frame": 61,
+   "bbox_crop": [
+    24,
+    34,
+    509,
+    655
+   ],
+   "char_h_src": 622,
+   "char_w_src": 486,
+   "anchor_shift_x": 2,
+   "char_h": 291,
+   "char_w": 228,
+   "margin_l": 78,
+   "margin_r": 78,
+   "margin_t": 82,
+   "baseline_y": 372,
+   "anchor_x": 198.83
+  },
+  {
+   "src_frame": 64,
+   "bbox_crop": [
+    38,
+    28,
+    479,
+    655
+   ],
+   "char_h_src": 628,
+   "char_w_src": 442,
+   "anchor_shift_x": 3,
+   "char_h": 294,
+   "char_w": 208,
+   "margin_l": 85,
+   "margin_r": 91,
+   "margin_t": 79,
+   "baseline_y": 372,
+   "anchor_x": 198.47
+  },
+  {
+   "src_frame": 68,
+   "bbox_crop": [
+    73,
+    14,
+    483,
+    654
+   ],
+   "char_h_src": 641,
+   "char_w_src": 411,
+   "anchor_shift_x": 2,
+   "char_h": 300,
+   "char_w": 193,
+   "margin_l": 101,
+   "margin_r": 90,
+   "margin_t": 73,
+   "baseline_y": 372,
+   "anchor_x": 198.43
+  },
+  {
+   "src_frame": 71,
+   "bbox_crop": [
+    74,
+    16,
+    485,
+    653
+   ],
+   "char_h_src": 638,
+   "char_w_src": 412,
+   "anchor_shift_x": 0,
+   "char_h": 298,
+   "char_w": 193,
+   "margin_l": 100,
+   "margin_r": 91,
+   "margin_t": 74,
+   "baseline_y": 371,
+   "anchor_x": 198.88
+  }
+ ],
+ "seam": "frame8 f71 -> frame1 f46; period lag 29 global min mean abs diff 9.59 (next lag 90=9.84, lag30=11.40); f46 vs f75 diff 2.17 downscaled"
+}

@@ -1,0 +1,219 @@
+{
+  "id": "undead-bone-beast-rider",
+  "name": "骨獸騎兵",
+  "family": "undead",
+  "role": "衝鋒",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "undead-bone-beast-rider",
+  "notes": "高等（金，衝鋒）。灰白骷髏騎士騎乘四足骨獸（骨獸灰白骨架、青色眼火、骨刺脊背、長骨尾），騎士淺青藍破損斗篷、青色眼火、右手持長骨槍、左手握韁繩永不碰槍。普攻騎士右手骨槍前刺（接觸格6，骨獸站定）；技能骨獸衝撞（接觸格7）；種族復活12格（散成骨堆後靈魂火重組騎乘）。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 小跑",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "騎乘待機",
+        "胸腔微張呼吸",
+        "呼吸最高點",
+        "吐氣放鬆",
+        "騎乘待機",
+        "胸腔微張呼吸",
+        "呼吸最高點",
+        "回待機收勢"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 小跑",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.84,
+      "loop": true,
+      "phases": [
+        "對角前踏",
+        "四足收攏通過",
+        "換對角前踏",
+        "四足收攏通過",
+        "對角前踏",
+        "四足收攏通過",
+        "換對角前踏",
+        "四足收攏通過"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 疾馳",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.7,
+      "loop": true,
+      "phases": [
+        "四足伸展騰空",
+        "前足下探",
+        "前足著地壓縮",
+        "後足蹬推",
+        "四足伸展騰空",
+        "前足下探",
+        "前足著地壓縮",
+        "後足蹬推"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 緩步",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "頭低下前踏",
+        "沉重前移",
+        "後足著地",
+        "後足前踏微沉",
+        "換前足前踏",
+        "沉重前移",
+        "後足著地",
+        "回緩步姿勢"
+      ]
+    },
+    "attack": {
+      "name": "普攻 骨槍前刺",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.0,
+      "loop": false,
+      "contactFrame": 6,
+      "contactTimeSec": 0.625,
+      "phases": [
+        "騎乘待機",
+        "骨槍後拉蓄勢",
+        "放平後拉極限",
+        "身體前傾前刺",
+        "骨槍幾乎刺滿",
+        "接觸・骨槍完全刺出",
+        "收槍回正",
+        "回騎乘待機"
+      ]
+    },
+    "skill-charge": {
+      "name": "技能 骨獸衝撞",
+      "atlas": "atlas-skill-charge-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "contactFrame": 7,
+      "contactTimeSec": 1.05,
+      "phases": [
+        "騎乘待機",
+        "下蹲蓄勢槍放平",
+        "躍起衝刺槍平舉",
+        "騰空衝刺",
+        "騰空衝刺拉長",
+        "前足下探煞停",
+        "接觸・撞擊煞停",
+        "回騎乘待機"
+      ]
+    },
+    "racial": {
+      "name": "種族 復活",
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "騎乘待機",
+        "顫抖",
+        "騎士滑落骨獸跪倒",
+        "散成骨堆",
+        "骨堆不動",
+        "靈魂火升起",
+        "骨塊浮起",
+        "骨獸半重組",
+        "騎士重組上背",
+        "蹲姿落地",
+        "起身站穩",
+        "騎乘待機"
+      ]
+    },
+    "death": {
+      "name": "純死亡",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "revive": {
+      "name": "純復活",
+      "atlas": "atlas-revive-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.8,
+      "loop": false,
+      "derived": {
+        "from": "racial",
+        "order": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      }
+    },
+    "death-revive": {
+      "name": "死亡＋復活（連續）",
+      "atlas": "atlas-death-revive-6144x384.png",
+      "frames": 16,
+      "durationSec": 3.2,
+      "loop": false,
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      }
+    }
+  }
+}

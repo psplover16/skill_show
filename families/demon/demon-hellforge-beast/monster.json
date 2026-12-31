@@ -1,0 +1,273 @@
+{
+  "id": "demon-hellforge-beast",
+  "name": "地獄熔爐獸",
+  "family": "demon",
+  "role": "遠程召喚輔助",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "demon-hellforge-beast",
+  "notes": "高等（遠程召喚輔助）。定妝：四足巨獸、正紅粗糙皮膚黑曜石甲片、骨白雙彎角與獠牙、背負黑鐵熔爐（側面圓形爐門、煙囪、熔岩橘爐火光）、粗大單一實心尾巴尾端火焰、四足骨白爪、黃色發光眼；避免洋紅/粉紅/紫紅。普攻張口噴熔岩火球釋放格5；種族地獄火前蹄跺地點燃地面火；技能熔爐召喚爐門開啟噴火火柱升起，不畫小惡魔本體，小惡魔用既有素材（demon-imp）由遊戲程式生成。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 四足步行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "站立呼吸",
+        "吸氣挺胸爐火漸亮",
+        "呼吸最高點尾焰變大",
+        "吐氣放鬆",
+        "站立呼吸",
+        "吸氣挺胸",
+        "呼吸最高點",
+        "吐氣回正"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 四足步行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "對角組A前踏接觸",
+        "四足交會通過重心下沉",
+        "對角組B前踏接觸",
+        "四足交會通過身體上抬",
+        "對角組A前踏接觸",
+        "四足交會通過重心下沉",
+        "對角組B前踏接觸",
+        "四足交會通過回首格"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 四足小跑",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.88,
+      "loop": true,
+      "phases": [
+        "對角組A落地",
+        "騰空收腿身體最高",
+        "對角組B落地",
+        "騰空收腿身體最高",
+        "對角組A落地",
+        "騰空收腿",
+        "對角組B落地",
+        "騰空回首格"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 低身疾走",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "低身伸展前腿前伸後腿後蹬",
+        "收腿聚集",
+        "低身壓縮對角組A著地",
+        "蹬地前衝",
+        "低身伸展",
+        "收腿聚集",
+        "低身壓縮對角組B著地",
+        "蹬地回首格"
+      ]
+    },
+    "attack": {
+      "name": "普攻 張口噴熔岩火球",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "站立準備嘴閉",
+        "頭後收張口喉部火光",
+        "張口熔岩球口中成形",
+        "頭前衝 火球至唇邊",
+        "釋放熔岩火球離口",
+        "閉口餘燼無火球",
+        "頭回正",
+        "站立收勢"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          300,
+          150
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      },
+      "idleFirst": false
+    },
+    "projectile-fireball": {
+      "name": "投射物 熔岩火球",
+      "atlas": "atlas-projectile-fireball-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.64,
+      "loop": true,
+      "phases": [
+        "脈衝",
+        "火冕擴大",
+        "熔岩裂紋增亮",
+        "火冕旋轉",
+        "最亮脈衝",
+        "旋轉持續",
+        "尾焰最長",
+        "回首格脈衝"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "attack-combined": {
+      "name": "普攻合成預覽 張口噴火球",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "combined": {
+        "action": "attack",
+        "projectile": "projectile-fireball",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          150
+        ]
+      },
+      "phases": [
+        "站立準備",
+        "蓄勢張口",
+        "火球成形",
+        "前衝",
+        "釋放格5火球離口",
+        "火球飛行",
+        "火球飛行收勢",
+        "站立收勢"
+      ]
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "站立受擊頭低",
+        "踉蹌前膝彎",
+        "前腿跪地胸下沉",
+        "側倒腿摺爐火變暗",
+        "倒地頭朝右尾焰變小",
+        "倒地熄火煙囪黑煙",
+        "身體開始消散餘燼左上飄",
+        "半消散單頭可辨",
+        "大半消散爐體碎裂",
+        "只剩餘燼灰燼碎片",
+        "最後幾點餘燼",
+        "全空"
+      ],
+      "idleFirst": false
+    },
+    "racial": {
+      "name": "種族 地獄火跺地",
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.8,
+      "loop": false,
+      "phases": [
+        "站立準備",
+        "近前腿抬起頭低",
+        "近前腿高舉爐火高漲",
+        "前腿快速下壓身體前傾",
+        "前爪跺地接觸裂紋火光",
+        "地面火點燃頭吼叫",
+        "地面火蔓延",
+        "地面火最高餘燼上升",
+        "火勢縮小抬頭",
+        "低火殘留前腿收回",
+        "餘燼消退站立",
+        "站立收勢無地面火"
+      ],
+      "contactFrame": 5,
+      "contactTimeSec": 0.6,
+      "idleFirst": false
+    },
+    "skill-summon": {
+      "name": "技能 熔爐召喚",
+      "atlas": "atlas-skill-summon-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.16,
+      "loop": false,
+      "phases": [
+        "站立爐門關閉",
+        "下蹲蓄勢爐火高漲",
+        "側面圓爐門開啟透火光",
+        "爐門全開火焰竄出",
+        "噴火頭吼叫",
+        "火柱升起餘燼螺旋",
+        "火柱最高火環繞爐",
+        "火柱旋轉火星落下",
+        "火柱縮小火焰收回",
+        "爐門開始關閉",
+        "爐門關閉餘燼沉降",
+        "站立收勢"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 0.9,
+      "releaseFrame": 6,
+      "releaseTimeSec": 0.9,
+      "idleFirst": false
+    },
+    "effect-summon": {
+      "name": "特效 召喚噴火柱火環",
+      "atlas": "atlas-effect-summon-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.16,
+      "loop": true,
+      "phases": [
+        "餘燼火環出現",
+        "火環擴大火焰竄起",
+        "短火柱升起",
+        "火柱增高旋轉",
+        "火柱增亮餘燼螺旋",
+        "火柱最高火星爆散",
+        "火柱旋捲",
+        "火柱收窄",
+        "火柱降低",
+        "低火環縮小",
+        "餘燼煙環",
+        "餘燼消散"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        300
+      ]
+    }
+  }
+}

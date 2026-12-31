@@ -1,0 +1,183 @@
+{
+  "id": "goblin-engineer",
+  "name": "哥布林工程師",
+  "family": "goblin",
+  "role": "輔助",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 7,
+  "slug": "goblin-engineer-sheet",
+  "notes": "高等（金，輔助）。深綠皮膚、護目鏡推額頭、土棕工裝、工具腰帶、背小工具箱、右手扳手左手空、腰間號角。普攻遠程140丟齒輪飛鏢（釋放格5）；技能部署炮台（子單位 goblin-turret）；種族技能吹號角（左手取號角、右手全程握扳手）。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 步行",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "站立呼吸",
+        "吸氣挺胸",
+        "呼吸最高點",
+        "吐氣放鬆",
+        "站立呼吸",
+        "吸氣挺胸",
+        "呼吸最高點",
+        "吐氣放鬆"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 步行",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "右腳前踏接觸",
+        "重心下沉",
+        "雙腿交會通過",
+        "身體上抬",
+        "左腳前踏接觸",
+        "重心下沉",
+        "雙腿交會通過",
+        "身體上抬"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 小跑",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.98,
+      "loop": true,
+      "phases": [
+        "右腳前踏接觸",
+        "下沉蓄力",
+        "雙腿交會通過",
+        "蹬地騰空上抬",
+        "左腳前踏接觸",
+        "下沉蓄力",
+        "雙腿交會通過",
+        "蹬地騰空上抬"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 抱工具箱快走",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.05,
+      "loop": true,
+      "phases": [
+        "抱箱右腳前踏",
+        "重心下沉",
+        "雙腿交會通過",
+        "身體上抬",
+        "抱箱左腳前踏",
+        "重心下沉",
+        "雙腿交會通過",
+        "身體上抬"
+      ]
+    },
+    "attack": {
+      "name": "普攻 丟齒輪飛鏢",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          300,
+          150
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      },
+      "phases": [
+        "站立準備",
+        "左手取齒輪",
+        "右手後拉蓄勢",
+        "右手前揮加速",
+        "釋放齒輪飛鏢",
+        "空手前伸跟隨",
+        "收手回正",
+        "站立收勢"
+      ]
+    },
+    "deploy": {
+      "name": "技能 部署炮台",
+      "atlas": "atlas-deploy-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "contactFrame": 6,
+      "contactTimeSec": 0.875,
+      "phases": [
+        "站立準備",
+        "彎腰下蹲",
+        "蹲下伸手向前",
+        "放下摺疊炮台",
+        "炮台展開支架",
+        "炮台成形調整",
+        "起身後退半步",
+        "站立完成"
+      ]
+    },
+    "rally": {
+      "name": "種族 吹號角",
+      "atlas": "atlas-rally-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.1,
+      "loop": false,
+      "phases": [
+        "站立準備",
+        "左手伸向腰間",
+        "左手取下號角",
+        "號角舉向嘴邊",
+        "號角就口吸氣",
+        "吹奏號角",
+        "持續吹奏",
+        "持續吹奏",
+        "吹奏收尾",
+        "號角離口",
+        "左手放回號角",
+        "站立收勢"
+      ]
+    },
+    "death": {
+      "name": "死亡",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "phases": [
+        "站立受擊",
+        "踉蹌前傾",
+        "膝蓋跪地",
+        "前趴倒地",
+        "趴地不動工具散落",
+        "身體開始消散",
+        "碎片往左上飄",
+        "碎片持續飄散",
+        "身體大半消散",
+        "只剩少量碎片",
+        "最後幾片碎片",
+        "全空"
+      ]
+    }
+  }
+}

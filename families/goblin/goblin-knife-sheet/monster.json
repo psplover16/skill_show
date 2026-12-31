@@ -63,6 +63,30 @@
         "rally",
         "rally"
       ]
+    },
+    "skill-whirlwind": {
+      "name": "skill-whirlwind",
+      "atlas": "atlas-skill-whirlwind-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.2,
+      "loop": false,
+      "phases": [
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind",
+        "skill-whirlwind"
+      ],
+      "contactFrame": 6,
+      "contactTimeSec": 0.5,
+      "idleFirst": false
     }
   }
 }

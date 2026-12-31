@@ -1,0 +1,49 @@
+{
+  "id": "goblin-totem",
+  "name": "哥布林治療圖騰",
+  "family": "goblin",
+  "role": "summon",
+  "tier": "lesser",
+  "frameSize": 384,
+  "points": 0,
+  "slug": "goblin-totem",
+  "parent": "goblin-shaman-sheet",
+  "notes": "薩滿治療圖騰子單位（2027-01-01補動作）：idle光環呼吸、death消失末格空。炮台/圖騰被打死不算擊殺金幣。",
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle"
+      ]
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.2,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "idleFirst": false
+    }
+  }
+}

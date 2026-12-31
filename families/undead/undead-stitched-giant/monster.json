@@ -1,0 +1,257 @@
+{
+  "actions": {
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "contactFrame": 6,
+      "contactTimeSec": 0.75,
+      "durationSec": 1.2,
+      "frames": 8,
+      "loop": false,
+      "name": "普攻 上雙拳砸擊",
+      "phases": [
+        "站立準備",
+        "蓄勢後仰上雙臂後拉",
+        "上雙拳舉至肩高",
+        "上雙拳高舉過頭",
+        "上雙拳砸落",
+        "上雙拳砸地接觸",
+        "收勢抬拳挺身",
+        "站立收勢"
+      ]
+    },
+    "death": {
+      "atlas": "atlas-death-3072x384.png",
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "durationSec": 1.8,
+      "frames": 8,
+      "loop": false,
+      "name": "純死亡",
+      "phases": [
+        "站立",
+        "顫抖眼火變弱",
+        "跪倒",
+        "前趴",
+        "屍堆不動眼火熄滅",
+        "屍堆不動",
+        "屍堆不動",
+        "屍堆不動"
+      ]
+    },
+    "death-revive": {
+      "atlas": "atlas-death-revive-6144x384.png",
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      },
+      "durationSec": 3.6,
+      "frames": 16,
+      "loop": false,
+      "name": "死亡＋復活（連續）",
+      "phases": [
+        "站立",
+        "顫抖眼火變弱",
+        "跪倒",
+        "前趴",
+        "屍堆不動眼火熄滅",
+        "屍堆不動",
+        "屍堆不動",
+        "屍堆不動",
+        "屍堆不動眼火熄滅",
+        "青色靈魂火升起",
+        "屍塊浮起靠攏",
+        "半重組蹲姿",
+        "蹲姿落地",
+        "起身",
+        "站立完成",
+        "站立完成"
+      ]
+    },
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "durationSec": 1.6,
+      "frames": 8,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "站立呼吸起點",
+        "吸氣胸口微抬",
+        "呼吸最高點眼火最亮",
+        "吐氣肩沉",
+        "站立呼吸中點",
+        "吸氣胸口微抬",
+        "呼吸最高點眼火最亮",
+        "吐氣放鬆回起點"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "durationSec": 1.4,
+      "frames": 8,
+      "loop": true,
+      "name": "移動A 沉重步行",
+      "phases": [
+        "近側腿前踏接觸",
+        "重心下沉",
+        "雙腿交會通過",
+        "身體上抬後蹬",
+        "遠側腿前踏接觸",
+        "重心下沉",
+        "雙腿交會通過",
+        "身體上抬後蹬"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "durationSec": 1.68,
+      "frames": 8,
+      "loop": true,
+      "name": "移動B 拖步前行",
+      "phases": [
+        "近側腿拖步前出",
+        "承重下沉前傾",
+        "雙腿交會拖過",
+        "後蹬拖步",
+        "遠側腿拖步前出",
+        "承重下沉前傾",
+        "雙腿交會拖過",
+        "後蹬拖步"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "durationSec": 1.12,
+      "frames": 8,
+      "loop": true,
+      "name": "移動C 四臂撐地爬行",
+      "phases": [
+        "近側上拳撐地遠側前伸",
+        "遠側上拳落地前移",
+        "近側上臂前擺",
+        "近側上拳落地",
+        "遠側上拳撐地近側前伸",
+        "近側上拳落地前移",
+        "遠側上臂前擺",
+        "遠側上拳落地"
+      ]
+    },
+    "racial": {
+      "atlas": "atlas-racial-4608x384.png",
+      "durationSec": 2.8,
+      "frames": 12,
+      "loop": false,
+      "name": "種族 復活",
+      "phases": [
+        "站立",
+        "顫抖眼火變弱",
+        "跪倒",
+        "前趴",
+        "屍堆不動眼火熄滅",
+        "青色靈魂火升起",
+        "屍塊浮起靠攏",
+        "半重組蹲姿",
+        "四臂接合",
+        "蹲姿落地",
+        "起身",
+        "站立完成"
+      ]
+    },
+    "revive": {
+      "atlas": "atlas-revive-3072x384.png",
+      "derived": {
+        "from": "racial",
+        "order": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      },
+      "durationSec": 1.8,
+      "frames": 8,
+      "loop": false,
+      "name": "純復活",
+      "phases": [
+        "屍堆不動眼火熄滅",
+        "青色靈魂火升起",
+        "屍塊浮起靠攏",
+        "半重組蹲姿",
+        "蹲姿落地",
+        "起身",
+        "站立完成",
+        "站立完成"
+      ]
+    },
+    "skill-heavy": {
+      "atlas": "atlas-skill-heavy-3072x384.png",
+      "contactFrame": 6,
+      "contactTimeSec": 1.0,
+      "durationSec": 1.6,
+      "frames": 8,
+      "loop": false,
+      "name": "技能 縫合重擊",
+      "phases": [
+        "站立準備",
+        "蓄勢下蹲四臂後拉",
+        "四拳舉至胸肩高",
+        "四臂同時高舉過頭",
+        "四拳齊砸落",
+        "四拳齊砸地面裂紋接觸",
+        "收勢抬拳",
+        "站立收勢"
+      ]
+    }
+  },
+  "family": "undead",
+  "frameSize": 384,
+  "id": "undead-stitched-giant",
+  "name": "縫合巨屍",
+  "notes": "高等（土，攻擊型）。魁梧巨屍，灰白與淺青藍屍皮、粗黑縫線縫合不同屍塊、恰好四條手臂（上雙臂粗壯在肩、下雙臂較細在肋側）、光頭、青色眼火、破爛深青布褲、胸口縫線十字、無武器。普攻上雙拳砸擊（接觸格6）；技能縫合重擊四臂同時高舉、四拳齊砸地面（接觸格6，地面裂紋少量）；種族復活倒下成屍堆後青色靈魂火升起、屍塊浮起重組。移動A沉重步行暫定，B拖步前行、C四臂撐地爬行保留候選。",
+  "points": 6,
+  "role": "攻擊型",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 沉重步行",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "slug": "undead-stitched-giant",
+  "tier": "高等"
+}

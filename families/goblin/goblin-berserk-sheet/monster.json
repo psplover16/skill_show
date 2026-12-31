@@ -63,6 +63,28 @@
         "rally",
         "rally"
       ]
+    },
+    "icon-rage": {
+      "name": "icon-rage",
+      "atlas": "atlas-icon-rage-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.0,
+      "loop": true,
+      "phases": [
+        "icon-rage",
+        "icon-rage",
+        "icon-rage",
+        "icon-rage",
+        "icon-rage",
+        "icon-rage",
+        "icon-rage",
+        "icon-rage"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
     }
   }
 }

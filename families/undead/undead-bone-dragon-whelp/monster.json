@@ -1,0 +1,281 @@
+{
+  "id": "undead-bone-dragon-whelp",
+  "name": "骨龍幼體",
+  "family": "undead",
+  "role": "空中",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "undead-bone-dragon-whelp",
+  "notes": "高等（金，空中）。幼年骨龍、灰白骨架、淺青藍靈魂火在胸腔與眼窩、骨翼一對翼膜破損半透明淺青、長骨尾單一實心、小骨角、四足骨爪。飛行全套動作懸空（align center），racial復活baseline；普攻俯衝骨爪抓擊接觸格6；技能骨息吐息釋放格5、骨片扇形特效拆解effect-bone-shards，合成bone-breath-combined spawn[290,160]。derived death/revive/death-revive由racial格序衍生。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 拍翼前飛",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態 懸空拍翼",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "懸空待機雙翼半展",
+        "雙翼上揚身體上升",
+        "雙翼最高身體最高點",
+        "雙翼下壓身體下降",
+        "雙翼最低身體最低點",
+        "雙翼回升身體回中位",
+        "雙翼再次上揚",
+        "回懸空待機"
+      ],
+      "align": "center"
+    },
+    "move-a": {
+      "name": "移動A 拍翼前飛",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.05,
+      "loop": true,
+      "phases": [
+        "雙翼平展",
+        "雙翼上揚一半",
+        "雙翼揚至最高",
+        "雙翼下壓一半",
+        "雙翼下壓至最低",
+        "雙翼回升一半",
+        "雙翼再次上揚至高",
+        "雙翼回到平展"
+      ],
+      "align": "center"
+    },
+    "move-b": {
+      "name": "移動B 滑翔前進",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "雙翼平展身體中位",
+        "雙翼平展微上翹身體上升",
+        "雙翼平展身體最高點",
+        "雙翼平展微下垂身體下降",
+        "雙翼平展下垂身體最低點",
+        "雙翼平展回正身體回中位",
+        "雙翼平展微上翹身體上升",
+        "回平展滑翔"
+      ],
+      "align": "center"
+    },
+    "move-c": {
+      "name": "移動C 俯衝式飛行",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "水平飛行雙翼平展",
+        "頭部下壓身體前傾",
+        "前傾俯衝雙翼後掠",
+        "俯衝最低點斜度最大",
+        "開始拉起頭部上抬",
+        "回水平雙翼下壓",
+        "上仰爬升雙翼上揚",
+        "回水平飛行高位"
+      ],
+      "align": "center"
+    },
+    "attack": {
+      "name": "普攻 俯衝骨爪抓擊",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "懸空待機",
+        "蓄勢後仰",
+        "後仰蓄勢頂點",
+        "開始俯衝",
+        "俯衝加速前爪伸出",
+        "接觸・前雙爪抓擊",
+        "拉起收爪",
+        "回懸空待機收勢"
+      ],
+      "align": "center",
+      "contactFrame": 6,
+      "contactTimeSec": 0.7
+    },
+    "skill-bone-breath": {
+      "name": "技能 骨息吐息",
+      "atlas": "atlas-skill-bone-breath-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "phases": [
+        "懸空待機嘴閉合",
+        "仰頭吸氣胸腔火亮",
+        "仰頭吸氣頂點火最亮",
+        "頭部前壓張口蓄勢",
+        "釋放・張口吐出少量骨片",
+        "嘴閉合吐出物消失",
+        "頭部回正",
+        "回懸空待機收勢"
+      ],
+      "align": "center",
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7,
+      "projectile": {
+        "spawn": [
+          290,
+          160
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "effect-bone-shards": {
+      "name": "特效 骨片扇形",
+      "atlas": "atlas-effect-bone-shards-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": false,
+      "phases": [
+        "小簇骨片出現",
+        "骨片扇形展開",
+        "扇面擴大向右飛行",
+        "扇形最寬",
+        "骨片擴散稀疏",
+        "骨片更稀疏光點散開",
+        "少量骨片光點",
+        "幾乎消散"
+      ],
+      "effect": true,
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "racial": {
+      "name": "種族 復活",
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "懸空待機",
+        "顫抖下墜",
+        "落地散架",
+        "骨堆",
+        "骨堆不動",
+        "靈魂火升起",
+        "骨塊浮起",
+        "半重組",
+        "雙翼接合",
+        "蹲姿落地",
+        "拍翼起飛",
+        "懸空待機"
+      ],
+      "align": "baseline"
+    },
+    "death": {
+      "name": "純死亡",
+      "atlas": "atlas-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "align": "baseline",
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    "revive": {
+      "name": "純復活",
+      "atlas": "atlas-revive-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "align": "baseline",
+      "derived": {
+        "from": "racial",
+        "order": [
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      }
+    },
+    "death-revive": {
+      "name": "死亡＋復活（連續）",
+      "atlas": "atlas-death-revive-6144x384.png",
+      "frames": 16,
+      "durationSec": 3.2,
+      "loop": false,
+      "align": "baseline",
+      "derived": {
+        "from": "racial",
+        "order": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          5,
+          5,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12,
+          12
+        ]
+      }
+    },
+    "bone-breath-combined": {
+      "name": "骨息吐息（合成預覽）",
+      "atlas": "atlas-bone-breath-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": false,
+      "align": "center",
+      "releaseFrame": 5,
+      "combined": {
+        "action": "skill-bone-breath",
+        "projectile": "effect-bone-shards",
+        "releaseFrame": 5,
+        "spawn": [
+          290,
+          160
+        ]
+      }
+    }
+  }
+}

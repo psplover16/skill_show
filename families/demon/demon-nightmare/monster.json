@@ -1,0 +1,263 @@
+{
+  "id": "demon-nightmare",
+  "name": "夢魘魔",
+  "family": "demon",
+  "role": "中距離恐懼",
+  "tier": "高等",
+  "frameSize": 384,
+  "points": 6,
+  "slug": "demon-nightmare",
+  "notes": "高等（中距離恐懼）。定妝：瘦長漂浮黑影惡魔、深黑煙霧身體帶暗紅裂紋微光、骨白面具臉（兩個發光紅眼洞、裂嘴）、骨白雙彎角、瘦長雙臂骨白長爪、煙霧下半身無腿漸淡成霧尾、破損深紅布條披肩。避免洋紅/粉紅/紫紅。普攻中距離暗影爪波/黑霧彈（釋放格5，spawn[290,160]）；種族地獄火雙爪下壓點燃腳下地面火（第6格燃起）；技能夢魘凝視面具雙眼爆發紅光（爆發格5）+拆解特效 effect-gaze（紅黑恐懼凝視波紋/骷髏霧）。漂浮物種無步態，移動為漂移/蛇行/滑翔。",
+  "selectedMove": {
+    "key": "A",
+    "label": "移動A 漂移前傾",
+    "atlas": "atlas-move-a-3072x384.png",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "actions": {
+    "idle": {
+      "name": "靜態 漂浮呼吸",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "漂浮待機",
+        "上升吸氣",
+        "最高點張爪",
+        "開始下沉",
+        "最低點垂首",
+        "上升吸氣",
+        "近最高點",
+        "下沉回正"
+      ]
+    },
+    "move-a": {
+      "name": "移動A 漂移前傾",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "phases": [
+        "微前傾漂移",
+        "前傾上升",
+        "最強前傾",
+        "前傾緩和下沉",
+        "微前傾漂移",
+        "前傾上升",
+        "最強前傾",
+        "前傾緩和下沉"
+      ]
+    },
+    "move-b": {
+      "name": "移動B 煙霧蛇行漂移",
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.28,
+      "loop": true,
+      "phases": [
+        "腰身左彎蛇行",
+        "挺直上升",
+        "腰身右彎垂首",
+        "挺直下沉",
+        "腰身左彎蛇行",
+        "挺直上升",
+        "腰身右彎垂首",
+        "挺直下沉"
+      ]
+    },
+    "move-c": {
+      "name": "移動C 快速滑翔",
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "陡角俯衝滑翔",
+        "拉平上升",
+        "最平最快滑翔",
+        "下俯下沉",
+        "陡角俯衝滑翔",
+        "拉平上升",
+        "最平最快滑翔",
+        "下俯下沉"
+      ]
+    },
+    "attack": {
+      "name": "普攻 暗影爪波",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "漂浮待機",
+        "雙爪前舉聚霧",
+        "爪間黑霧彈成形",
+        "蓄滿後仰",
+        "釋放黑霧彈",
+        "空爪前伸跟隨",
+        "收爪回正",
+        "漂浮收勢"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.56,
+      "projectile": {
+        "spawn": [
+          290,
+          160
+        ],
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "direction": "right"
+      }
+    },
+    "projectile-shadow": {
+      "name": "投射物 黑紅霧彈",
+      "atlas": "atlas-projectile-shadow-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "霧彈脈衝",
+        "霧彈脈衝",
+        "霧彈脈衝",
+        "霧彈脈衝",
+        "霧彈脈衝",
+        "霧彈脈衝",
+        "霧彈脈衝",
+        "霧彈脈衝"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "attack-combined": {
+      "name": "普攻合成 暗影爪波+霧彈",
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "phases": [
+        "漂浮待機",
+        "雙爪前舉聚霧",
+        "爪間黑霧彈成形",
+        "蓄滿後仰",
+        "釋放黑霧彈",
+        "霧彈飛出跟隨",
+        "收爪回正",
+        "漂浮收勢"
+      ],
+      "combined": {
+        "action": "attack",
+        "projectile": "projectile-shadow",
+        "releaseFrame": 5,
+        "spawn": [
+          290,
+          160
+        ]
+      }
+    },
+    "death": {
+      "name": "死亡 煙霧潰散",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "漂浮待機",
+        "受擊後仰",
+        "身體煙霧解體下沉",
+        "軀幹半潰散垂首",
+        "只剩面具與煙團",
+        "面具落地煙堆",
+        "面具沉入煙堆眼光熄滅",
+        "面具碎裂消散",
+        "煙霧輪廓消散",
+        "少量煙絲餘燼",
+        "幾縷殘煙",
+        "全空"
+      ]
+    },
+    "racial": {
+      "name": "種族 地獄火",
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "漂浮待機",
+        "雙爪高舉",
+        "舉爪蓄勢餘燼聚集",
+        "雙爪下揮",
+        "雙爪下壓點火",
+        "腳下地獄火燃起",
+        "地獄火全盛",
+        "抬爪火勢持續",
+        "火勢縮小",
+        "餘火未熄收爪",
+        "餘燼消散",
+        "漂浮收勢"
+      ],
+      "releaseFrame": 6,
+      "releaseTimeSec": 1.0
+    },
+    "skill-gaze": {
+      "name": "技能 夢魘凝視",
+      "atlas": "atlas-skill-gaze-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "漂浮待機",
+        "垂首展爪眼光漸亮",
+        "雙爪張開上升",
+        "抬頭眼光爆亮",
+        "凝視爆發紅光",
+        "凝視全盛張口",
+        "凝視持續前傾",
+        "凝視持續煙霧繞肩",
+        "眼光漸退收爪",
+        "眼光回復垂爪",
+        "垂爪沉降",
+        "漂浮收勢"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.8
+    },
+    "effect-gaze": {
+      "name": "特效 恐懼凝視波紋",
+      "atlas": "atlas-effect-gaze-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.8,
+      "loop": false,
+      "phases": [
+        "紅光點浮現",
+        "煙霧骷髏成形",
+        "骷髏紅眼波紋擴散",
+        "骷髏尖嘯波紋擴大",
+        "波紋全盛眼光爆發",
+        "波紋最寬骷髏扭曲",
+        "骷髏消散波紋破碎",
+        "波紋殘片煙絲",
+        "環狀煙絲餘燼",
+        "煙絲外飄",
+        "幾縷殘煙",
+        "餘燼消散"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

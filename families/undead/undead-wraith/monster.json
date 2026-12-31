@@ -87,13 +87,52 @@
       "frames": 16,
       "durationSec": 3.2,
       "loop": false
+    },
+    "effect-soul-wave": {
+      "name": "吸魂 半透明音波特效（拆解）",
+      "atlas": "atlas-effect-soul-wave-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "effect": true,
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "anchor": [
+        192,
+        192
+      ],
+      "phases": [
+        "小音波環形成",
+        "音波環擴大",
+        "雙層環擴散",
+        "靈魂絲纏繞",
+        "音波最盛",
+        "開始消散",
+        "殘餘波紋",
+        "火星消散"
+      ]
+    },
+    "soul-drain-combined": {
+      "name": "技能 吸魂（合成預覽）",
+      "atlas": "atlas-soul-drain-combined-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "combined": {
+        "type": "overlay",
+        "action": "attack",
+        "effect": "effect-soul-wave"
+      }
     }
   },
   "family": "undead",
   "frameSize": 384,
   "id": "undead8",
   "name": "怨靈",
-  "notes": "漂浮蒼白骷髏怨靈、破損深青斗篷兜帽、青色眼火、哀嚎大嘴、雙長爪、無腿霧狀尾巴，頸前深紫繩鏽銅鈴鐺全程單顆。移動三種方式供挑選（A漂浮滑行／B忽隱忽現閃爍前進／C俯衝式飄移），atlas-move 暫用 A。攻擊尖嘯靈魂吸取，接觸格第6格尖嘯最盛。復活為消散成霧池（鈴鐺留存）後由靈魂火重組。",
+  "notes": "漂浮蒼白骷髏怨靈、破損深青斗篷兜帽、青色眼火、哀嚎大嘴、雙長爪、無腿霧狀尾巴，頸前深紫繩鏽銅鈴鐺全程單顆。移動三種方式供挑選（A漂浮滑行／B忽隱忽現閃爍前進／C俯衝式飄移），atlas-move 暫用 A。攻擊尖嘯靈魂吸取，接觸格第6格尖嘯最盛。復活為消散成霧池（鈴鐺留存）後由靈魂火重組。 2027-01-01補動作：吸魂半透明音波特效拆解＋合成預覽（attack動作共用）。",
   "role": "mage",
   "slug": "undead-wraith",
   "tier": "lesser"

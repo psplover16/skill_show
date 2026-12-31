@@ -63,6 +63,51 @@
         "rally",
         "rally"
       ]
+    },
+    "skill-totem": {
+      "name": "skill-totem",
+      "atlas": "atlas-skill-totem-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "phases": [
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem"
+      ],
+      "releaseFrame": 7,
+      "releaseTimeSec": 1.2,
+      "idleFirst": false
+    },
+    "effect-heal-particles": {
+      "name": "effect-heal-particles",
+      "atlas": "atlas-effect-heal-particles-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.0,
+      "loop": true,
+      "phases": [
+        "effect-heal-particles",
+        "effect-heal-particles",
+        "effect-heal-particles",
+        "effect-heal-particles",
+        "effect-heal-particles",
+        "effect-heal-particles",
+        "effect-heal-particles",
+        "effect-heal-particles"
+      ],
+      "align": "center",
+      "pivot": [
+        0.5,
+        0.5
+      ]
     }
-  }
+  },
+  "subUnits": [
+    "goblin-totem"
+  ]
 }
