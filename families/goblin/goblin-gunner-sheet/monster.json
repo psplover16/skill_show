@@ -132,6 +132,24 @@
       "releaseFrame": 3,
       "pendingIntegration": true,
       "notes": "combined待整合：shoot無src，builder無法重建shoot故跳過combined；待shoot src補齊或builder支援讀舊圖集後整合。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "跑步 v2（100ms/格）2027-01-01 整合；負責人指出銳利度高於其他動作，同日由來源影片重抽、銳化降為 UnsharpMask radius=2 percent=60 threshold=1 對齊 idle。號角腰前，第5格號角大半被皮裙遮、第7/8格號角側轉變薄，膚色略亮。"
     }
   }
 }

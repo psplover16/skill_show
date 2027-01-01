@@ -85,6 +85,28 @@
         0.5,
         0.5
       ]
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 新增：抽f18/28/36/42/48/53/58/62/66/71/80/92，踉蹌捂胸、武器脫手、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。"
     }
   }
 }
