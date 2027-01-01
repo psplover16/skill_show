@@ -104,6 +104,46 @@
       "contactFrame": 10,
       "contactTimeSec": 1.35,
       "idleFirst": false
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 新增：抽f2/12/22/32/42/50/56/62/68/76/86/92，踉蹌捂胸、短匕首脫手、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。瑕疵：匕首脫手較晚、俯臥號角被遮不明顯、末段近乎相同。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 新增跑步（負責人指示walk品質太差補跑）：週期22抽8格，100ms/格，未銳化。瑕疵：部分格匕首尖端朝前。"
     }
   }
 }

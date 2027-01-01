@@ -85,6 +85,72 @@
         0.5,
         0.5
       ]
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 新增：抽f2/12/22/32/40/48/56/62/68/76/86/92，踉蹌捂胸、投石索脫手落地、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。瑕疵：俯臥投石索在頭手前方下方、號角被遮不明顯、末段近乎相同。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 新增跑步：週期20抽8格，100ms/格，未銳化，接縫雙門檻通過。另有16格版move-a-16。瑕疵：投石索部分格靠近後腿較不明顯。"
+    },
+    "move-a-16": {
+      "name": "move-a-16",
+      "atlas": "atlas-move-a-16-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 16格版（100ms/格共1.6秒，未銳化），與8格版並列保留。"
     }
   }
 }
