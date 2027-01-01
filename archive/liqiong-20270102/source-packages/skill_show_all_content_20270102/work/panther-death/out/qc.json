@@ -1,0 +1,258 @@
+[
+ {
+  "frame": 1,
+  "source": 1,
+  "srcMargins": [
+   80,
+   318,
+   156,
+   28
+  ],
+  "atlasMargins": [
+   49,
+   160,
+   69,
+   20
+  ]
+ },
+ {
+  "frame": 2,
+  "source": 13,
+  "srcMargins": [
+   80,
+   320,
+   156,
+   28
+  ],
+  "atlasMargins": [
+   48,
+   160,
+   69,
+   20
+  ]
+ },
+ {
+  "frame": 3,
+  "source": 25,
+  "srcMargins": [
+   78,
+   336,
+   156,
+   26
+  ],
+  "atlasMargins": [
+   46,
+   169,
+   69,
+   18
+  ]
+ },
+ {
+  "frame": 4,
+  "source": 33,
+  "srcMargins": [
+   56,
+   346,
+   162,
+   27
+  ],
+  "atlasMargins": [
+   36,
+   171,
+   72,
+   19
+  ]
+ },
+ {
+  "frame": 5,
+  "source": 39,
+  "srcMargins": [
+   38,
+   358,
+   158,
+   26
+  ],
+  "atlasMargins": [
+   26,
+   177,
+   70,
+   18
+  ]
+ },
+ {
+  "frame": 6,
+  "source": 44,
+  "srcMargins": [
+   42,
+   377,
+   152,
+   26
+  ],
+  "atlasMargins": [
+   28,
+   190,
+   67,
+   18
+  ]
+ },
+ {
+  "frame": 7,
+  "source": 48,
+  "srcMargins": [
+   56,
+   392,
+   150,
+   18
+  ],
+  "atlasMargins": [
+   35,
+   198,
+   66,
+   14
+  ]
+ },
+ {
+  "frame": 8,
+  "source": 52,
+  "srcMargins": [
+   62,
+   432,
+   140,
+   12
+  ],
+  "atlasMargins": [
+   36,
+   213,
+   60,
+   11
+  ]
+ },
+ {
+  "frame": 9,
+  "source": 56,
+  "srcMargins": [
+   68,
+   464,
+   108,
+   12
+  ],
+  "atlasMargins": [
+   42,
+   231,
+   43,
+   10
+  ]
+ },
+ {
+  "frame": 10,
+  "source": 60,
+  "srcMargins": [
+   78,
+   524,
+   83,
+   18
+  ],
+  "atlasMargins": [
+   42,
+   246,
+   29,
+   14
+  ]
+ },
+ {
+  "frame": 11,
+  "source": 64,
+  "srcMargins": [
+   98,
+   550,
+   80,
+   12
+  ],
+  "atlasMargins": [
+   59,
+   274,
+   27,
+   11
+  ]
+ },
+ {
+  "frame": 12,
+  "source": 69,
+  "srcMargins": [
+   101,
+   556,
+   82,
+   12
+  ],
+  "atlasMargins": [
+   59,
+   289,
+   29,
+   11
+  ]
+ },
+ {
+  "frame": 13,
+  "source": 76,
+  "srcMargins": [
+   97,
+   556,
+   84,
+   11
+  ],
+  "atlasMargins": [
+   58,
+   289,
+   29,
+   10
+  ]
+ },
+ {
+  "frame": 14,
+  "source": 84,
+  "srcMargins": [
+   98,
+   558,
+   84,
+   10
+  ],
+  "atlasMargins": [
+   59,
+   290,
+   29,
+   10
+  ]
+ },
+ {
+  "frame": 15,
+  "source": 90,
+  "srcMargins": [
+   98,
+   558,
+   84,
+   10
+  ],
+  "atlasMargins": [
+   59,
+   290,
+   29,
+   10
+  ]
+ },
+ {
+  "frame": 16,
+  "source": 96,
+  "srcMargins": [
+   98,
+   558,
+   84,
+   10
+  ],
+  "atlasMargins": [
+   59,
+   290,
+   29,
+   10
+  ]
+ }
+]

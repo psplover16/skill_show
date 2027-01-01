@@ -1,0 +1,67 @@
+{
+  "name": "墮落精靈古樹守望者",
+  "displayName": "古樹守望者",
+  "family": "elf",
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle"
+      ],
+      "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.168,
+      "loop": true,
+      "notes": "2027-01-01 走路影片抽8格 period34 samples44,48,52,57,61,65,70,74 scale0.456 146ms/格 接縫雙門檻通過 錨點步移max0.98px 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "contactFrame": 5,
+      "notes": "2027-01-01 普攻枝臂砸地影片抽8格 scale0.456 140ms/格 接觸格5 銳化v20"
+    },
+    "skill": {
+      "name": "skill",
+      "atlas": "atlas-skill-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-01 技能生命根鬚影片抽12格 scale0.463 140ms/格 銳化v20 特效含根鬚未拆分 瑕疵:第5-9格粉色光暈殘留、身體轉綠"
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "notes": "2027-01-02 death take2抽16格(來源格1/9/17/25/33/41/45/49/53/57/61/65/73/81/89/96) scale0.55(720源) 140ms/格 總長2.24秒 銳化v20 末格基準y=374 圖集邊距L/T/R>=25 踉蹌捂胸向右倒地靜止不消散末格身體完整"
+    }
+  },
+  "slug": "elf-tree-watcher",
+  "tier": "high",
+  "frameSize": 384,
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 走路",
+    "provisional": false
+  }
+}

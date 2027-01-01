@@ -1,0 +1,59 @@
+{
+  "name": "墮落精靈影豹馴獸師",
+  "displayName": "影豹馴獸師",
+  "family": "elf",
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle"
+      ],
+      "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 period22 scale0.432 100ms/格 錨點步移max0.74px 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.96,
+      "loop": false,
+      "contactFrame": 10,
+      "notes": "2027-01-02 普攻短鞭抽擊(中距範圍100)take3抽16格(來源格1/9/17/25/33/41/49/54/58/61/65/70/76/83/90/96) scale0.58(720源) 60ms/格 總長0.96秒 接觸格10鞭梢命中最伸展 銳化v20 基準y=374 圖集邊距L/T/R>=25 無彎刀無投射物 取代舊彎刀版"
+    },
+    "skill": {
+      "name": "skill",
+      "atlas": "atlas-skill-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-01 技能召喚影豹影片抽12格 scale0.487 140ms/格 銳化v20 紫影霧豹影含本體"
+    }
+  },
+  "slug": "elf-panther-tamer",
+  "tier": "high",
+  "frameSize": 384,
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
+}

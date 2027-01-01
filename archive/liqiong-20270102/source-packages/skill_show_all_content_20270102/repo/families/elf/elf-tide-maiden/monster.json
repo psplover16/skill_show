@@ -1,0 +1,90 @@
+{
+  "name": "墮落精靈潮月巫女",
+  "displayName": "潮月巫女",
+  "family": "elf",
+  "slug": "elf-tide-maiden",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "notes": "2027-01-01 idle影片抽8格 scale0.45 175ms/格 銳化v20"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 scale0.45 100ms/格 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.12,
+      "loop": false,
+      "releaseFrame": 10,
+      "notes": "2027-01-01 普攻水球重生 take5同影片改抽16格(來源格12/18/23/29/34/40/46/51/57/60/68/76/82/88/92/96) scale0.54(720源) 70ms/格 總長1.12秒 釋放格10 銳化v20 基準y=374 邊距L/T/R>=25 錨點步移<=0.94px(第12格左移1px微調) 文兵確認影片不重生",
+      "projectile": {
+        "atlas": "atlas-projectile-waterball-6144x384.png",
+        "frames": 16,
+        "bodyAtlas": "atlas-attack-body-6144x384.png",
+        "combinedAtlas": "atlas-attack-combined-6144x384.png",
+        "releaseFrame": 10,
+        "notes": "水球三版16格:本體(釋放格10後去水球)/投射物(1-4格空,5-9蓄力,10-16飛行完整一顆)/合成預覽;杖端寶珠保留"
+      }
+    },
+    "skill": {
+      "name": "skill",
+      "atlas": "atlas-skill-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-01 技能潮汐衝擊重生 take2抽16格(來源格6/12/18/24/30/36/42/48/54/60/66/72/78/84/90/96) scale0.60(720源) 105ms/格 總長1.68秒 銳化v20 基準y=374 邊距L/T/R>=28 錨點步移<=0.77px 水浪含本體,另拆海浪移動版",
+      "wave": {
+        "atlas": "atlas-skill-wave-6144x384.png",
+        "frames": 16,
+        "notes": "海浪移動連續圖16格:源影片直抽 浪頭完整 法杖已修除;另切三段 A1-9 B10-12 C13-16",
+        "segments": {
+          "a": {
+            "atlas": "atlas-skill-wave-a-3456x384.png",
+            "frames": 9,
+            "sourceFrames": "1-9",
+            "notes": "潮月巫女 技能海浪A:第1-9格"
+          },
+          "b": {
+            "atlas": "atlas-skill-wave-b-1152x384.png",
+            "frames": 3,
+            "sourceFrames": "10-12",
+            "notes": "潮月巫女 技能海浪B:第10-12格"
+          },
+          "c": {
+            "atlas": "atlas-skill-wave-c-1536x384.png",
+            "frames": 4,
+            "sourceFrames": "13-16",
+            "notes": "潮月巫女 技能海浪C:第13-16格"
+          }
+        }
+      }
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "notes": "2027-01-01 death take2抽16格(來源格1 /13 /25 /37 /45 /49 /53 /57 /61 /65 /69 /73 /77 /83 /90 /96) scale0.52(720源) 140ms/格 總長2.24秒 銳化v20 末格基準y=374 圖集邊距L/T/R>=25 踉蹌捂胸法杖掉落倒地靜止不消散末格屍體法杖完整"
+    }
+  },
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "scale": 0.54,
+  "baseline": 374,
+  "frames": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 12,
+      "source_margins": {
+        "L": 152,
+        "T": 184,
+        "R": 266,
+        "B": 28
+      },
+      "projectile_bbox_src": null,
+      "anchor_src_x": 309.5,
+      "combined": {
+        "L": 59,
+        "T": 101,
+        "R": 162,
+        "B": 9,
+        "w": 163,
+        "h": 274
+      },
+      "body": {
+        "L": 59,
+        "T": 101,
+        "R": 162,
+        "B": 9,
+        "w": 163,
+        "h": 274
+      },
+      "projectile": null
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 18,
+      "source_margins": {
+        "L": 152,
+        "T": 182,
+        "R": 232,
+        "B": 28
+      },
+      "projectile_bbox_src": null,
+      "anchor_src_x": 309.46,
+      "combined": {
+        "L": 60,
+        "T": 100,
+        "R": 148,
+        "B": 9,
+        "w": 176,
+        "h": 275
+      },
+      "body": {
+        "L": 60,
+        "T": 100,
+        "R": 148,
+        "B": 9,
+        "w": 176,
+        "h": 275
+      },
+      "projectile": null
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 23,
+      "source_margins": {
+        "L": 152,
+        "T": 180,
+        "R": 190,
+        "B": 28
+      },
+      "projectile_bbox_src": null,
+      "anchor_src_x": 307.57,
+      "combined": {
+        "L": 62,
+        "T": 98,
+        "R": 122,
+        "B": 9,
+        "w": 200,
+        "h": 277
+      },
+      "body": {
+        "L": 62,
+        "T": 98,
+        "R": 122,
+        "B": 9,
+        "w": 200,
+        "h": 277
+      },
+      "projectile": null
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 29,
+      "source_margins": {
+        "L": 152,
+        "T": 162,
+        "R": 156,
+        "B": 28
+      },
+      "projectile_bbox_src": null,
+      "anchor_src_x": 306.31,
+      "combined": {
+        "L": 62,
+        "T": 89,
+        "R": 102,
+        "B": 9,
+        "w": 220,
+        "h": 286
+      },
+      "body": {
+        "L": 62,
+        "T": 89,
+        "R": 102,
+        "B": 9,
+        "w": 220,
+        "h": 286
+      },
+      "projectile": null
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 34,
+      "source_margins": {
+        "L": 154,
+        "T": 138,
+        "R": 130,
+        "B": 28
+      },
+      "projectile_bbox_src": null,
+      "anchor_src_x": 307.91,
+      "combined": {
+        "L": 64,
+        "T": 76,
+        "R": 88,
+        "B": 10,
+        "w": 232,
+        "h": 298
+      },
+      "body": {
+        "L": 64,
+        "T": 89,
+        "R": 106,
+        "B": 10,
+        "w": 214,
+        "h": 285
+      },
+      "projectile": null
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 40,
+      "source_margins": {
+        "L": 154,
+        "T": 118,
+        "R": 102,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        535,
+        185,
+        606,
+        274
+      ],
+      "anchor_src_x": 308.7,
+      "combined": {
+        "L": 61,
+        "T": 66,
+        "R": 73,
+        "B": 9,
+        "w": 250,
+        "h": 309
+      },
+      "body": {
+        "L": 61,
+        "T": 77,
+        "R": 108,
+        "B": 9,
+        "w": 215,
+        "h": 298
+      },
+      "projectile": {
+        "L": 266,
+        "T": 102,
+        "R": 79,
+        "B": 233,
+        "w": 39,
+        "h": 49
+      }
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 46,
+      "source_margins": {
+        "L": 150,
+        "T": 108,
+        "R": 90,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        527,
+        206,
+        618,
+        284
+      ],
+      "anchor_src_x": 308.68,
+      "combined": {
+        "L": 58,
+        "T": 60,
+        "R": 71,
+        "B": 9,
+        "w": 255,
+        "h": 315
+      },
+      "body": {
+        "L": 58,
+        "T": 67,
+        "R": 93,
+        "B": 9,
+        "w": 233,
+        "h": 308
+      },
+      "projectile": {
+        "L": 261,
+        "T": 113,
+        "R": 72,
+        "B": 228,
+        "w": 51,
+        "h": 43
+      }
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 51,
+      "source_margins": {
+        "L": 150,
+        "T": 102,
+        "R": 88,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        529,
+        205,
+        627,
+        302
+      ],
+      "anchor_src_x": 308.27,
+      "combined": {
+        "L": 59,
+        "T": 57,
+        "R": 65,
+        "B": 9,
+        "w": 260,
+        "h": 318
+      },
+      "body": {
+        "L": 59,
+        "T": 63,
+        "R": 111,
+        "B": 9,
+        "w": 214,
+        "h": 312
+      },
+      "projectile": {
+        "L": 263,
+        "T": 113,
+        "R": 66,
+        "B": 218,
+        "w": 55,
+        "h": 53
+      }
+    },
+    {
+      "atlas_frame": 9,
+      "source_frame": 57,
+      "source_margins": {
+        "L": 158,
+        "T": 100,
+        "R": 70,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        505,
+        201,
+        638,
+        309
+      ],
+      "anchor_src_x": 304.84,
+      "combined": {
+        "L": 68,
+        "T": 56,
+        "R": 54,
+        "B": 9,
+        "w": 262,
+        "h": 319
+      },
+      "body": {
+        "L": 68,
+        "T": 65,
+        "R": 107,
+        "B": 9,
+        "w": 209,
+        "h": 310
+      },
+      "projectile": {
+        "L": 252,
+        "T": 111,
+        "R": 60,
+        "B": 214,
+        "w": 72,
+        "h": 59
+      }
+    },
+    {
+      "atlas_frame": 10,
+      "source_frame": 60,
+      "source_margins": {
+        "L": 156,
+        "T": 142,
+        "R": 68,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        515,
+        194,
+        640,
+        321
+      ],
+      "anchor_src_x": 300.64,
+      "combined": {
+        "L": 69,
+        "T": 80,
+        "R": 50,
+        "B": 9,
+        "w": 265,
+        "h": 295
+      },
+      "body": {
+        "L": 69,
+        "T": 99,
+        "R": 92,
+        "B": 9,
+        "w": 223,
+        "h": 276
+      },
+      "projectile": {
+        "L": 260,
+        "T": 107,
+        "R": 56,
+        "B": 207,
+        "w": 68,
+        "h": 70
+      }
+    },
+    {
+      "atlas_frame": 11,
+      "source_frame": 68,
+      "source_margins": {
+        "L": 116,
+        "T": 218,
+        "R": 28,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        547,
+        311,
+        672,
+        450
+      ],
+      "anchor_src_x": 295.12,
+      "combined": {
+        "L": 48,
+        "T": 120,
+        "R": 25,
+        "B": 9,
+        "w": 311,
+        "h": 255
+      },
+      "body": {
+        "L": 48,
+        "T": 138,
+        "R": 62,
+        "B": 9,
+        "w": 274,
+        "h": 237
+      },
+      "projectile": {
+        "L": 280,
+        "T": 170,
+        "R": 35,
+        "B": 138,
+        "w": 69,
+        "h": 76
+      }
+    },
+    {
+      "atlas_frame": 12,
+      "source_frame": 76,
+      "source_margins": {
+        "L": 92,
+        "T": 212,
+        "R": 28,
+        "B": 30
+      },
+      "projectile_bbox_src": [
+        551,
+        361,
+        676,
+        486
+      ],
+      "anchor_src_x": 305.02,
+      "combined": {
+        "L": 28,
+        "T": 118,
+        "R": 32,
+        "B": 9,
+        "w": 324,
+        "h": 257
+      },
+      "body": {
+        "L": 28,
+        "T": 120,
+        "R": 103,
+        "B": 9,
+        "w": 253,
+        "h": 255
+      },
+      "projectile": {
+        "L": 275,
+        "T": 197,
+        "R": 40,
+        "B": 118,
+        "w": 69,
+        "h": 69
+      }
+    },
+    {
+      "atlas_frame": 13,
+      "source_frame": 82,
+      "source_margins": {
+        "L": 108,
+        "T": 192,
+        "R": 32,
+        "B": 28
+      },
+      "projectile_bbox_src": [
+        549,
+        363,
+        678,
+        486
+      ],
+      "anchor_src_x": 310.27,
+      "combined": {
+        "L": 37,
+        "T": 105,
+        "R": 36,
+        "B": 10,
+        "w": 311,
+        "h": 269
+      },
+      "body": {
+        "L": 37,
+        "T": 105,
+        "R": 134,
+        "B": 10,
+        "w": 213,
+        "h": 269
+      },
+      "projectile": {
+        "L": 272,
+        "T": 197,
+        "R": 41,
+        "B": 119,
+        "w": 71,
+        "h": 68
+      }
+    },
+    {
+      "atlas_frame": 14,
+      "source_frame": 88,
+      "source_margins": {
+        "L": 136,
+        "T": 188,
+        "R": 30,
+        "B": 26
+      },
+      "projectile_bbox_src": [
+        541,
+        349,
+        676,
+        474
+      ],
+      "anchor_src_x": 309.78,
+      "combined": {
+        "L": 52,
+        "T": 102,
+        "R": 34,
+        "B": 10,
+        "w": 298,
+        "h": 272
+      },
+      "body": {
+        "L": 52,
+        "T": 102,
+        "R": 152,
+        "B": 10,
+        "w": 180,
+        "h": 272
+      },
+      "projectile": {
+        "L": 269,
+        "T": 188,
+        "R": 41,
+        "B": 127,
+        "w": 74,
+        "h": 69
+      }
+    },
+    {
+      "atlas_frame": 15,
+      "source_frame": 92,
+      "source_margins": {
+        "L": 150,
+        "T": 184,
+        "R": 44,
+        "B": 28
+      },
+      "projectile_bbox_src": [
+        547,
+        339,
+        674,
+        464
+      ],
+      "anchor_src_x": 308.51,
+      "combined": {
+        "L": 60,
+        "T": 101,
+        "R": 42,
+        "B": 9,
+        "w": 282,
+        "h": 274
+      },
+      "body": {
+        "L": 60,
+        "T": 101,
+        "R": 160,
+        "B": 9,
+        "w": 164,
+        "h": 274
+      },
+      "projectile": {
+        "L": 272,
+        "T": 184,
+        "R": 42,
+        "B": 132,
+        "w": 70,
+        "h": 68
+      }
+    },
+    {
+      "atlas_frame": 16,
+      "source_frame": 96,
+      "source_margins": {
+        "L": 154,
+        "T": 184,
+        "R": 44,
+        "B": 28
+      },
+      "projectile_bbox_src": [
+        548,
+        333,
+        674,
+        460
+      ],
+      "anchor_src_x": 308.24,
+      "combined": {
+        "L": 63,
+        "T": 101,
+        "R": 41,
+        "B": 9,
+        "w": 280,
+        "h": 274
+      },
+      "body": {
+        "L": 63,
+        "T": 101,
+        "R": 162,
+        "B": 9,
+        "w": 159,
+        "h": 274
+      },
+      "projectile": {
+        "L": 274,
+        "T": 181,
+        "R": 41,
+        "B": 134,
+        "w": 69,
+        "h": 69
+      }
+    }
+  ]
+}

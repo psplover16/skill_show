@@ -1,0 +1,49 @@
+{
+  "name": "影豹（召喚子單位）",
+  "displayName": "影豹",
+  "family": "elf",
+  "slug": "elf-shadow-panther",
+  "tier": "summon",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "notes": "2027-01-01 待機影片抽8格 scale0.491 175ms/格 銳化v20"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 scale0.46 100ms/格 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.12,
+      "loop": false,
+      "contactFrame": 9,
+      "notes": "2027-01-01 普攻撲擊 take1抽16格(來源格6/14/22/29/34/44/49/57/60/67/71/75/81/86/91/96) scale0.48(720源) 70ms/格 總長1.12秒 銳化v20 基準y=374 圖集邊距L/T/R>=25"
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "notes": "2027-01-01 death take1抽16格(來源格1 /13 /25 /33 /39 /44 /48 /52 /56 /60 /64 /69 /76 /84 /90 /96) scale0.55(720源) 140ms/格 總長2.24秒 銳化v20 末格基準y=374 圖集邊距L/T/R>=25 不消失不消散末格身體完整"
+    }
+  },
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
+}
