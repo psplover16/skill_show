@@ -1,0 +1,28 @@
+{
+  "name": "墮落精靈古樹守望者",
+  "displayName": "古樹守望者",
+  "family": "elf",
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle",
+        "idle"
+      ],
+      "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。"
+    }
+  },
+  "slug": "elf-tree-watcher",
+  "tier": "high",
+  "frameSize": 384
+}
