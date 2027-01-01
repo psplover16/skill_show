@@ -1,0 +1,695 @@
+{
+  "character": "岩甲地龍",
+  "action": "attack-paw-slam-take4",
+  "contact_frame": 8,
+  "contact_source_frame": 49,
+  "video": "source/rock-armor-dragon-attack-paw-slam-take4.mp4",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "source_fps": 24,
+  "source_duration_s": 4.0,
+  "all_source_min_margins_LTRB": [
+    46,
+    190,
+    82,
+    207
+  ],
+  "touch_frames": [],
+  "empty_frames": [],
+  "selected_source_frames": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    38,
+    44,
+    49,
+    54,
+    60,
+    67,
+    74,
+    80,
+    86,
+    91,
+    95
+  ],
+  "selected_touch_frames": [],
+  "scale": 0.58,
+  "baseline_y": 374,
+  "alignment": "x: bbox-center 70% drift compensation (anchor345); y: smoothed offsets, contact bottom ~377 (baseline374, bottom-margin exception)",
+  "atlas_size": [
+    6144,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 16,
+  "ms_per_frame": 70,
+  "total_ms": 1120,
+  "loop": false,
+  "atlas16_min_margins_LTRB": [
+    26,
+    198,
+    26,
+    6
+  ],
+  "content_width_px": {
+    "min": 294,
+    "max": 332,
+    "avg": 312.9
+  },
+  "idle_content_width_px": 326,
+  "content_width_vs_idle_pct": -4.0,
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_margins_LTRB": [
+        74,
+        206,
+        108,
+        220
+      ],
+      "source_bbox": [
+        74,
+        206,
+        611,
+        499
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        36,
+        203,
+        37,
+        9
+      ],
+      "atlas_bbox": [
+        36,
+        203,
+        346,
+        374
+      ],
+      "content_width_px": 311,
+      "content_height_px": 172,
+      "content_centroid": [
+        198.55,
+        289.48
+      ],
+      "x_offset": -7,
+      "y_offset": 84,
+      "centroid_step_px": null,
+      "known_defects": "待機四足踩穩，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 8,
+      "source_margins_LTRB": [
+        76,
+        208,
+        110,
+        219
+      ],
+      "source_bbox": [
+        76,
+        208,
+        609,
+        500
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        37,
+        204,
+        37,
+        9
+      ],
+      "atlas_bbox": [
+        37,
+        204,
+        346,
+        374
+      ],
+      "content_width_px": 310,
+      "content_height_px": 171,
+      "content_centroid": [
+        197.91,
+        289.89
+      ],
+      "x_offset": -7,
+      "y_offset": 84,
+      "centroid_step_px": 0.76,
+      "known_defects": "待機，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 16,
+      "source_margins_LTRB": [
+        74,
+        208,
+        112,
+        219
+      ],
+      "source_bbox": [
+        74,
+        208,
+        607,
+        500
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        37,
+        204,
+        37,
+        9
+      ],
+      "atlas_bbox": [
+        37,
+        204,
+        346,
+        374
+      ],
+      "content_width_px": 310,
+      "content_height_px": 171,
+      "content_centroid": [
+        197.59,
+        290.6
+      ],
+      "x_offset": -6,
+      "y_offset": 84,
+      "centroid_step_px": 0.78,
+      "known_defects": "待機壓低重心，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 24,
+      "source_margins_LTRB": [
+        58,
+        202,
+        112,
+        220
+      ],
+      "source_bbox": [
+        58,
+        202,
+        607,
+        499
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        30,
+        202,
+        34,
+        9
+      ],
+      "atlas_bbox": [
+        30,
+        202,
+        349,
+        374
+      ],
+      "content_width_px": 320,
+      "content_height_px": 173,
+      "content_centroid": [
+        201.72,
+        289.83
+      ],
+      "x_offset": -3,
+      "y_offset": 85,
+      "centroid_step_px": 4.2,
+      "known_defects": "重心轉移、前爪將抬，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 32,
+      "source_margins_LTRB": [
+        48,
+        192,
+        110,
+        230
+      ],
+      "source_bbox": [
+        48,
+        192,
+        609,
+        489
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        27,
+        198,
+        31,
+        12
+      ],
+      "atlas_bbox": [
+        27,
+        198,
+        352,
+        371
+      ],
+      "content_width_px": 326,
+      "content_height_px": 174,
+      "content_centroid": [
+        205.97,
+        287.5
+      ],
+      "x_offset": -1,
+      "y_offset": 87,
+      "centroid_step_px": 4.85,
+      "known_defects": "前爪抬起中，爪掌略朝鏡頭、前臂透視縮短"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 38,
+      "source_margins_LTRB": [
+        50,
+        190,
+        104,
+        230
+      ],
+      "source_bbox": [
+        50,
+        190,
+        615,
+        489
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        26,
+        198,
+        29,
+        11
+      ],
+      "atlas_bbox": [
+        26,
+        198,
+        354,
+        372
+      ],
+      "content_width_px": 329,
+      "content_height_px": 175,
+      "content_centroid": [
+        206.74,
+        287.87
+      ],
+      "x_offset": -3,
+      "y_offset": 88,
+      "centroid_step_px": 0.85,
+      "known_defects": "爪舉至胸口高度，爪掌略朝鏡頭"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 44,
+      "source_margins_LTRB": [
+        58,
+        200,
+        92,
+        230
+      ],
+      "source_bbox": [
+        58,
+        200,
+        627,
+        489
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        26,
+        203,
+        26,
+        12
+      ],
+      "atlas_bbox": [
+        26,
+        203,
+        357,
+        371
+      ],
+      "content_width_px": 332,
+      "content_height_px": 169,
+      "content_centroid": [
+        205.0,
+        288.18
+      ],
+      "x_offset": -7,
+      "y_offset": 87,
+      "centroid_step_px": 1.76,
+      "known_defects": "舉爪最高點約下巴高度（不過肩），爪掌朝鏡頭較明顯"
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 49,
+      "source_margins_LTRB": [
+        72,
+        214,
+        84,
+        212
+      ],
+      "source_bbox": [
+        72,
+        214,
+        635,
+        507
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        29,
+        207,
+        26,
+        6
+      ],
+      "atlas_bbox": [
+        29,
+        207,
+        357,
+        377
+      ],
+      "content_width_px": 329,
+      "content_height_px": 171,
+      "content_centroid": [
+        203.99,
+        291.78
+      ],
+      "x_offset": -12,
+      "y_offset": 83,
+      "centroid_step_px": 3.74,
+      "known_defects": "接觸格：爪掌拍平地面、身體下沉；與第7格間下拍過程（src46-48動態模糊）未選入，動作偏快切"
+    },
+    {
+      "atlas_frame": 9,
+      "source_frame": 54,
+      "source_margins_LTRB": [
+        90,
+        216,
+        82,
+        212
+      ],
+      "source_bbox": [
+        90,
+        216,
+        637,
+        507
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        37,
+        207,
+        30,
+        7
+      ],
+      "atlas_bbox": [
+        37,
+        207,
+        353,
+        376
+      ],
+      "content_width_px": 317,
+      "content_height_px": 170,
+      "content_centroid": [
+        201.45,
+        291.15
+      ],
+      "x_offset": -16,
+      "y_offset": 82,
+      "centroid_step_px": 2.61,
+      "known_defects": "壓地回彈，身體偏右已對齊補償"
+    },
+    {
+      "atlas_frame": 10,
+      "source_frame": 60,
+      "source_margins_LTRB": [
+        110,
+        214,
+        88,
+        212
+      ],
+      "source_bbox": [
+        110,
+        214,
+        631,
+        507
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        46,
+        206,
+        35,
+        7
+      ],
+      "atlas_bbox": [
+        46,
+        206,
+        348,
+        376
+      ],
+      "content_width_px": 303,
+      "content_height_px": 171,
+      "content_centroid": [
+        200.88,
+        290.73
+      ],
+      "x_offset": -18,
+      "y_offset": 82,
+      "centroid_step_px": 0.72,
+      "known_defects": "壓地，尾錘內收使內容寬變小"
+    },
+    {
+      "atlas_frame": 11,
+      "source_frame": 67,
+      "source_margins_LTRB": [
+        116,
+        212,
+        96,
+        212
+      ],
+      "source_bbox": [
+        116,
+        212,
+        623,
+        507
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        49,
+        205,
+        39,
+        7
+      ],
+      "atlas_bbox": [
+        49,
+        205,
+        344,
+        376
+      ],
+      "content_width_px": 296,
+      "content_height_px": 172,
+      "content_centroid": [
+        199.67,
+        291.4
+      ],
+      "x_offset": -18,
+      "y_offset": 82,
+      "centroid_step_px": 1.38,
+      "known_defects": "壓地收勢，內容寬偏小"
+    },
+    {
+      "atlas_frame": 12,
+      "source_frame": 74,
+      "source_margins_LTRB": [
+        110,
+        206,
+        104,
+        214
+      ],
+      "source_bbox": [
+        110,
+        206,
+        615,
+        505
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        49,
+        202,
+        41,
+        7
+      ],
+      "atlas_bbox": [
+        49,
+        202,
+        342,
+        376
+      ],
+      "content_width_px": 294,
+      "content_height_px": 175,
+      "content_centroid": [
+        199.8,
+        290.51
+      ],
+      "x_offset": -15,
+      "y_offset": 83,
+      "centroid_step_px": 0.89,
+      "known_defects": "收爪中，頭位略低"
+    },
+    {
+      "atlas_frame": 13,
+      "source_frame": 80,
+      "source_margins_LTRB": [
+        96,
+        202,
+        108,
+        230
+      ],
+      "source_bbox": [
+        96,
+        202,
+        611,
+        489
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        44,
+        203,
+        40,
+        13
+      ],
+      "atlas_bbox": [
+        44,
+        203,
+        343,
+        370
+      ],
+      "content_width_px": 300,
+      "content_height_px": 168,
+      "content_centroid": [
+        198.48,
+        291.32
+      ],
+      "x_offset": -12,
+      "y_offset": 86,
+      "centroid_step_px": 1.55,
+      "known_defects": "收爪中主體略縮小/上漂，腳底略高於基準"
+    },
+    {
+      "atlas_frame": 14,
+      "source_frame": 86,
+      "source_margins_LTRB": [
+        82,
+        202,
+        110,
+        220
+      ],
+      "source_bbox": [
+        82,
+        202,
+        609,
+        499
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        39,
+        202,
+        38,
+        9
+      ],
+      "atlas_bbox": [
+        39,
+        202,
+        345,
+        374
+      ],
+      "content_width_px": 307,
+      "content_height_px": 173,
+      "content_centroid": [
+        199.67,
+        289.36
+      ],
+      "x_offset": -8,
+      "y_offset": 84,
+      "centroid_step_px": 2.3,
+      "known_defects": "收爪回idle，姿勢漸復"
+    },
+    {
+      "atlas_frame": 15,
+      "source_frame": 91,
+      "source_margins_LTRB": [
+        74,
+        206,
+        110,
+        218
+      ],
+      "source_bbox": [
+        74,
+        206,
+        609,
+        501
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        36,
+        203,
+        37,
+        9
+      ],
+      "atlas_bbox": [
+        36,
+        203,
+        346,
+        374
+      ],
+      "content_width_px": 311,
+      "content_height_px": 172,
+      "content_centroid": [
+        199.08,
+        289.5
+      ],
+      "x_offset": -7,
+      "y_offset": 84,
+      "centroid_step_px": 0.61,
+      "known_defects": "近idle，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 16,
+      "source_frame": 95,
+      "source_margins_LTRB": [
+        72,
+        206,
+        110,
+        218
+      ],
+      "source_bbox": [
+        72,
+        206,
+        609,
+        501
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        36,
+        203,
+        36,
+        9
+      ],
+      "atlas_bbox": [
+        36,
+        203,
+        347,
+        374
+      ],
+      "content_width_px": 312,
+      "content_height_px": 172,
+      "content_centroid": [
+        199.58,
+        289.58
+      ],
+      "x_offset": -6,
+      "y_offset": 84,
+      "centroid_step_px": 0.51,
+      "known_defects": "idle收尾，無明顯瑕疵"
+    }
+  ]
+}

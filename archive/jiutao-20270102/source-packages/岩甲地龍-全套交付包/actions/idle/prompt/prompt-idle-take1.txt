@@ -1,0 +1,17 @@
+Use the supplied input image as the exact character reference and first-frame design. Create one square image-to-video animation, about 4 seconds, 720x720, 24fps, no audio, no music, no voice, no sound of any kind.
+
+Fixed locked-off camera for the entire video: absolutely no zoom, no pan, no tilt, no camera shake, no angle change, no reframing. Pure solid magenta background #FF00FF in every frame, edge to edge, one uniform color with no rectangle or panel behind the dragon. No ground, no floor line, no shadow, no text, no watermark, no second character, no extra limbs, no wings, no effects, no dissolve, no fade-in, no fade-out.
+
+The same single rock-armor earth dragon from the input image, side view facing the right side of the frame, full body always visible: a heavy quadruped wingless dragon with thick dark gray-brown rock-plate armor over its back, shoulders and hips, glowing amber-orange light in the cracks between the rock plates, a row of sharp rock spikes along its spine, a tan scaly belly, four thick armored legs ending in large claws, a horned head with two curved horns and small amber eyes, and a long tail curving up at the left ending in a big heavy rock club (tail club). Keep the exact same design, proportions, colors, armor pattern and art style in every frame; do not redesign it, do not change its size, do not morph, do not recolor. Keep the dragon at the same size and position as in the input image, occupying at most about 85 percent of the frame width, centered with a clear magenta margin on all four sides.
+
+Motion must be very slow, deliberate and clearly readable, like slow-motion game sprite reference. Absolutely no motion blur; every individual frame must be sharp and crisp.
+
+Exact action timeline (idle breathing loop, performed twice identically so it loops seamlessly):
+1. Start standing exactly as in the input image, facing right, all four feet planted on the same spot, head level, tail club held up at the left.
+2. Slow inhale: the chest and belly expand very slightly, the rock plates on the back and shoulders rise a tiny amount, the head lifts very slightly, and the tail club sways gently a small distance. All four feet stay completely still and planted; the body does not shift position.
+3. Slow exhale: the chest and belly settle back down, the back plates lower back to the start height, the head lowers very slightly back to level, and the tail club sways gently back to its start position.
+4. The dragon is back in exactly the starting pose, then repeats the same slow inhale and exhale a second time, identical to the first, ending in exactly the starting pose so the video loops back to the first frame with no jump.
+
+The four feet never move, lift, or slide at any moment; this is a standing idle, not walking. Only the breathing rise and fall of the chest, belly and back armor, the slight head bob, and the gentle tail-club sway move.
+
+Framing safety, extremely important: in every single frame, the tail club, every back spike along the spine, all four clawed feet, both head horns, the snout, and the belly must be completely inside the frame with a clear magenta margin on all four sides. Nothing may touch, cross, or be cut off by any frame edge at any moment, especially the tail club on the left, the snout and horns on the right, the tallest back spikes on top, and the claws at the bottom. Keep the whole dragon comfortably away from all edges.
