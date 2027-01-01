@@ -31,6 +31,8 @@
 - `index.html` + `assets/` — 目前怪物展示（延遲載入版）
 - `showcase/` — 單家族單檔展示頁（圖片內嵌）：`slime.html`、`deepsea.html`、`dragon.html`、`goblin.html`、`lava.html`、`void.html`，clone 後直接開啟；由 `tools/build-<家族>-showcase.py` 產生，更新圖集後重跑 builder 並覆寫此處
 - `families/<family>/<monster-id>/` — 各家族原始交付（圖集、monster.json、對照圖與候選版本）
+- `docs/專案架構.md` — 專案架構與分類（遊戲用／原檔／中間產物，2027-01-02 麗瓊交付整理）
+- `archive/liqiong-20270102/` — 2027-01-02 麗瓊交付全部原檔與中間產物封存（不刪除，索引見該目錄 README）
 - `tools/` — 圖集製作與檢查工具範本；單一家族展示頁用 `tools/build-<家族>-showcase.py` 產生（墮落精靈為範例，見 `docs/SDD_WORKFLOW.md`），不要自創版式或每次重作
 
 ## 規則摘要

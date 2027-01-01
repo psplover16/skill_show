@@ -19,7 +19,8 @@
         "idle",
         "idle"
       ],
-      "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。"
+      "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。",
+      "label": "古樹守望者 靜態"
     },
     "move-a": {
       "name": "move-a",
@@ -27,7 +28,8 @@
       "frames": 8,
       "durationSec": 1.168,
       "loop": true,
-      "notes": "2027-01-01 走路影片抽8格 period34 samples44,48,52,57,61,65,70,74 scale0.456 146ms/格 接縫雙門檻通過 錨點步移max0.98px 銳化v20"
+      "notes": "2027-01-01 走路影片抽8格 period34 samples44,48,52,57,61,65,70,74 scale0.456 146ms/格 接縫雙門檻通過 錨點步移max0.98px 銳化v20",
+      "label": "古樹守望者 移動A 走路"
     },
     "attack": {
       "name": "attack",
@@ -36,15 +38,55 @@
       "durationSec": 1.12,
       "loop": false,
       "contactFrame": 5,
-      "notes": "2027-01-01 普攻枝臂砸地影片抽8格 scale0.456 140ms/格 接觸格5 銳化v20"
+      "notes": "2027-01-01 普攻枝臂砸地影片抽8格 scale0.456 140ms/格 接觸格5 銳化v20",
+      "label": "古樹守望者 普攻"
     },
     "skill": {
       "name": "skill",
-      "atlas": "atlas-skill-4608x384.png",
-      "frames": 12,
+      "label": "技能 生命根鬚 回復圈（16格）",
+      "atlas": "atlas-skill-6144x384.png",
+      "frames": 16,
       "durationSec": 1.68,
       "loop": false,
-      "notes": "2027-01-01 技能生命根鬚影片抽12格 scale0.463 140ms/格 銳化v20 特效含根鬚未拆分 瑕疵:第5-9格粉色光暈殘留、身體轉綠"
+      "status": "麗瓊已確認OK",
+      "notes": "2027-01-02 自身周圍半徑90跟隨回復圈 16格 105ms/格 scale0.48 圖集邊距L/T/R>=32 錨點最大0.85px 站立高268px較idle313小約14% 瑕疵:來源影片部分格光效碰頂、抽樣已避開 舊12格版移archive保留"
+    },
+    "skill-body": {
+      "name": "skill-body",
+      "label": "技能 生命根鬚 回復圈 本體版（16格）",
+      "atlas": "atlas-skill-body-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "本體/特效拆分版 瑕疵:顏色啟發式拆分，頭部青色飾物部分進特效層、橘色根尖部分留本體層，合成版不受影響"
+    },
+    "skill-effect": {
+      "name": "skill-effect",
+      "label": "技能 生命根鬚 回復圈 特效圈版（16格）",
+      "atlas": "atlas-skill-effect-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "本體/特效拆分版，瑕疵同skill-body"
+    },
+    "skill-2": {
+      "name": "skill-2",
+      "label": "技能 生命根鬚 回復圈（16格）-(2)",
+      "atlas": "atlas-skill-2-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "status": "前一版根鬚向右，麗瓊指示保留展示不刪不作廢",
+      "notes": "2027-01-02 16格 105ms/格 scale0.50 shift-x+16 邊距>=25 錨點最大0.83px 站立高228px小約27% 特效未拆分"
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "notes": "2027-01-02 death take2抽16格(來源格1/9/17/25/33/41/45/49/53/57/61/65/73/81/89/96) scale0.55(720源) 140ms/格 總長2.24秒 銳化v20 末格基準y=374 圖集邊距L/T/R>=25 踉蹌捂胸向右倒地靜止不消散末格身體完整",
+      "label": "古樹守望者 死亡"
     }
   },
   "slug": "elf-tree-watcher",
@@ -55,5 +97,6 @@
     "key": "A",
     "label": "移動A 走路",
     "provisional": false
-  }
+  },
+  "notes": "原檔與中間產物見 archive/liqiong-20270102/"
 }

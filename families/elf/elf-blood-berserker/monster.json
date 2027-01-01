@@ -12,7 +12,8 @@
       "frames": 8,
       "durationSec": 1.4,
       "loop": true,
-      "notes": "2027-01-01 idle影片抽8格 scale0.45 175ms/格 銳化v20"
+      "notes": "2027-01-01 idle影片抽8格 scale0.45 175ms/格 銳化v20",
+      "label": "血月狂戰士 靜態"
     },
     "move-a": {
       "name": "move-a",
@@ -20,16 +21,39 @@
       "frames": 8,
       "durationSec": 0.8,
       "loop": true,
-      "notes": "2027-01-01 跑步影片抽8格 scale0.45 100ms/格 銳化v20"
+      "notes": "2027-01-01 跑步影片抽8格 scale0.45 100ms/格 銳化v20",
+      "label": "血月狂戰士 移動A 跑步"
     },
     "attack": {
       "name": "attack",
-      "atlas": "atlas-attack-3072x384.png",
-      "frames": 8,
+      "label": "普攻（置底高舉版）16格",
+      "atlas": "atlas-attack-6144x384.png",
+      "frames": 16,
       "durationSec": 1.12,
       "loop": false,
-      "notes": "2027-01-01 普攻雙斧下劈影片抽8格 scale0.451 140ms/格 接觸格5 銳化v20 瑕疵:第3格斧尖近上緣",
-      "contactFrame": 5
+      "contactFrame": 9,
+      "notes": "2027-01-02 麗瓊定版「血月先這樣」16格 70ms/格 接觸格9 scale0.64 來源逐格無碰邊(最差L68/T142/R50/B22) 瑕疵:站立高224px較idle301小約26%、錨點最大步移1.8px、第5格雙斧重疊 舊8格版移archive/liqiong-20270102/superseded-repo/保留"
+    },
+    "attack2": {
+      "name": "attack2",
+      "label": "普攻2（置中版）16格",
+      "atlas": "atlas-attack2-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.12,
+      "loop": false,
+      "contactFrame": 8,
+      "status": "保留，正式命名待麗瓊/Lin定",
+      "notes": "2027-01-02 保留版16格 70ms/格 接觸格8 scale0.60 站立高283px 錨點最大0.86px 來源無碰邊 瑕疵:攻擊感較弱、第3格雙斧重疊略糊、第5格略糊"
+    },
+    "skill": {
+      "name": "skill",
+      "label": "技能 血月狂怒（16格，待麗瓊最終確認）",
+      "atlas": "atlas-skill-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "status": "完成，待麗瓊最終確認",
+      "notes": "2027-01-02 16格 105ms/格 scale0.48 來源無碰邊(最差L54/T22/R48/B22) 圖集邊距L/T/R>=46 基準370-374 錨點最大0.77px 瑕疵:站立高211px較idle小約30%、增益特效未與本體拆分"
     }
   },
   "selectedMove": {
@@ -37,5 +61,6 @@
     "key": "A",
     "label": "移動A 跑步",
     "provisional": false
-  }
+  },
+  "notes": "death 16格未生成（影片額度）；普攻/普攻2命名待定；原檔與中間產物見 archive/liqiong-20270102/"
 }
