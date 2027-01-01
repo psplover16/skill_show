@@ -150,6 +150,28 @@
         "move-a"
       ],
       "notes": "跑步 v2（100ms/格）2027-01-01 整合；負責人指出銳利度高於其他動作，同日由來源影片重抽、銳化降為 UnsharpMask radius=2 percent=60 threshold=1 對齊 idle。號角腰前，第5格號角大半被皮裙遮、第7/8格號角側轉變薄，膚色略亮。"
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 新增：抽f2/10/18/28/36/42/50/58/64/68/76/92，踉蹌捂胸、槍脫手落地、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。瑕疵：第6格槍已在地面右側（脫手跳變）、俯臥後號角被身體遮住不明顯、耳朵朝上呈三角。"
     }
   }
 }

@@ -129,6 +129,80 @@
         "death"
       ],
       "notes": "2027-01-01 新增：抽f2/14/24/34/42/50/57/63/69/75/83/92，踉蹌捂胸、武器脫手、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 定版16格版（負責人選用）：抽影片前2秒f0/3/6/.../45，100ms/格共1.6秒，未銳化。8格v4、12格、16格試作條目全部保留。"
+    },
+    "move-a-16": {
+      "name": "move-a-16",
+      "atlas": "atlas-move-a-16-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.0,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 試作16格版：抽影片前2秒f0/3/6/.../45，未銳化。負責人評超級順暢但2秒太長，改1.0秒（62.5ms/格）。"
+    },
+    "move-a-12": {
+      "name": "move-a-12",
+      "atlas": "atlas-move-a-12-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.2,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 試作12格1.2秒版（100ms/格）：抽f0/4/8/.../44，未銳化。16格1秒太快、格子少一點的版本。"
     }
   }
 }
