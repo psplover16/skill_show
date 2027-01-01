@@ -20,9 +20,32 @@
         "idle"
       ],
       "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.168,
+      "loop": true,
+      "notes": "2027-01-01 走路影片抽8格 period34 samples44,48,52,57,61,65,70,74 scale0.456 146ms/格 接縫雙門檻通過 錨點步移max0.98px 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "contactFrame": 5,
+      "notes": "2027-01-01 普攻枝臂砸地影片抽8格 scale0.456 140ms/格 接觸格5 銳化v20"
     }
   },
   "slug": "elf-tree-watcher",
   "tier": "high",
-  "frameSize": 384
+  "frameSize": 384,
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 走路",
+    "provisional": false
+  }
 }

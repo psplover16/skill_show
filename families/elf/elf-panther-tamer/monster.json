@@ -20,9 +20,32 @@
         "idle"
       ],
       "notes": "2027-01-01 新高等主圖生成後idle影片抽8格，銳化v20。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 period22 scale0.432 100ms/格 錨點步移max0.74px 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.96,
+      "loop": false,
+      "contactFrame": 5,
+      "notes": "2027-01-01 普攻彎刀斬擊影片抽8格 scale0.432 120ms/格 接觸格5紫色刀光 錨點max1.47px 銳化v20"
     }
   },
   "slug": "elf-panther-tamer",
   "tier": "high",
-  "frameSize": 384
+  "frameSize": 384,
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
 }

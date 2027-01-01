@@ -1,0 +1,41 @@
+{
+  "name": "墮落精靈潮月巫女",
+  "displayName": "潮月巫女",
+  "family": "elf",
+  "slug": "elf-tide-maiden",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "notes": "2027-01-01 idle影片抽8格 scale0.45 175ms/格 銳化v20"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 scale0.45 100ms/格 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "releaseFrame": 5,
+      "notes": "2027-01-01 普攻水球影片抽8格 scale0.40(杖端光球源圖貼頂縮小入格,本體高278較idle313小) 140ms/格 釋放格5 銳化v20 投射物待拆"
+    }
+  },
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
+}
