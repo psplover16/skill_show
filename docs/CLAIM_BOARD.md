@@ -18,4 +18,4 @@
 | 骨獸騎兵其他動作重置 | 小說家 | 完成 | 2027-01-01 | attack/charge/death/revive/racial+靜態v2四腳著地已整合push |
 | 墮落精靈高等剩餘（血月attack、古樹skill、影豹skill+影豹子單位四態、潮月skill+水球拆分、血月skill、四隻death、特效核對、展示頁更新） | 程式王2 | 進行中 | 2027-01-01 | 接手1935交接待接手清單 |
 
-| 墮落精靈高等待重生＋未完成11支（血月attack/古樹skill/潮月attack+水球/潮月skill重生；影豹attack/death、血月skill、四隻death） | 程式王2 | 進行中（卡影片每小時上限） | 2027-01-01 | 詳見 HANDOVER_2027-01-01_2028.md 第3節；接手者先改認領人再生成 |
+| 墮落精靈高等待重生＋未完成11支（血月attack/古樹skill/潮月attack+水球/潮月skill重生；影豹attack/death、血月skill、四隻death） | 程式王2 | 待生成（接手者不受我方額度限制） | 2027-01-01 | 詳見 HANDOVER_2027-01-01_2028.md 第3節；接手者先改認領人再生成，照自己額度節奏，不用等我方每小時上限恢復 |
