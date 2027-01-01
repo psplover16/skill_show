@@ -1,0 +1,45 @@
+{
+  "file": "tide-witch-concept-A2-1024.png",
+  "size": [
+    1024,
+    1024
+  ],
+  "corners": [
+    [
+      255,
+      0,
+      255
+    ],
+    [
+      255,
+      0,
+      255
+    ],
+    [
+      255,
+      0,
+      255
+    ],
+    [
+      255,
+      0,
+      255
+    ]
+  ],
+  "bbox": {
+    "x_min": 162,
+    "x_max": 803,
+    "y_min": 60,
+    "y_max": 963
+  },
+  "margins": {
+    "L": 162,
+    "T": 60,
+    "R": 220,
+    "B": 60
+  },
+  "background": "pure #FF00FF after normalization (distance<70 snapped)",
+  "tail": "behind body, trailing left behind robe and legs, fin tip behind heels; no front wrap, no staff contact",
+  "attempts": 1,
+  "source_webp": "media-generation-edit-the-first-image-with-one-0-aa18875f-2c7e-48ad-a3e1-327f742e2fd0.webp"
+}

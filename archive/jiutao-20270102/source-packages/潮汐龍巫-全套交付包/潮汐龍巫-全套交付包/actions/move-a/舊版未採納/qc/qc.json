@@ -1,0 +1,390 @@
+{
+  "character": "潮汐龍巫",
+  "action": "move-a",
+  "video": "source/dragon-tide-witch-move-a-take1.mp4",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "source_fps": 24,
+  "source_duration_s": 4.0,
+  "source_audio": false,
+  "all_source_min_margins_LTRB": [
+    130,
+    28,
+    144,
+    42
+  ],
+  "touch_frames": [],
+  "empty_frames": [],
+  "gait_cycle_source_frames": 42,
+  "gait_note": "src42/84/0為同相位；取第二週期42-79，末格接首格等同79->84間隔5格",
+  "selected_source_frames": [
+    42,
+    47,
+    53,
+    58,
+    63,
+    68,
+    74,
+    79
+  ],
+  "selected_touch_frames": [],
+  "selected_global_bbox": [
+    136,
+    28,
+    573,
+    675
+  ],
+  "scale": 0.5416666666666666,
+  "x_offset": 0,
+  "y_offset": 10,
+  "baseline_y": 374,
+  "alignment": "single offset anchor (preserve in-place bob/drift); bottom max ~375 (baseline y=374, same as idle bottom margin 8)",
+  "idle_qc_available": true,
+  "idle_size_note": "已對齊idle：idle scale0.54內容高339-341平均340.1px；本動作scale0.5417(720->390)內容高331-350平均339.4px（步態bob逐格變化保留，最高格src42上邊距26px為限制）；舊scale0.5未對齊版（平均313.4px）保留於 intermediate/scale0.5-未對齊idle版/",
+  "atlas_size": [
+    3072,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 8,
+  "ms_per_frame": 140,
+  "total_ms": 1120,
+  "loop": true,
+  "atlas_min_margins_LTRB": [
+    74,
+    26,
+    73,
+    8
+  ],
+  "content_width_px": {
+    "min": 215,
+    "max": 231,
+    "avg": 221.2
+  },
+  "content_height_px": {
+    "min": 331,
+    "max": 350,
+    "avg": 339.4
+  },
+  "loop_centroid_step_px": 1.91,
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 42,
+      "source_margins_LTRB": [
+        142,
+        28,
+        174,
+        44
+      ],
+      "source_bbox": [
+        142,
+        28,
+        545,
+        675
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        77,
+        26,
+        88,
+        8
+      ],
+      "atlas_bbox": [
+        77,
+        26,
+        295,
+        375
+      ],
+      "content_width_px": 219,
+      "content_height_px": 350,
+      "content_centroid": [
+        184.79,
+        221.97
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": null,
+      "known_defects": "雙腳併攏起始相位，法杖直立右手，無明顯瑕疵（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 47,
+      "source_margins_LTRB": [
+        140,
+        38,
+        168,
+        46
+      ],
+      "source_bbox": [
+        140,
+        38,
+        551,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        77,
+        30,
+        85,
+        9
+      ],
+      "atlas_bbox": [
+        77,
+        30,
+        298,
+        374
+      ],
+      "content_width_px": 222,
+      "content_height_px": 345,
+      "content_centroid": [
+        184.32,
+        226.47
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 4.53,
+      "known_defects": "前腳前跨落地，法杖直立，無明顯瑕疵（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 53,
+      "source_margins_LTRB": [
+        136,
+        48,
+        182,
+        46
+      ],
+      "source_bbox": [
+        136,
+        48,
+        537,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        74,
+        36,
+        92,
+        9
+      ],
+      "atlas_bbox": [
+        74,
+        36,
+        291,
+        374
+      ],
+      "content_width_px": 218,
+      "content_height_px": 339,
+      "content_centroid": [
+        184.19,
+        223.66
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 2.82,
+      "known_defects": "前腳承重、後腳跟進，法杖直立，無明顯瑕疵（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 58,
+      "source_margins_LTRB": [
+        136,
+        51,
+        174,
+        46
+      ],
+      "source_bbox": [
+        136,
+        51,
+        545,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        74,
+        38,
+        89,
+        9
+      ],
+      "atlas_bbox": [
+        74,
+        38,
+        294,
+        374
+      ],
+      "content_width_px": 221,
+      "content_height_px": 337,
+      "content_centroid": [
+        185.21,
+        220.74
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 3.09,
+      "known_defects": "後腿抬起屈膝前擺，法杖直立；裙襬遮擋部分腿部（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 63,
+      "source_margins_LTRB": [
+        150,
+        54,
+        172,
+        46
+      ],
+      "source_bbox": [
+        150,
+        54,
+        547,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        82,
+        39,
+        87,
+        9
+      ],
+      "atlas_bbox": [
+        82,
+        39,
+        296,
+        374
+      ],
+      "content_width_px": 215,
+      "content_height_px": 336,
+      "content_centroid": [
+        186.86,
+        222.64
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 2.51,
+      "known_defects": "雙腳交會相位；法杖開始斜傾（杖尖降低、杖身斜向左下）（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 68,
+      "source_margins_LTRB": [
+        152,
+        60,
+        167,
+        48
+      ],
+      "source_bbox": [
+        152,
+        60,
+        552,
+        671
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        82,
+        43,
+        85,
+        10
+      ],
+      "atlas_bbox": [
+        82,
+        43,
+        298,
+        373
+      ],
+      "content_width_px": 217,
+      "content_height_px": 331,
+      "content_centroid": [
+        184.98,
+        224.58
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 2.71,
+      "known_defects": "另一腳大幅前跨；法杖明顯斜傾，杖尾近地面（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 74,
+      "source_margins_LTRB": [
+        148,
+        58,
+        146,
+        44
+      ],
+      "source_bbox": [
+        148,
+        58,
+        573,
+        675
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        80,
+        41,
+        73,
+        8
+      ],
+      "atlas_bbox": [
+        80,
+        41,
+        310,
+        375
+      ],
+      "content_width_px": 231,
+      "content_height_px": 335,
+      "content_centroid": [
+        184.0,
+        221.49
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 3.25,
+      "known_defects": "前腳承重、後腳跟進；法杖斜傾最明顯，杖尾貼近腳邊（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 79,
+      "source_margins_LTRB": [
+        148,
+        44,
+        154,
+        44
+      ],
+      "source_bbox": [
+        148,
+        44,
+        565,
+        675
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        80,
+        34,
+        77,
+        8
+      ],
+      "atlas_bbox": [
+        80,
+        34,
+        306,
+        375
+      ],
+      "content_width_px": 227,
+      "content_height_px": 342,
+      "content_centroid": [
+        184.81,
+        220.06
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 1.64,
+      "known_defects": "後腿抬起前擺；法杖仍斜傾，接首格時法杖回正（來源週期內變化）（已對齊idle大小：scale0.5417，內容高平均≈340px）"
+    }
+  ]
+}

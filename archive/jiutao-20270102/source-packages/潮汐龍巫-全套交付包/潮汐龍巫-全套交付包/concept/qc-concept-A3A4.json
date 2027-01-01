@@ -1,0 +1,72 @@
+{
+  "A3": {
+    "size": [
+      1024,
+      1024
+    ],
+    "margins": {
+      "L": 128,
+      "T": 60,
+      "R": 220,
+      "B": 61
+    },
+    "corners": [
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ]
+    ],
+    "source": "media-generation-create-a-new-variant-of-the-sa-0-3ab529e9-f8b3-4faa-8da8-0682da6b62bf.webp"
+  },
+  "A4": {
+    "size": [
+      1024,
+      1024
+    ],
+    "margins": {
+      "L": 132,
+      "T": 60,
+      "R": 220,
+      "B": 61
+    },
+    "corners": [
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ]
+    ],
+    "source": "media-generation-create-a-new-variant-of-the-sa-0-e988532f-0024-4580-b190-040dfeaa2f0f.webp"
+  }
+}
