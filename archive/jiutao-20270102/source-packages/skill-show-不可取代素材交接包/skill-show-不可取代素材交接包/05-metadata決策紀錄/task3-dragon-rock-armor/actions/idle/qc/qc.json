@@ -1,0 +1,377 @@
+{
+  "character": "岩甲地龍",
+  "action": "idle",
+  "video": "source/dragon-rock-armor-idle-final.mp4",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "all_source_min_margins_LTRB": [
+    0,
+    168,
+    44,
+    186
+  ],
+  "touch_frames": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "empty_frames": [],
+  "selected_source_frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42
+  ],
+  "selected_touch_frames": [
+    18
+  ],
+  "selected_global_bbox": [
+    0,
+    168,
+    675,
+    533
+  ],
+  "scale": 0.5,
+  "x_offset": 23,
+  "baseline_y": 374,
+  "atlas_size": [
+    3072,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 8,
+  "ms_per_frame": 175,
+  "total_ms": 1400,
+  "loop": true,
+  "atlas16_min_margins_LTRB": [
+    23,
+    192,
+    22,
+    8
+  ],
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_margins_LTRB": [
+        44,
+        188,
+        44,
+        186
+      ],
+      "source_bbox": [
+        44,
+        188,
+        675,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        44,
+        202,
+        22,
+        8
+      ],
+      "atlas_bbox": [
+        44,
+        202,
+        361,
+        375
+      ],
+      "content_width_px": 318,
+      "content_height_px": 174,
+      "content_centroid": [
+        209.09,
+        288.98
+      ],
+      "centroid_step_px": null,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 6,
+      "source_margins_LTRB": [
+        26,
+        186,
+        48,
+        186
+      ],
+      "source_bbox": [
+        26,
+        186,
+        671,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        35,
+        201,
+        24,
+        8
+      ],
+      "atlas_bbox": [
+        35,
+        201,
+        359,
+        375
+      ],
+      "content_width_px": 325,
+      "content_height_px": 175,
+      "content_centroid": [
+        207.88,
+        289.27
+      ],
+      "centroid_step_px": 1.24,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 12,
+      "source_margins_LTRB": [
+        6,
+        180,
+        50,
+        186
+      ],
+      "source_bbox": [
+        6,
+        180,
+        669,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        25,
+        198,
+        25,
+        8
+      ],
+      "atlas_bbox": [
+        25,
+        198,
+        358,
+        375
+      ],
+      "content_width_px": 334,
+      "content_height_px": 178,
+      "content_centroid": [
+        207.16,
+        288.64
+      ],
+      "centroid_step_px": 0.96,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 18,
+      "source_margins_LTRB": [
+        0,
+        174,
+        50,
+        186
+      ],
+      "source_bbox": [
+        0,
+        174,
+        669,
+        533
+      ],
+      "source_touch_edge": true,
+      "atlas_margins_LTRB": [
+        23,
+        194,
+        25,
+        8
+      ],
+      "atlas_bbox": [
+        23,
+        194,
+        358,
+        375
+      ],
+      "content_width_px": 336,
+      "content_height_px": 182,
+      "content_centroid": [
+        207.69,
+        287.38
+      ],
+      "centroid_step_px": 1.37,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 24,
+      "source_margins_LTRB": [
+        2,
+        168,
+        50,
+        186
+      ],
+      "source_bbox": [
+        2,
+        168,
+        669,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        23,
+        192,
+        25,
+        8
+      ],
+      "atlas_bbox": [
+        23,
+        192,
+        358,
+        375
+      ],
+      "content_width_px": 336,
+      "content_height_px": 184,
+      "content_centroid": [
+        208.84,
+        285.9
+      ],
+      "centroid_step_px": 1.87,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 30,
+      "source_margins_LTRB": [
+        18,
+        172,
+        48,
+        186
+      ],
+      "source_bbox": [
+        18,
+        172,
+        671,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        32,
+        193,
+        24,
+        8
+      ],
+      "atlas_bbox": [
+        32,
+        193,
+        359,
+        375
+      ],
+      "content_width_px": 328,
+      "content_height_px": 183,
+      "content_centroid": [
+        210.23,
+        285.2
+      ],
+      "centroid_step_px": 1.55,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 36,
+      "source_margins_LTRB": [
+        40,
+        178,
+        44,
+        186
+      ],
+      "source_bbox": [
+        40,
+        178,
+        675,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        42,
+        196,
+        23,
+        8
+      ],
+      "atlas_bbox": [
+        42,
+        196,
+        360,
+        375
+      ],
+      "content_width_px": 319,
+      "content_height_px": 180,
+      "content_centroid": [
+        210.78,
+        285.97
+      ],
+      "centroid_step_px": 0.95,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 42,
+      "source_margins_LTRB": [
+        52,
+        184,
+        44,
+        186
+      ],
+      "source_bbox": [
+        52,
+        184,
+        675,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        49,
+        200,
+        22,
+        8
+      ],
+      "atlas_bbox": [
+        49,
+        200,
+        361,
+        375
+      ],
+      "content_width_px": 313,
+      "content_height_px": 176,
+      "content_centroid": [
+        210.52,
+        287.49
+      ],
+      "centroid_step_px": 1.54,
+      "known_defects": "待目視自檢"
+    }
+  ]
+}

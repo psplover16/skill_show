@@ -1,0 +1,552 @@
+{
+  "character": "岩甲地龍",
+  "action": "attack",
+  "contact_frame": 9,
+  "method": "pose-sheet extraction (no image-to-video tool in this session); MP4 assembled from 16 poses held 6 frames each, 720x720 24fps 96f",
+  "frames": 16,
+  "cell_size": [
+    384,
+    384
+  ],
+  "atlas_size": [
+    6144,
+    384
+  ],
+  "ms_per_frame": 70,
+  "total_ms": 1120,
+  "loop": false,
+  "gif_preview_loops_for_inspection": true,
+  "baseline_y": 374,
+  "scale_from_720": 0.5,
+  "source_frames_96": "each pose held 6 frames; selected source frames 0,6,...,90",
+  "source720_min_margins_LTRB": [
+    45,
+    251,
+    45,
+    59
+  ],
+  "atlas16_min_margins_LTRB": [
+    35,
+    170,
+    34,
+    9
+  ],
+  "atlas": "atlas/atlas-attack-6144x384.png",
+  "atlas_quantized": "atlas/atlas-attack-6144x384-quantized.png",
+  "gif": "atlas/attack-preview-70ms.gif",
+  "contact_sheet": "qc/attack-contact-sheet.jpg",
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_margins_LTRB": [
+        48,
+        315,
+        46,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        36,
+        202,
+        348,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        36,
+        202,
+        35,
+        9
+      ],
+      "content_width_px": 313,
+      "content_height_px": 173,
+      "centroid_xy": [
+        199.54,
+        288.81
+      ],
+      "centroid_step_px": null,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 6,
+      "source_margins_LTRB": [
+        48,
+        334,
+        48,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        36,
+        211,
+        347,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        36,
+        211,
+        36,
+        9
+      ],
+      "content_width_px": 312,
+      "content_height_px": 164,
+      "centroid_xy": [
+        199.08,
+        296.05
+      ],
+      "centroid_step_px": 7.25,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 12,
+      "source_margins_LTRB": [
+        45,
+        327,
+        45,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        35,
+        208,
+        349,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        35,
+        208,
+        34,
+        9
+      ],
+      "content_width_px": 315,
+      "content_height_px": 167,
+      "centroid_xy": [
+        199.05,
+        292.69
+      ],
+      "centroid_step_px": 3.36,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 18,
+      "source_margins_LTRB": [
+        47,
+        306,
+        47,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        36,
+        198,
+        348,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        36,
+        198,
+        35,
+        9
+      ],
+      "content_width_px": 313,
+      "content_height_px": 177,
+      "centroid_xy": [
+        196.57,
+        287.43
+      ],
+      "centroid_step_px": 5.81,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 24,
+      "source_margins_LTRB": [
+        51,
+        252,
+        49,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        38,
+        172,
+        347,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        38,
+        172,
+        36,
+        9
+      ],
+      "content_width_px": 310,
+      "content_height_px": 203,
+      "centroid_xy": [
+        202.41,
+        273.66
+      ],
+      "centroid_step_px": 14.95,
+      "contact": false,
+      "known_defects": "front leg raised reads slightly arm-like"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 30,
+      "source_margins_LTRB": [
+        55,
+        251,
+        54,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        39,
+        170,
+        344,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        39,
+        170,
+        39,
+        9
+      ],
+      "content_width_px": 306,
+      "content_height_px": 205,
+      "centroid_xy": [
+        200.67,
+        272.93
+      ],
+      "centroid_step_px": 1.89,
+      "contact": false,
+      "known_defects": "front leg raised reads slightly arm-like; similar to frame 5"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 36,
+      "source_margins_LTRB": [
+        50,
+        274,
+        49,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        37,
+        181,
+        347,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        37,
+        181,
+        36,
+        9
+      ],
+      "content_width_px": 311,
+      "content_height_px": 194,
+      "centroid_xy": [
+        198.62,
+        272.76
+      ],
+      "centroid_step_px": 2.06,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 42,
+      "source_margins_LTRB": [
+        47,
+        264,
+        45,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        35,
+        177,
+        349,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        35,
+        177,
+        34,
+        9
+      ],
+      "content_width_px": 315,
+      "content_height_px": 198,
+      "centroid_xy": [
+        198.43,
+        269.48
+      ],
+      "centroid_step_px": 3.29,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 9,
+      "source_frame": 48,
+      "source_margins_LTRB": [
+        52,
+        306,
+        50,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        37,
+        196,
+        346,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        37,
+        196,
+        37,
+        9
+      ],
+      "content_width_px": 310,
+      "content_height_px": 179,
+      "centroid_xy": [
+        199.5,
+        282.98
+      ],
+      "centroid_step_px": 13.54,
+      "contact": true,
+      "known_defects": "CONTACT: front foot forward-planted; sole-to-ground read is soft"
+    },
+    {
+      "atlas_frame": 10,
+      "source_frame": 54,
+      "source_margins_LTRB": [
+        53,
+        302,
+        51,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        39,
+        195,
+        346,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        39,
+        195,
+        37,
+        9
+      ],
+      "content_width_px": 308,
+      "content_height_px": 180,
+      "centroid_xy": [
+        199.87,
+        280.8
+      ],
+      "centroid_step_px": 2.21,
+      "contact": false,
+      "known_defects": "impact hold very similar to frame 9"
+    },
+    {
+      "atlas_frame": 11,
+      "source_frame": 60,
+      "source_margins_LTRB": [
+        51,
+        289,
+        51,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        38,
+        189,
+        346,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        38,
+        189,
+        37,
+        9
+      ],
+      "content_width_px": 309,
+      "content_height_px": 186,
+      "centroid_xy": [
+        199.95,
+        279.39
+      ],
+      "centroid_step_px": 1.41,
+      "contact": false,
+      "known_defects": "recoil very similar to frames 9-10"
+    },
+    {
+      "atlas_frame": 12,
+      "source_frame": 66,
+      "source_margins_LTRB": [
+        45,
+        287,
+        45,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        35,
+        187,
+        349,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        35,
+        187,
+        34,
+        9
+      ],
+      "content_width_px": 315,
+      "content_height_px": 188,
+      "centroid_xy": [
+        198.16,
+        280.47
+      ],
+      "centroid_step_px": 2.09,
+      "contact": false,
+      "known_defects": "recovery start very similar to frame 11"
+    },
+    {
+      "atlas_frame": 13,
+      "source_frame": 72,
+      "source_margins_LTRB": [
+        50,
+        320,
+        48,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        37,
+        204,
+        348,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        37,
+        204,
+        35,
+        9
+      ],
+      "content_width_px": 312,
+      "content_height_px": 171,
+      "centroid_xy": [
+        195.67,
+        288.11
+      ],
+      "centroid_step_px": 8.03,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 14,
+      "source_frame": 78,
+      "source_margins_LTRB": [
+        53,
+        317,
+        51,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        39,
+        203,
+        345,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        39,
+        203,
+        38,
+        9
+      ],
+      "content_width_px": 307,
+      "content_height_px": 172,
+      "centroid_xy": [
+        197.51,
+        288.37
+      ],
+      "centroid_step_px": 1.85,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 15,
+      "source_frame": 84,
+      "source_margins_LTRB": [
+        49,
+        278,
+        47,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        36,
+        183,
+        348,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        36,
+        183,
+        35,
+        9
+      ],
+      "content_width_px": 313,
+      "content_height_px": 192,
+      "centroid_xy": [
+        196.02,
+        277.43
+      ],
+      "centroid_step_px": 11.04,
+      "contact": false,
+      "known_defects": ""
+    },
+    {
+      "atlas_frame": 16,
+      "source_frame": 90,
+      "source_margins_LTRB": [
+        47,
+        297,
+        47,
+        59
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        35,
+        193,
+        348,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        35,
+        193,
+        35,
+        9
+      ],
+      "content_width_px": 314,
+      "content_height_px": 182,
+      "centroid_xy": [
+        198.95,
+        284.06
+      ],
+      "centroid_step_px": 7.25,
+      "contact": false,
+      "known_defects": ""
+    }
+  ]
+}

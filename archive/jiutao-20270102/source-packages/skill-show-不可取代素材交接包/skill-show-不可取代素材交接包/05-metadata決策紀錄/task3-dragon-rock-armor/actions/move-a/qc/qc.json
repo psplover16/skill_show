@@ -1,0 +1,354 @@
+{
+  "character": "岩甲地龍",
+  "action": "move-a",
+  "video": "source/rock-armor-dragon-walk-final.mp4",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "all_source_min_margins_LTRB": [
+    36,
+    172,
+    36,
+    178
+  ],
+  "touch_frames": [],
+  "empty_frames": [],
+  "selected_source_frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42
+  ],
+  "selected_touch_frames": [],
+  "selected_global_bbox": [
+    36,
+    174,
+    683,
+    539
+  ],
+  "scale": 0.5,
+  "x_offset": 12,
+  "baseline_y": 374,
+  "atlas_size": [
+    3072,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 8,
+  "ms_per_frame": 140,
+  "total_ms": 1120,
+  "loop": true,
+  "atlas16_min_margins_LTRB": [
+    30,
+    192,
+    29,
+    8
+  ],
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_margins_LTRB": [
+        40,
+        184,
+        42,
+        188
+      ],
+      "source_bbox": [
+        40,
+        184,
+        677,
+        531
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        31,
+        200,
+        32,
+        9
+      ],
+      "atlas_bbox": [
+        31,
+        200,
+        351,
+        374
+      ],
+      "content_width_px": 321,
+      "content_height_px": 175,
+      "content_centroid": [
+        197.94,
+        287.81
+      ],
+      "centroid_step_px": null,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 6,
+      "source_margins_LTRB": [
+        36,
+        178,
+        42,
+        192
+      ],
+      "source_bbox": [
+        36,
+        178,
+        677,
+        527
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        30,
+        199,
+        32,
+        9
+      ],
+      "atlas_bbox": [
+        30,
+        199,
+        351,
+        374
+      ],
+      "content_width_px": 322,
+      "content_height_px": 176,
+      "content_centroid": [
+        199.1,
+        287.75
+      ],
+      "centroid_step_px": 1.16,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 12,
+      "source_margins_LTRB": [
+        60,
+        174,
+        38,
+        202
+      ],
+      "source_bbox": [
+        60,
+        174,
+        681,
+        517
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        41,
+        203,
+        31,
+        8
+      ],
+      "atlas_bbox": [
+        41,
+        203,
+        352,
+        375
+      ],
+      "content_width_px": 312,
+      "content_height_px": 173,
+      "content_centroid": [
+        202.55,
+        290.59
+      ],
+      "centroid_step_px": 4.47,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 18,
+      "source_margins_LTRB": [
+        92,
+        184,
+        36,
+        186
+      ],
+      "source_bbox": [
+        92,
+        184,
+        683,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        58,
+        200,
+        29,
+        9
+      ],
+      "atlas_bbox": [
+        58,
+        200,
+        354,
+        374
+      ],
+      "content_width_px": 297,
+      "content_height_px": 175,
+      "content_centroid": [
+        204.06,
+        284.74
+      ],
+      "centroid_step_px": 6.04,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 24,
+      "source_margins_LTRB": [
+        108,
+        186,
+        46,
+        180
+      ],
+      "source_bbox": [
+        108,
+        186,
+        673,
+        539
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        65,
+        196,
+        34,
+        9
+      ],
+      "atlas_bbox": [
+        65,
+        196,
+        349,
+        374
+      ],
+      "content_width_px": 285,
+      "content_height_px": 179,
+      "content_centroid": [
+        202.86,
+        282.57
+      ],
+      "centroid_step_px": 2.48,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 30,
+      "source_margins_LTRB": [
+        86,
+        174,
+        56,
+        182
+      ],
+      "source_bbox": [
+        86,
+        174,
+        663,
+        537
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        54,
+        192,
+        39,
+        9
+      ],
+      "atlas_bbox": [
+        54,
+        192,
+        344,
+        374
+      ],
+      "content_width_px": 291,
+      "content_height_px": 183,
+      "content_centroid": [
+        201.61,
+        282.32
+      ],
+      "centroid_step_px": 1.28,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 36,
+      "source_margins_LTRB": [
+        58,
+        174,
+        52,
+        184
+      ],
+      "source_bbox": [
+        58,
+        174,
+        667,
+        535
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        40,
+        192,
+        37,
+        10
+      ],
+      "atlas_bbox": [
+        40,
+        192,
+        346,
+        373
+      ],
+      "content_width_px": 307,
+      "content_height_px": 182,
+      "content_centroid": [
+        199.35,
+        282.59
+      ],
+      "centroid_step_px": 2.27,
+      "known_defects": "待目視自檢"
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 42,
+      "source_margins_LTRB": [
+        43,
+        186,
+        44,
+        186
+      ],
+      "source_bbox": [
+        43,
+        186,
+        675,
+        533
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        33,
+        201,
+        33,
+        9
+      ],
+      "atlas_bbox": [
+        33,
+        201,
+        350,
+        374
+      ],
+      "content_width_px": 318,
+      "content_height_px": 174,
+      "content_centroid": [
+        198.29,
+        287.88
+      ],
+      "centroid_step_px": 5.39,
+      "known_defects": "待目視自檢"
+    }
+  ]
+}

@@ -1,0 +1,3712 @@
+{
+ "source": "九濤交接 2027-01-02，Lin接受檔案指示整合",
+ "files": [
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/README-QC.md",
+   "bytes": 2757,
+   "sha256": "a1161ac74c1b6f87a40c6d902d450c46e8b9b94e0c1de1b494cbfaca6f0cb33f"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/process_death.py",
+   "bytes": 8641,
+   "sha256": "64a7e8410a0dc1db6553e01e65c59bddb177f8393074c26e8add5d0a08036fe3"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/showcase-elf-blood-berserker-death.html",
+   "bytes": 1688317,
+   "sha256": "4aa740b1d031c095a40bc4d8527008d23d46b1e16d5ca4caa9c883e1cf489db3"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/intermediate/contact-sheet-take1-未採納.jpg",
+   "bytes": 123916,
+   "sha256": "980fd10d51402826ea556a3ee2edb0a9486581af7ac03fa74f3d4d425eeee915"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/intermediate/elf-blood-berserker-death-take1-未採納-右緣碰邊.mp4",
+   "bytes": 2692143,
+   "sha256": "5077a8e894cc2b5ed02d92a6b2e5db4367a6f6fe8d30aaefba1ca6a3e4a1ea0f"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/qc/atlas-preview-dark.jpg",
+   "bytes": 93805,
+   "sha256": "62fef95735335e664989de975b803d32c5780d4e7e7289c5254247669f7015d4"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/qc/contact-sheet-selected16.jpg",
+   "bytes": 365620,
+   "sha256": "543947d905cbcfedd76e9e4d08c29339d873787788f1ce9cafda482d93fc3b8d"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/qc/contact-sheet-take2.jpg",
+   "bytes": 139615,
+   "sha256": "3f692d1809722cc5d16babca2890d8fbdb81e35b0b3e4ec66b49d0a2a682b781"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/qc/qc.csv",
+   "bytes": 1155,
+   "sha256": "a8358bbd4eb74429a50cbb0f1cc5353fd9389bf67e2acdbfc4533f17b1cf36d5"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/qc/qc.json",
+   "bytes": 9666,
+   "sha256": "51e24b734d8dc711d89c663524a83b3e9e9205d6f0468fdac345163dfef8d9c1"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/atlas/atlas-death-6144x384-quantized.png",
+   "bytes": 283557,
+   "sha256": "f641b55430f646c8db90eb11c8ea356067d13398b8ad4df338b6a3fa81c15dfc"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/atlas/atlas-death-6144x384.png",
+   "bytes": 1265170,
+   "sha256": "778b8d574c486d46bb7585c4187a25f5da9a27505396f4ff127c2236b11c314d"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/atlas/preview-death-16f-140ms.gif",
+   "bytes": 305104,
+   "sha256": "e7c1c7e1de33e13d5860c050844c3f621fbe670a258e26fcbc0d4640cb16c4ca"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_01_source000.png",
+   "bytes": 93911,
+   "sha256": "eb8b784dc3db11440e78461a1c821b1781b6a76325f82b23aeba994d7eb594a7"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_02_source006.png",
+   "bytes": 93379,
+   "sha256": "908cfd47ba1eac2e900fba71eaf7c91422e43192e13247069e24773bbc79afa8"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_03_source013.png",
+   "bytes": 91017,
+   "sha256": "34f2ca4de56ea8702795fa1be4f9665bfe04902e3f384ad5c36ad3ff0338b382"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_04_source019.png",
+   "bytes": 87025,
+   "sha256": "a2b871472bc60d588565e664a8ae9a165aae8fca12be5559aa7ff664a88c9cbc"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_05_source025.png",
+   "bytes": 84723,
+   "sha256": "6f760a62c6cdf8bcb2b9bbf3819b04485f00579a7e955c35b81710bb6a7bed98"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_06_source032.png",
+   "bytes": 84543,
+   "sha256": "47852ff27ec2c8c1be4eb975cb9dc8d386856b57366c7f8f4088a380162a0723"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_07_source038.png",
+   "bytes": 87214,
+   "sha256": "0e2447173f4949fa49d36f6f749e33c833ff8b03476a920dab71ec716e8dbed4"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_08_source044.png",
+   "bytes": 87686,
+   "sha256": "089daedd68083a40711ee3ad012c5a2d089cdce7688bc90acd02b6d09b887d3f"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_09_source051.png",
+   "bytes": 79753,
+   "sha256": "16bd320b301cdfb3acfb76f27c82ff3c2769e06f94ad949ccf7905e29a16afff"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_10_source057.png",
+   "bytes": 79847,
+   "sha256": "34ede3422a9df33e476b8332d938ebae24bb6725efa264f38a7e9c8681ce367b"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_11_source063.png",
+   "bytes": 79007,
+   "sha256": "af5d4d8b03dc76b561008a9c32dce5e1880e7dadccc6af5bd6ddab92d1b4a5bb"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_12_source070.png",
+   "bytes": 72370,
+   "sha256": "7d198f79bd9c2e382420f9b9de2a903d4ce48985013bb9520d9b3efa89cf7915"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_13_source076.png",
+   "bytes": 68550,
+   "sha256": "d6611950cd46c8f737218dfd57953ae555ccea5a8f0fb0db5c2a96d5289511da"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_14_source082.png",
+   "bytes": 60411,
+   "sha256": "fdcaf706bb1ac6ccf7800d90a1e1f7415ef7952c1cef1428a1015c3470255fbf"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_15_source089.png",
+   "bytes": 59980,
+   "sha256": "9e7c738e99be1637ff020a0fd2e638237238632331ccd73be82c0a6a485b6abc"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/frames/selected16/frame_16_source095.png",
+   "bytes": 59319,
+   "sha256": "c79677e456a93e36d487b3b94a850c3b0bf1396ee4581b2c84fb67180438b250"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/source/elf-blood-berserker-death-take2-selected.mp4",
+   "bytes": 3274409,
+   "sha256": "efb1dcff260f763e65442159f5b0f8c4de8a4c13693ec79fc48b6dadcf15a177"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/source/input-bottom-1024.png",
+   "bytes": 386332,
+   "sha256": "0b10cf7a02aca34a2fb7ab0f4f87647fae872509ac6bac32b94f80120ffa45c8"
+  },
+  {
+   "path": "source-packages/elf-blood-berserker-death-delivery/elf-blood-berserker-death/source/prompt-take1.txt",
+   "bytes": 1523,
+   "sha256": "8d02905e06583715b6cfdef4063cfcf43e3f602bc8431c87b1d150692ee4344a"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/README-QC.md",
+   "bytes": 2739,
+   "sha256": "1f2265dab1ac1c3655a409221cf4a787922b9f6d5dd0a0517fe4a52d68baff21"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/process_death.py",
+   "bytes": 8995,
+   "sha256": "1b3283c50e2e325d995db65e3fb5f9a2d58234693fb6ef3ee70c1e944e85d444"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/showcase-elf-panther-tamer-death.html",
+   "bytes": 2062016,
+   "sha256": "7eaa67909f6f69126c238eb60412f119f3a40fa6a0946e6d018a076d315fc824"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/intermediate/reference/atlas-idle-3072x384.png",
+   "bytes": 337928,
+   "sha256": "da043ebcda23f80143c25307502bb9450783755677efb9fcd9c68fe92fddbfaa"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/prompt/prompt-take1.txt",
+   "bytes": 3180,
+   "sha256": "ad665b699490b185ca01339aa4246abe9282c74bd8311b67065485fa288aa63a"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/input/input-bottom-1024-clean.png",
+   "bytes": 257235,
+   "sha256": "cfe3b639c684170eb49d3148e6e1f0bb48efe670314a29b41db2536341f6bb53"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/input/input-bottom-1024-generation.png",
+   "bytes": 219048,
+   "sha256": "2f444ba15e8f76a80068c1abaaeb085f7f5f095426ed8b0ea7940f8bb4842c24"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/input/input-bottom-1024-original.png",
+   "bytes": 257235,
+   "sha256": "cfe3b639c684170eb49d3148e6e1f0bb48efe670314a29b41db2536341f6bb53"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/input/input-small-1024-clean.png",
+   "bytes": 322372,
+   "sha256": "6025c2fed1328b5b1dff2b2c41bb6e2ac4bcb65c8ae838fa9c9419d57063181a"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/input/input-small-1024-original.png",
+   "bytes": 322372,
+   "sha256": "6025c2fed1328b5b1dff2b2c41bb6e2ac4bcb65c8ae838fa9c9419d57063181a"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/source/elf-panther-tamer-death-take1-selected.mp4",
+   "bytes": 471312,
+   "sha256": "d9d1cab9f02fe7be3f184db5a46626a1bc8054dadb4052285291bb38b361c90b"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/source/input-bottom-1024-generation.png",
+   "bytes": 219048,
+   "sha256": "2f444ba15e8f76a80068c1abaaeb085f7f5f095426ed8b0ea7940f8bb4842c24"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/source/input-small-1024-clean.png",
+   "bytes": 322372,
+   "sha256": "6025c2fed1328b5b1dff2b2c41bb6e2ac4bcb65c8ae838fa9c9419d57063181a"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/source/prompt-take1.txt",
+   "bytes": 3180,
+   "sha256": "ad665b699490b185ca01339aa4246abe9282c74bd8311b67065485fa288aa63a"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/qc/atlas-preview-dark.jpg",
+   "bytes": 73306,
+   "sha256": "0a7b7e0161bfd67fefa7683423444868900207fddc654f470865b7df194f5179"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/qc/contact-sheet-selected16.jpg",
+   "bytes": 298504,
+   "sha256": "400f94aeb4b79136998c21107d94896ef78c4c7e8b4baf4b5052ce826bd9b63f"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/qc/qc.csv",
+   "bytes": 1168,
+   "sha256": "1fc55049576cad75e0f886351b7e406848779eb80c3511ba9ba1a1d24245b4a7"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/qc/qc.json",
+   "bytes": 9843,
+   "sha256": "3c1277ed4172683f7db85b76ac80b855ae7fa148e5c08eecaa8562702f7ab8b6"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_01_source000.png",
+   "bytes": 72978,
+   "sha256": "6efc06e57acc1e505f28a06e29e2198c061a0eb638c10ee7a0b077ab0d1b5f2d"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_02_source006.png",
+   "bytes": 71556,
+   "sha256": "946d0bd4a7a8e7b5740400da0b482742083143427a827eac2c916cbaa68a99fb"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_03_source013.png",
+   "bytes": 67930,
+   "sha256": "f8037d18c38cd1a86eb71acb3ba54394605da983602b90c13951aed86c68d795"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_04_source019.png",
+   "bytes": 63907,
+   "sha256": "4e4f5b13378f227ca8627ee796f1a04bcd8df412808277c79c3a072c2d895cd5"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_05_source025.png",
+   "bytes": 62775,
+   "sha256": "7c4d695ac53b08e5d7fdd8ba08189c0b550913608e93c08c3f245b1a98c92349"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_06_source032.png",
+   "bytes": 61765,
+   "sha256": "e8ebe5eae615c0ad533a6a47ebed374278d53765c04e49aa287f9074272f9ca2"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_07_source038.png",
+   "bytes": 61306,
+   "sha256": "1bbf8e615c3afa2941e4262e296624002e0982e1ff6d01ad88cf11d13e8a1064"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_08_source044.png",
+   "bytes": 63111,
+   "sha256": "91bb51ef53900008760a4a0d4e8451a0acc3b623a56da1a82bb315834ab1daf8"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_09_source051.png",
+   "bytes": 65677,
+   "sha256": "d439c777148068e36e3c067ea9591a2240bc67dd1cbafecbef8097de764996a1"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_10_source057.png",
+   "bytes": 65756,
+   "sha256": "443476ae0e22db6988ae346f0ca1b7b9aa759062beb7ff30ba0eefff6b79fbc8"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_11_source063.png",
+   "bytes": 64513,
+   "sha256": "4bcc92095a6e51dafaf564ed903256b23029b155f961306e6dfe29cd7ca26d0b"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_12_source070.png",
+   "bytes": 76506,
+   "sha256": "07033b5e2346c61c14fdf58c29a1ea1467f8b4465bd5ce9c2670b2baf20aad73"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_13_source076.png",
+   "bytes": 71120,
+   "sha256": "38b97afba28bce336b8f160823dbab49a79f2c55a58deceb6ae6ecee667c7afc"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_14_source082.png",
+   "bytes": 60252,
+   "sha256": "89e7c21867188657f55da9d3a8d1e1742c9d88a3b05017c313afca8b9c8a5608"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_15_source089.png",
+   "bytes": 57373,
+   "sha256": "632f208f7355f51bf78aa4001c68d12ba3b767d6884d9fdddf324654a63d9af2"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/frames/selected16/frame_16_source095.png",
+   "bytes": 57309,
+   "sha256": "926c11bfe699be37bd3a9de19bee8829a478bfabfe9f0a55075cfbc05f4f8045"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/atlas/atlas-death-6144x384-quantized.png",
+   "bytes": 225734,
+   "sha256": "0b81761c488ad300370637a4442f404f7852cda46513efed9ded8babe9224df4"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/atlas/atlas-death-6144x384.png",
+   "bytes": 1005447,
+   "sha256": "bd2c2c56a9abfea9c3cb40c6a1d750b704d4ecc9104d51d38a51d20597557f03"
+  },
+  {
+   "path": "source-packages/影豹馴獸師-death-交付包/atlas/preview-death-16f-140ms.gif",
+   "bytes": 240487,
+   "sha256": "6f3adfcbf348f130460cd519cefec1aead76ed268c840c0aa10d09d73def99a4"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/README-命名說明.md",
+   "bytes": 670,
+   "sha256": "5e9cc432b6cba7ef9cb1077e04927da12df6ee7a0aa026e22a627b08a653b171"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/build_showcase_full.py",
+   "bytes": 2749,
+   "sha256": "7c1ac5f63d56de1c5aca86890ddf757bca0dd23cb67cf5ef06ca9809b5a6ba91"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/showcase-岩甲地龍-全套動作.html",
+   "bytes": 7445502,
+   "sha256": "ee5993e2d98f7c0591b2dc117b63a561883c24b6cbef3fe8596aaabab3609b83"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/selected/concept-B-preserved-1024.png",
+   "bytes": 535341,
+   "sha256": "bd3066c9e8e3b56491eb63ac3b5b563eb3ce13316a8815c99b6583d773f66248"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/selected/input-A-selected-1024.png",
+   "bytes": 595867,
+   "sha256": "ec8d414c3a65f98f0641765be203887cc8af65685b2dabd0109b2e7a6ffa0a41"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/build_v3.py",
+   "bytes": 24384,
+   "sha256": "b7f12830f98b634688a666c74736a41ba5a38c4cba8cdad6ccbeac3df9e15ae3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/process_paw_slam.py",
+   "bytes": 7837,
+   "sha256": "fb3f1fee27fd50ce2d6fbe8691f90c69257fb965bf8807aa1992a5239a5e2447"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/source/rock-armor-dragon-attack-paw-slam-take4.mp4",
+   "bytes": 3398944,
+   "sha256": "ed99bb1cad99419fdc4a5c29ab674b1313c79c25d97eb1b10c401038d0d4561d"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/prompt/input-A-paw-slam-padded-1024.png",
+   "bytes": 461319,
+   "sha256": "565c44c110305e99b28b83492e8bc060aec3974f48eaeaffbbedf744c848ec55"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/prompt/prompt-attack-paw-slam-take4.txt",
+   "bytes": 3737,
+   "sha256": "d0f7688c1e3a0a9b9c64368bf4af8e222c8830470c4e188819ac68823aaa8715"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/README-QC.md",
+   "bytes": 1221,
+   "sha256": "aa1b9d639e92a02a3cfe546f1ef288af9736ece4758c133006cce940897eee29"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/atlas-preview-dark.jpg",
+   "bytes": 116456,
+   "sha256": "3255acd0e76175f44bd02012bafa567b537d52a585b9e376ac8ac9c426fa1661"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/candidate-dense16-82.jpg",
+   "bytes": 340979,
+   "sha256": "3dc1a18e24712484152f3c38f1db264db462fa721ab1029f1494fc8fefc0c567"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/candidate-every4.jpg",
+   "bytes": 256519,
+   "sha256": "e1948edb092513b10b156f682509dd4f5ec37170468761c109e04d57b655c247"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/contact-sheet-selected16.jpg",
+   "bytes": 347241,
+   "sha256": "54f8800348b883f974b0b3a67fba9b624490c68d6be0ed1fe0fa6104b26149bc"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/qc.csv",
+   "bytes": 2028,
+   "sha256": "09eaebb5358aa585e2b67c16cecc173fadd8f6fcf44b35b87f9bc4cce5e1bbf0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/qc.json",
+   "bytes": 12601,
+   "sha256": "aa4d11f3f827d55cabe9fa42c25f09ef537401a1f04f8e43438f4021dc8e0ba4"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/qc/source96-bbox.json",
+   "bytes": 20285,
+   "sha256": "b2655946c384e485bc8bfc99ce3d0422a4b34647256c9ac86204bb973fc3b5cf"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_01_source000.png",
+   "bytes": 111378,
+   "sha256": "f9bd24c4d2d8bbc0b3b70030d327f1c0a0d2898a6b4e22d4c5202e1be2e63474"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_02_source008.png",
+   "bytes": 111168,
+   "sha256": "a97609b25252725cb6b4f529b6542258fb9702463147b8eb9fb914260939c9a8"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_03_source016.png",
+   "bytes": 111640,
+   "sha256": "2eecf29398c372ca6afac1eac67770ab7043432579778db6f88ae027c85e6e2c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_04_source024.png",
+   "bytes": 110424,
+   "sha256": "4b510f07b620b51bb0a65b597dc66247014d6c35ae4b932c57d5be5145789a21"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_05_source032.png",
+   "bytes": 104698,
+   "sha256": "52dfd30863665b35e02ac02671e2cef002f7decbaa33e73fc49f093113515902"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_06_source038.png",
+   "bytes": 103753,
+   "sha256": "3c78161d49b85f7ba3a446ed7d31e3bfd6dc0c41fd57d44e4c871c3dd5bad5bc"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_07_source044.png",
+   "bytes": 101712,
+   "sha256": "685f09ee647850dda28fc4208de5434bb75fefa70a4518b476886880192baace"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_08_source049.png",
+   "bytes": 105057,
+   "sha256": "389ed2ad59fb051268fd4860c9dcecd151f52803c2e30a69fcb27b76ec3f7495"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_09_source054.png",
+   "bytes": 105347,
+   "sha256": "962dfea21a2dfab2d441e3a3a884e0bedb4fae58780a1054c3fb527c5b1c4b6f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_10_source060.png",
+   "bytes": 109052,
+   "sha256": "233643835d172637c7ed09c1a8cb3acf9b98305412b8cfe87f9090e8b76306af"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_11_source067.png",
+   "bytes": 110194,
+   "sha256": "c56dc5418fb3ea4d40c466ed565cdd24525fc9f71ee31aeee68db659ab0139f5"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_12_source074.png",
+   "bytes": 109224,
+   "sha256": "fe9643cfd9204632d1dd465f5b2d79e0625038cf92fa59e85eebbc0f472c23bb"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_13_source080.png",
+   "bytes": 107712,
+   "sha256": "9ce30a658985aee2497b3966a8c25bc6b3451109ba0a3c5731f2b4ac17158dd9"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_14_source086.png",
+   "bytes": 108983,
+   "sha256": "5ff754c5c5033fd15bc3d1612caef868a63af1087197236407a4c866fd9722b2"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_15_source091.png",
+   "bytes": 110311,
+   "sha256": "3e5335454056b6f08624b6f2881e9422ff2ae1a2e7f4cea5e8abf50ccff99f72"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/frames/frame_16_source095.png",
+   "bytes": 110544,
+   "sha256": "6c420c07cb2aaf8dfda0b577655f4249b7e26c7013dda59b65994414b56a4387"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/atlas/atlas-attack-paw-slam-take4-6144x384-quantized.png",
+   "bytes": 377093,
+   "sha256": "bf40bba825e234e98a4c7b0d1836e30ddf59280ae2886ac42c31b5674dedf865"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/atlas/atlas-attack-paw-slam-take4-6144x384.png",
+   "bytes": 1673221,
+   "sha256": "acd7f8541b21753cd3b8d743059b6c26f89feb4a0a41869bf602195b995ebc86"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/attack/atlas/preview-attack-paw-slam-take4-16f-70ms.gif",
+   "bytes": 436880,
+   "sha256": "249b0cbf110395955da4c193f4c741a18267eda85ac116fbdf54e832e3bf1f1b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/README-收錄狀態.md",
+   "bytes": 439,
+   "sha256": "2c1d03ed8a5a2f8043585aac6a697fb1774d6a90daef31ee1d1a9e855c827d28"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/source/skill-720x720-24fps-96f.mp4",
+   "bytes": 543182,
+   "sha256": "e44d5c6881b4af16693846b388f61430d0a0845e074119c0bf5e88d04e85eeb0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/prompt/README-method.txt",
+   "bytes": 2024,
+   "sha256": "ebb493b8957e5ebcd2466af988acfeea5dca603ab67203e66bd42f8dd3dc47ae"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/prompt/prompt-skill-sheet1.txt",
+   "bytes": 2295,
+   "sha256": "4fc85d7572abc37ce81ef4b65faac5143d50efb6ccf433cbba2692bf2783083a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/prompt/prompt-skill-sheet2.txt",
+   "bytes": 2283,
+   "sha256": "899af0469654462f30819845271b05883aa22e5b83a4d86ddb6358a96f13e46c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/README-QC.md",
+   "bytes": 2415,
+   "sha256": "0485461e0d2157c011f0485170b4cc6284e9f4fbc4f75d3ea87d045ae325062f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/qc-v2-effect.json",
+   "bytes": 728,
+   "sha256": "7921975ef1ff37f4f60bf69f14c1f5f3a6ec6222868860517e074e9d71ba0738"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/qc-v3-effect.json",
+   "bytes": 814,
+   "sha256": "e50670e68d46d7934eccc3c9f3ae2d22b72ae27e346569732d4098b393c77a2f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/qc.csv",
+   "bytes": 1954,
+   "sha256": "36f4b4e6f5e856b346cf953bdc58fa3354ce5ddfc624a7f6afccc7498f366aa1"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/qc.json",
+   "bytes": 12410,
+   "sha256": "92257e01e0c5651b71a21da221955b9cb8f5e9134bacbab628a9613e4f585bab"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/skill-composite-contact-sheet.jpg",
+   "bytes": 511962,
+   "sha256": "c1f1966f9d1741a4d854fa318022e1477c45510c43609cf932d8e427e419c7f9"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/skill-contact-sheet.jpg",
+   "bytes": 553754,
+   "sha256": "c94b0d9f12781d186daabc55982b48effc74735a361bc93dfedba1dd2f2244ba"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/qc/skill-effect-contact-sheet.jpg",
+   "bytes": 94430,
+   "sha256": "79216e77043c614293545bbb3b9675ec52e3b889f358de99f7d008336be72e8e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-01.png",
+   "bytes": 115392,
+   "sha256": "b430fc0707246e5796f556006bf2af6285f1fa180d45483cce1462ee77c1acdd"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-02.png",
+   "bytes": 110072,
+   "sha256": "e36dcd5e229d4bff208ddabed4454c844a67a4d7133e1e2d5f4a4d976cc0fc5b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-03.png",
+   "bytes": 108622,
+   "sha256": "7a5c6ae493f038b09f23fdff1feb5829bb943b97b28b050b9fd66d105ca74961"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-04.png",
+   "bytes": 117868,
+   "sha256": "2e8ceae91c941f8a3d3c980360a74760bbae509cfce83d9d0d0323263b1fe79a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-05.png",
+   "bytes": 125024,
+   "sha256": "ff6b21d2c8b2ebb59714d4c7fffb598349ad21bcb1c897f4754bf8baad1c05a8"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-06.png",
+   "bytes": 125132,
+   "sha256": "694a29be9189ecd1390148c50e4fae8e59cdeec2255e641a8c0cf5a514592138"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-07.png",
+   "bytes": 122819,
+   "sha256": "9cd24894593762eaf1101ff573e1de744541f0565005e98943039bafbdfabfb6"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-08.png",
+   "bytes": 134183,
+   "sha256": "c6fafeb687d54d8f62647f3f9920ebd290d3b288406fc6f71b82e82c4f55f61f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-09.png",
+   "bytes": 111456,
+   "sha256": "da2ae77c0b9cf2085fb35a158b23444888b380720f088d3dde69671eaa1996fb"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-10.png",
+   "bytes": 120132,
+   "sha256": "03d7b4baadff7a908f05ca0c228ee3f7eb21945f19f137a8207984786e285b65"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-11.png",
+   "bytes": 111410,
+   "sha256": "b158da7efed988444bfd22a0a9e0d657fd604c0c9e016db1745fd72caf7b76bb"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-12.png",
+   "bytes": 128717,
+   "sha256": "5e4bc4db5411757e78c886f4451b4803a7c1225ee610ce67177aacd06ba43f13"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-13.png",
+   "bytes": 132605,
+   "sha256": "3805f6ad1b813804e6219bb9d4acfe6d160d738d8c53fbfd98cdbb4b21d6bce7"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-14.png",
+   "bytes": 127124,
+   "sha256": "6cc2305b44668f57ff132673b4c955b2fe75c5c3b3443ee125ba75500400d9d3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-15.png",
+   "bytes": 135423,
+   "sha256": "cb6eaed9e6c2f832fc3a75f3d986172ffc8e7294795021730bccd73b3f6c744f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-composite-frame-16.png",
+   "bytes": 138342,
+   "sha256": "fb513982ae7a622fff05962ac6d9c94d3d47cd027eab730bcee402733ba676a1"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-01.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-02.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-03.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-04.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-05.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-06.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-07.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-08.png",
+   "bytes": 4224,
+   "sha256": "4e08cdfe51798b39fedb51e3875e2dc27f6b10758167ed5c53a2f510c300051c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-09.png",
+   "bytes": 6479,
+   "sha256": "b16ebe8f0702c26163fa914a959d2a9c5b42eb94ffcf02abc26eaf55ab9cc56c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-10.png",
+   "bytes": 35316,
+   "sha256": "89b9ea0254fb91d7e54282eea03b2498e0abfcec1eb7f06716d4a5b01c35ef1c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-11.png",
+   "bytes": 50620,
+   "sha256": "15a24aafc6ed9f84806ec84c680ad4d7b42b01f49a31da13c385d79831c3ed2c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-12.png",
+   "bytes": 58639,
+   "sha256": "cb837cb3fcb727c446bdbb64a55aa1be1a24c413a16b0dd066d548e854658045"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-13.png",
+   "bytes": 63709,
+   "sha256": "4064e3be4d6e182920ea7d6da7820944b0e69831dc6a815457ed751639290dfb"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-14.png",
+   "bytes": 66625,
+   "sha256": "fe7b9853bda9b21c5dd5de111d4274feda5953e88964bbe4cb79b36346b04b63"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-15.png",
+   "bytes": 66607,
+   "sha256": "dcd4d0c6dc6d2493377f46deaf5f2271b37447baec7056735b18091abab877f5"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-effect-frame-16.png",
+   "bytes": 66377,
+   "sha256": "5f398f37ec22d13355af787d4b2fddb77f4710a0efa3a5e1558be072bee8e37a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-01.png",
+   "bytes": 115392,
+   "sha256": "b430fc0707246e5796f556006bf2af6285f1fa180d45483cce1462ee77c1acdd"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-02.png",
+   "bytes": 110072,
+   "sha256": "e36dcd5e229d4bff208ddabed4454c844a67a4d7133e1e2d5f4a4d976cc0fc5b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-03.png",
+   "bytes": 108622,
+   "sha256": "7a5c6ae493f038b09f23fdff1feb5829bb943b97b28b050b9fd66d105ca74961"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-04.png",
+   "bytes": 117868,
+   "sha256": "2e8ceae91c941f8a3d3c980360a74760bbae509cfce83d9d0d0323263b1fe79a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-05.png",
+   "bytes": 125024,
+   "sha256": "ff6b21d2c8b2ebb59714d4c7fffb598349ad21bcb1c897f4754bf8baad1c05a8"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-06.png",
+   "bytes": 125132,
+   "sha256": "694a29be9189ecd1390148c50e4fae8e59cdeec2255e641a8c0cf5a514592138"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-07.png",
+   "bytes": 122819,
+   "sha256": "9cd24894593762eaf1101ff573e1de744541f0565005e98943039bafbdfabfb6"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-08.png",
+   "bytes": 131201,
+   "sha256": "9012f56efc1d91c367f214b2ae1d1528b98b05bbbe87247fd96075def05bc124"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-09.png",
+   "bytes": 106064,
+   "sha256": "b59d3da7cc02ff1dcc8137710d6d6692a10aef70fb104b93ea443c1c48ecfac3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-10.png",
+   "bytes": 104608,
+   "sha256": "246bf14b97ce402cc069bfb36ac2e9b4786c91066ae54e5b072aec9514614425"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-11.png",
+   "bytes": 98769,
+   "sha256": "64c41c97d615d3750398a05d0c037b391a5187a4de29d9998226e93215c39034"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-12.png",
+   "bytes": 111943,
+   "sha256": "06b3443b817bc97f924a503a47388cb3b2c34271e243b8933498275ab5c3fe15"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-13.png",
+   "bytes": 111461,
+   "sha256": "b22ea29f9f8650cfe51eb4c0d55d7b713cbfa294083b7a8a7923f0b9fb096c45"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-14.png",
+   "bytes": 107626,
+   "sha256": "844467daadad1c83d99fafaf3eb8fd30183de0b441fce9ab765b459984314246"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-15.png",
+   "bytes": 111048,
+   "sha256": "65a86d87089f4835269df22849204f4ad181cc107f0321c8e38db05adeb3a7e6"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/frames/skill-frame-16.png",
+   "bytes": 115135,
+   "sha256": "aa558656494da30beb5ae1e94a3d2e9a1135f072ca9ba0c3b0ccdcb7ce055978"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/atlas-skill-6144x384-quantized.png",
+   "bytes": 440450,
+   "sha256": "905507c0786375e853cb5aa0a8cde6be785533116f0cb99ab68b6660b77c4715"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/atlas-skill-6144x384.png",
+   "bytes": 1815083,
+   "sha256": "a7966c4e8c0be13ddf3c01c8f6c57828e0c1d331d651b563b1e070feac7da58a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/atlas-skill-effect-6144x384-quantized.png",
+   "bytes": 74121,
+   "sha256": "2ebd40cded66173fbd006b5a3f1ed1c3111f6076a7e4c68c5db530f3cb02257d"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/atlas-skill-effect-6144x384.png",
+   "bytes": 388333,
+   "sha256": "fbce0288359cea9eb3ce90f28e632ec356c941dcd8ab6248acc0bf9f57f1881b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/skill-composite-preview-105ms.gif",
+   "bytes": 745362,
+   "sha256": "41947c5f06306497cbe0a1d9cede104ba9eda3151d5018dfc3bf89025fadd59e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/skill-effect-preview-105ms.gif",
+   "bytes": 144621,
+   "sha256": "809c0db767b3fe6f6bb537b0255e7d5d4d8a87f607e58161717a1bbea6fc2a1f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏備案/atlas/skill-preview-105ms.gif",
+   "bytes": 486178,
+   "sha256": "1aa40a79f47f1ed2628ab9dfabea40f2ead68e34128289d380cdad96caf8224b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/README-收錄狀態.md",
+   "bytes": 422,
+   "sha256": "d62ec5ba235d6bd228a1ebb56778349c40c47a9fc2f1254325b61a25beb676d7"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/build_skill_revised.py",
+   "bytes": 5247,
+   "sha256": "6d831689c602216f3e19f509e475481317fd7f94fd2bfc7580d120c372f18ba2"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/prompt/README-method.txt",
+   "bytes": 608,
+   "sha256": "53a8f87f0cd2894c8164df542840744d3c998a0b8dd17dbca4db3bd41b45ce5e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/qc/qc.json",
+   "bytes": 2535,
+   "sha256": "5442d1389baf41aab4ba649b94bfaaaf2401cc630c3ece61e2ef039effe7d078"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/qc/skill-revised-composite-contact-sheet.jpg",
+   "bytes": 406647,
+   "sha256": "cceae595c01a5a0bc74603ebf7278f76e187631f8433e79fc6e27c2a55fdf25f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/qc/skill-revised-effect-contact-sheet.jpg",
+   "bytes": 81020,
+   "sha256": "a1be3b2d29bf8bff47981ab37fcdb8d6ab24168cab7903d75d01db7935f59364"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-01.png",
+   "bytes": 106579,
+   "sha256": "1ad644fe8a132496660f5d4bd80b1f0fa4d1f24fba2962d19457c24878547f48"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-02.png",
+   "bytes": 106403,
+   "sha256": "62357ec2fc33abd3ce0c7652b35aa56a06c2d51feda3025407d6a810c40a338d"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-03.png",
+   "bytes": 105544,
+   "sha256": "181ab7a1ef3176c6d185190a5f7de717903b7f75e1ee33fdd8e47f50490aedae"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-04.png",
+   "bytes": 105044,
+   "sha256": "727a8803bf15518249ede9f726a8181f4882619dc824d3286dfb76f018e8aa2f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-05.png",
+   "bytes": 103886,
+   "sha256": "21444151bfaf08eb2d1f8b3cb3efb4b9139094ae72cbf20ca7a6711478112118"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-06.png",
+   "bytes": 101590,
+   "sha256": "e6482b15d301852301ae869f6be5563a9629d8c703343e0a48647d8404a249a0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-07.png",
+   "bytes": 101428,
+   "sha256": "2807049ea5b3accc82313c54567521395fa0557e6a84d70d40313c73eb6056d0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-08.png",
+   "bytes": 101475,
+   "sha256": "85b37238097e7dcacc32184ffcfee1fec28c2215a22161515b9bfba1260a15ac"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-09.png",
+   "bytes": 93176,
+   "sha256": "3a4386704b57018a6e166dea5ae16584198973dfd4e4f760a2649798ed5a21cc"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-10.png",
+   "bytes": 100491,
+   "sha256": "85389e436636f748620e27baa6e9c8605d581e07e56ca8c7a07efe905862865a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-11.png",
+   "bytes": 103544,
+   "sha256": "61bb6f047c2a4f3c51d936b35c04e4845a55c6f71a38c811a1acb176c72b6664"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-12.png",
+   "bytes": 104220,
+   "sha256": "3a8666f67e53eed52619b174b9ae34fbf012c18b56de809e8fee15d5ef6449dc"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-13.png",
+   "bytes": 105675,
+   "sha256": "e0f2848e04afbf22040cda9abbe7aa0cd9711c2fe5bfeead8d0b556562f181b5"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-14.png",
+   "bytes": 106228,
+   "sha256": "d54512b2aba5b312647ca0f2ce1fcb0530ed067eda1d9ccf998c44a1c718d04b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-15.png",
+   "bytes": 106396,
+   "sha256": "e52c102deef901cf3886d1f2dbea8de2c0f2997d9e64ffbc4bcb688dbac60ef2"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/body-frame-16.png",
+   "bytes": 106355,
+   "sha256": "7d25d43f5e221969f87dcc3e0a2109cd80547848c6f0b2e65c0a0a6395a478bc"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-01.png",
+   "bytes": 106579,
+   "sha256": "1ad644fe8a132496660f5d4bd80b1f0fa4d1f24fba2962d19457c24878547f48"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-02.png",
+   "bytes": 106403,
+   "sha256": "62357ec2fc33abd3ce0c7652b35aa56a06c2d51feda3025407d6a810c40a338d"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-03.png",
+   "bytes": 105544,
+   "sha256": "181ab7a1ef3176c6d185190a5f7de717903b7f75e1ee33fdd8e47f50490aedae"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-04.png",
+   "bytes": 105044,
+   "sha256": "727a8803bf15518249ede9f726a8181f4882619dc824d3286dfb76f018e8aa2f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-05.png",
+   "bytes": 103886,
+   "sha256": "21444151bfaf08eb2d1f8b3cb3efb4b9139094ae72cbf20ca7a6711478112118"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-06.png",
+   "bytes": 101590,
+   "sha256": "e6482b15d301852301ae869f6be5563a9629d8c703343e0a48647d8404a249a0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-07.png",
+   "bytes": 104028,
+   "sha256": "54aa40eb5819acbc28007a4417ccfd940fee8727bfdae976e6ba9c8bf31c1e4e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-08.png",
+   "bytes": 105136,
+   "sha256": "58fa935510d0267658a927eea873e0c5fcf859e84e2f6554ec18d5944df7a25c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-09.png",
+   "bytes": 104066,
+   "sha256": "bac36b33ba962ff107b16ae683b325ff9ac959fa1a2ff831e08b5e48ba17e709"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-10.png",
+   "bytes": 109449,
+   "sha256": "39bdd8f2c0485785bbf9c71a253cc502b65fa72ac17a774e92030845c500be04"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-11.png",
+   "bytes": 112787,
+   "sha256": "4d004f663b7f0d6ea83b742fed687998bcccb5456f1e7fa00b2ff630ef0933bd"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-12.png",
+   "bytes": 117107,
+   "sha256": "e4ad8e0fb97a77a97edbc54c4da43278c861489003c30281c7f53d30fed8a2d6"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-13.png",
+   "bytes": 119433,
+   "sha256": "ccae2d82e9b8563f38620406f9a511b19f08b62873ec33357cc235a6b5663e48"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-14.png",
+   "bytes": 122552,
+   "sha256": "2c9a81d0e86e2f6f5f724c28bfe1b7ba5a6ff78e624aba087dd0fffce8fbba49"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-15.png",
+   "bytes": 123387,
+   "sha256": "9b94e3bc18b5e63f900fdab171f539ab537f78264da913c4b8cc919ae1a3c62e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/composite-frame-16.png",
+   "bytes": 124449,
+   "sha256": "0b17f8e900e10b849ea77100caf7d631701b559dd1bf31e3a37242a0f734f6b3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-01.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-02.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-03.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-04.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-05.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-06.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-07.png",
+   "bytes": 5043,
+   "sha256": "266b4133fa90a233db09ee1e236f3c4d890d558c061cc19ba60e4159df07ba3e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-08.png",
+   "bytes": 7571,
+   "sha256": "22ed53def95f9d1f577365b72456ea762f523de399ab9e138904d82387eadc2b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-09.png",
+   "bytes": 33579,
+   "sha256": "477876421f549e30fcd14315b12ac7eca37db009c6877ebd6af7f09b87495def"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-10.png",
+   "bytes": 48479,
+   "sha256": "80108887affe1828ea0a71f9983ee47dd86874e3aa27957bdf10e91623938815"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-11.png",
+   "bytes": 55008,
+   "sha256": "df4c6d822d938e58fb33656e57530bdc03d96a844348212a7949a91c628964da"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-12.png",
+   "bytes": 59193,
+   "sha256": "a30815e8a477381b2c20bec879d1d3e799528011367936b0e1c5d87cb5b017c8"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-13.png",
+   "bytes": 60864,
+   "sha256": "409f17392dd4987cb1d1aedb9f652817896858b152f0a3176c0928dfa5460177"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-14.png",
+   "bytes": 60538,
+   "sha256": "dfff83adceda550f6d1eba57b2cf2022b818fa553e9f229cc1046bc4e54a1914"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-15.png",
+   "bytes": 59198,
+   "sha256": "392c412436ed80e04f0ed50f2f5273bd826360a55c209978b9146fa87b54db0a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/frames/effect-frame-16.png",
+   "bytes": 56830,
+   "sha256": "120a94832aca39930f28f762bfae2f5a6272050046741615389c0367690d3710"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/atlas-skill-revised-body-6144x384-quantized.png",
+   "bytes": 363574,
+   "sha256": "2e27d30f53a54ec50f74d699a254a1b83a958e427425e49c0a76242af5cf3fc8"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/atlas-skill-revised-body-6144x384.png",
+   "bytes": 1634954,
+   "sha256": "bfa8ff6bb7c655c855a6957edddbe82b191af69b32bdd4f98bc5c0031b008791"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/atlas-skill-revised-composite-6144x384-quantized.png",
+   "bytes": 383527,
+   "sha256": "f397ae69f4fca1b8609da45683f85aff167d4b175518c4b09f4726ac235e9480"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/atlas-skill-revised-composite-6144x384.png",
+   "bytes": 1764823,
+   "sha256": "47a65e8b4be01f253c1e5d4c8b84c2d4e160b06e40f6a7678a765c6e21f200fd"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/atlas-skill-revised-effect-6144x384-quantized.png",
+   "bytes": 89860,
+   "sha256": "0ec213187f1cb1b542aeea09d161d64cad048b1ed92ee64451f0838311466fd3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/atlas-skill-revised-effect-6144x384.png",
+   "bytes": 456637,
+   "sha256": "ed13b3bd56dc6593ccc5bfb76c204c118cb6d25d3d0c20d3f02e2e067e2e9bff"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/skill-revised-composite-preview-105ms.gif",
+   "bytes": 660885,
+   "sha256": "099819f87cf0891e6cf6ca40c7f50f57323eb2e05637714f5041a1f404abd9a6"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/skill地裂踐踏選擇/atlas/skill-revised-effect-preview-105ms.gif",
+   "bytes": 152442,
+   "sha256": "4ad134c2f51135c985019b15c8cc5048bde004eb3cbd33de03a9c613d61329a9"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/source/dragon-rock-armor-racial-cast-silent.mp4",
+   "bytes": 3370362,
+   "sha256": "884a45987a7abfce163bba18751a2e49ce3cc528b69f4ff2d3439dea450a5aa9"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/prompt/prompt-racial-take1.txt",
+   "bytes": 4408,
+   "sha256": "7604f2b4ef495b1eec05737575ad76ff040468c4d95b4fa12d1960cf39457830"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/qc/atlas-preview-dark.jpg",
+   "bytes": 113906,
+   "sha256": "33c234d44a7491b4ef8c100f72ad6c85dd8adcbe01af9aa4a545a77e4faf3baa"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/qc/contact-sheet-selected16.jpg",
+   "bytes": 412068,
+   "sha256": "52ac701e63fb801906bd0fe7cb742d391d2f42b75cc5613511b7e8e3b567dcfc"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/qc/qc.csv",
+   "bytes": 1539,
+   "sha256": "108f027ee0f3e863947d019e16c176ebc5a58d7c9c48b68997d720202a7e1806"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/qc/qc.json",
+   "bytes": 11063,
+   "sha256": "a591e812fc87e991da40dbcec58363d95cb488ada238ed583c0267f0ed9ddc44"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_01_source000.png",
+   "bytes": 105977,
+   "sha256": "89c9e0396ea21ab22be826b84220e85206b47b1a0886a658ed44bb502e118ef5"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_02_source006.png",
+   "bytes": 105699,
+   "sha256": "c1637c0dbfc6a82ae2fbddd96718100974e0cbde917e3fbe673f402ddf56586f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_03_source013.png",
+   "bytes": 103670,
+   "sha256": "26cec6c4b570f9f9b3211d9b96f1551b345210ec77bb632ea9c1292f43001c34"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_04_source019.png",
+   "bytes": 101802,
+   "sha256": "cf5ea555ecd9b5560e07f2072a13fd184f509bf8d3834e197192c520c24a8926"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_05_source025.png",
+   "bytes": 99569,
+   "sha256": "32e0c900222064701e2f8161bd8e2638848fb560c0e225823b685bccd4308db2"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_06_source032.png",
+   "bytes": 101026,
+   "sha256": "1af1d4080d25974e745a1c41a0739240351eb5989cf8ffdd0d62ab635429e41e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_07_source038.png",
+   "bytes": 107541,
+   "sha256": "93518b9d25dda0f643fe4ef76f0b029beaf180915539448f81174c24def60859"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_08_source044.png",
+   "bytes": 112498,
+   "sha256": "40ff58cb3ab208969df77ebebafbddb713e3cb116e36c0c468a0570b79d2072b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_09_source051.png",
+   "bytes": 113329,
+   "sha256": "393e5c0a49eae1ab46b6db41c4b428926759274f48829d346240b81081d31855"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_10_source057.png",
+   "bytes": 111947,
+   "sha256": "11e7322b3e536d53aaa380f770cbae96d4237e0c0b0af8bec152a9fd6c5dc99f"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_11_source063.png",
+   "bytes": 112811,
+   "sha256": "9ca813e8959630a154257e10b48009233d40c97fd73adde14f4a5af17ad4311d"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_12_source070.png",
+   "bytes": 111444,
+   "sha256": "2ac06e6dc7fd71610317da35c9487fc64d0b92a1332dd419ad00803956376393"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_13_source076.png",
+   "bytes": 104844,
+   "sha256": "1ec1783828d6543befb23571205199253e97f068227f230e75a61339aa97b2a7"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_14_source082.png",
+   "bytes": 101408,
+   "sha256": "1e176ed59f76435f153b14e442ba7da41ed96d01c5b1bc7b98b45194998e2b75"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_15_source089.png",
+   "bytes": 103386,
+   "sha256": "d9166b80560ec3ca5ff4cbf0f44ad515140c6abb07f5ae683bd3b5cd40af6a14"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/frames/frame_16_source095.png",
+   "bytes": 104512,
+   "sha256": "8a2f75428e965902c98a76c8e88328a5baec4d64c93e672dff87b8369b01e137"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/atlas/atlas-racial-6144x384-quantized.png",
+   "bytes": 373968,
+   "sha256": "581c8463deab76d97f541900eb53a6025416d9e7d4295696d4f91f13e0dde931"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/atlas/atlas-racial-6144x384.png",
+   "bytes": 1678680,
+   "sha256": "884082213427b6a539866a387e3bd2b838df83933122e84c81ecf2db0d82b2c1"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/racial/atlas/preview-racial-16f-105ms.gif",
+   "bytes": 420688,
+   "sha256": "a93a0d25932814aa07aa6ab67b9d1f4918d7493f918447f817b508c169f932f0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/prompt/prompt-death-take1.txt",
+   "bytes": 4244,
+   "sha256": "5b2ff8705789c63c16e6051981441146918705905957a378e4f27b571a9f64f9"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/qc/atlas-preview-dark.jpg",
+   "bytes": 87072,
+   "sha256": "9311ca94e67a7ec2f06b87983747fe31a4e1e11da6944ce44b88af31b1890f93"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/qc/contact-sheet-selected16.jpg",
+   "bytes": 311193,
+   "sha256": "6e7e7e76a099aefc1586976ffa40416afeda1f57d48e116b451b7aded20bba3a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/qc/qc.csv",
+   "bytes": 1543,
+   "sha256": "a365d255b4e7eb17789ddd3deb9d602cb7ea0f9cd6f32aca5346d7852dbf8fa3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/qc/qc.json",
+   "bytes": 11069,
+   "sha256": "b9348f2f7ee7e638f28de99a601492825dd6461a20cf509d2f3c3a1fa11ba194"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_01_source000.png",
+   "bytes": 94284,
+   "sha256": "dbaac3dea782318ad1a986856f6e2fcc0a3dd8fc4180f2f5a60ce245d1077c47"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_02_source006.png",
+   "bytes": 94076,
+   "sha256": "fa6c3edc50556a331b59e8c7ce88f79f462485250b04c462c9d83806995e3e86"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_03_source013.png",
+   "bytes": 92007,
+   "sha256": "adc2e45485555d3e8c7b8bf3a2dbac9942f515d3bc9b862caf5848fefc22d950"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_04_source019.png",
+   "bytes": 90264,
+   "sha256": "4b17c84a95af12f8201196a3e8e6027ecffeada6818fb74b1be3d0ece4240e20"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_05_source025.png",
+   "bytes": 88304,
+   "sha256": "6b66522eacd28ee705283ebc083c686de5467fe268c39e1c1ddac19fbb257489"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_06_source032.png",
+   "bytes": 84603,
+   "sha256": "21ed1b55a2bad42e1d295c9294ff4cfb40855b8cafdfd2b96145568e1983325d"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_07_source038.png",
+   "bytes": 83545,
+   "sha256": "38366619c90b33da2e3256aadae934bccbd52f4c416bf85149bb9d741fa36d87"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_08_source044.png",
+   "bytes": 82572,
+   "sha256": "09e8c040797a1912840a3f97180de4b55a5dc96bca04d1b29d820c787b6e6b9c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_09_source051.png",
+   "bytes": 74139,
+   "sha256": "01d4281a46586f9018a20c67377220b20f59eb4eaf79723ae23d26bb6853ad1b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_10_source057.png",
+   "bytes": 66582,
+   "sha256": "f7a9c2084f42c02fd76a76b7b0f2f0c4bdbf1380a44ab3320d84d938a48f8468"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_11_source063.png",
+   "bytes": 64295,
+   "sha256": "0eb511bfd6e443955d87473a6768fa9d540a9d8783327a51ee54b88a38b41e9b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_12_source070.png",
+   "bytes": 65421,
+   "sha256": "f5bf0111ba222cf8002a57428f54e95c8ca79f18a24fc928924d1161671520e9"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_13_source076.png",
+   "bytes": 65423,
+   "sha256": "c4ce8dbad966fc6d638e73e6563bac72425bab51c3b832e19b4e9b93c38ba10c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_14_source082.png",
+   "bytes": 65417,
+   "sha256": "3e9c10b9800195fb03275ea46ae515e79971768e5d341a29fcbeede81be906f2"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_15_source089.png",
+   "bytes": 65415,
+   "sha256": "cd3ec1228e023a358a95e343ba368026ca87952755ec9c8c01f70842f43a084b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/frames/frame_16_source095.png",
+   "bytes": 65415,
+   "sha256": "cd3ec1228e023a358a95e343ba368026ca87952755ec9c8c01f70842f43a084b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/atlas/atlas-death-6144x384-quantized.png",
+   "bytes": 225927,
+   "sha256": "f941de584e701ed838a3bab1e0ac3de3e8dcc1eae5822e4a04e736e14d45081c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/atlas/atlas-death-6144x384.png",
+   "bytes": 983649,
+   "sha256": "59b64743e44433b567a5c819945aab6497d033b78e1eac75c8bfac5808660fef"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/atlas/preview-death-16f-140ms.gif",
+   "bytes": 294051,
+   "sha256": "74d6c46682c8d27512eeb64d46d00013b011682f9ed309906bcd7c8f21d0e806"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/death/source/rock-dragon-death-720x720-24fps.mp4",
+   "bytes": 721334,
+   "sha256": "405378c205f906b2d59330ccd7f5412ce3529469e18366dabeec3c8e38886b4a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/prompt/prompt-move-a-take1.txt",
+   "bytes": 3550,
+   "sha256": "bd224dcb9e09baa7db305d6157e104c3a4c8dd0e10d58c473d11f9c063998e9a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/qc/atlas-preview-dark.jpg",
+   "bytes": 58840,
+   "sha256": "badc073f7d5ffa9513c5ef2acfebc033e882739e02345475e30dddad283620a1"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/qc/contact-sheet-selected8.jpg",
+   "bytes": 199594,
+   "sha256": "ef24ed8ef4043fe446e15dda81b14b193770f743a8b5d8a3013a6627ee24697e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/qc/qc.csv",
+   "bytes": 895,
+   "sha256": "7d204ae065501c3c0be17463945395689aebd6de65add71c6e29c4f90135a115"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/qc/qc.json",
+   "bytes": 5889,
+   "sha256": "47566a5ed5a6172fd622ef2e45641f031f667031a49414d169fd280d52e7a617"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_01_source000.png",
+   "bytes": 115364,
+   "sha256": "74be40069dc786ef190f5b599fc26a07f9a61114d926f0f0936a556346d55314"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_02_source006.png",
+   "bytes": 112120,
+   "sha256": "4168e27281d0d73778859b6bbe6f3ba8f8137fc63be9e4edc95a2da197ee89cf"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_03_source012.png",
+   "bytes": 106884,
+   "sha256": "5fbd24ff43e09d3979576ff3c18a5f8c4ea998b8149b246364cf14be732c85be"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_04_source018.png",
+   "bytes": 103143,
+   "sha256": "9121653c0f67b7f1847572c138c8b4fd31b806be268a7710cdb6d339107a3229"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_05_source024.png",
+   "bytes": 104609,
+   "sha256": "0a9825b0f762712f0725a609bd6cfc60677cbe5438e2a87e85024597a8383f02"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_06_source030.png",
+   "bytes": 106675,
+   "sha256": "36439ac678f350007889957beac3cd3b30af46fd6b1d9814da1fcaedd7e3a4ec"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_07_source036.png",
+   "bytes": 110210,
+   "sha256": "a668af8332db0781d2e036b90155dfc5db9248163208d5a31189e5c1218cd728"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/frames/frame_08_source042.png",
+   "bytes": 113067,
+   "sha256": "6fe6be2a4f48281ccec1d736815945238160b3cc72c5e6ca32bcc5a0dfb0a24b"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/atlas/atlas-move-a-3072x384-quantized.png",
+   "bytes": 202033,
+   "sha256": "23004ac47fc6a11c8e53885df74961e60172790ad489695edeffffc0d28871c3"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/atlas/atlas-move-a-3072x384.png",
+   "bytes": 865216,
+   "sha256": "0223eca5744654714bfcfc39a08bd3218498d6e7e3e35ef200fb33969fa49a93"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/atlas/preview-move-a-8f-140ms.gif",
+   "bytes": 218665,
+   "sha256": "de8d17b5710b14fa50dd98f11e1ebf062096e31d713ef39b71ef4f31fdaa0a97"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/move-a/source/rock-armor-dragon-walk-final.mp4",
+   "bytes": 3932624,
+   "sha256": "24576d7fc824fdb29763c7efc9387006c6edfa8014eeff44de037ff359ec402c"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/prompt/prompt-idle-take1.txt",
+   "bytes": 3424,
+   "sha256": "fc859fa696c484cbdf8d172e64b976efdea8e5fca42658fe703f02f90a097847"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/qc/atlas-preview-dark.jpg",
+   "bytes": 62036,
+   "sha256": "8d9a9a58315e4052b3d3071e409057281fedbc2aef30fd02243c96b18c7e3db7"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/qc/contact-sheet-selected8.jpg",
+   "bytes": 211235,
+   "sha256": "092ab03f04dd6fa4fe0dbb4c879d3cbbd04eeeb44efe03626c34cb20b5baea1a"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/qc/qc.csv",
+   "bytes": 888,
+   "sha256": "29c80e9b59e761641989fb24a4586a20e58b983cb7083f7d440760d308bf0db6"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/qc/qc.json",
+   "bytes": 6046,
+   "sha256": "61cb91671e7ed237b43d7b4bb508a89cb46c3a9cd7b60955d7052f7dd74eea67"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_01_source000.png",
+   "bytes": 114718,
+   "sha256": "a58702090082d7a273eab6dde4aee390430ffe35c7a33d568e8f9fee59e3607e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_02_source006.png",
+   "bytes": 115443,
+   "sha256": "18cd097216740aaaa44d69a140edcf830ee706f618e3f692fc31ab2ea167e750"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_03_source012.png",
+   "bytes": 116312,
+   "sha256": "cddd891b85dedaa9f27b0a026745397e15d63667d939ee0859413ebd7b14864e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_04_source018.png",
+   "bytes": 116210,
+   "sha256": "de42e2786990dddf63f7f76a245d79f04bcd0b844f156d64904fe29df3c83355"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_05_source024.png",
+   "bytes": 116533,
+   "sha256": "4561b07483eaf521c0eb07dccc1165354640fe24a80573b0783e5539ec1e62ce"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_06_source030.png",
+   "bytes": 115893,
+   "sha256": "6ac3a20a9c125cdc7157222f31c0080b2d207962cce0ba91c68d0440c9fd9238"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_07_source036.png",
+   "bytes": 114676,
+   "sha256": "500e321e48f66fcda058e435bbf6de2283199bcb980c550ad0b143626dc2bcfe"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/frames/frame_08_source042.png",
+   "bytes": 114232,
+   "sha256": "f1294037a94d9f6dea5b20891aed5ff390e57297e994cb3367e8c0c726d761d0"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/atlas/atlas-idle-3072x384-quantized.png",
+   "bytes": 205390,
+   "sha256": "5f5989128134e35a3919fb69cf2414a225c7edb93bea92714538b662dcf6678e"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/atlas/atlas-idle-3072x384.png",
+   "bytes": 913400,
+   "sha256": "788e135b24ac0703b3174ff3095aa99834be2a95ea8b16dd901f2e14e51261ba"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/atlas/preview-idle-8f-175ms.gif",
+   "bytes": 229944,
+   "sha256": "c0672343fd35673b53fb41fbbbc79e92dbce8d810c8ec60466d9c2cc67066e01"
+  },
+  {
+   "path": "source-packages/岩甲地龍-全套交付包/actions/idle/source/dragon-rock-armor-idle-final.mp4",
+   "bytes": 3114575,
+   "sha256": "a674d8f631588bb43f479bcbc1b9432a917c1425fef568b858f7e320400b860f"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/README-狀態說明.md",
+   "bytes": 3077,
+   "sha256": "2afdca67de3eca6275723aa22e3757c57b243a29590a69e00feea6dd0f11528d"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/潮汐龍巫-全套動作展示.html",
+   "bytes": 4283387,
+   "sha256": "08b1f106e150333d8dc14ebc4f3bce8b4e6c492cab9ff65ae0b99837232137d9"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/death/a3/prompt/prompt-death-a3-take1.txt",
+   "bytes": 6035,
+   "sha256": "0e0006b8500625dff78796d2b12eb8ac1ca8fa9c93697c13cf945321bf00b118"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/death/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2320,
+   "sha256": "a70606acef3ab899106c5b1e83b55ff2a6aff2fbb6ab78dee9762dd397e6b699"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/README-狀態.md",
+   "bytes": 1654,
+   "sha256": "3475b8e1cae1c581b1c2be8153b19335e703311c5f3b03d55f404ffa114f318b"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/analyze.py",
+   "bytes": 1825,
+   "sha256": "5c4d472844a77cdc1ce9118240bb606f78e30f7bb0bc07efe7f2e8c2cf1a1db7"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/head_crop.py",
+   "bytes": 626,
+   "sha256": "ae54cf7abad641c7425163d5e3c4365a30a691c2324027762f8abb5b91ab7818"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/process_racial.py",
+   "bytes": 9092,
+   "sha256": "5e3bd87981522ca7fdbacf0fe84bbfec25488adad1ee6f2786ca54e293e0a5f1"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/source/tide-witch-racial.mp4",
+   "bytes": 3236859,
+   "sha256": "2b82501f9cda59fa78538e7608ffeb34558809d520eae22c7d4d0c7b2e0d02ad"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/atlas-preview-dark.jpg",
+   "bytes": 179994,
+   "sha256": "13f4f57ad97fd31d31115a468c5ea278cd66d0a34f403f3b968f057c6f986455"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/contact-96-step4.jpg",
+   "bytes": 351494,
+   "sha256": "fc613e51f4e043ba5f34e1a9e64224fc3d901a5d6421e4cb8c62363b0fd32fde"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/contact-mid-step2.jpg",
+   "bytes": 307068,
+   "sha256": "85fe177b15766a27c9f707f5c8d889b119e02ba0db5020068b56281bed159a3a"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/contact-sheet-selected16.jpg",
+   "bytes": 609669,
+   "sha256": "2275ba1562d6099223e30fae10d971cadbae9a85b7dc47410b1ad49a109d6edd"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/head-crop.jpg",
+   "bytes": 592624,
+   "sha256": "1c20afb4ba0ee8280b99c311152dbffec8992b4cb1bf7fa56391810e884a33b5"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/qc.csv",
+   "bytes": 2923,
+   "sha256": "b52ad0f8b00e23d69bdf6307c52f86977994b9649a06542092abf5437504b087"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/qc/qc.json",
+   "bytes": 14264,
+   "sha256": "cefeeea7241928c75df75e43d9501088e8037aafc92871676729173d3870611d"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/prompt/prompt-racial-take1.txt",
+   "bytes": 4743,
+   "sha256": "4c881c2b7c11835de8f77953ccbb62a5f6a401f013098e2b309be5af2993465c"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_01_source000.png",
+   "bytes": 145570,
+   "sha256": "544541f1fe69939a9736b0927fb9fbbef64ef444963ef30d1821e0714d837ee6"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_02_source006.png",
+   "bytes": 145694,
+   "sha256": "5131c1a7a7c0349420748f1127ec359671efb6aeafc0b13202f28e63c1ddc212"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_03_source012.png",
+   "bytes": 145918,
+   "sha256": "8a9c06e433c5e9c4a19fbb02988be83acc494ca349cc75f3b2198c4344e9f3f6"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_04_source018.png",
+   "bytes": 145859,
+   "sha256": "6116cbde38754d800219f60cd946b0d866d008665f58292c65a09315d4bb0bf2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_05_source024.png",
+   "bytes": 144249,
+   "sha256": "c4886940b9688f542bdc36d61a0ea42918bdef93b0b4659d01d3acc8ccab9920"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_06_source029.png",
+   "bytes": 144028,
+   "sha256": "a03c85507c8509417e092366a41ed49bcc862945acf0623d2405ab86b55f3338"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_07_source034.png",
+   "bytes": 142362,
+   "sha256": "00a96517b0c55507a34f9d6b5a92be87390a8c4949c0074432cf2f69b5f35622"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_08_source040.png",
+   "bytes": 140327,
+   "sha256": "950f4f24f396b249dca3712fa523b3970a606a4874c82772cc4f5d8c5c64d18e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_09_source046.png",
+   "bytes": 139546,
+   "sha256": "db9f9bc8d694cc3da3ebdd97b10fb7a7770ca88da7f8ce48cbf668f3558d6b69"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_10_source052.png",
+   "bytes": 138965,
+   "sha256": "4b5d6c6ae0dafc1516789e5ba5054f0b582972ef2a0f0feae3b23456557cc848"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_11_source057.png",
+   "bytes": 137661,
+   "sha256": "5a2eb71cabed3fab829baabb68e070130aebbda67ea62608f9e2b2fe0cdc26d9"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_12_source063.png",
+   "bytes": 136697,
+   "sha256": "23f2bf98f763b475d47c7094d6e376943e114bc7b9e591e1976b84fb15b03a0e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_13_source070.png",
+   "bytes": 136839,
+   "sha256": "91f7f69a31cf5ee9113cd0446a08aeebaae95dabdbb027134ffabfdcd65eb56c"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_14_source077.png",
+   "bytes": 137055,
+   "sha256": "2d0adc53d881c96ea1f146a0fa7cb80a9b07bdeacaebd3794bffe392a94c5372"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_15_source086.png",
+   "bytes": 140458,
+   "sha256": "5e8b4bfd21ceae2208e3f086af310a667615107a6cc6af8b4da0d912dca69533"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/frames/frame_16_source095.png",
+   "bytes": 143902,
+   "sha256": "581f0c1bdcc7b271dac7b2fdd5d221a174565242149a8e2e2f49c269cb4502fa"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/atlas/atlas-racial-6144x384-quantized.png",
+   "bytes": 506992,
+   "sha256": "6c5695b1e5c0ec575c05dd0163d23c1e5d0a13ac966bfc624b9568bdcee9b8c9"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/atlas/atlas-racial-6144x384.png",
+   "bytes": 2136796,
+   "sha256": "feb714faefb9206ce544f8fbc549877481c97b9eccc8d4f9dce2b2add2090711"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/舊版未採納/atlas/preview-racial-16f-105ms.gif",
+   "bytes": 628183,
+   "sha256": "877c8e2732c72e5fdb3a23cd2e591007b9624dab12d3ac0276788762fb49c65f"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/a3/prompt/prompt-racial-a3-take1.txt",
+   "bytes": 7003,
+   "sha256": "5ce20a14f3c80b9e461c3c0961dd906d5c94e2afb186f733893d97090b99f3ce"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/racial/a3/qc/status-blocked-video-limit.md",
+   "bytes": 3502,
+   "sha256": "2030874bb16f60bc6dddf8ac6c451dd1ab9a3d865526031040c2a12aa15b118d"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/skill/a3/prompt/prompt-skill-a3-take1.txt",
+   "bytes": 6645,
+   "sha256": "cce1cfc2109959fd22db875acb3734bb7d48f3f9e219fe5d025806d9185ac7c7"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/skill/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2532,
+   "sha256": "2ba76bf5b95a65728826f4b0600e564ed17ec56afdf2205438d1497bb608f247"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/atlas-projectile-6144x384-quantized.png",
+   "bytes": 20932,
+   "sha256": "5490a9d42b1ccae9a829c966511701eb1233056ef93239ad3bd46dea68b2d484"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/atlas-projectile-6144x384.png",
+   "bytes": 77627,
+   "sha256": "303e988ff23ccdd98331da798d73a6fbeaf9548dc21b451e9b81eb1f31fbae40"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/make_projectile.py",
+   "bytes": 7140,
+   "sha256": "3102b431d7c182f174169712aa380f92756c85ba35e55285a822abda30d26d58"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/preview-projectile-16f-70ms.gif",
+   "bytes": 18608,
+   "sha256": "3fe1ffa23960eeb6bc7dbfd19100554de0d68cf7040cf9395c0a5cd14761047d"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile-contact-sheet.jpg",
+   "bytes": 73541,
+   "sha256": "178e4840e4c6ead3dd3222e37164d68c4bea7e4ca9b128f7fc33150772a2ed46"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile-meta.json",
+   "bytes": 4594,
+   "sha256": "c4c143465bf64c20abf411c228f1cd646b10db28ba791a12ed43bc0781e6fdd6"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_01.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_02.png",
+   "bytes": 652,
+   "sha256": "0d99d12a3a3b1143cec69c04cd25d5da46a3e3139dc5588e6fdd36137bd6888e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_03.png",
+   "bytes": 1503,
+   "sha256": "9de0d1db4af2867748a5c6106e3e791c900a6c85db3a587de319fd9ff72f6319"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_04.png",
+   "bytes": 2013,
+   "sha256": "870716f454f6b9df7695836c264dedbb6b11129a8146a28230ac0cc8a088ba68"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_05.png",
+   "bytes": 2588,
+   "sha256": "087800938b9ecda5b5aea77253f52c04dbd41e3ebbe5a6291d25cb32b0a262cd"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_06.png",
+   "bytes": 3241,
+   "sha256": "d65a92c6676ae533b36e1d4940dd0de00a3b053de8642b5a736bb9743a432558"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_07.png",
+   "bytes": 3962,
+   "sha256": "1ed04089a1fb2ef26c0b380de2db0762005a8c8cb2ec8bed9eb7b0d4266d2b22"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_08.png",
+   "bytes": 6656,
+   "sha256": "5ee793f2172295cf89383c0e1ea4c405f93de97712a90daf6de55177b9239415"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_09.png",
+   "bytes": 9612,
+   "sha256": "71e8c3f691698c16d959ed2e911bad8553f6c1335d22489dd72617dd2efebed5"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_10.png",
+   "bytes": 9080,
+   "sha256": "5d0377a4cfcfc1a112a88a530f7f5f0593e998844836ac59e432a81a34af7382"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_11.png",
+   "bytes": 8606,
+   "sha256": "1e7a0d33c0cbf3dd0c2a841253f6bec0446a949c46871c33a0f3a03a9e4e6e8b"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_12.png",
+   "bytes": 8088,
+   "sha256": "c305720f07e101246220d61a4833399c508f2b0061b40588b4ea992f81b5d4df"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_13.png",
+   "bytes": 7665,
+   "sha256": "f3630b5c8d97b8ea14cf1c30a832d7a22c345d5ac34a6a66ba601a4ab7c7eed3"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_14.png",
+   "bytes": 7165,
+   "sha256": "66624881d49516ed373b214c6bfba3f5b536c92996f8a56361f004c746fcf343"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_15.png",
+   "bytes": 6741,
+   "sha256": "a2a63e6f17533e75a12434983a97b2c328dfc571099cfff443b0618d6a30da89"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/projectile/projectile_frame_16.png",
+   "bytes": 6310,
+   "sha256": "bde556c7655be63276b8d7a392b7fc307d84d599413b9aa8c5598c1e9dddb061"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/prompt/prompt-attack-a3-take1.txt",
+   "bytes": 5812,
+   "sha256": "ce50efcee17d0e0b11975d09400ef8cd4a05cca556450dabcb0206edcfd93272"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/qc/status-blocked-no-video-tool.md",
+   "bytes": 2855,
+   "sha256": "a1a7da87ba1d6f21894bfc82c6f0023153f88c9745f9503264a924b00bd90059"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/attack/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2556,
+   "sha256": "1ba476796bd96407e6ca52391530662eb5c38a8e922981f2dce3fea368c60e3f"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/analyze.py",
+   "bytes": 2523,
+   "sha256": "589023c213876c7e5ed9f873b86fc6dd24bafb4b2bb9adfb2019e1a631676836"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/analyze2.py",
+   "bytes": 1382,
+   "sha256": "dc2300e1b3473ae1feae97f84cdf113a8fd46bdcd8cbec5ef1010a942856fb6e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/process_move_a.py",
+   "bytes": 8963,
+   "sha256": "6b3263045afb8eef51fc42bdd3b8284514f57fca32a16761834545407bf64bf0"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/source/dragon-tide-witch-move-a-take1.mp4",
+   "bytes": 5120488,
+   "sha256": "2a65db0dc7640a375616fbc6a0b14b0d7be62c96b70a0b710fe21ba119763a06"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/atlas-preview-dark.jpg",
+   "bytes": 88785,
+   "sha256": "17b973a108278180d0ab8ea25d2641745c28c27fe6bcabc47d215f1cee51f36c"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/contact-sheet-candidate-B.jpg",
+   "bytes": 259929,
+   "sha256": "70f8f8ee64815406c44dad09cd0ea780b7f6f84cf83b0de5b1a4b87a81a866ad"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/contact-sheet-candidate-C.jpg",
+   "bytes": 257530,
+   "sha256": "8fe7c938e55d16d7c01e355faa589a61e16e85f42ec73931934458908740e7dd"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/contact-sheet-candidate-lower.jpg",
+   "bytes": 225090,
+   "sha256": "72ebeb5406639f924706e08c87851db29b4f105d6b05e581a2a6ac2cf3bd68d0"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/contact-sheet-every6.jpg",
+   "bytes": 516283,
+   "sha256": "f68b7884b79d92bde0f15a71f069a72ec67d5d050ce676f4704433c4e0daeec8"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/contact-sheet-selected8.jpg",
+   "bytes": 294536,
+   "sha256": "50eced40604c07f7b8fd3b271eeb07917e04e23127382eda1a880d11d19de6d6"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/qc.csv",
+   "bytes": 1828,
+   "sha256": "a796397fbdc5874cf534b6bf5601a4e937ae408b94ad0b337d1712c44907379d"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/qc.json",
+   "bytes": 8064,
+   "sha256": "c9bb70e1123fd98ef69ddf7be76d423eb84e6889386c92010ab57644b61b2936"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/qc/source96-bbox.json",
+   "bytes": 17368,
+   "sha256": "2d059b50313b315dcdd7a9419e164ba031fb48dbe5b626946f16feb89f3ca32b"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/prompt/prompt-move-a-take1.txt",
+   "bytes": 3904,
+   "sha256": "5e47668b6fb138054408765a1f23678431c4c4c1a74fed214d0a8ba941b10e8f"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_01_source042.png",
+   "bytes": 142507,
+   "sha256": "88336e1d84993fb3473dc08b8129694e8ee2fa296492a4ce119de1454a25dae2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_02_source047.png",
+   "bytes": 144466,
+   "sha256": "27e9dd0fcc9692e0aceafd6b85e72fe4d833339fb54dd23c0424b8b3277ca5b0"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_03_source053.png",
+   "bytes": 140058,
+   "sha256": "53a5f887dd721f718e1896fd51b70ea0df0df5d32cd0f74e7e94816cc46ae248"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_04_source058.png",
+   "bytes": 137605,
+   "sha256": "94126e2a9258a3adb1ac78e7bff29a28ab15862401cf71e083b7bee4e7443fd0"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_05_source063.png",
+   "bytes": 139757,
+   "sha256": "bed261921c23f29e514e6b04f40b42282a31cad1ce13c278c0cfc9022e549021"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_06_source068.png",
+   "bytes": 141226,
+   "sha256": "64d2ee8755176f2e32ff087784b7291432b87a63cb5010860387b61b2cee7fc4"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_07_source074.png",
+   "bytes": 138803,
+   "sha256": "63c380fc72d058c730fea2a1194ea2fca5939192965527cea70dd621ed1d3082"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/frames/frame_08_source079.png",
+   "bytes": 139518,
+   "sha256": "307a0febb039cdea3620863841fc1d107b53f63c6f4a88d2d80448f3991a7bd2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/atlas/atlas-move-a-3072x384-quantized.png",
+   "bytes": 262010,
+   "sha256": "ce8b589cf4ba2de2e36717d0ddbbbec62a0f91b646a4f698005be0b95c2a1cbf"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/atlas/atlas-move-a-3072x384.png",
+   "bytes": 1066113,
+   "sha256": "9f283d898d8b4ec65bdc668c3f529db340c9849d0e64e128319e9ff70974b1a2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/舊版未採納/atlas/preview-move-a-8f-140ms.gif",
+   "bytes": 305385,
+   "sha256": "423d7925c699911134b3f1bfdc5446664b8c53c7f035f199453b5723931530f4"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/a3/prompt/prompt-move-a-a3-take1.txt",
+   "bytes": 4673,
+   "sha256": "f3b10fd9dbbb6a9705dcc348823296a299803000e8a0d17ebccd4cbbcba060fb"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/a3/qc/measure_input.py",
+   "bytes": 555,
+   "sha256": "b2656534bdd5c1599996dcfe7a6e813591e40fd5e63dadf0f4794062f580b97b"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/a3/qc/status-blocked-no-video-tool.md",
+   "bytes": 2773,
+   "sha256": "f4e36712f0a5deefbb3c5090054fb59773371c45f8a34c1c79d816a5a0aace5c"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/move-a/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2274,
+   "sha256": "0f3d4cd2bc88aee13889bc2b54091b47ae10379f9975714076a19b48840e7c21"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/analyze_idle.py",
+   "bytes": 3657,
+   "sha256": "0bc7dadbd2e760ee8605d6fdba11cc5bf72e68356c050ad05c90bbf25815cc21"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/analyze_loop.py",
+   "bytes": 1845,
+   "sha256": "e17b072f5dc6738623715b89e8fa67b3805ee24831abc78c257635a4095ef0d2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/analyze_loop2.py",
+   "bytes": 2413,
+   "sha256": "16e0147e980929a9aa49be53969df960e0f8551f6af77ec4c38910a41eb46a88"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/process_idle.py",
+   "bytes": 9466,
+   "sha256": "41539b6be36a0ea73942561d071658b486101a3f247725a89ed5f3bf3b37f9e1"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/source/idle.mp4",
+   "bytes": 3829463,
+   "sha256": "fc2fe0abe70b92edc66c5e8439a9062c8ace2685d890a26a89528ec8ba2cacf4"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/analysis96.json",
+   "bytes": 26488,
+   "sha256": "468f82f8b49320c5086dc2969e3f1e699509053fa342243e7fd1de8e2616d9f0"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/atlas-preview-dark.jpg",
+   "bytes": 91091,
+   "sha256": "2dd7f0f058c5f1a8ace8e165753a2fe6ca30b042dc85218a56d81cc3a4f9f14b"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/contact-sheet-96.jpg",
+   "bytes": 926384,
+   "sha256": "e757458362c1c4048c99ec524afbb7205ec3cce944836efe84ea4121ea0ef657"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/contact-sheet-every4.jpg",
+   "bytes": 802217,
+   "sha256": "d126510e111fa02e6c738154ded281f2708fc0656b40ea444e271c29a0ba6bc3"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/contact-sheet-selected8.jpg",
+   "bytes": 270407,
+   "sha256": "f65c22af4ab86a3e72878c3653d64b1340c9ba2452c37de21b27bf6de1da6258"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/qc.csv",
+   "bytes": 1303,
+   "sha256": "990dfde3379745a1ff3374e0da518dec5fd92693b8d2945e51b171abc95545b2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/qc.json",
+   "bytes": 7652,
+   "sha256": "5fc81f08d3d2d658a801abd75a12e1629478ace29b7c62ad202036d184dc75dc"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/qc/status-blocked-no-video-tool.md",
+   "bytes": 1222,
+   "sha256": "68991f300a044e30cee7e8babbcfa95a594b21d3eb45818c1b57652f34d68b67"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/prompt/prompt-idle-take1.txt",
+   "bytes": 4154,
+   "sha256": "1389e1dcc886ff78ba1b11285ab1937ee4bdd7cadf4beb0544a7540ff5c3f65e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_01_source000.png",
+   "bytes": 147841,
+   "sha256": "99b6c5625368d37ecc35da5e55a28abdd514fdc42a969b628d4f31554032bfeb"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_02_source025.png",
+   "bytes": 146946,
+   "sha256": "e356159f8a10f7f49c16c60fe5f04d7efaf16f8017900893d9e97a073b254728"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_03_source036.png",
+   "bytes": 146858,
+   "sha256": "4411b51d06b795edc05280c618ea9cc52be0ad3f9642aaa9a7473ca02cccdcca"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_04_source046.png",
+   "bytes": 144388,
+   "sha256": "fb118071dd6d0d45b4ecdc65e1e8235e11e6ccf3e39a5b630d9b001d99d601f5"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_05_source056.png",
+   "bytes": 140938,
+   "sha256": "2c6974893558c2d65e84c1020eee1647ae8553a8782b7f544e4c875c5d2d371a"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_06_source064.png",
+   "bytes": 140899,
+   "sha256": "41ebb17f75908b068b94dde62bacdb7f8fba4b046564f57d10b4ef10619bb8ed"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_07_source072.png",
+   "bytes": 143201,
+   "sha256": "251d88edd0c732d7401332649022c4b8b2aa3bd041fc481ffdf93e71413c4c3c"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/frames/frame_08_source083.png",
+   "bytes": 146833,
+   "sha256": "98a0747a5e3de4977f6a3f0dea76214daff650acef03ad7ad64e48a766d3c9ff"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/atlas/atlas-idle-3072x384-quantized.png",
+   "bytes": 266834,
+   "sha256": "7b4e4a47cd918415c9d9bafce27369b9f64cb1385a3e95dfa32d1f48e02d8258"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/atlas/atlas-idle-3072x384.png",
+   "bytes": 1095306,
+   "sha256": "d9d594745acf6bcff649ad7b92198add3d6cae2179fe1f8d84eeb6411cf9f671"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/舊版未採納/atlas/preview-idle-8f-175ms.gif",
+   "bytes": 319128,
+   "sha256": "6aaa51502dfe105da8a1a498539992d98fd4b6514cbf2ad701d03b31b34539f3"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/a3/prompt/prompt-idle-a3-take1.txt",
+   "bytes": 4993,
+   "sha256": "e9e7d797be772125b1b783e979fe4bffa527a7ec80458dfd5d52136451956a44"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/a3/qc/analyze_input_a3.py",
+   "bytes": 472,
+   "sha256": "af2b7a75f84dca0cc88c66143853a17db3458f90a8a1bdf57d6e3a7ddcfe572e"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/a3/qc/status-blocked-no-video-tool.md",
+   "bytes": 2174,
+   "sha256": "64d30e399255970deadb94c1f688d39cbf7633e962b14cc687c73026d28a1895"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/actions/idle/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2264,
+   "sha256": "d0c84873468e786523cb10821554ffa8d600930b595e0d6e56b377df31cdbfc1"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/media-generation-create-a-new-variant-of-the-same-charact-1798833025.json",
+   "bytes": 402,
+   "sha256": "0f4b810fd1686186e14ca7e9d996cab4e693d9ff71f170d63023c284f191c423"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/media-generation-create-a-new-variant-of-the-same-charact-1798833026.json",
+   "bytes": 402,
+   "sha256": "085efdc67be9ec8bbe72b7e7f47052ad3efb3e6286ebc48ca3e7467aa05b1fdc"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/media-generation-edit-the-first-image-with-one-change-onl-1798832920.json",
+   "bytes": 401,
+   "sha256": "35f09430e759fc03f11db25887a1db9cbace9d94040f08634d3bbc0a504c5c95"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/media-generation-game-sprite-character-concept-art-full-b-1798831882.json",
+   "bytes": 401,
+   "sha256": "1ea0a406b9479e56044e6438841fda9a7933d1bcb69ef49e1e5bd354d9f5b31b"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/media-generation-game-sprite-character-concept-art-full-b-1798831883.json",
+   "bytes": 401,
+   "sha256": "eb36f7a8df71eba32881a053b4e9b780b04b745719fbdad6cac8a022d45c99fd"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/prompt-A.txt",
+   "bytes": 517,
+   "sha256": "f8c55b1b173234ab9eb44e92cf4e1a041d45e30dfd9c10cfe1e0512180c21e54"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/prompt-A2.txt",
+   "bytes": 740,
+   "sha256": "6233f50d3757a17a6071014afcf27058848cbc30b2793780816936b07a2e3a43"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/prompt-A3.txt",
+   "bytes": 642,
+   "sha256": "abb860e0a2ed55d8d5b7cf9d0746c74e1a531101baa5cdb3dcc35a6c32fb0f5a"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/prompt-A4.txt",
+   "bytes": 612,
+   "sha256": "c002a128b6a7f34bc7124612ced10217786f30dca2591a905fa3b4429f230566"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/prompt-B.txt",
+   "bytes": 527,
+   "sha256": "8884cf535143416971068a56c2af4eb9e8201150afc13fc1ecf90bd092e87b61"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/qc-concept-A2.json",
+   "bytes": 751,
+   "sha256": "cee1562198c3f63b72fd338462826132e55b1b20bb5bf66388f708f577c8d1be"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/qc-concept-A3A4.json",
+   "bytes": 976,
+   "sha256": "cfb91c9e5cb395d391c8debe10eeeea4e3b1dd2bc104d88fc15085c5177a7048"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/qc-concept.json",
+   "bytes": 807,
+   "sha256": "ce459f3d18fe74fed31e4e562dde508a3b8af5ba7c915e24ee077380c5f9d3a2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/tide-witch-concept-A-1024.png",
+   "bytes": 678726,
+   "sha256": "ab8abaf01e97a607c92743b7b0c1793a8b5ae91c58c1d2c11f4cda420946b0f2"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/tide-witch-concept-A2-1024.png",
+   "bytes": 664629,
+   "sha256": "ad104021d0e837cdc39c7c2760cad7f0fc579c4fb0bb16b76c85d6ee5494ee59"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/tide-witch-concept-A3-1024.png",
+   "bytes": 683174,
+   "sha256": "ad4988e29c8c51ad2e6a8071866428be00d1fca78dfdc04d6a11aa6c5e72cb99"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/tide-witch-concept-A4-1024.png",
+   "bytes": 775335,
+   "sha256": "fd2ae0559d03cdcdade0511d990a0f86a7ece29bc0f659cc5c789a8413bac349"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/concept/tide-witch-concept-B-1024.png",
+   "bytes": 724022,
+   "sha256": "32557f697357337624e4ebdf7a7f40d0ebb7bd27e81fc24e9b22904e04c03933"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/潮汐龍巫-定妝圖-A3.png",
+   "bytes": 683174,
+   "sha256": "ad4988e29c8c51ad2e6a8071866428be00d1fca78dfdc04d6a11aa6c5e72cb99"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/舊版未採納/潮汐龍巫-idle-連續圖.jpg",
+   "bytes": 270407,
+   "sha256": "f65c22af4ab86a3e72878c3653d64b1340c9ba2452c37de21b27bf6de1da6258"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/舊版未採納/潮汐龍巫-idle-預覽.gif",
+   "bytes": 319128,
+   "sha256": "6aaa51502dfe105da8a1a498539992d98fd4b6514cbf2ad701d03b31b34539f3"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/舊版未採納/潮汐龍巫-move-a-連續圖.jpg",
+   "bytes": 294536,
+   "sha256": "50eced40604c07f7b8fd3b271eeb07917e04e23127382eda1a880d11d19de6d6"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/舊版未採納/潮汐龍巫-move-a-預覽.gif",
+   "bytes": 305385,
+   "sha256": "423d7925c699911134b3f1bfdc5446664b8c53c7f035f199453b5723931530f4"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/舊版未採納/潮汐龍巫-racial-連續圖.jpg",
+   "bytes": 609669,
+   "sha256": "2275ba1562d6099223e30fae10d971cadbae9a85b7dc47410b1ad49a109d6edd"
+  },
+  {
+   "path": "source-packages/潮汐龍巫-全套交付包/潮汐龍巫-全套交付包/preview/舊版未採納/潮汐龍巫-racial-預覽.gif",
+   "bytes": 628183,
+   "sha256": "877c8e2732c72e5fdb3a23cd2e591007b9624dab12d3ac0276788762fb49c65f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/MANIFEST.md",
+   "bytes": 41823,
+   "sha256": "80409f161e5aa55459a257f6448fb898b7da038f17c325811adf465ab4115ef5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/MP4清單對照表.md",
+   "bytes": 14579,
+   "sha256": "7dc7672ef8a2a35f95e915f8af9d7229199f4e1ba6d58097499888487c4dcc6b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/skill-show-交付規範-給未來工程師.md",
+   "bytes": 3799,
+   "sha256": "4c16e5755ca09e2070800d143a5649f2d2023e7ef2b6133b69efb02a0cec4ac0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/skill-show-交接總覽-給林俊孝.md",
+   "bytes": 6872,
+   "sha256": "791363df028ed626a6348776bdcc1720af3bf56e48432ea9f76d99dd56ade5ff"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/06-總覽與規範/skill-show-交付規範-給未來工程師.md",
+   "bytes": 3799,
+   "sha256": "4c16e5755ca09e2070800d143a5649f2d2023e7ef2b6133b69efb02a0cec4ac0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/06-總覽與規範/skill-show-交接總覽-給林俊孝.md",
+   "bytes": 6872,
+   "sha256": "791363df028ed626a6348776bdcc1720af3bf56e48432ea9f76d99dd56ade5ff"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/README-A3狀態說明.md",
+   "bytes": 3077,
+   "sha256": "2afdca67de3eca6275723aa22e3757c57b243a29590a69e00feea6dd0f11528d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/media-generation-create-a-new-variant-of-the-same-charact-1798833025.json",
+   "bytes": 402,
+   "sha256": "0f4b810fd1686186e14ca7e9d996cab4e693d9ff71f170d63023c284f191c423"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/media-generation-create-a-new-variant-of-the-same-charact-1798833026.json",
+   "bytes": 402,
+   "sha256": "085efdc67be9ec8bbe72b7e7f47052ad3efb3e6286ebc48ca3e7467aa05b1fdc"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/media-generation-edit-the-first-image-with-one-change-onl-1798832920.json",
+   "bytes": 401,
+   "sha256": "35f09430e759fc03f11db25887a1db9cbace9d94040f08634d3bbc0a504c5c95"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/media-generation-game-sprite-character-concept-art-full-b-1798831882.json",
+   "bytes": 401,
+   "sha256": "1ea0a406b9479e56044e6438841fda9a7933d1bcb69ef49e1e5bd354d9f5b31b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/media-generation-game-sprite-character-concept-art-full-b-1798831883.json",
+   "bytes": 401,
+   "sha256": "eb36f7a8df71eba32881a053b4e9b780b04b745719fbdad6cac8a022d45c99fd"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/qc-concept-A2.json",
+   "bytes": 751,
+   "sha256": "cee1562198c3f63b72fd338462826132e55b1b20bb5bf66388f708f577c8d1be"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/qc-concept-A3A4.json",
+   "bytes": 976,
+   "sha256": "cfb91c9e5cb395d391c8debe10eeeea4e3b1dd2bc104d88fc15085c5177a7048"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/concept/qc-concept.json",
+   "bytes": 807,
+   "sha256": "ce459f3d18fe74fed31e4e562dde508a3b8af5ba7c915e24ee077380c5f9d3a2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/skill/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2532,
+   "sha256": "2ba76bf5b95a65728826f4b0600e564ed17ec56afdf2205438d1497bb608f247"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/racial/README-狀態.md",
+   "bytes": 1654,
+   "sha256": "3475b8e1cae1c581b1c2be8153b19335e703311c5f3b03d55f404ffa114f318b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/racial/qc/qc.csv",
+   "bytes": 2923,
+   "sha256": "b52ad0f8b00e23d69bdf6307c52f86977994b9649a06542092abf5437504b087"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/racial/qc/qc.json",
+   "bytes": 14264,
+   "sha256": "cefeeea7241928c75df75e43d9501088e8037aafc92871676729173d3870611d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/racial/intermediate/scale0.5-未對齊idle版/qc/qc.csv",
+   "bytes": 1901,
+   "sha256": "049841b202b85039584e202bd1700e85c7446c73c0a9f29261409df0218761e4"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/racial/intermediate/scale0.5-未對齊idle版/qc/qc.json",
+   "bytes": 13159,
+   "sha256": "333080fc7e0e7e467052e06a6e2e73465374025a4f278f199f0584619e96e80c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/racial/a3/qc/status-blocked-video-limit.md",
+   "bytes": 3502,
+   "sha256": "2030874bb16f60bc6dddf8ac6c451dd1ab9a3d865526031040c2a12aa15b118d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/qc/qc.csv",
+   "bytes": 1828,
+   "sha256": "a796397fbdc5874cf534b6bf5601a4e937ae408b94ad0b337d1712c44907379d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/qc/qc.json",
+   "bytes": 8064,
+   "sha256": "c9bb70e1123fd98ef69ddf7be76d423eb84e6889386c92010ab57644b61b2936"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/qc/source96-bbox.json",
+   "bytes": 17368,
+   "sha256": "2d059b50313b315dcdd7a9419e164ba031fb48dbe5b626946f16feb89f3ca32b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/intermediate/scale0.5-未對齊idle版/qc/qc.csv",
+   "bytes": 1315,
+   "sha256": "d754df5115d28610f9942a8f233879e445141065a4003ff9f8fc0f6b79978613"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/intermediate/scale0.5-未對齊idle版/qc/qc.json",
+   "bytes": 7371,
+   "sha256": "4937263c059805bd22a83116e724c9752ff5b2622163f1a31daaf12facddf7f7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/a3/qc/status-blocked-no-video-tool.md",
+   "bytes": 2773,
+   "sha256": "f4e36712f0a5deefbb3c5090054fb59773371c45f8a34c1c79d816a5a0aace5c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/move-a/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2274,
+   "sha256": "0f3d4cd2bc88aee13889bc2b54091b47ae10379f9975714076a19b48840e7c21"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/idle/qc/analysis96.json",
+   "bytes": 26488,
+   "sha256": "468f82f8b49320c5086dc2969e3f1e699509053fa342243e7fd1de8e2616d9f0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/idle/qc/qc.csv",
+   "bytes": 1303,
+   "sha256": "990dfde3379745a1ff3374e0da518dec5fd92693b8d2945e51b171abc95545b2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/idle/qc/qc.json",
+   "bytes": 7652,
+   "sha256": "5fc81f08d3d2d658a801abd75a12e1629478ace29b7c62ad202036d184dc75dc"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/idle/qc/status-blocked-no-video-tool.md",
+   "bytes": 1222,
+   "sha256": "68991f300a044e30cee7e8babbcfa95a594b21d3eb45818c1b57652f34d68b67"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/idle/a3/qc/status-blocked-no-video-tool.md",
+   "bytes": 2174,
+   "sha256": "64d30e399255970deadb94c1f688d39cbf7633e962b14cc687c73026d28a1895"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/idle/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2264,
+   "sha256": "d0c84873468e786523cb10821554ffa8d600930b595e0d6e56b377df31cdbfc1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/death/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2320,
+   "sha256": "a70606acef3ab899106c5b1e83b55ff2a6aff2fbb6ab78dee9762dd397e6b699"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/attack/a3/qc/status-blocked-no-video-tool.md",
+   "bytes": 2855,
+   "sha256": "a1a7da87ba1d6f21894bfc82c6f0023153f88c9745f9503264a924b00bd90059"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/attack/a3/qc/status-blocked-video-limit.md",
+   "bytes": 2556,
+   "sha256": "1ba476796bd96407e6ca52391530662eb5c38a8e922981f2dce3fea368c60e3f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task4-dragon-tide-witch/actions/attack/a3/projectile/projectile-meta.json",
+   "bytes": 4594,
+   "sha256": "c4c143465bf64c20abf411c228f1cd646b10db28ba791a12ed43bc0781e6fdd6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/candidates/media-generation-game-sprite-character-concept-art-full-b-1798827115.json",
+   "bytes": 401,
+   "sha256": "b5117df23170a5ad5b8def52ec3674ad17d7785ff6ca372cc063875e6b5a358e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/candidates/qc-concept-final.json",
+   "bytes": 827,
+   "sha256": "44215f9fcb0aa65de5257492c1e14c6031497af41e70dc87ad46c86285b0cf3c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/candidates/qc-concept.json",
+   "bytes": 1713,
+   "sha256": "3c7c8f4dac06de5dc39c9f438f0ad2093d59c3ec81067c87021976b1040ceb2e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/README-racial-death-交接.md",
+   "bytes": 3426,
+   "sha256": "f692edc33029396f021170bb32aba66b3138924ea82a0e6d1b57a8625d2765e5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill-v4/qc/qc-v4.json",
+   "bytes": 2615,
+   "sha256": "f2044681066ef222dacccc1f81555a428b7b2095cafcfd692176552575ffb99b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill-revised/README-收錄狀態.md",
+   "bytes": 422,
+   "sha256": "d62ec5ba235d6bd228a1ebb56778349c40c47a9fc2f1254325b61a25beb676d7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill-revised/qc/qc.json",
+   "bytes": 2535,
+   "sha256": "5442d1389baf41aab4ba649b94bfaaaf2401cc630c3ece61e2ef039effe7d078"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/README-收錄狀態.md",
+   "bytes": 439,
+   "sha256": "2c1d03ed8a5a2f8043585aac6a697fb1774d6a90daef31ee1d1a9e855c827d28"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/source/media-generation-use-the-first-image-as-the-exact-charact-1798827404.json",
+   "bytes": 402,
+   "sha256": "0539f9347feb6184abd0995c0f3d192918dbf9417c7d9e4493e797701405cdc6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/source/media-generation-use-the-first-image-as-the-exact-charact-1798827417.json",
+   "bytes": 402,
+   "sha256": "bafc9418169121446d4f7e26a139fc9fdecaff3c4b10cf99f1880a264ea9e3b2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/qc/README-QC.md",
+   "bytes": 2415,
+   "sha256": "0485461e0d2157c011f0485170b4cc6284e9f4fbc4f75d3ea87d045ae325062f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/qc/qc-v2-effect.json",
+   "bytes": 728,
+   "sha256": "7921975ef1ff37f4f60bf69f14c1f5f3a6ec6222868860517e074e9d71ba0738"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/qc/qc-v3-effect.json",
+   "bytes": 814,
+   "sha256": "e50670e68d46d7934eccc3c9f3ae2d22b72ae27e346569732d4098b393c77a2f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/qc/qc.csv",
+   "bytes": 1954,
+   "sha256": "36f4b4e6f5e856b346cf953bdc58fa3354ce5ddfc624a7f6afccc7498f366aa1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/qc/qc.json",
+   "bytes": 12410,
+   "sha256": "92257e01e0c5651b71a21da221955b9cb8f5e9134bacbab628a9613e4f585bab"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/skill/intermediate/unadopted-effect-v2-yellow-ground/qc-v2-effect.json",
+   "bytes": 728,
+   "sha256": "7921975ef1ff37f4f60bf69f14c1f5f3a6ec6222868860517e074e9d71ba0738"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/racial/qc/qc.csv",
+   "bytes": 1539,
+   "sha256": "108f027ee0f3e863947d019e16c176ebc5a58d7c9c48b68997d720202a7e1806"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/racial/qc/qc.json",
+   "bytes": 11063,
+   "sha256": "a591e812fc87e991da40dbcec58363d95cb488ada238ed583c0267f0ed9ddc44"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/move-a/qc/qc.csv",
+   "bytes": 895,
+   "sha256": "7d204ae065501c3c0be17463945395689aebd6de65add71c6e29c4f90135a115"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/move-a/qc/qc.json",
+   "bytes": 5889,
+   "sha256": "47566a5ed5a6172fd622ef2e45641f031f667031a49414d169fd280d52e7a617"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/idle/qc/qc.csv",
+   "bytes": 888,
+   "sha256": "29c80e9b59e761641989fb24a4586a20e58b983cb7083f7d440760d308bf0db6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/idle/qc/qc.json",
+   "bytes": 6046,
+   "sha256": "61cb91671e7ed237b43d7b4bb508a89cb46c3a9cd7b60955d7052f7dd74eea67"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/death/qc/qc.csv",
+   "bytes": 1543,
+   "sha256": "a365d255b4e7eb17789ddd3deb9d602cb7ea0f9cd6f32aca5346d7852dbf8fa3"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/death/qc/qc.json",
+   "bytes": 11069,
+   "sha256": "b9348f2f7ee7e638f28de99a601492825dd6461a20cf509d2f3c3a1fa11ba194"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/qc/README-QC.md",
+   "bytes": 1188,
+   "sha256": "c13cf730434868840945576950f5767495acac1cbbcebda356edd8ee6a95f8dd"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/qc/qc.csv",
+   "bytes": 2028,
+   "sha256": "09eaebb5358aa585e2b67c16cecc173fadd8f6fcf44b35b87f9bc4cce5e1bbf0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/qc/qc.json",
+   "bytes": 12601,
+   "sha256": "aa4d11f3f827d55cabe9fa42c25f09ef537401a1f04f8e43438f4021dc8e0ba4"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/qc/source96-bbox.json",
+   "bytes": 20285,
+   "sha256": "b2655946c384e485bc8bfc99ce3d0422a4b34647256c9ac86204bb973fc3b5cf"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take3-claw/qc/README-QC.md",
+   "bytes": 770,
+   "sha256": "6f8a6c84379ab50e5184fdffe9390f8a9b4474491def39560f88fbb5b37d2749"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take3-claw/qc/qc.csv",
+   "bytes": 1693,
+   "sha256": "d6bf9ead50144c19914f5c94e15de972e350b7bc9f36842667ee8eb39489fb02"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take3-claw/qc/qc.json",
+   "bytes": 12035,
+   "sha256": "48c9c4d5f17131fe6cffd9431d7a1e59dddf2d08d17de7ac9b3baa83eadae795"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/video-take3-claw/qc/source96-bbox.json",
+   "bytes": 15364,
+   "sha256": "3c43ec14e0b9431124851d4fae63e5b1dc605092ec71d4dfc9a47638e20db7be"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/source-v2/media-generation-use-the-first-image-as-the-exact-charact-1798828030.json",
+   "bytes": 402,
+   "sha256": "80b930c66cdef0a895d10f9bb80cce507952fcf4fa430eb4917a5f31436c41d6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/source/media-generation-use-the-first-image-as-the-exact-charact-1798827367.json",
+   "bytes": 402,
+   "sha256": "39dd70792d95e6eb5de26c789c7aaa08ddea8f7ffd7aa4a8dc9af4e6de000ba1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/source/media-generation-use-the-first-image-as-the-exact-charact-1798827390.json",
+   "bytes": 402,
+   "sha256": "3648bdae64c7349d8e1172b16d63769069199594860f63fc57ca75e50688848e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/qc/README-QC.md",
+   "bytes": 1785,
+   "sha256": "d06d5c1e31f061bfcfd0033db00ad510669acef7ef09103140959ba13791dc54"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/qc/qc-v2.json",
+   "bytes": 950,
+   "sha256": "5f5baf344660e53d53e8e358062d11c2077ee88896d5cc04889f55553a78e665"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/qc/qc-v3.json",
+   "bytes": 1653,
+   "sha256": "c46112978ba74fdab225efffde8e809506fe7877101e88eb9d7e6c70521e42c4"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/qc/qc.csv",
+   "bytes": 1577,
+   "sha256": "374c00101d0f79b007ab0a67c598815bb08079181f2f3b6be5d3e9c58596e3ab"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/qc/qc.json",
+   "bytes": 11121,
+   "sha256": "a5bb98738a409919b932e035ba65061372f5da6dbf720aa391d13b2c271c5d7e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/video-take1-tail-clipped/qc.csv",
+   "bytes": 1538,
+   "sha256": "584ae789cb13e2945ce38e0feea7edb3644b9f63253c4b4568e95157ef1c42fc"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/video-take1-tail-clipped/qc.json",
+   "bytes": 11272,
+   "sha256": "b88f881b3c28a6d400b086d2b36ce90e8dbde0242b510e4a8e576ddc488fc62e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v2-pose-sheet/qc-v2.json",
+   "bytes": 950,
+   "sha256": "5f5baf344660e53d53e8e358062d11c2077ee88896d5cc04889f55553a78e665"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/source/media-generation-use-the-first-image-as-the-exact-charact-1798827367.json",
+   "bytes": 402,
+   "sha256": "39dd70792d95e6eb5de26c789c7aaa08ddea8f7ffd7aa4a8dc9af4e6de000ba1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/source/media-generation-use-the-first-image-as-the-exact-charact-1798827390.json",
+   "bytes": 402,
+   "sha256": "3648bdae64c7349d8e1172b16d63769069199594860f63fc57ca75e50688848e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/qc/README-QC.md",
+   "bytes": 1301,
+   "sha256": "56c1d7c9543c797908414d3e3d8814de0af447e57fda3cfb5e522b396ca2bdc3"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/qc/qc.csv",
+   "bytes": 1672,
+   "sha256": "a8a5b5e4bd70985b1c6d716cd046591a93af2eec99ce7160cfa5255fdf35e8e6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/qc/qc.json",
+   "bytes": 10147,
+   "sha256": "ba957819047d87fa88aa31bd582c34fe7fd376e3ead78fadd266d52d5cf8f042"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task2-elf-panther-tamer-death/README-QC.md",
+   "bytes": 2739,
+   "sha256": "1f2265dab1ac1c3655a409221cf4a787922b9f6d5dd0a0517fe4a52d68baff21"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task2-elf-panther-tamer-death/qc/qc.csv",
+   "bytes": 1168,
+   "sha256": "1fc55049576cad75e0f886351b7e406848779eb80c3511ba9ba1a1d24245b4a7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task2-elf-panther-tamer-death/qc/qc.json",
+   "bytes": 9843,
+   "sha256": "3c1277ed4172683f7db85b76ac80b855ae7fa148e5c08eecaa8562702f7ab8b6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task1-elf-blood-berserker-death/qc/source-frames-analysis.json",
+   "bytes": 24319,
+   "sha256": "f45a282a8df2037a529acdcdfb86ecb59c6ae5a9a2e187131f5248825bcaf463"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task1-elf-blood-berserker-death/intermediate/video-worker-notes.md",
+   "bytes": 551,
+   "sha256": "247bdcf726777b2f0b55a014c5fbaf570262b3ef88bd22a55cb14b5595e1c451"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task1-elf-blood-berserker-death/intermediate/candidate1/qc-metrics.csv",
+   "bytes": 1030,
+   "sha256": "3ce499e98024ff034393217c4a3b5f9ec537a8e92e42056bb1248207a7e4e40f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/task1-elf-blood-berserker-death/intermediate/candidate1/qc-metrics.json",
+   "bytes": 10511,
+   "sha256": "9b555dc0682736e2d969451a83ec52d57b5f9d532571785faa4475fa2e41e368"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/delivery-verify/source96-analysis.json",
+   "bytes": 24215,
+   "sha256": "174b300cd93c240520198662d8db29d48df8814e50c4129eb92685d4e229d4fd"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/delivery-verify/elf-blood-berserker-death/README-QC.md",
+   "bytes": 2757,
+   "sha256": "a1161ac74c1b6f87a40c6d902d450c46e8b9b94e0c1de1b494cbfaca6f0cb33f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/delivery-verify/elf-blood-berserker-death/qc/qc.csv",
+   "bytes": 1155,
+   "sha256": "a8358bbd4eb74429a50cbb0f1cc5353fd9389bf67e2acdbfc4533f17b1cf36d5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/05-metadata決策紀錄/delivery-verify/elf-blood-berserker-death/qc/qc.json",
+   "bytes": 9666,
+   "sha256": "51e24b734d8dc711d89c663524a83b3e9e9205d6f0468fdac345163dfef8d9c1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/岩甲地龍-定妝A-選定版.png",
+   "bytes": 595867,
+   "sha256": "ec8d414c3a65f98f0641765be203887cc8af65685b2dabd0109b2e7a6ffa0a41"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/岩甲地龍-定妝B-保留版.png",
+   "bytes": 535341,
+   "sha256": "bd3066c9e8e3b56491eb63ac3b5b563eb3ce13316a8815c99b6583d773f66248"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/潮汐龍巫-定妝A-保留版.png",
+   "bytes": 678726,
+   "sha256": "ab8abaf01e97a607c92743b7b0c1793a8b5ae91c58c1d2c11f4cda420946b0f2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/潮汐龍巫-定妝A2-保留版.png",
+   "bytes": 664629,
+   "sha256": "ad104021d0e837cdc39c7c2760cad7f0fc579c4fb0bb16b76c85d6ee5494ee59"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/潮汐龍巫-定妝A3-選定版.png",
+   "bytes": 683174,
+   "sha256": "ad4988e29c8c51ad2e6a8071866428be00d1fca78dfdc04d6a11aa6c5e72cb99"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/潮汐龍巫-定妝A4-保留版.png",
+   "bytes": 775335,
+   "sha256": "fd2ae0559d03cdcdade0511d990a0f86a7ece29bc0f659cc5c789a8413bac349"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/潮汐龍巫-定妝B-保留版.png",
+   "bytes": 724022,
+   "sha256": "32557f697357337624e4ebdf7a7f40d0ebb7bd27e81fc24e9b22904e04c03933"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/selected/concept-B-preserved-1024.png",
+   "bytes": 724022,
+   "sha256": "32557f697357337624e4ebdf7a7f40d0ebb7bd27e81fc24e9b22904e04c03933"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/selected/input-A-selected-1024.png",
+   "bytes": 678726,
+   "sha256": "ab8abaf01e97a607c92743b7b0c1793a8b5ae91c58c1d2c11f4cda420946b0f2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/concept/tide-witch-concept-A-1024.png",
+   "bytes": 678726,
+   "sha256": "ab8abaf01e97a607c92743b7b0c1793a8b5ae91c58c1d2c11f4cda420946b0f2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/concept/tide-witch-concept-A2-1024.png",
+   "bytes": 664629,
+   "sha256": "ad104021d0e837cdc39c7c2760cad7f0fc579c4fb0bb16b76c85d6ee5494ee59"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/concept/tide-witch-concept-A3-1024.png",
+   "bytes": 683174,
+   "sha256": "ad4988e29c8c51ad2e6a8071866428be00d1fca78dfdc04d6a11aa6c5e72cb99"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/concept/tide-witch-concept-A4-1024.png",
+   "bytes": 775335,
+   "sha256": "fd2ae0559d03cdcdade0511d990a0f86a7ece29bc0f659cc5c789a8413bac349"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task4-dragon-tide-witch/concept/tide-witch-concept-B-1024.png",
+   "bytes": 724022,
+   "sha256": "32557f697357337624e4ebdf7a7f40d0ebb7bd27e81fc24e9b22904e04c03933"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/selected/concept-B-preserved-1024.png",
+   "bytes": 535341,
+   "sha256": "bd3066c9e8e3b56491eb63ac3b5b563eb3ce13316a8815c99b6583d773f66248"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/selected/input-A-selected-1024.png",
+   "bytes": 595867,
+   "sha256": "ec8d414c3a65f98f0641765be203887cc8af65685b2dabd0109b2e7a6ffa0a41"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/candidates/rock-armor-dragon-concept-A-1024.png",
+   "bytes": 595867,
+   "sha256": "ec8d414c3a65f98f0641765be203887cc8af65685b2dabd0109b2e7a6ffa0a41"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/candidates/rock-armor-dragon-concept-B-1024.png",
+   "bytes": 535341,
+   "sha256": "bd3066c9e8e3b56491eb63ac3b5b563eb3ce13316a8815c99b6583d773f66248"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/prompt/input-A-paw-slam-padded-1024.png",
+   "bytes": 461319,
+   "sha256": "565c44c110305e99b28b83492e8bc060aec3974f48eaeaffbbedf744c848ec55"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/actions/attack/video-take3-claw/prompt/input-A-claw-padded-1024.png",
+   "bytes": 461319,
+   "sha256": "565c44c110305e99b28b83492e8bc060aec3974f48eaeaffbbedf744c848ec55"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task3-dragon-rock-armor/actions/attack/prompt/input-A-padded-1024.png",
+   "bytes": 407858,
+   "sha256": "3aa7942d49f2d7653081f64117540a808171ed680bc49f9941225e0144acb2d0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/source/input-bottom-1024-generation.png",
+   "bytes": 219048,
+   "sha256": "2f444ba15e8f76a80068c1abaaeb085f7f5f095426ed8b0ea7940f8bb4842c24"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/source/input-small-1024-clean.png",
+   "bytes": 322372,
+   "sha256": "6025c2fed1328b5b1dff2b2c41bb6e2ac4bcb65c8ae838fa9c9419d57063181a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/input/input-bottom-1024-clean.png",
+   "bytes": 257235,
+   "sha256": "cfe3b639c684170eb49d3148e6e1f0bb48efe670314a29b41db2536341f6bb53"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/input/input-bottom-1024-generation.png",
+   "bytes": 219048,
+   "sha256": "2f444ba15e8f76a80068c1abaaeb085f7f5f095426ed8b0ea7940f8bb4842c24"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/input/input-bottom-1024-original.png",
+   "bytes": 257235,
+   "sha256": "cfe3b639c684170eb49d3148e6e1f0bb48efe670314a29b41db2536341f6bb53"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/input/input-small-1024-clean.png",
+   "bytes": 322372,
+   "sha256": "6025c2fed1328b5b1dff2b2c41bb6e2ac4bcb65c8ae838fa9c9419d57063181a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task2-elf-panther-tamer-death/input/input-small-1024-original.png",
+   "bytes": 322372,
+   "sha256": "6025c2fed1328b5b1dff2b2c41bb6e2ac4bcb65c8ae838fa9c9419d57063181a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task1-elf-blood-berserker-death/input/input-bottom-1024-clean.png",
+   "bytes": 386332,
+   "sha256": "0b10cf7a02aca34a2fb7ab0f4f87647fae872509ac6bac32b94f80120ffa45c8"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task1-elf-blood-berserker-death/input/input-bottom-1024-original.png",
+   "bytes": 386332,
+   "sha256": "0b10cf7a02aca34a2fb7ab0f4f87647fae872509ac6bac32b94f80120ffa45c8"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task1-elf-blood-berserker-death/input/input-small-1024-clean.png",
+   "bytes": 474437,
+   "sha256": "6ef5108f411715b91cbe971e8659ffe1a983d08886c4e21494a6232b0c4491ee"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/task1-elf-blood-berserker-death/input/input-small-1024-original.png",
+   "bytes": 474437,
+   "sha256": "6ef5108f411715b91cbe971e8659ffe1a983d08886c4e21494a6232b0c4491ee"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/輸入圖原檔/delivery-verify/elf-blood-berserker-death/source/input-bottom-1024.png",
+   "bytes": 386332,
+   "sha256": "0b10cf7a02aca34a2fb7ab0f4f87647fae872509ac6bac32b94f80120ffa45c8"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task4-dragon-tide-witch/concept/media-generation-create-a-new-variant-of-the-sa-0-3ab529e9-f8b3-4faa-8da8-0682da6b62bf.webp",
+   "bytes": 222548,
+   "sha256": "7326c3c9977d5210020cf322f6348fc5f529bf94a34e0d49fe57b85ba11434d6"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task4-dragon-tide-witch/concept/media-generation-create-a-new-variant-of-the-sa-0-e988532f-0024-4580-b190-040dfeaa2f0f.webp",
+   "bytes": 250710,
+   "sha256": "cdea649668c8a6d5823f76c1508aa2f533228d0e278b982d76bb6c35f93dd9bc"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task4-dragon-tide-witch/concept/media-generation-edit-the-first-image-with-one-0-aa18875f-2c7e-48ad-a3e1-327f742e2fd0.webp",
+   "bytes": 190070,
+   "sha256": "78b738d5d70e994a99dd8783417ed33e3193208e0ab9207499b61b18d535552a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task4-dragon-tide-witch/concept/media-generation-game-sprite-character-concept-0-ba2225d3-c5b7-4f8e-a370-c16cf369ae2e.webp",
+   "bytes": 258932,
+   "sha256": "31dc5591bc389d63bfefdf8def534a6c81ae9e7f8ab5d9c49a45061cc7ece173"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task4-dragon-tide-witch/concept/media-generation-game-sprite-character-concept-0-fb729b75-3387-49db-bbb4-6e5130b67a0d.webp",
+   "bytes": 247586,
+   "sha256": "eefb1734050bca7f5bb29323ff7be81a098aac419d9794bb6fb8bc6039ad0089"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/candidates/media-generation-game-sprite-character-concept-0-4eb03729-3fce-4f27-98b1-dfd7e5e3a929.webp",
+   "bytes": 299634,
+   "sha256": "4dfae1971903c9c922e03971785b36768ba125bf0102c3d3d45c15f5d21eee8b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/candidates/media-generation-game-sprite-character-concept-0-6324444a-cc08-4f71-8a2e-0e670cdea0fa.webp",
+   "bytes": 185544,
+   "sha256": "83ee98dffaf2dcabc76e881b4e0401f76c4c5dfe615c92fda51fb7a5c2f4fd76"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/skill/source/media-generation-use-the-first-image-as-the-exa-0-64a0cf93-0d0a-4aa2-a093-8b5d41d17588.webp",
+   "bytes": 860120,
+   "sha256": "d27053b8fe4d4577b6f53eda921d231bb1f76f9ff2bf2781d01f37b64ea05497"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/skill/source/media-generation-use-the-first-image-as-the-exa-0-6d6dcdb9-724f-49be-a29f-9b7c8513b693.webp",
+   "bytes": 890034,
+   "sha256": "fcaca332ef93fa2416e9efaed5e05b891d4749fd16c2e34818abb082329c89a8"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/skill/source/skill-sheet1.webp",
+   "bytes": 890034,
+   "sha256": "fcaca332ef93fa2416e9efaed5e05b891d4749fd16c2e34818abb082329c89a8"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/skill/source/skill-sheet2.webp",
+   "bytes": 860120,
+   "sha256": "d27053b8fe4d4577b6f53eda921d231bb1f76f9ff2bf2781d01f37b64ea05497"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/source-v2/media-generation-use-the-first-image-as-the-exa-0-229d54c1-1c26-4ca8-9e2c-6f4001a75f68.webp",
+   "bytes": 953602,
+   "sha256": "2f02b3b61ef6198a21172b4f006b64012d344dabf3eb93fb1f991a7cc27022a2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/source/attack-sheet1.webp",
+   "bytes": 746280,
+   "sha256": "51fa705af3e7d0296943b616393cf1023395ba650393decad246c1b65a375bb5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/source/attack-sheet2.webp",
+   "bytes": 717070,
+   "sha256": "7df1abd57b5ee5840ad5177c0da3f256d72fcc18ed48e06e77dd4ec5f8d59c97"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/source/media-generation-use-the-first-image-as-the-exa-0-099c6b4a-e205-49f4-bf72-d14e15b7deb0.webp",
+   "bytes": 746280,
+   "sha256": "51fa705af3e7d0296943b616393cf1023395ba650393decad246c1b65a375bb5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/source/media-generation-use-the-first-image-as-the-exa-0-a2d38c5b-078b-493d-80c1-60f770438d6c.webp",
+   "bytes": 717070,
+   "sha256": "7df1abd57b5ee5840ad5177c0da3f256d72fcc18ed48e06e77dd4ec5f8d59c97"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/source/attack-sheet1.webp",
+   "bytes": 746280,
+   "sha256": "51fa705af3e7d0296943b616393cf1023395ba650393decad246c1b65a375bb5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/source/attack-sheet2.webp",
+   "bytes": 717070,
+   "sha256": "7df1abd57b5ee5840ad5177c0da3f256d72fcc18ed48e06e77dd4ec5f8d59c97"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/source/media-generation-use-the-first-image-as-the-exa-0-099c6b4a-e205-49f4-bf72-d14e15b7deb0.webp",
+   "bytes": 746280,
+   "sha256": "51fa705af3e7d0296943b616393cf1023395ba650393decad246c1b65a375bb5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/04-定妝與輸入圖/定妝原始生成webp/task3-dragon-rock-armor/actions/attack/intermediate/unadopted-v1/source/media-generation-use-the-first-image-as-the-exa-0-a2d38c5b-078b-493d-80c1-60f770438d6c.webp",
+   "bytes": 717070,
+   "sha256": "7df1abd57b5ee5840ad5177c0da3f256d72fcc18ed48e06e77dd4ec5f8d59c97"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/concept/prompt-A.txt",
+   "bytes": 517,
+   "sha256": "f8c55b1b173234ab9eb44e92cf4e1a041d45e30dfd9c10cfe1e0512180c21e54"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/concept/prompt-A2.txt",
+   "bytes": 740,
+   "sha256": "6233f50d3757a17a6071014afcf27058848cbc30b2793780816936b07a2e3a43"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/concept/prompt-A3.txt",
+   "bytes": 642,
+   "sha256": "abb860e0a2ed55d8d5b7cf9d0746c74e1a531101baa5cdb3dcc35a6c32fb0f5a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/concept/prompt-A4.txt",
+   "bytes": 612,
+   "sha256": "c002a128b6a7f34bc7124612ced10217786f30dca2591a905fa3b4429f230566"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/concept/prompt-B.txt",
+   "bytes": 527,
+   "sha256": "8884cf535143416971068a56c2af4eb9e8201150afc13fc1ecf90bd092e87b61"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/skill/a3/prompt/prompt-skill-a3-take1.txt",
+   "bytes": 6645,
+   "sha256": "cce1cfc2109959fd22db875acb3734bb7d48f3f9e219fe5d025806d9185ac7c7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/racial/prompt/prompt-racial-take1.txt",
+   "bytes": 4743,
+   "sha256": "4c881c2b7c11835de8f77953ccbb62a5f6a401f013098e2b309be5af2993465c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/racial/a3/prompt/prompt-racial-a3-take1.txt",
+   "bytes": 7003,
+   "sha256": "5ce20a14f3c80b9e461c3c0961dd906d5c94e2afb186f733893d97090b99f3ce"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/move-a/prompt/prompt-move-a-take1.txt",
+   "bytes": 3904,
+   "sha256": "5e47668b6fb138054408765a1f23678431c4c4c1a74fed214d0a8ba941b10e8f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/move-a/a3/prompt/prompt-move-a-a3-take1.txt",
+   "bytes": 4673,
+   "sha256": "f3b10fd9dbbb6a9705dcc348823296a299803000e8a0d17ebccd4cbbcba060fb"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/idle/prompt/prompt-idle-take1.txt",
+   "bytes": 4154,
+   "sha256": "1389e1dcc886ff78ba1b11285ab1937ee4bdd7cadf4beb0544a7540ff5c3f65e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/idle/a3/prompt/prompt-idle-a3-take1.txt",
+   "bytes": 4993,
+   "sha256": "e9e7d797be772125b1b783e979fe4bffa527a7ec80458dfd5d52136451956a44"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/death/a3/prompt/prompt-death-a3-take1.txt",
+   "bytes": 6035,
+   "sha256": "0e0006b8500625dff78796d2b12eb8ac1ca8fa9c93697c13cf945321bf00b118"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task4-dragon-tide-witch/actions/attack/a3/prompt/prompt-attack-a3-take1.txt",
+   "bytes": 5812,
+   "sha256": "ce50efcee17d0e0b11975d09400ef8cd4a05cca556450dabcb0206edcfd93272"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/prompt/prompt-A.txt",
+   "bytes": 1170,
+   "sha256": "52ced3a516a99cc50c59965a421cd95812ff2dfb31e52aaa7a94b6fb52041458"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/prompt/prompt-B.txt",
+   "bytes": 1181,
+   "sha256": "e7a43f69d665336ca995e6c54cfc249b46b227e851b62e284f88829b4dda3957"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/skill-v4/prompt/method-v4.txt",
+   "bytes": 400,
+   "sha256": "2a8f6c20ab8c8ac516ece6486d1b80ebc9685874a9310a850a7b1da445262ff8"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/skill-revised/prompt/README-method.txt",
+   "bytes": 608,
+   "sha256": "53a8f87f0cd2894c8164df542840744d3c998a0b8dd17dbca4db3bd41b45ce5e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/skill/prompt/README-method.txt",
+   "bytes": 2024,
+   "sha256": "ebb493b8957e5ebcd2466af988acfeea5dca603ab67203e66bd42f8dd3dc47ae"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/skill/prompt/prompt-skill-sheet1.txt",
+   "bytes": 2295,
+   "sha256": "4fc85d7572abc37ce81ef4b65faac5143d50efb6ccf433cbba2692bf2783083a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/skill/prompt/prompt-skill-sheet2.txt",
+   "bytes": 2283,
+   "sha256": "899af0469654462f30819845271b05883aa22e5b83a4d86ddb6358a96f13e46c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/racial/prompt/prompt-racial-take1.txt",
+   "bytes": 4408,
+   "sha256": "7604f2b4ef495b1eec05737575ad76ff040468c4d95b4fa12d1960cf39457830"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/move-a/prompt/prompt-move-a-take1.txt",
+   "bytes": 3550,
+   "sha256": "bd224dcb9e09baa7db305d6157e104c3a4c8dd0e10d58c473d11f9c063998e9a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/idle/prompt/prompt-idle-take1.txt",
+   "bytes": 3424,
+   "sha256": "fc859fa696c484cbdf8d172e64b976efdea8e5fca42658fe703f02f90a097847"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/death/prompt/prompt-death-take1.txt",
+   "bytes": 4244,
+   "sha256": "5b2ff8705789c63c16e6051981441146918705905957a378e4f27b571a9f64f9"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/prompt/prompt-attack-paw-slam-take4.txt",
+   "bytes": 3737,
+   "sha256": "d0f7688c1e3a0a9b9c64368bf4af8e222c8830470c4e188819ac68823aaa8715"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/video-take3-claw/prompt/prompt-attack-claw-take3.txt",
+   "bytes": 995,
+   "sha256": "4bbf1aca9a64674c9b4b2440bc13b50599e39c59ddd4b1fdf76bcade5f5f25a5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/prompt/README-method.txt",
+   "bytes": 1446,
+   "sha256": "f6570a0837f65fbadd5c113b7281a28290d0e5de5e8f30bdaa5b7ce157d2ac84"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/prompt/prompt-attack-sheet1.txt",
+   "bytes": 2062,
+   "sha256": "99f25e9293313af0701822f8b13a205a3f6bd4cd44f8162c6a905604e1340aea"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/prompt/prompt-attack-sheet2.txt",
+   "bytes": 2550,
+   "sha256": "384d4c64483dfcdf6f800f56da0cf2c52391fa35c2e7449a83cd2976e627e743"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/prompt/prompt-attack-v2.txt",
+   "bytes": 569,
+   "sha256": "33a7206f961772d202d14d649f80e1ceb982cec348d6e622a4c7b282f01ca16d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task3-dragon-rock-armor/actions/attack/prompt/tween-attack-v3.txt",
+   "bytes": 1448,
+   "sha256": "f236adb8716a39b72d54381210e98492a2126ee0ba6def0181474ac04ccb0719"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task2-elf-panther-tamer-death/source/prompt-take1.txt",
+   "bytes": 3180,
+   "sha256": "ad665b699490b185ca01339aa4246abe9282c74bd8311b67065485fa288aa63a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task2-elf-panther-tamer-death/prompt/prompt-take1.txt",
+   "bytes": 3180,
+   "sha256": "ad665b699490b185ca01339aa4246abe9282c74bd8311b67065485fa288aa63a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task1-elf-blood-berserker-death/prompt/prompt-take1.txt",
+   "bytes": 3264,
+   "sha256": "fbc3d19047d3d14ef2c97ed698c62139908f6c89c2b6525c8a8a1a8fe4fad17d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/task1-elf-blood-berserker-death/prompt/prompt-take2-compact.txt",
+   "bytes": 1668,
+   "sha256": "b0de535b4dab6a09033e7e14808cad273def795fdc722be523efbe26ce02961e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/03-prompt/delivery-verify/elf-blood-berserker-death/source/prompt-take1.txt",
+   "bytes": 1523,
+   "sha256": "8d02905e06583715b6cfdef4063cfcf43e3f602bc8431c87b1d150692ee4344a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_clean_inspect.py",
+   "bytes": 799,
+   "sha256": "e893f70139efa2c82dc96cb67c3c57b6934f0c6a766651008014cbeddf167d50"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_montage.py",
+   "bytes": 731,
+   "sha256": "a9f98d1de770b82e146e69e7327a478757c5dc374e2b80dd4fa96dd74dc0c4fd"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_normalize_magenta.py",
+   "bytes": 508,
+   "sha256": "3c817a0e117d89a9eb7eb212469ee081a3606b2fc63626d56e89f5f8b8eb5c8a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_reference.py",
+   "bytes": 752,
+   "sha256": "05c6a7fd7c9acab1668982e0cbab9c74ef3f8f8706398c2c6c14afdd42973e61"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_showcase.py",
+   "bytes": 2640,
+   "sha256": "7e664cecf7611e33e1bf2029fa560690a2f8510ce91dfc87d78682641e1996fc"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_sprite.py",
+   "bytes": 9178,
+   "sha256": "77c82358fa265621ff4cdf0c395e65428fc84319c2245e23771b800a2092135d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/tools_verify_delivery.py",
+   "bytes": 2699,
+   "sha256": "9821ea223e2e008a3dc462da1d6c517a525bf06f5b74e74c3d2ab4a31b6154f1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/racial/analyze.py",
+   "bytes": 1825,
+   "sha256": "5c4d472844a77cdc1ce9118240bb606f78e30f7bb0bc07efe7f2e8c2cf1a1db7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/racial/head_crop.py",
+   "bytes": 626,
+   "sha256": "ae54cf7abad641c7425163d5e3c4365a30a691c2324027762f8abb5b91ab7818"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/racial/process_racial.py",
+   "bytes": 9092,
+   "sha256": "5e3bd87981522ca7fdbacf0fe84bbfec25488adad1ee6f2786ca54e293e0a5f1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/move-a/analyze.py",
+   "bytes": 2523,
+   "sha256": "589023c213876c7e5ed9f873b86fc6dd24bafb4b2bb9adfb2019e1a631676836"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/move-a/analyze2.py",
+   "bytes": 1382,
+   "sha256": "dc2300e1b3473ae1feae97f84cdf113a8fd46bdcd8cbec5ef1010a942856fb6e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/move-a/process_move_a.py",
+   "bytes": 8963,
+   "sha256": "6b3263045afb8eef51fc42bdd3b8284514f57fca32a16761834545407bf64bf0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/move-a/a3/qc/measure_input.py",
+   "bytes": 555,
+   "sha256": "b2656534bdd5c1599996dcfe7a6e813591e40fd5e63dadf0f4794062f580b97b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/idle/analyze_idle.py",
+   "bytes": 3657,
+   "sha256": "0bc7dadbd2e760ee8605d6fdba11cc5bf72e68356c050ad05c90bbf25815cc21"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/idle/analyze_loop.py",
+   "bytes": 1845,
+   "sha256": "e17b072f5dc6738623715b89e8fa67b3805ee24831abc78c257635a4095ef0d2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/idle/analyze_loop2.py",
+   "bytes": 2413,
+   "sha256": "16e0147e980929a9aa49be53969df960e0f8551f6af77ec4c38910a41eb46a88"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/idle/process_idle.py",
+   "bytes": 9466,
+   "sha256": "41539b6be36a0ea73942561d071658b486101a3f247725a89ed5f3bf3b37f9e1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/idle/a3/qc/analyze_input_a3.py",
+   "bytes": 472,
+   "sha256": "af2b7a75f84dca0cc88c66143853a17db3458f90a8a1bdf57d6e3a7ddcfe572e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task4-dragon-tide-witch/actions/attack/a3/projectile/make_projectile.py",
+   "bytes": 7140,
+   "sha256": "3102b431d7c182f174169712aa380f92756c85ba35e55285a822abda30d26d58"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/build_showcase.py",
+   "bytes": 3805,
+   "sha256": "468a428c530a64ca0e52ac798ddc98494e4448da15e3d278d692cdd2b37d7b48"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/build_showcase_full.py",
+   "bytes": 2749,
+   "sha256": "7c1ac5f63d56de1c5aca86890ddf757bca0dd23cb67cf5ef06ca9809b5a6ba91"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/process_concept.py",
+   "bytes": 1505,
+   "sha256": "6314cc014a6de119549e7760047054e51bd1c0b12dd6a768be439987ff555ef9"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/process_concept2.py",
+   "bytes": 1422,
+   "sha256": "e4bda63171ff4992821e776f1eb17e55b62a134a1daa6b47bed2dc4ad1e0d998"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/rename_skill_20270102.py",
+   "bytes": 10173,
+   "sha256": "8a1fc6050b3f12433207ba55686cc63b83a8e3212bb7e8f24b897118d26c613b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/build_attack_skill.py",
+   "bytes": 19128,
+   "sha256": "95333d32574895e04edf8601ef64dededf4747d4489d1b1c4e6fe36b4aaddc0e"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/build_v2.py",
+   "bytes": 22985,
+   "sha256": "925b04254c826caeedc40cdeec99cd6867feff8b06fc729355a11ff52192073c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/build_v3.py",
+   "bytes": 24384,
+   "sha256": "b7f12830f98b634688a666c74736a41ba5a38c4cba8cdad6ccbeac3df9e15ae3"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/measure_input.py",
+   "bytes": 613,
+   "sha256": "3f5a0518bf0da0da820769bef2a4c01436e894897f2d32f3af8a21347e881ff1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/measure_sheets.py",
+   "bytes": 1379,
+   "sha256": "3237bd78b430c87a70a812b0722b8c6829c6182feb482d6ffb7a53405107572f"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/process_action.py",
+   "bytes": 9747,
+   "sha256": "0f5647356887c067cf45054c44e3d07d753d8f3e3a36ad02faf55752073150b7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/process_action2.py",
+   "bytes": 9855,
+   "sha256": "063b766b774e013df46708268c083ddd8af244a8d6a6719805e0c9c211136d6c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/skill-v4/build_v4.py",
+   "bytes": 10323,
+   "sha256": "4affc594f3c1d0e5b183dedf31d8ca5dc2e029ccf5c08ac3f8271e901cddcbb9"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/skill-revised/build_skill_revised.py",
+   "bytes": 5247,
+   "sha256": "6d831689c602216f3e19f509e475481317fd7f94fd2bfc7580d120c372f18ba2"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/analyze.py",
+   "bytes": 2137,
+   "sha256": "971a1e5b41ac0086fbf20a233a4aa392f0af3f0c95235ed2c91ab39861eab6ef"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/crop.py",
+   "bytes": 1191,
+   "sha256": "0c1939395c4da6abf1c523fa9c2c40f5d266afbd411666255af98943db8cfdfb"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/process_paw_slam.py",
+   "bytes": 7837,
+   "sha256": "fb3f1fee27fd50ce2d6fbe8691f90c69257fb965bf8807aa1992a5239a5e2447"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/attack/video-take4-paw-slam/update_presentation.py",
+   "bytes": 3254,
+   "sha256": "2dfaf49802b6c0e78a97cc7d431e87a6d0bace9607d7069012c162e474f8da98"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task3-dragon-rock-armor/actions/attack/video-take3-claw/process_claw.py",
+   "bytes": 10188,
+   "sha256": "d339fc222cc9862493b338aa8279ddab00ef86239c8ca7a15a077d633a7bd9b1"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/task2-elf-panther-tamer-death/process_death.py",
+   "bytes": 8995,
+   "sha256": "1b3283c50e2e325d995db65e3fb5f9a2d58234693fb6ef3ee70c1e944e85d444"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/02-腳本/delivery-verify/elf-blood-berserker-death/process_death.py",
+   "bytes": 8641,
+   "sha256": "64a7e8410a0dc1db6553e01e65c59bddb177f8393074c26e8add5d0a08036fe3"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-take3-斜下爪擊-未採納.mp4",
+   "bytes": 2941840,
+   "sha256": "ceecb1c777660cdc3578969c172acea77ad150987167a11c5b1aa2182eb2f8b5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-take4-paw-slam-採用.mp4",
+   "bytes": 3501066,
+   "sha256": "e0532b2a9a311105be226738dc09cd8059b360144a7a8f9f6dfdc5bbb3695ecd"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-姿勢表組裝-未採納.mp4",
+   "bytes": 182525,
+   "sha256": "9db8f1c5487e3c362c9517756e4088a11fe83caaf12f5ea7ceef3cc554adfd6c"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-姿勢表組裝v1-未採納.mp4",
+   "bytes": 500701,
+   "sha256": "6ae03661dea41e0dc16d18c8e038b2abd586da0b23e49690bffdb5a42b83a445"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-拍擊嘗試1-未採納.mp4",
+   "bytes": 3096791,
+   "sha256": "be188fba6ff562b44570ecdaab41b73fe9a35d839e6fb4cca35b227ccd5caca7"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-拍擊嘗試2-未採納.mp4",
+   "bytes": 3014480,
+   "sha256": "8a59ef7facdb9786b8976cf388f771e281f4e9e2468433885b4e3cac0fe2d773"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-踩踏take1-未採納-尾錘碰邊.mp4",
+   "bytes": 3444090,
+   "sha256": "ff7b01cceeee0e16b78a77021f971797281c9b7ce46c0095e5318f68630607cb"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-attack-踩踏take2-skill選擇版身體-採用.mp4",
+   "bytes": 2963679,
+   "sha256": "81189a84e573f7c2049256c65948c66e945440853dae22058957cde6fa9243da"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-death-take1-採用.mp4",
+   "bytes": 3198909,
+   "sha256": "b88b94243fdccc5441b21bc01cb7b1d33324fe495eda624e653e870d6ffecf91"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-idle-take1-採用.mp4",
+   "bytes": 3229231,
+   "sha256": "27c73237ba75829476f5dc6f0c2c44365632e4cd7204f209a6ff171652202b2d"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-move-a-take1-採用.mp4",
+   "bytes": 3977567,
+   "sha256": "7646aff1910978ca1b202f9611f2a2ee65f47f3399259465f9b633d4507b929a"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-racial-take1-採用.mp4",
+   "bytes": 3478736,
+   "sha256": "0536a75d90aca032aa2236490e8984bf2c81ba8aa4007ca3e76cd6979ba8b978"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/岩甲地龍-skill-姿勢表組裝身體-備案來源.mp4",
+   "bytes": 543182,
+   "sha256": "e44d5c6881b4af16693846b388f61430d0a0845e074119c0bf5e88d04e85eeb0"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/影豹馴獸師-death-take1-短刀版-採用.mp4",
+   "bytes": 3462184,
+   "sha256": "3f159ebde4c90c06d36d67dcac463058b5315e1b068ec8d9051c99b62b807701"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/潮汐龍巫-idle-舊A版-未採納.mp4",
+   "bytes": 3947724,
+   "sha256": "51534033fe2c83db932cba155e2b75cb8a715353a17c5d531e899a690f3b51a3"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/潮汐龍巫-move-a-舊A版-未採納.mp4",
+   "bytes": 5156441,
+   "sha256": "167b4b32f2b198825883f90e6e7e535a92fa387c45ee4ee340f2b754c0bcc351"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/潮汐龍巫-racial-舊A版龍吼-未採納.mp4",
+   "bytes": 4336126,
+   "sha256": "a472c63903c8e9e607d134f876041a350f2a2a0a0f16f09fa9ddff6a4ec29d71"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/血月狂戰士-death-take1-未採納.mp4",
+   "bytes": 3584504,
+   "sha256": "14ac05d2e4b69684e1ef9308fe9e56b810e8d65a10d62eecbfa91cc2ce174ca5"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/血月狂戰士-death-take2-採用.mp4",
+   "bytes": 2769361,
+   "sha256": "9438d73dfd173d03c28ae8ff92d9e2480b88fa8982b3eefcc7c62e59a06c5569"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/血月狂戰士-death-緊湊版take1-未採納.mp4",
+   "bytes": 3396123,
+   "sha256": "9d36798ef6cc153b4c6c842179313c82cce3d9698bd2b7dcad68b409311cf16b"
+  },
+  {
+   "path": "source-packages/skill-show-不可取代素材交接包/skill-show-不可取代素材交接包/01-MP4原始生成/血月狂戰士-death-緊湊版take2-未採納.mp4",
+   "bytes": 3460276,
+   "sha256": "884e3fd8e98eab56fa75ab0041b00843b33dd1c8a8b050399a922c070d69b219"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-attack-預覽.gif",
+   "bytes": 436880,
+   "sha256": "249b0cbf110395955da4c193f4c741a18267eda85ac116fbdf54e832e3bf1f1b"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-death-預覽.gif",
+   "bytes": 294051,
+   "sha256": "74d6c46682c8d27512eeb64d46d00013b011682f9ed309906bcd7c8f21d0e806"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-idle-預覽.gif",
+   "bytes": 229944,
+   "sha256": "c0672343fd35673b53fb41fbbbc79e92dbce8d810c8ec60466d9c2cc67066e01"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-move-a-預覽.gif",
+   "bytes": 218665,
+   "sha256": "de8d17b5710b14fa50dd98f11e1ebf062096e31d713ef39b71ef4f31fdaa0a97"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-racial-預覽.gif",
+   "bytes": 420688,
+   "sha256": "a93a0d25932814aa07aa6ab67b9d1f4918d7493f918447f817b508c169f932f0"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-skill-v4-預覽.gif",
+   "bytes": 750034,
+   "sha256": "db10a1b5120c65f35ed4af46223d2422ba1f3e5dbdf22f210f089425835cc62f"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-skill地裂踐踏備案-預覽.gif",
+   "bytes": 745362,
+   "sha256": "41947c5f06306497cbe0a1d9cede104ba9eda3151d5018dfc3bf89025fadd59e"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/岩甲地龍-skill地裂踐踏選擇-預覽.gif",
+   "bytes": 660885,
+   "sha256": "099819f87cf0891e6cf6ca40c7f50f57323eb2e05637714f5041a1f404abd9a6"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/影豹馴獸師-death-16格預覽.gif",
+   "bytes": 240487,
+   "sha256": "6f3adfcbf348f130460cd519cefec1aead76ed268c840c0aa10d09d73def99a4"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/潮汐龍巫-idle-預覽.gif",
+   "bytes": 319128,
+   "sha256": "6aaa51502dfe105da8a1a498539992d98fd4b6514cbf2ad701d03b31b34539f3"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/潮汐龍巫-move-a-預覽.gif",
+   "bytes": 305385,
+   "sha256": "423d7925c699911134b3f1bfdc5446664b8c53c7f035f199453b5723931530f4"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/潮汐龍巫-racial-預覽.gif",
+   "bytes": 628183,
+   "sha256": "877c8e2732c72e5fdb3a23cd2e591007b9624dab12d3ac0276788762fb49c65f"
+  },
+  {
+   "path": "source-packages/skill-show-全部動作GIF預覽/血月狂戰士-death-16格預覽.gif",
+   "bytes": 305104,
+   "sha256": "e7c1c7e1de33e13d5860c050844c3f621fbe670a258e26fcbc0d4640cb16c4ca"
+  },
+  {
+   "path": "loose/elf-blood-berserker-death-take2-selected.mp4",
+   "bytes": 3274409,
+   "sha256": "efb1dcff260f763e65442159f5b0f8c4de8a4c13693ec79fc48b6dadcf15a177"
+  },
+  {
+   "path": "loose/preview-death-16f-140ms.gif",
+   "bytes": 305104,
+   "sha256": "e7c1c7e1de33e13d5860c050844c3f621fbe670a258e26fcbc0d4640cb16c4ca"
+  },
+  {
+   "path": "loose/skill-show-friend-video-tasks-20270102-4b22f32b.md",
+   "bytes": 18912,
+   "sha256": "4b22f32b4b8f2e90ee01ed84c1a0d976316b8dba8d02900327b84d06839049e7"
+  },
+  {
+   "path": "loose/skill-show-friend-video-tasks-20270102.md",
+   "bytes": 17793,
+   "sha256": "a29cf0e046336924923d8bb0271d44466e2f225db015b355e46266fa3a718fe3"
+  },
+  {
+   "path": "loose/skill-show-交付規範-給未來工程師.md",
+   "bytes": 3799,
+   "sha256": "4c16e5755ca09e2070800d143a5649f2d2023e7ef2b6133b69efb02a0cec4ac0"
+  },
+  {
+   "path": "loose/skill-show-交接總覽-給林俊孝.md",
+   "bytes": 6872,
+   "sha256": "791363df028ed626a6348776bdcc1720af3bf56e48432ea9f76d99dd56ade5ff"
+  },
+  {
+   "path": "loose/岩甲地龍-全套動作展示.html",
+   "bytes": 7445642,
+   "sha256": "26db64aae70941b5e5cccb35c6e72dc4226ee5013cab09bd14c46fe07372218e"
+  },
+  {
+   "path": "loose/潮汐龍巫-全套動作展示.html",
+   "bytes": 4283387,
+   "sha256": "08b1f106e150333d8dc14ebc4f3bce8b4e6c492cab9ff65ae0b99837232137d9"
+  },
+  {
+   "path": "loose/潮汐龍巫-定妝圖-A3.png",
+   "bytes": 683174,
+   "sha256": "ad4988e29c8c51ad2e6a8071866428be00d1fca78dfdc04d6a11aa6c5e72cb99"
+  },
+  {
+   "path": "loose/血月狂戰士-death-連續圖展示.html",
+   "bytes": 1688317,
+   "sha256": "4aa740b1d031c095a40bc4d8527008d23d46b1e16d5ca4caa9c883e1cf489db3"
+  }
+ ],
+ "totalFiles": 741,
+ "totalBytes": 239296077
+}

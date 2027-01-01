@@ -1,0 +1,36 @@
+{
+  "A": {
+    "scale_applied": 0.9,
+    "bbox": [
+      66,
+      268,
+      957,
+      755
+    ],
+    "margins": {
+      "left": 66,
+      "top": 268,
+      "right": 67,
+      "bottom": 269
+    },
+    "png": "/home/hatch/workspace/skill-show-20270102/task3-dragon-rock-armor/candidates/rock-armor-dragon-concept-A-1024.png",
+    "your_files": "/home/hatch/workspace/your_files/岩甲地龍-定妝圖-A.png"
+  },
+  "B": {
+    "scale_applied": 0.97,
+    "bbox": [
+      54,
+      198,
+      969,
+      827
+    ],
+    "margins": {
+      "left": 54,
+      "top": 198,
+      "right": 55,
+      "bottom": 197
+    },
+    "png": "/home/hatch/workspace/skill-show-20270102/task3-dragon-rock-armor/candidates/rock-armor-dragon-concept-B-1024.png",
+    "your_files": "/home/hatch/workspace/your_files/岩甲地龍-定妝圖-B.png"
+  }
+}

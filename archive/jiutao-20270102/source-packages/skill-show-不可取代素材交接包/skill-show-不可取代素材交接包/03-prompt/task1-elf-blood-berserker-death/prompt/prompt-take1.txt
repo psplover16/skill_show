@@ -1,0 +1,18 @@
+Use the supplied input image as the exact character reference and first-frame design. Create one square image-to-video animation, about 4 seconds, 720x720, 24fps, no audio, no music, no voice.
+
+Fixed locked-off camera for the entire video: absolutely no zoom, no pan, no tilt, no camera shake, no angle change. Pure solid magenta background #FF00FF in every frame, edge to edge. No ground, no floor line, no shadow, no text, no watermark, no second character, no extra limbs, no effects, no blood spray, no dissolve, no fade-out.
+
+The same single male dark-elf berserker from the input image, side view facing the right side of the frame, full body always visible: long silver hair, pointed ear, red blood-moon tattoos on chest and arm, bare muscular torso, black spiked pauldron and bracers, dark tattered skirt-like garment with red crescent buckle, black boots. Keep the exact same face, hairstyle, outfit, body proportions, colors and art style in every frame; do not redesign him, do not change his size, do not morph.
+
+He holds two large black-and-red axes, one in each hand, exactly as in the input image: the axe on the left side of the image is held by the arm nearer the viewer, and the axe on the right side of the image is held by his other hand. The axes must never swap hands, never merge into one axe, never disappear, and never change design.
+
+Motion must be very slow, deliberate and clearly readable, like slow-motion game sprite reference. Absolutely no motion blur; every individual frame must be sharp and crisp. No fast swinging.
+
+Exact action timeline:
+1. Start standing exactly as in the input image, facing right, both axes held down.
+2. He is mortally wounded: he staggers unsteadily and takes one small step toward the left side of the frame, planting his feet left of center so there is clear empty magenta space on the right for his fall. He clutches his chest in pain with the hand nearer the viewer; that hand releases its axe, and that axe drops straight down and lands on the ground beside his feet on the left, staying there, fully visible, for the rest of the video.
+3. His knees buckle. The second axe slips from his other hand and drops to the ground on the right side, landing flat and staying there, fully visible, for the rest of the video. Neither axe is picked up again.
+4. He collapses toward the right side of the frame and lands face-down, prone, head toward the right, feet toward the left, arms limp. His body, hair, clothing and both fallen axes all remain fully inside the frame.
+5. Final hold: he lies completely still, prone and motionless, for at least the last 25 percent of the video. The corpse and both axes remain on the ground; he does not dissolve, fade, sink, or disappear. The final frame must clearly show the prone body and both axes.
+
+Framing safety, extremely important: in every single frame, his head, hair tips, hands, feet, clothing tips, and both axe blades and axe tips must be completely inside the frame with a clear magenta margin on all four sides. Nothing may touch, cross, or be cut off by any frame edge at any moment, especially his head and the right axe during the fall, and his feet and the left axe on the left. Keep the whole figure and both axes comfortably away from all edges.

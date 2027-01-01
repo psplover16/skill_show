@@ -1,0 +1,18 @@
+Use the supplied input image as the exact character reference and first-frame design. Create one square image-to-video animation, about 4 seconds, 720x720, 24fps, no audio, no music, no voice.
+
+Fixed locked-off camera for the entire video: absolutely no zoom, no pan, no tilt, no camera shake, no angle change. Pure solid magenta background #FF00FF in every frame, edge to edge, one uniform color with no rectangle or panel behind her. No ground, no floor line, no shadow, no text, no watermark, no second character, no animal, no panther, no extra limbs, no effects, no dissolve, no fade-out.
+
+The same single female dark-elf panther tamer from the input image, side view facing the right side of the frame, full body always visible: long silver hair, pointed ear, silver circlet, black fur-collared long tattered dark cloak and dress, black stockings, black high-heeled boots. Keep the exact same face, hairstyle, outfit, body proportions, colors and art style in every frame; do not redesign her, do not change her size, do not morph.
+
+She holds one short curved dagger (short knife) pointing down in the hand nearer the viewer, on the left side of her body, exactly as in the input image. Her other hand is empty and raised toward the right. There is no whip anywhere. The dagger must never swap hands, never become a whip, sword or staff, never disappear, and never change design.
+
+Motion must be very slow, deliberate and clearly readable, like slow-motion game sprite reference. Absolutely no motion blur; every individual frame must be sharp and crisp.
+
+Exact action timeline:
+1. Start standing exactly as in the input image, facing right, dagger held down in the hand nearer the viewer, other empty hand raised.
+2. She is mortally wounded: she staggers unsteadily, her raised empty hand comes to clutch her chest in pain, and she sways while keeping her feet planted left of center so there is clear empty magenta space on the right for her fall. The dagger stays in the same hand during the stagger.
+3. Her grip fails and the short dagger drops from that same hand straight down to the ground beside her feet, landing flat, fully visible, and staying there for the rest of the video. She does not pick it up again.
+4. Her knees buckle and she collapses toward the right side of the frame, landing face-down, prone, head toward the right, feet toward the left, cloak and hair spread on the ground, arms limp. Her body, hair, cloak and the fallen dagger all remain fully inside the frame.
+5. Final hold: she lies completely still, prone and motionless, for at least the last 25 percent of the video. The body and the dagger remain on the ground; she does not dissolve, fade, sink, or disappear. The final frame must clearly show the prone body and the dagger.
+
+Framing safety, extremely important: in every single frame, her head, hair tips, hands, feet, cloak tips, and the dagger tip must be completely inside the frame with a clear magenta margin on all four sides. Nothing may touch, cross, or be cut off by any frame edge at any moment, especially her head and cloak during the fall to the right. Keep the whole figure and the dagger comfortably away from all edges.

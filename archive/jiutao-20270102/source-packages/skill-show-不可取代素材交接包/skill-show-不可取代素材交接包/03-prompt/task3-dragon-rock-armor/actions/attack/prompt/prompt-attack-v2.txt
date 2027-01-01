@@ -1,0 +1,4 @@
+v2 方法: v20 圖生影片先試, 回傳 video_hourly_limit_exceeded (video_id caa7005d-c28f-56d3-8257-e56c879f64e5), 未重試繞過。
+改用單張 4x4 連貫姿勢表 (2048x2048, 每格512) 圖生圖, 16 姿勢增量: 待機->蓄力後縮->前足抬起->下踏->第9格接觸->衝擊保持->收招回待機。
+後製: 洋紅去背 despill, 統一 scale, 面板地面基準對齊 y=374, 重心抖動平滑 (<=3px), UnsharpMask r2/p150/t1。
+MP4 為 16 姿勢 morph crossfade 組裝 720x720/24fps/96格, 非圖生影片原檔。舊版在 intermediate/unadopted-v1。

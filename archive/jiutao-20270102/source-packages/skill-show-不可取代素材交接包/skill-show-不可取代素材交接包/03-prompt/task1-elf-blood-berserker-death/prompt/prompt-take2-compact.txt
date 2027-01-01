@@ -1,0 +1,8 @@
+Revision of the same elf blood berserker death animation. Keep everything that worked: same character from the input image, side view facing right, pure solid magenta #FF00FF background, fixed locked-off camera, very slow deliberate sharp motion with no motion blur, no audio, no ground, no shadow, no text, no second character, about 4 seconds, 720x720, 24fps. Same action: stand with both axes down, stagger and clutch chest, axes drop without swapping hands, collapse to the right face-down prone, motionless final hold with corpse and both axes remaining, no dissolve or fade.
+
+Change only the composition so it is much more compact, for use as a game sprite:
+- The standing figure should be larger in frame, occupying roughly 75 percent of the frame height, while still keeping a clear magenta margin on all sides.
+- Both axes must land CLOSE to his body, not spread far apart. The left axe lands flat immediately beside his feet. The right axe lands flat immediately beside his torso and head, its tip not extending far beyond his head. In the final prone pose, the total width from the leftmost axe tip to the rightmost axe tip or head must be no more than about 80 percent of the frame width, only slightly wider than his standing height.
+- His prone body is slightly curled with knees bent, head toward the right, feet toward the left, compact rather than stretched out.
+- In every frame, head, hair, hands, feet, clothing and both axe tips stay completely inside the frame with clear magenta margins, never touching or cut off by any edge.
+- The stagger should read clearly: one unsteady step toward the left, hand clutching his chest, before the axes drop.

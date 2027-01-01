@@ -1,0 +1,21 @@
+岩甲地龍 attack 普攻 take4：前爪由上往下垂直拍擊（九濤回饋 take3 斜下揮不像拍；舉爪高度修正為胸口至下巴高度、不過肩，符合四足獸解剖）
+輸入圖：input-A-paw-slam-padded-1024.png（選定A加邊距版，沿用 take3 輸入，防尾錘碰邊）
+規格：約4秒、720x720、24fps、約96格；非常慢、禁動態模糊、固定鏡頭、朝右側面全身、純洋紅#FF00FF底、無地面陰影文字第二角色音樂語音；尾錘/背甲/角/爪全程完整入畫不碰邊；同一造型比例。
+動作：身體原地不前衝，另一隻前腳全程踩穩，頭部不撲咬，尾錘平衡。0-25%待機壓低重心四腳踩穩；25-44%單隻靠鏡頭側前爪抬到胸口至下巴高度、肘部彎曲、爪掌朝下蓄力停頓（不過肩/背部）；約50%同一前爪幾乎垂直由上往下拍落到右前方地面、爪掌拍地（對應圖集第8格接觸格），軌跡垂直下壓為主、水平位移小；56-69%爪掌壓地、身體重量下沉；75-100%收爪回idle靜止。無特效無塵影無震波。非水平揮、非斜向抓撓、非前伸刺、非雙足下踏、非頭槌咬擊、非尾錘攻擊；不換腳、不滑步。
+圖集：16格、70ms/格、接觸格第8格、6144x384、基準y=374、邊距>=25px。
+
+--- actual generation prompt (verbatim, English) ---
+Animate the exact character in the first image: a heavy quadruped rock-armor dragon with thick dark rock plates, glowing orange cracks, horns, and a clubbed tail, side view facing right, full body. Keep the identical character design, proportions, colors and size throughout; do not redesign it.
+
+A single top-down front paw slam attack, performed in place. The body stays in one spot and does not lunge forward; the head does not bite or lunge; the other front leg stays planted firmly on the ground the whole time; the clubbed tail only shifts slightly for balance.
+
+Timing over about 4 seconds, extremely slow and deliberate:
+- 0-25%: idle stance, all four feet planted, body lowers slightly, weight shifts onto the far-side front leg.
+- 25-44%: raise ONE front paw (the near-side front leg facing the camera) up to chest-to-chin height, elbow bent, paw pad facing DOWN toward the ground, claws pointing down, like a bear or cat lifting its paw before a slap. Hold the raised paw briefly so the lifted pose reads clearly. Do NOT raise the paw above shoulder or back height; chest/chin height only, natural quadruped anatomy.
+- About 50%: slam that same raised paw STRAIGHT DOWN vertically onto the ground just in front of its chest. The paw travels almost purely downward, top-down, with very little horizontal movement, and the paw pad slaps flat onto the ground directly below where it was raised.
+- 56-69%: the paw stays pressed flat on the ground while the body's weight sinks down over it.
+- 75-100%: lift the paw back and return to the original idle stance, then hold still.
+
+Critical motion requirement: this is a vertical top-down paw slam — raise the paw to chest/chin height with elbow bent and paw facing down, then slam it straight down vertically. It is NOT a horizontal swipe, NOT a diagonal slash, NOT scratching forward, NOT reaching or stabbing forward. The paw must first clearly go UP, then come straight DOWN.
+
+Very slow motion, absolutely no motion blur, every frame sharp. Fixed locked camera, no zoom, no pan, no angle change. Side view facing right, full body always in frame: the tail club, back rock plates, horns and all claws stay completely inside the frame at all times, never touching or crossing any edge. Solid pure magenta background #FF00FF, no ground, no shadow, no dust, no shockwave, no effects, no text, no second character, no music, no voice.

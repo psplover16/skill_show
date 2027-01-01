@@ -1,0 +1,88 @@
+{
+  "A": {
+    "src": "/home/hatch/workspace/skill-show-20270102/task3-dragon-rock-armor/candidates/media-generation-game-sprite-character-concept-0-4eb03729-3fce-4f27-98b1-dfd7e5e3a929.webp",
+    "png": "/home/hatch/workspace/skill-show-20270102/task3-dragon-rock-armor/candidates/rock-armor-dragon-concept-A-1024.png",
+    "your_files": "/home/hatch/workspace/your_files/岩甲地龍-定妝圖-A.png",
+    "corners_before": [
+      [
+        255,
+        10,
+        226
+      ],
+      [
+        252,
+        8,
+        218
+      ],
+      [
+        249,
+        3,
+        209
+      ],
+      [
+        254,
+        9,
+        215
+      ]
+    ],
+    "bbox": [
+      12,
+      253,
+      1002,
+      794
+    ],
+    "margins": {
+      "left": 12,
+      "top": 253,
+      "right": 22,
+      "bottom": 230
+    },
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "B": {
+    "src": "/home/hatch/workspace/skill-show-20270102/task3-dragon-rock-armor/candidates/media-generation-game-sprite-character-concept-0-6324444a-cc08-4f71-8a2e-0e670cdea0fa.webp",
+    "png": "/home/hatch/workspace/skill-show-20270102/task3-dragon-rock-armor/candidates/rock-armor-dragon-concept-B-1024.png",
+    "your_files": "/home/hatch/workspace/your_files/岩甲地龍-定妝圖-B.png",
+    "corners_before": [
+      [
+        255,
+        34,
+        252
+      ],
+      [
+        255,
+        9,
+        241
+      ],
+      [
+        247,
+        0,
+        228
+      ],
+      [
+        254,
+        7,
+        236
+      ]
+    ],
+    "bbox": [
+      37,
+      183,
+      980,
+      832
+    ],
+    "margins": {
+      "left": 37,
+      "top": 183,
+      "right": 44,
+      "bottom": 192
+    },
+    "size": [
+      1024,
+      1024
+    ]
+  }
+}

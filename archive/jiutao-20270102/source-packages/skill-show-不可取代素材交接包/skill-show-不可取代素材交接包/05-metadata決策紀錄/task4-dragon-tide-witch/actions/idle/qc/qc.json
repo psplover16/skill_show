@@ -1,0 +1,426 @@
+{
+  "character": "潮汐龍巫",
+  "action": "idle",
+  "video": "source/idle.mp4",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "source_fps": 24,
+  "source_duration_s": 4.0,
+  "all_source_min_margins_LTRB": [
+    144,
+    44,
+    150,
+    42
+  ],
+  "touch_frames": [],
+  "empty_frames": [],
+  "selected_source_frames": [
+    0,
+    25,
+    36,
+    46,
+    56,
+    64,
+    72,
+    83
+  ],
+  "selected_touch_frames": [],
+  "selection": "等弧長選格: 累積逐格影像差(含95->0回捲)均分8段, 每步姿勢差均勻, 末格接首格不跳",
+  "pose_step_diffs_incl_loop": [
+    30.58,
+    36.99,
+    33.08,
+    35.79,
+    37.3,
+    37.89,
+    30.83,
+    29.86
+  ],
+  "scale": 0.54,
+  "baseline_y": 374,
+  "alignment": "x: 平均bbox中心置中 + 重心偏差60%補償; y: 來源底邊677對齊基準374 + 重心偏差60%補償",
+  "atlas_size": [
+    3072,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 8,
+  "ms_per_frame": 175,
+  "total_ms": 1400,
+  "loop": true,
+  "gif_durations_ms": [
+    170,
+    180,
+    170,
+    180,
+    170,
+    180,
+    170,
+    180
+  ],
+  "atlas_min_margins_LTRB": [
+    79,
+    35,
+    78,
+    8
+  ],
+  "content_width_px": {
+    "min": 213,
+    "max": 225,
+    "avg": 218.5
+  },
+  "content_height_px": {
+    "min": 339,
+    "max": 341,
+    "avg": 340.1
+  },
+  "centroid_steps_px_incl_loop": [
+    1.06,
+    0.41,
+    0.77,
+    0.32,
+    0.24,
+    1.6,
+    0.56,
+    0.18
+  ],
+  "loop_centroid_step_px": 0.18,
+  "bottom_y": [
+    374,
+    374,
+    373,
+    373,
+    374,
+    375,
+    375,
+    375
+  ],
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_margins_LTRB": [
+        148,
+        44,
+        164,
+        42
+      ],
+      "source_bbox": [
+        148,
+        44,
+        555,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        81,
+        35,
+        84,
+        9
+      ],
+      "atlas_bbox": [
+        81,
+        35,
+        299,
+        374
+      ],
+      "content_width_px": 219,
+      "content_height_px": 340,
+      "content_centroid": [
+        186.68,
+        221.2
+      ],
+      "x_offset": -1,
+      "y_offset": 9,
+      "centroid_step_px": null,
+      "pose_diff_to_next": 30.58,
+      "known_defects": "起始姿勢（近定妝圖），法杖右手直立，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 25,
+      "source_margins_LTRB": [
+        152,
+        48,
+        152,
+        42
+      ],
+      "source_bbox": [
+        152,
+        48,
+        567,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        81,
+        35,
+        78,
+        9
+      ],
+      "atlas_bbox": [
+        81,
+        35,
+        305,
+        374
+      ],
+      "content_width_px": 225,
+      "content_height_px": 340,
+      "content_centroid": [
+        187.65,
+        221.61
+      ],
+      "x_offset": -1,
+      "y_offset": 9,
+      "centroid_step_px": 1.06,
+      "pose_diff_to_next": 36.99,
+      "known_defects": "髮絲/袍擺右搖，細節輕微形變（morph），無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 36,
+      "source_margins_LTRB": [
+        158,
+        50,
+        150,
+        42
+      ],
+      "source_bbox": [
+        158,
+        50,
+        569,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        82,
+        35,
+        79,
+        10
+      ],
+      "atlas_bbox": [
+        82,
+        35,
+        304,
+        373
+      ],
+      "content_width_px": 223,
+      "content_height_px": 339,
+      "content_centroid": [
+        187.71,
+        221.21
+      ],
+      "x_offset": -3,
+      "y_offset": 8,
+      "centroid_step_px": 0.41,
+      "pose_diff_to_next": 33.08,
+      "known_defects": "袍身收窄、尾鰭漸顯，髮絲形變"
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 46,
+      "source_margins_LTRB": [
+        164,
+        49,
+        152,
+        42
+      ],
+      "source_bbox": [
+        164,
+        49,
+        567,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        85,
+        35,
+        81,
+        10
+      ],
+      "atlas_bbox": [
+        85,
+        35,
+        302,
+        373
+      ],
+      "content_width_px": 218,
+      "content_height_px": 339,
+      "content_centroid": [
+        188.35,
+        221.63
+      ],
+      "x_offset": -4,
+      "y_offset": 8,
+      "centroid_step_px": 0.77,
+      "pose_diff_to_next": 35.79,
+      "known_defects": "搖曳近右下極值，頭胸略沉，尾鰭變大、袍紋形變"
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 56,
+      "source_margins_LTRB": [
+        168,
+        48,
+        158,
+        42
+      ],
+      "source_bbox": [
+        168,
+        48,
+        561,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        87,
+        35,
+        84,
+        9
+      ],
+      "atlas_bbox": [
+        87,
+        35,
+        299,
+        374
+      ],
+      "content_width_px": 213,
+      "content_height_px": 340,
+      "content_centroid": [
+        188.38,
+        221.31
+      ],
+      "x_offset": -4,
+      "y_offset": 9,
+      "centroid_step_px": 0.32,
+      "pose_diff_to_next": 37.3,
+      "known_defects": "回搖中，尾鰭橫展較明顯，袍側開衩露腿"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 64,
+      "source_margins_LTRB": [
+        164,
+        46,
+        162,
+        42
+      ],
+      "source_bbox": [
+        164,
+        46,
+        557,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        86,
+        35,
+        84,
+        8
+      ],
+      "atlas_bbox": [
+        86,
+        35,
+        299,
+        375
+      ],
+      "content_width_px": 214,
+      "content_height_px": 341,
+      "content_centroid": [
+        188.23,
+        221.12
+      ],
+      "x_offset": -2,
+      "y_offset": 10,
+      "centroid_step_px": 0.24,
+      "pose_diff_to_next": 37.89,
+      "known_defects": "髮絲左掃，尾鰭偏大，袍紋/髮絲形變"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 72,
+      "source_margins_LTRB": [
+        158,
+        46,
+        165,
+        42
+      ],
+      "source_bbox": [
+        158,
+        46,
+        554,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        84,
+        35,
+        85,
+        8
+      ],
+      "atlas_bbox": [
+        84,
+        35,
+        298,
+        375
+      ],
+      "content_width_px": 215,
+      "content_height_px": 341,
+      "content_centroid": [
+        186.76,
+        220.5
+      ],
+      "x_offset": -1,
+      "y_offset": 10,
+      "centroid_step_px": 1.6,
+      "pose_diff_to_next": 30.83,
+      "known_defects": "搖曳左上極值，袍身最窄，尾鰭偏大"
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 83,
+      "source_margins_LTRB": [
+        146,
+        44,
+        165,
+        42
+      ],
+      "source_bbox": [
+        146,
+        44,
+        554,
+        677
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        79,
+        35,
+        84,
+        8
+      ],
+      "atlas_bbox": [
+        79,
+        35,
+        299,
+        375
+      ],
+      "content_width_px": 221,
+      "content_height_px": 341,
+      "content_centroid": [
+        186.6,
+        221.04
+      ],
+      "x_offset": 0,
+      "y_offset": 10,
+      "centroid_step_px": 0.56,
+      "pose_diff_to_next": 29.86,
+      "known_defects": "回近起始姿勢，髮量回復；接首格變化量與其他步相近"
+    }
+  ]
+}

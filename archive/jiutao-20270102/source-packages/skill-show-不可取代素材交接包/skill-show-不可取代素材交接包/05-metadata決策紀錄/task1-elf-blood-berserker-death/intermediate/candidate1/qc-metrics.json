@@ -1,0 +1,614 @@
+{
+  "scale": 0.5335,
+  "source_size": [
+    720,
+    720
+  ],
+  "union_bbox": [
+    40,
+    211,
+    665,
+    683
+  ],
+  "ground_y": 683,
+  "x_off": 3.66,
+  "y_off": 9.59,
+  "baseline": 374,
+  "atlas": "task1-elf-blood-berserker-death/intermediate/candidate1/atlas-death-6144x384.png",
+  "quantized": "task1-elf-blood-berserker-death/intermediate/candidate1/atlas-death-6144x384-quantized.png",
+  "gif": "task1-elf-blood-berserker-death/intermediate/candidate1/death-preview-140ms.gif",
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 1,
+      "source_file": "frame-001.png",
+      "source_bbox": [
+        191,
+        216,
+        499,
+        658
+      ],
+      "source_margins_LTRB": [
+        191,
+        216,
+        220,
+        61
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        105,
+        125,
+        270,
+        361
+      ],
+      "atlas_margins_LTRB": [
+        105,
+        125,
+        113,
+        22
+      ],
+      "centroid_xy": [
+        179.83,
+        255.75
+      ],
+      "centroid_step_px": null,
+      "alpha_coverage": 0.1314,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 7,
+      "source_file": "frame-007.png",
+      "source_bbox": [
+        180,
+        214,
+        496,
+        658
+      ],
+      "source_margins_LTRB": [
+        180,
+        214,
+        223,
+        61
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        100,
+        124,
+        268,
+        361
+      ],
+      "atlas_margins_LTRB": [
+        100,
+        124,
+        115,
+        22
+      ],
+      "centroid_xy": [
+        178.88,
+        254.88
+      ],
+      "centroid_step_px": 1.28,
+      "alpha_coverage": 0.131,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 14,
+      "source_file": "frame-014.png",
+      "source_bbox": [
+        182,
+        214,
+        488,
+        654
+      ],
+      "source_margins_LTRB": [
+        182,
+        214,
+        231,
+        65
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        101,
+        124,
+        264,
+        359
+      ],
+      "atlas_margins_LTRB": [
+        101,
+        124,
+        119,
+        24
+      ],
+      "centroid_xy": [
+        179.1,
+        252.71
+      ],
+      "centroid_step_px": 2.18,
+      "alpha_coverage": 0.1249,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 20,
+      "source_file": "frame-020.png",
+      "source_bbox": [
+        195,
+        214,
+        483,
+        649
+      ],
+      "source_margins_LTRB": [
+        195,
+        214,
+        236,
+        70
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        108,
+        124,
+        262,
+        356
+      ],
+      "atlas_margins_LTRB": [
+        108,
+        124,
+        121,
+        27
+      ],
+      "centroid_xy": [
+        179.03,
+        249.7
+      ],
+      "centroid_step_px": 3.01,
+      "alpha_coverage": 0.1192,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 27,
+      "source_file": "frame-027.png",
+      "source_bbox": [
+        205,
+        211,
+        473,
+        654
+      ],
+      "source_margins_LTRB": [
+        205,
+        211,
+        246,
+        65
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        113,
+        122,
+        256,
+        359
+      ],
+      "atlas_margins_LTRB": [
+        113,
+        122,
+        127,
+        24
+      ],
+      "centroid_xy": [
+        176.05,
+        249.47
+      ],
+      "centroid_step_px": 2.99,
+      "alpha_coverage": 0.1188,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 33,
+      "source_file": "frame-033.png",
+      "source_bbox": [
+        164,
+        216,
+        459,
+        683
+      ],
+      "source_margins_LTRB": [
+        164,
+        216,
+        260,
+        36
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        91,
+        125,
+        249,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        91,
+        125,
+        134,
+        9
+      ],
+      "centroid_xy": [
+        170.97,
+        255.18
+      ],
+      "centroid_step_px": 7.64,
+      "alpha_coverage": 0.1211,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 40,
+      "source_file": "frame-040.png",
+      "source_bbox": [
+        124,
+        250,
+        455,
+        683
+      ],
+      "source_margins_LTRB": [
+        124,
+        250,
+        264,
+        36
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        70,
+        143,
+        246,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        70,
+        143,
+        137,
+        9
+      ],
+      "centroid_xy": [
+        168.12,
+        263.19
+      ],
+      "centroid_step_px": 8.5,
+      "alpha_coverage": 0.1141,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 46,
+      "source_file": "frame-046.png",
+      "source_bbox": [
+        100,
+        272,
+        478,
+        664
+      ],
+      "source_margins_LTRB": [
+        100,
+        272,
+        241,
+        55
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        57,
+        155,
+        258,
+        364
+      ],
+      "atlas_margins_LTRB": [
+        57,
+        155,
+        125,
+        19
+      ],
+      "centroid_xy": [
+        173.58,
+        266.9
+      ],
+      "centroid_step_px": 6.6,
+      "alpha_coverage": 0.1096,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 9,
+      "source_frame": 53,
+      "source_file": "frame-053.png",
+      "source_bbox": [
+        74,
+        261,
+        604,
+        640
+      ],
+      "source_margins_LTRB": [
+        74,
+        261,
+        115,
+        79
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        43,
+        149,
+        326,
+        351
+      ],
+      "atlas_margins_LTRB": [
+        43,
+        149,
+        57,
+        32
+      ],
+      "centroid_xy": [
+        176.55,
+        259.47
+      ],
+      "centroid_step_px": 8.0,
+      "alpha_coverage": 0.1101,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 10,
+      "source_frame": 59,
+      "source_file": "frame-059.png",
+      "source_bbox": [
+        57,
+        279,
+        665,
+        627
+      ],
+      "source_margins_LTRB": [
+        57,
+        279,
+        54,
+        92
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        34,
+        158,
+        358,
+        344
+      ],
+      "atlas_margins_LTRB": [
+        34,
+        158,
+        25,
+        39
+      ],
+      "centroid_xy": [
+        180.55,
+        260.73
+      ],
+      "centroid_step_px": 4.19,
+      "alpha_coverage": 0.1111,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 11,
+      "source_frame": 66,
+      "source_file": "frame-066.png",
+      "source_bbox": [
+        44,
+        342,
+        663,
+        634
+      ],
+      "source_margins_LTRB": [
+        44,
+        342,
+        56,
+        85
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        27,
+        192,
+        358,
+        348
+      ],
+      "atlas_margins_LTRB": [
+        27,
+        192,
+        25,
+        35
+      ],
+      "centroid_xy": [
+        189.39,
+        272.09
+      ],
+      "centroid_step_px": 14.4,
+      "alpha_coverage": 0.1102,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 12,
+      "source_frame": 72,
+      "source_file": "frame-072.png",
+      "source_bbox": [
+        40,
+        400,
+        660,
+        632
+      ],
+      "source_margins_LTRB": [
+        40,
+        400,
+        59,
+        87
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        25,
+        223,
+        356,
+        347
+      ],
+      "atlas_margins_LTRB": [
+        25,
+        223,
+        27,
+        36
+      ],
+      "centroid_xy": [
+        199.49,
+        282.14
+      ],
+      "centroid_step_px": 14.24,
+      "alpha_coverage": 0.1069,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 13,
+      "source_frame": 79,
+      "source_file": "frame-079.png",
+      "source_bbox": [
+        40,
+        411,
+        660,
+        633
+      ],
+      "source_margins_LTRB": [
+        40,
+        411,
+        59,
+        86
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        25,
+        229,
+        356,
+        347
+      ],
+      "atlas_margins_LTRB": [
+        25,
+        229,
+        27,
+        36
+      ],
+      "centroid_xy": [
+        203.19,
+        285.37
+      ],
+      "centroid_step_px": 4.92,
+      "alpha_coverage": 0.1069,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 14,
+      "source_frame": 85,
+      "source_file": "frame-085.png",
+      "source_bbox": [
+        40,
+        423,
+        660,
+        633
+      ],
+      "source_margins_LTRB": [
+        40,
+        423,
+        59,
+        86
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        25,
+        236,
+        356,
+        347
+      ],
+      "atlas_margins_LTRB": [
+        25,
+        236,
+        27,
+        36
+      ],
+      "centroid_xy": [
+        201.19,
+        287.81
+      ],
+      "centroid_step_px": 3.16,
+      "alpha_coverage": 0.1033,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 15,
+      "source_frame": 92,
+      "source_file": "frame-092.png",
+      "source_bbox": [
+        40,
+        427,
+        660,
+        633
+      ],
+      "source_margins_LTRB": [
+        40,
+        427,
+        59,
+        86
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        25,
+        237,
+        356,
+        347
+      ],
+      "atlas_margins_LTRB": [
+        25,
+        237,
+        27,
+        36
+      ],
+      "centroid_xy": [
+        200.27,
+        288.23
+      ],
+      "centroid_step_px": 1.01,
+      "alpha_coverage": 0.1018,
+      "nonempty": true
+    },
+    {
+      "atlas_frame": 16,
+      "source_frame": 96,
+      "source_file": "frame-096.png",
+      "source_bbox": [
+        40,
+        425,
+        660,
+        633
+      ],
+      "source_margins_LTRB": [
+        40,
+        425,
+        59,
+        86
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        25,
+        237,
+        356,
+        347
+      ],
+      "atlas_margins_LTRB": [
+        25,
+        237,
+        27,
+        36
+      ],
+      "centroid_xy": [
+        200.39,
+        288.23
+      ],
+      "centroid_step_px": 0.12,
+      "alpha_coverage": 0.1019,
+      "nonempty": true
+    }
+  ]
+}

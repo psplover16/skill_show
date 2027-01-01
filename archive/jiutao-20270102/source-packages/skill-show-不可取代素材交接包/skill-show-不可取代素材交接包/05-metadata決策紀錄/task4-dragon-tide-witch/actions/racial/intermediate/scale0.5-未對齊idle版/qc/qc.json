@@ -1,0 +1,722 @@
+{
+  "character": "潮汐龍巫",
+  "action": "racial",
+  "roar_peak_atlas_frames": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "roar_peak_source_frames": [
+    40,
+    46,
+    52,
+    57
+  ],
+  "roar_source_range": "mouth opens ~src29-34, peak src40-57, closing src63-77, closed by src86",
+  "video": "source/tide-witch-racial.mp4",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "source_fps": 24,
+  "source_duration_s": 4.0,
+  "source_audio": null,
+  "all_source_min_margins_LTRB": [
+    128,
+    46,
+    140,
+    46
+  ],
+  "touch_frames": [],
+  "empty_frames": [],
+  "selected_source_frames": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    29,
+    34,
+    40,
+    46,
+    52,
+    57,
+    63,
+    70,
+    77,
+    86,
+    95
+  ],
+  "selected_touch_frames": [],
+  "selected_global_bbox": [
+    128,
+    46,
+    579,
+    673
+  ],
+  "scale": 0.5,
+  "x_offset": 15,
+  "y_offset": 37,
+  "baseline_y": 374,
+  "alignment": "fixed offset anchor (source bottom bbox y=673 all frames, staff/feet stationary; hair expansion uncompensated)",
+  "keying": "magenta key + despill (excess=min(R,B)-G)",
+  "sharpen": "UnsharpMask radius2 percent150 threshold1 RGB only, alpha preserved",
+  "effects": "body has NO baked effects; reuse shared families/dragon/dragon-effects/ dragon-scale golden light + dragon-roar sound-wave rings",
+  "atlas_size": [
+    6144,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 16,
+  "ms_per_frame": 105,
+  "total_ms": 1680,
+  "loop": false,
+  "atlas16_min_margins_LTRB": [
+    80,
+    61,
+    79,
+    10
+  ],
+  "content_width_px": {
+    "min": 197,
+    "max": 225,
+    "avg": 209.2
+  },
+  "content_height_px": {
+    "min": 311,
+    "max": 313,
+    "avg": 312.5
+  },
+  "idle_note": "tide-witch idle atlas not yet processed in workspace; scale 0.5 matches common action scale so size will match idle if idle uses same scale/framing",
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_margins_LTRB": [
+        152,
+        50,
+        164,
+        46
+      ],
+      "source_bbox": [
+        152,
+        50,
+        555,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        91,
+        62,
+        91,
+        10
+      ],
+      "atlas_bbox": [
+        91,
+        62,
+        292,
+        373
+      ],
+      "content_width_px": 202,
+      "content_height_px": 312,
+      "content_centroid": [
+        188.89,
+        233.52
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": null,
+      "known_defects": "站姿起始、閉口，法杖右手持握，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 6,
+      "source_margins_LTRB": [
+        152,
+        48,
+        164,
+        46
+      ],
+      "source_bbox": [
+        152,
+        48,
+        555,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        91,
+        62,
+        91,
+        10
+      ],
+      "atlas_bbox": [
+        91,
+        62,
+        292,
+        373
+      ],
+      "content_width_px": 202,
+      "content_height_px": 312,
+      "content_centroid": [
+        188.83,
+        233.61
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 0.11,
+      "known_defects": "站姿微動、閉口，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 12,
+      "source_margins_LTRB": [
+        152,
+        46,
+        164,
+        46
+      ],
+      "source_bbox": [
+        152,
+        46,
+        555,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        91,
+        61,
+        91,
+        10
+      ],
+      "atlas_bbox": [
+        91,
+        61,
+        292,
+        373
+      ],
+      "content_width_px": 202,
+      "content_height_px": 313,
+      "content_centroid": [
+        188.68,
+        233.14
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 0.49,
+      "known_defects": "蓄勢初期、頭微抬，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 18,
+      "source_margins_LTRB": [
+        154,
+        49,
+        160,
+        46
+      ],
+      "source_bbox": [
+        154,
+        49,
+        559,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        92,
+        62,
+        89,
+        10
+      ],
+      "atlas_bbox": [
+        92,
+        62,
+        294,
+        373
+      ],
+      "content_width_px": 203,
+      "content_height_px": 312,
+      "content_centroid": [
+        188.51,
+        232.7
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 0.48,
+      "known_defects": "挺胸抬頭蓄勢中，無明顯瑕疵"
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 24,
+      "source_margins_LTRB": [
+        154,
+        52,
+        156,
+        46
+      ],
+      "source_bbox": [
+        154,
+        52,
+        563,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        92,
+        63,
+        87,
+        10
+      ],
+      "atlas_bbox": [
+        92,
+        63,
+        296,
+        373
+      ],
+      "content_width_px": 205,
+      "content_height_px": 311,
+      "content_centroid": [
+        188.42,
+        232.35
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 0.36,
+      "known_defects": "蓄勢完成、下巴抬起、仍閉口"
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 29,
+      "source_margins_LTRB": [
+        154,
+        48,
+        150,
+        46
+      ],
+      "source_bbox": [
+        154,
+        48,
+        569,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        92,
+        61,
+        84,
+        10
+      ],
+      "atlas_bbox": [
+        92,
+        61,
+        299,
+        373
+      ],
+      "content_width_px": 208,
+      "content_height_px": 313,
+      "content_centroid": [
+        188.46,
+        232.8
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 0.45,
+      "known_defects": "仰頭開始、口微張"
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 34,
+      "source_margins_LTRB": [
+        152,
+        48,
+        146,
+        46
+      ],
+      "source_bbox": [
+        152,
+        48,
+        573,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        91,
+        61,
+        82,
+        10
+      ],
+      "atlas_bbox": [
+        91,
+        61,
+        301,
+        373
+      ],
+      "content_width_px": 211,
+      "content_height_px": 313,
+      "content_centroid": [
+        189.39,
+        233.94
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 1.47,
+      "known_defects": "仰頭張口龍吼形成中"
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 40,
+      "source_margins_LTRB": [
+        144,
+        48,
+        142,
+        46
+      ],
+      "source_bbox": [
+        144,
+        48,
+        577,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        87,
+        61,
+        80,
+        10
+      ],
+      "atlas_bbox": [
+        87,
+        61,
+        303,
+        373
+      ],
+      "content_width_px": 217,
+      "content_height_px": 313,
+      "content_centroid": [
+        190.51,
+        235.22
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 1.69,
+      "known_defects": "龍吼峰值：仰頭大張口、胸擴張"
+    },
+    {
+      "atlas_frame": 9,
+      "source_frame": 46,
+      "source_margins_LTRB": [
+        134,
+        47,
+        140,
+        46
+      ],
+      "source_bbox": [
+        134,
+        47,
+        579,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        82,
+        61,
+        79,
+        10
+      ],
+      "atlas_bbox": [
+        82,
+        61,
+        304,
+        373
+      ],
+      "content_width_px": 223,
+      "content_height_px": 313,
+      "content_centroid": [
+        191.95,
+        236.38
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 1.85,
+      "known_defects": "龍吼峰值維持：仰頭大張口"
+    },
+    {
+      "atlas_frame": 10,
+      "source_frame": 52,
+      "source_margins_LTRB": [
+        130,
+        48,
+        140,
+        46
+      ],
+      "source_bbox": [
+        130,
+        48,
+        579,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        80,
+        61,
+        79,
+        10
+      ],
+      "atlas_bbox": [
+        80,
+        61,
+        304,
+        373
+      ],
+      "content_width_px": 225,
+      "content_height_px": 313,
+      "content_centroid": [
+        193.87,
+        237.17
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 2.08,
+      "known_defects": "龍吼峰值維持：仰頭大張口、髮流向後"
+    },
+    {
+      "atlas_frame": 11,
+      "source_frame": 57,
+      "source_margins_LTRB": [
+        132,
+        48,
+        140,
+        46
+      ],
+      "source_bbox": [
+        132,
+        48,
+        579,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        81,
+        61,
+        79,
+        10
+      ],
+      "atlas_bbox": [
+        81,
+        61,
+        304,
+        373
+      ],
+      "content_width_px": 224,
+      "content_height_px": 313,
+      "content_centroid": [
+        195.29,
+        237.88
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 1.58,
+      "known_defects": "龍吼峰值末段：仍大張口"
+    },
+    {
+      "atlas_frame": 12,
+      "source_frame": 63,
+      "source_margins_LTRB": [
+        140,
+        48,
+        142,
+        46
+      ],
+      "source_bbox": [
+        140,
+        48,
+        577,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        85,
+        61,
+        80,
+        10
+      ],
+      "atlas_bbox": [
+        85,
+        61,
+        303,
+        373
+      ],
+      "content_width_px": 219,
+      "content_height_px": 313,
+      "content_centroid": [
+        196.28,
+        238.86
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 1.4,
+      "known_defects": "收招初期：頭仍仰、口仍張"
+    },
+    {
+      "atlas_frame": 13,
+      "source_frame": 70,
+      "source_margins_LTRB": [
+        156,
+        48,
+        146,
+        46
+      ],
+      "source_bbox": [
+        156,
+        48,
+        573,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        93,
+        61,
+        82,
+        10
+      ],
+      "atlas_bbox": [
+        93,
+        61,
+        301,
+        373
+      ],
+      "content_width_px": 209,
+      "content_height_px": 313,
+      "content_centroid": [
+        196.61,
+        238.86
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 0.33,
+      "known_defects": "收招：頭漸降、口漸閉"
+    },
+    {
+      "atlas_frame": 14,
+      "source_frame": 77,
+      "source_margins_LTRB": [
+        168,
+        50,
+        150,
+        46
+      ],
+      "source_bbox": [
+        168,
+        50,
+        569,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        100,
+        63,
+        84,
+        10
+      ],
+      "atlas_bbox": [
+        100,
+        63,
+        299,
+        373
+      ],
+      "content_width_px": 200,
+      "content_height_px": 311,
+      "content_centroid": [
+        195.81,
+        237.61
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 1.48,
+      "known_defects": "收招：近閉口、頭近水平"
+    },
+    {
+      "atlas_frame": 15,
+      "source_frame": 86,
+      "source_margins_LTRB": [
+        168,
+        50,
+        156,
+        46
+      ],
+      "source_bbox": [
+        168,
+        50,
+        563,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        99,
+        62,
+        88,
+        10
+      ],
+      "atlas_bbox": [
+        99,
+        62,
+        295,
+        373
+      ],
+      "content_width_px": 197,
+      "content_height_px": 312,
+      "content_centroid": [
+        192.22,
+        234.72
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 4.61,
+      "known_defects": "近站姿、閉口"
+    },
+    {
+      "atlas_frame": 16,
+      "source_frame": 95,
+      "source_margins_LTRB": [
+        156,
+        48,
+        164,
+        46
+      ],
+      "source_bbox": [
+        156,
+        48,
+        555,
+        673
+      ],
+      "source_touch_edge": false,
+      "atlas_margins_LTRB": [
+        93,
+        61,
+        91,
+        10
+      ],
+      "atlas_bbox": [
+        93,
+        61,
+        292,
+        373
+      ],
+      "content_width_px": 200,
+      "content_height_px": 313,
+      "content_centroid": [
+        189.23,
+        233.55
+      ],
+      "x_offset": 15,
+      "y_offset": 37,
+      "centroid_step_px": 3.21,
+      "known_defects": "回站姿收尾、閉口，法杖右手持握"
+    }
+  ]
+}

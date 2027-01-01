@@ -1,0 +1,2018 @@
+[
+  {
+    "frame": 1,
+    "file": "frame-001.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      48,
+      56,
+      417,
+      635
+    ],
+    "margins_LTRB": [
+      48,
+      56,
+      302,
+      84
+    ],
+    "coverage": 0.21
+  },
+  {
+    "frame": 2,
+    "file": "frame-002.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      48,
+      56,
+      417,
+      635
+    ],
+    "margins_LTRB": [
+      48,
+      56,
+      302,
+      84
+    ],
+    "coverage": 0.2099
+  },
+  {
+    "frame": 3,
+    "file": "frame-003.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      48,
+      56,
+      417,
+      635
+    ],
+    "margins_LTRB": [
+      48,
+      56,
+      302,
+      84
+    ],
+    "coverage": 0.2098
+  },
+  {
+    "frame": 4,
+    "file": "frame-004.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      56,
+      417,
+      635
+    ],
+    "margins_LTRB": [
+      50,
+      56,
+      302,
+      84
+    ],
+    "coverage": 0.2096
+  },
+  {
+    "frame": 5,
+    "file": "frame-005.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      50,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2097
+  },
+  {
+    "frame": 6,
+    "file": "frame-006.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      50,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2097
+  },
+  {
+    "frame": 7,
+    "file": "frame-007.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      50,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2098
+  },
+  {
+    "frame": 8,
+    "file": "frame-008.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      50,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2094
+  },
+  {
+    "frame": 9,
+    "file": "frame-009.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      50,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2094
+  },
+  {
+    "frame": 10,
+    "file": "frame-010.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      52,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      52,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2095
+  },
+  {
+    "frame": 11,
+    "file": "frame-011.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      52,
+      56,
+      413,
+      635
+    ],
+    "margins_LTRB": [
+      52,
+      56,
+      306,
+      84
+    ],
+    "coverage": 0.2094
+  },
+  {
+    "frame": 12,
+    "file": "frame-012.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      52,
+      56,
+      413,
+      635
+    ],
+    "margins_LTRB": [
+      52,
+      56,
+      306,
+      84
+    ],
+    "coverage": 0.2091
+  },
+  {
+    "frame": 13,
+    "file": "frame-013.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      52,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      52,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2087
+  },
+  {
+    "frame": 14,
+    "file": "frame-014.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      52,
+      56,
+      415,
+      635
+    ],
+    "margins_LTRB": [
+      52,
+      56,
+      304,
+      84
+    ],
+    "coverage": 0.2082
+  },
+  {
+    "frame": 15,
+    "file": "frame-015.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      52,
+      58,
+      417,
+      635
+    ],
+    "margins_LTRB": [
+      52,
+      58,
+      302,
+      84
+    ],
+    "coverage": 0.2085
+  },
+  {
+    "frame": 16,
+    "file": "frame-016.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      54,
+      60,
+      421,
+      635
+    ],
+    "margins_LTRB": [
+      54,
+      60,
+      298,
+      84
+    ],
+    "coverage": 0.2091
+  },
+  {
+    "frame": 17,
+    "file": "frame-017.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      54,
+      66,
+      425,
+      637
+    ],
+    "margins_LTRB": [
+      54,
+      66,
+      294,
+      82
+    ],
+    "coverage": 0.2094
+  },
+  {
+    "frame": 18,
+    "file": "frame-018.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      56,
+      72,
+      433,
+      641
+    ],
+    "margins_LTRB": [
+      56,
+      72,
+      286,
+      78
+    ],
+    "coverage": 0.2103
+  },
+  {
+    "frame": 19,
+    "file": "frame-019.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      58,
+      80,
+      443,
+      647
+    ],
+    "margins_LTRB": [
+      58,
+      80,
+      276,
+      72
+    ],
+    "coverage": 0.2109
+  },
+  {
+    "frame": 20,
+    "file": "frame-020.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      60,
+      86,
+      451,
+      649
+    ],
+    "margins_LTRB": [
+      60,
+      86,
+      268,
+      70
+    ],
+    "coverage": 0.2106
+  },
+  {
+    "frame": 21,
+    "file": "frame-021.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      64,
+      94,
+      457,
+      649
+    ],
+    "margins_LTRB": [
+      64,
+      94,
+      262,
+      70
+    ],
+    "coverage": 0.2092
+  },
+  {
+    "frame": 22,
+    "file": "frame-022.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      66,
+      98,
+      465,
+      651
+    ],
+    "margins_LTRB": [
+      66,
+      98,
+      254,
+      68
+    ],
+    "coverage": 0.2074
+  },
+  {
+    "frame": 23,
+    "file": "frame-023.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      70,
+      104,
+      471,
+      651
+    ],
+    "margins_LTRB": [
+      70,
+      104,
+      248,
+      68
+    ],
+    "coverage": 0.2057
+  },
+  {
+    "frame": 24,
+    "file": "frame-024.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      72,
+      108,
+      473,
+      651
+    ],
+    "margins_LTRB": [
+      72,
+      108,
+      246,
+      68
+    ],
+    "coverage": 0.2043
+  },
+  {
+    "frame": 25,
+    "file": "frame-025.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      76,
+      110,
+      477,
+      651
+    ],
+    "margins_LTRB": [
+      76,
+      110,
+      242,
+      68
+    ],
+    "coverage": 0.2023
+  },
+  {
+    "frame": 26,
+    "file": "frame-026.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      80,
+      110,
+      480,
+      651
+    ],
+    "margins_LTRB": [
+      80,
+      110,
+      239,
+      68
+    ],
+    "coverage": 0.2005
+  },
+  {
+    "frame": 27,
+    "file": "frame-027.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      82,
+      110,
+      483,
+      653
+    ],
+    "margins_LTRB": [
+      82,
+      110,
+      236,
+      66
+    ],
+    "coverage": 0.1992
+  },
+  {
+    "frame": 28,
+    "file": "frame-028.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      84,
+      110,
+      487,
+      653
+    ],
+    "margins_LTRB": [
+      84,
+      110,
+      232,
+      66
+    ],
+    "coverage": 0.1982
+  },
+  {
+    "frame": 29,
+    "file": "frame-029.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      86,
+      110,
+      491,
+      655
+    ],
+    "margins_LTRB": [
+      86,
+      110,
+      228,
+      64
+    ],
+    "coverage": 0.1981
+  },
+  {
+    "frame": 30,
+    "file": "frame-030.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      88,
+      110,
+      494,
+      655
+    ],
+    "margins_LTRB": [
+      88,
+      110,
+      225,
+      64
+    ],
+    "coverage": 0.1976
+  },
+  {
+    "frame": 31,
+    "file": "frame-031.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      90,
+      108,
+      498,
+      657
+    ],
+    "margins_LTRB": [
+      90,
+      108,
+      221,
+      62
+    ],
+    "coverage": 0.1983
+  },
+  {
+    "frame": 32,
+    "file": "frame-032.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      93,
+      108,
+      503,
+      657
+    ],
+    "margins_LTRB": [
+      93,
+      108,
+      216,
+      62
+    ],
+    "coverage": 0.1981
+  },
+  {
+    "frame": 33,
+    "file": "frame-033.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      96,
+      108,
+      507,
+      659
+    ],
+    "margins_LTRB": [
+      96,
+      108,
+      212,
+      60
+    ],
+    "coverage": 0.198
+  },
+  {
+    "frame": 34,
+    "file": "frame-034.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      100,
+      108,
+      511,
+      661
+    ],
+    "margins_LTRB": [
+      100,
+      108,
+      208,
+      58
+    ],
+    "coverage": 0.1981
+  },
+  {
+    "frame": 35,
+    "file": "frame-035.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      102,
+      106,
+      519,
+      663
+    ],
+    "margins_LTRB": [
+      102,
+      106,
+      200,
+      56
+    ],
+    "coverage": 0.1986
+  },
+  {
+    "frame": 36,
+    "file": "frame-036.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      104,
+      106,
+      524,
+      663
+    ],
+    "margins_LTRB": [
+      104,
+      106,
+      195,
+      56
+    ],
+    "coverage": 0.1992
+  },
+  {
+    "frame": 37,
+    "file": "frame-037.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      106,
+      106,
+      529,
+      664
+    ],
+    "margins_LTRB": [
+      106,
+      106,
+      190,
+      55
+    ],
+    "coverage": 0.2005
+  },
+  {
+    "frame": 38,
+    "file": "frame-038.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      108,
+      106,
+      535,
+      665
+    ],
+    "margins_LTRB": [
+      108,
+      106,
+      184,
+      54
+    ],
+    "coverage": 0.2014
+  },
+  {
+    "frame": 39,
+    "file": "frame-039.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      103,
+      104,
+      543,
+      665
+    ],
+    "margins_LTRB": [
+      103,
+      104,
+      176,
+      54
+    ],
+    "coverage": 0.2024
+  },
+  {
+    "frame": 40,
+    "file": "frame-040.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      98,
+      104,
+      548,
+      667
+    ],
+    "margins_LTRB": [
+      98,
+      104,
+      171,
+      52
+    ],
+    "coverage": 0.2034
+  },
+  {
+    "frame": 41,
+    "file": "frame-041.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      93,
+      104,
+      555,
+      669
+    ],
+    "margins_LTRB": [
+      93,
+      104,
+      164,
+      50
+    ],
+    "coverage": 0.2042
+  },
+  {
+    "frame": 42,
+    "file": "frame-042.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      88,
+      104,
+      560,
+      671
+    ],
+    "margins_LTRB": [
+      88,
+      104,
+      159,
+      48
+    ],
+    "coverage": 0.2047
+  },
+  {
+    "frame": 43,
+    "file": "frame-043.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      82,
+      104,
+      567,
+      673
+    ],
+    "margins_LTRB": [
+      82,
+      104,
+      152,
+      46
+    ],
+    "coverage": 0.205
+  },
+  {
+    "frame": 44,
+    "file": "frame-044.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      78,
+      106,
+      573,
+      673
+    ],
+    "margins_LTRB": [
+      78,
+      106,
+      146,
+      46
+    ],
+    "coverage": 0.2046
+  },
+  {
+    "frame": 45,
+    "file": "frame-045.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      70,
+      106,
+      579,
+      675
+    ],
+    "margins_LTRB": [
+      70,
+      106,
+      140,
+      44
+    ],
+    "coverage": 0.2046
+  },
+  {
+    "frame": 46,
+    "file": "frame-046.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      64,
+      106,
+      583,
+      679
+    ],
+    "margins_LTRB": [
+      64,
+      106,
+      136,
+      40
+    ],
+    "coverage": 0.2049
+  },
+  {
+    "frame": 47,
+    "file": "frame-047.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      56,
+      108,
+      591,
+      683
+    ],
+    "margins_LTRB": [
+      56,
+      108,
+      128,
+      36
+    ],
+    "coverage": 0.2037
+  },
+  {
+    "frame": 48,
+    "file": "frame-048.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      50,
+      108,
+      595,
+      687
+    ],
+    "margins_LTRB": [
+      50,
+      108,
+      124,
+      32
+    ],
+    "coverage": 0.2024
+  },
+  {
+    "frame": 49,
+    "file": "frame-049.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      42,
+      110,
+      599,
+      685
+    ],
+    "margins_LTRB": [
+      42,
+      110,
+      120,
+      34
+    ],
+    "coverage": 0.1979
+  },
+  {
+    "frame": 50,
+    "file": "frame-050.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      37,
+      112,
+      603,
+      675
+    ],
+    "margins_LTRB": [
+      37,
+      112,
+      116,
+      44
+    ],
+    "coverage": 0.1939
+  },
+  {
+    "frame": 51,
+    "file": "frame-051.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      112,
+      605,
+      667
+    ],
+    "margins_LTRB": [
+      36,
+      112,
+      114,
+      52
+    ],
+    "coverage": 0.1909
+  },
+  {
+    "frame": 52,
+    "file": "frame-052.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      38,
+      114,
+      605,
+      667
+    ],
+    "margins_LTRB": [
+      38,
+      114,
+      114,
+      52
+    ],
+    "coverage": 0.1884
+  },
+  {
+    "frame": 53,
+    "file": "frame-053.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      38,
+      116,
+      605,
+      673
+    ],
+    "margins_LTRB": [
+      38,
+      116,
+      114,
+      46
+    ],
+    "coverage": 0.1887
+  },
+  {
+    "frame": 54,
+    "file": "frame-054.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      38,
+      118,
+      609,
+      683
+    ],
+    "margins_LTRB": [
+      38,
+      118,
+      110,
+      36
+    ],
+    "coverage": 0.1905
+  },
+  {
+    "frame": 55,
+    "file": "frame-055.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      38,
+      120,
+      613,
+      687
+    ],
+    "margins_LTRB": [
+      38,
+      120,
+      106,
+      32
+    ],
+    "coverage": 0.1918
+  },
+  {
+    "frame": 56,
+    "file": "frame-056.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      122,
+      612,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      122,
+      107,
+      34
+    ],
+    "coverage": 0.1919
+  },
+  {
+    "frame": 57,
+    "file": "frame-057.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      126,
+      613,
+      681
+    ],
+    "margins_LTRB": [
+      36,
+      126,
+      106,
+      38
+    ],
+    "coverage": 0.1911
+  },
+  {
+    "frame": 58,
+    "file": "frame-058.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      130,
+      613,
+      683
+    ],
+    "margins_LTRB": [
+      36,
+      130,
+      106,
+      36
+    ],
+    "coverage": 0.1906
+  },
+  {
+    "frame": 59,
+    "file": "frame-059.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      134,
+      611,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      134,
+      108,
+      34
+    ],
+    "coverage": 0.1907
+  },
+  {
+    "frame": 60,
+    "file": "frame-060.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      138,
+      611,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      138,
+      108,
+      34
+    ],
+    "coverage": 0.1909
+  },
+  {
+    "frame": 61,
+    "file": "frame-061.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      144,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      144,
+      106,
+      34
+    ],
+    "coverage": 0.1906
+  },
+  {
+    "frame": 62,
+    "file": "frame-062.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      150,
+      611,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      150,
+      108,
+      34
+    ],
+    "coverage": 0.1906
+  },
+  {
+    "frame": 63,
+    "file": "frame-063.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      156,
+      611,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      156,
+      108,
+      34
+    ],
+    "coverage": 0.1904
+  },
+  {
+    "frame": 64,
+    "file": "frame-064.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      164,
+      611,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      164,
+      108,
+      34
+    ],
+    "coverage": 0.1907
+  },
+  {
+    "frame": 65,
+    "file": "frame-065.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      172,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      172,
+      106,
+      34
+    ],
+    "coverage": 0.1905
+  },
+  {
+    "frame": 66,
+    "file": "frame-066.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      182,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      182,
+      106,
+      34
+    ],
+    "coverage": 0.1893
+  },
+  {
+    "frame": 67,
+    "file": "frame-067.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      194,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      194,
+      106,
+      34
+    ],
+    "coverage": 0.1888
+  },
+  {
+    "frame": 68,
+    "file": "frame-068.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      208,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      208,
+      106,
+      34
+    ],
+    "coverage": 0.1875
+  },
+  {
+    "frame": 69,
+    "file": "frame-069.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      224,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      224,
+      106,
+      34
+    ],
+    "coverage": 0.1854
+  },
+  {
+    "frame": 70,
+    "file": "frame-070.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      242,
+      613,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      242,
+      106,
+      34
+    ],
+    "coverage": 0.185
+  },
+  {
+    "frame": 71,
+    "file": "frame-071.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      260,
+      611,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      260,
+      108,
+      34
+    ],
+    "coverage": 0.1849
+  },
+  {
+    "frame": 72,
+    "file": "frame-072.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      278,
+      629,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      278,
+      90,
+      34
+    ],
+    "coverage": 0.186
+  },
+  {
+    "frame": 73,
+    "file": "frame-073.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      296,
+      647,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      296,
+      72,
+      34
+    ],
+    "coverage": 0.1851
+  },
+  {
+    "frame": 74,
+    "file": "frame-074.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      316,
+      659,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      316,
+      60,
+      34
+    ],
+    "coverage": 0.1834
+  },
+  {
+    "frame": 75,
+    "file": "frame-075.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      334,
+      663,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      334,
+      56,
+      34
+    ],
+    "coverage": 0.1786
+  },
+  {
+    "frame": 76,
+    "file": "frame-076.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      356,
+      677,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      356,
+      42,
+      34
+    ],
+    "coverage": 0.1749
+  },
+  {
+    "frame": 77,
+    "file": "frame-077.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      378,
+      681,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      378,
+      38,
+      34
+    ],
+    "coverage": 0.173
+  },
+  {
+    "frame": 78,
+    "file": "frame-078.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      394,
+      685,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      394,
+      34,
+      34
+    ],
+    "coverage": 0.1725
+  },
+  {
+    "frame": 79,
+    "file": "frame-079.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      408,
+      685,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      408,
+      34,
+      34
+    ],
+    "coverage": 0.1683
+  },
+  {
+    "frame": 80,
+    "file": "frame-080.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      426,
+      685,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      426,
+      34,
+      34
+    ],
+    "coverage": 0.1646
+  },
+  {
+    "frame": 81,
+    "file": "frame-081.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      438,
+      683,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      438,
+      36,
+      34
+    ],
+    "coverage": 0.1593
+  },
+  {
+    "frame": 82,
+    "file": "frame-082.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      446,
+      683,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      446,
+      36,
+      34
+    ],
+    "coverage": 0.1543
+  },
+  {
+    "frame": 83,
+    "file": "frame-083.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      464,
+      683,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      464,
+      36,
+      34
+    ],
+    "coverage": 0.1495
+  },
+  {
+    "frame": 84,
+    "file": "frame-084.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      472,
+      683,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      472,
+      36,
+      34
+    ],
+    "coverage": 0.1481
+  },
+  {
+    "frame": 85,
+    "file": "frame-085.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      470,
+      681,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      470,
+      38,
+      34
+    ],
+    "coverage": 0.1476
+  },
+  {
+    "frame": 86,
+    "file": "frame-086.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      470,
+      683,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      470,
+      36,
+      34
+    ],
+    "coverage": 0.1475
+  },
+  {
+    "frame": 87,
+    "file": "frame-087.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      472,
+      691,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      472,
+      28,
+      34
+    ],
+    "coverage": 0.1472
+  },
+  {
+    "frame": 88,
+    "file": "frame-088.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      474,
+      695,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      474,
+      24,
+      34
+    ],
+    "coverage": 0.1472
+  },
+  {
+    "frame": 89,
+    "file": "frame-089.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      474,
+      699,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      474,
+      20,
+      34
+    ],
+    "coverage": 0.1463
+  },
+  {
+    "frame": 90,
+    "file": "frame-090.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      476,
+      701,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      476,
+      18,
+      34
+    ],
+    "coverage": 0.1454
+  },
+  {
+    "frame": 91,
+    "file": "frame-091.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      476,
+      705,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      476,
+      14,
+      34
+    ],
+    "coverage": 0.1457
+  },
+  {
+    "frame": 92,
+    "file": "frame-092.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      476,
+      709,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      476,
+      10,
+      34
+    ],
+    "coverage": 0.146
+  },
+  {
+    "frame": 93,
+    "file": "frame-093.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      478,
+      709,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      478,
+      10,
+      34
+    ],
+    "coverage": 0.146
+  },
+  {
+    "frame": 94,
+    "file": "frame-094.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      478,
+      709,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      478,
+      10,
+      34
+    ],
+    "coverage": 0.1456
+  },
+  {
+    "frame": 95,
+    "file": "frame-095.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      478,
+      709,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      478,
+      10,
+      34
+    ],
+    "coverage": 0.1454
+  },
+  {
+    "frame": 96,
+    "file": "frame-096.png",
+    "size": [
+      720,
+      720
+    ],
+    "bbox": [
+      36,
+      478,
+      709,
+      685
+    ],
+    "margins_LTRB": [
+      36,
+      478,
+      10,
+      34
+    ],
+    "coverage": 0.1451
+  }
+]

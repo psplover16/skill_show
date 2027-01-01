@@ -1,0 +1,72 @@
+{
+ "action": "skill",
+ "version": "v3-effect-no-yellow-ground",
+ "contact_frame": 10,
+ "ms": 105,
+ "atlas": "6144x384",
+ "effect_margins": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  [
+   130,
+   357,
+   139,
+   4
+  ],
+  [
+   116,
+   357,
+   58,
+   2
+  ],
+  [
+   35,
+   330,
+   32,
+   4
+  ],
+  [
+   31,
+   290,
+   28,
+   4
+  ],
+  [
+   29,
+   269,
+   26,
+   4
+  ],
+  [
+   27,
+   265,
+   26,
+   4
+  ],
+  [
+   27,
+   272,
+   26,
+   4
+  ],
+  [
+   27,
+   276,
+   26,
+   4
+  ],
+  [
+   27,
+   266,
+   26,
+   4
+  ]
+ ],
+ "saturated_yellow_px_frames10_16": 0,
+ "note": "九濤回饋: 保留煙塵石子, 移除黃色地面. v3 灰褐煙塵環/煙柱/碎石/隆起岩塊, 無裂紋地面盤/無黃色裂光/無中心黃閃; 本體保留未生新影片; v2 在 intermediate/unadopted-effect-v2-yellow-ground"
+}
