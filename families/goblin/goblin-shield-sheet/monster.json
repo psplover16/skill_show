@@ -85,6 +85,72 @@
         0.5,
         0.5
       ]
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 新增：抽f2/10/18/28/38/46/54/60/64/68/80/92，踉蹌捂胸、圓盾落下平躺、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。瑕疵：盾平躺偏在腳前、跪倒後號角不明顯、盾臂倒地段有綁帶狀紋路、末2格相同。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 新增跑步：週期21抽8格，100ms/格，未銳化。另有16格版move-a-16。瑕疵：盾後手被盾遮（符合原圖）。"
+    },
+    "move-a-16": {
+      "name": "move-a-16",
+      "atlas": "atlas-move-a-16-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 16格版（100ms/格共1.6秒，未銳化），與8格版並列保留。"
     }
   }
 }

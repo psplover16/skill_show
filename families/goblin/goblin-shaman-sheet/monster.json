@@ -105,6 +105,171 @@
         0.5,
         0.5
       ]
+    },
+    "death": {
+      "name": "death",
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 新增：抽f2/12/22/32/42/50/56/62/68/74/84/92，踉蹌捂胸、法杖傾倒、跪倒撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。瑕疵：俯臥後法杖斜躺在身體上方而非完全在身旁、號角被身體遮住不明顯、末2格相同。"
+    },
+    "death-grip": {
+      "name": "death-grip",
+      "atlas": "atlas-death-grip-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "phases": [
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death",
+        "death"
+      ],
+      "notes": "2027-01-01 重製：負責人指出法杖掉落不自然，改握住法杖死亡。抽f2/12/22/32/42/50/56/62/68/76/86/92，全程握杖、倚杖跪倒、撲倒後手仍握杖；未銳化。瑕疵：俯臥臉耳輪廓略糊、末段近乎相同。舊death保留對比。"
+    },
+    "skill-totem-cast": {
+      "name": "skill-totem-cast",
+      "atlas": "atlas-skill-totem-cast-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "phases": [
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem",
+        "skill-totem"
+      ],
+      "releaseFrame": 7,
+      "releaseTimeSec": 1.2,
+      "notes": "2027-01-01 由skill-totem拆分（不重新生影片）：只有薩滿施放動作，圖騰與召喚圈已移除；第4格手下召喚圈殘影少量。"
+    },
+    "totem-summon": {
+      "name": "totem-summon",
+      "atlas": "atlas-totem-summon-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "phases": [
+        "totem-summon",
+        "totem-summon",
+        "totem-summon",
+        "totem-summon",
+        "totem-summon",
+        "totem-summon",
+        "totem-summon",
+        "totem-summon"
+      ],
+      "align": "center",
+      "notes": "2027-01-01 由skill-totem拆分（不重新生影片）：只有圖騰從無到有，第1-3格空、第4格召喚圈、第5-6格綠焰浮現、第7-8格完整，置中基準374，與施放版同格同步。"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 新增跑步：週期22抽8格，100ms/格，未銳化。另有16格版move-a-16。瑕疵：法杖下端部分格接近腳邊像撐地。"
+    },
+    "move-a-16": {
+      "name": "move-a-16",
+      "atlas": "atlas-move-a-16-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.6,
+      "loop": true,
+      "phases": [
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a",
+        "move-a"
+      ],
+      "notes": "2027-01-01 16格版（100ms/格共1.6秒，未銳化），與8格版並列保留。"
+    },
+    "totem-idle": {
+      "name": "totem-idle",
+      "atlas": "atlas-totem-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "phases": [
+        "totem-idle",
+        "totem-idle",
+        "totem-idle",
+        "totem-idle",
+        "totem-idle",
+        "totem-idle",
+        "totem-idle",
+        "totem-idle"
+      ],
+      "align": "center",
+      "notes": "2027-01-01 圖騰靜態：生成影片抽週期24的8格，尺寸對標圖騰召喚版（約113x107），置中基準374，綠焰搖曳召喚圈脈動。"
+    },
+    "totem-death": {
+      "name": "totem-death",
+      "atlas": "atlas-totem-death-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.6,
+      "loop": false,
+      "phases": [
+        "totem-death",
+        "totem-death",
+        "totem-death",
+        "totem-death",
+        "totem-death",
+        "totem-death",
+        "totem-death",
+        "totem-death"
+      ],
+      "align": "center",
+      "notes": "2027-01-01 圖騰death：龜裂傾斜綠焰竄高後崩塌下沉，末格殘骸骷髏靜止，尺寸對標圖騰召喚版。"
     }
   },
   "subUnits": [
