@@ -190,8 +190,20 @@ def main():
             print("MISSING SRC", name)
             continue
         cols = spec["frames"] // 2
-        sheet = Image.open(src).convert("RGB").resize(
-            (cols * FRAME, 2 * FRAME), Image.LANCZOS)
+        sheet = Image.open(src).convert("RGB")
+        # 等比縮放：先洋紅補邊到 cols:2 比例，禁止非等比 resize（矮胖變形 bug）
+        target_ratio = cols / 2
+        if sheet.width / sheet.height < target_ratio:
+            pad_w = round(sheet.height * target_ratio)
+            padded = Image.new("RGB", (pad_w, sheet.height), (255, 0, 255))
+            padded.paste(sheet, ((pad_w - sheet.width) // 2, 0))
+            sheet = padded
+        elif sheet.width / sheet.height > target_ratio:
+            pad_h = round(sheet.width / target_ratio)
+            padded = Image.new("RGB", (sheet.width, pad_h), (255, 0, 255))
+            padded.paste(sheet, (0, (pad_h - sheet.height) // 2))
+            sheet = padded
+        sheet = sheet.resize((cols * FRAME, 2 * FRAME), Image.LANCZOS)
         raw[name] = frame_masks(chroma_key(sheet), cols)
     # one shared scale for all baseline (character) actions
     char = [n for n, s in meta["actions"].items()

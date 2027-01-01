@@ -1,143 +1,143 @@
 {
- "id": "mech-drone",
- "slug": "mech-drone",
- "name": "無人機",
- "family": "mech",
- "frameSize": 384,
- "points": "子單位",
- "tier": "子單位",
- "role": "母艦召喚子單位",
- "notes": "子單位（無人機母艦機召喚）。定妝：小型四旋翼無人機、鋼灰機身、青藍感應眼、底部小炮管、紅警示燈，側面朝右。普攻射擊（釋放格5）。體型小但圖集仍384格、builder共用縮放。",
- "actions": {
-  "idle": {
-   "atlas": "atlas-idle-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.4,
-   "loop": true,
-   "name": "靜態 懸浮",
-   "phases": [
-    "懸浮待機、旋翼轉動",
-    "微沉",
-    "紅警示燈亮、感應眼最亮",
-    "微升",
-    "感應眼轉暗",
-    "警示燈微光、機身微晃",
-    "收勢",
-    "回懸浮待機"
-   ]
-  },
-  "move": {
-   "atlas": "atlas-move-3072x384.png",
-   "frames": 8,
-   "durationSec": 0.96,
-   "loop": true,
-   "name": "移動 飛行",
-   "phases": [
-    "前傾飛行、旋翼加速",
-    "下沉前進",
-    "上升、氣流後揚",
-    "機頭最右傾",
-    "水平飛行",
-    "微沉",
-    "上升",
-    "回飛行姿勢"
-   ]
-  },
-  "attack": {
-   "atlas": "atlas-attack-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": false,
-   "name": "普攻 射擊",
-   "phases": [
-    "懸浮待機、炮管水平",
-    "機身微轉瞄準右方",
-    "炮管鎖定、感應眼亮",
-    "炮口聚能微光",
-    "釋放・子彈出膛炮口焰、機身後座",
-    "炮口煙散、機身回穩",
-    "炮管回水平",
-    "回懸浮待機"
-   ],
-   "releaseFrame": 5,
-   "releaseTimeSec": 0.7,
-   "projectile": {
-    "direction": "right",
-    "pivot": [
-     0.5,
-     0.5
-    ],
-    "spawn": [
-     300,
-     240
-    ]
-   }
-  },
-  "projectile-drone": {
-   "atlas": "atlas-projectile-drone-3072x384.png",
-   "frames": 8,
-   "durationSec": 0.8,
-   "loop": true,
-   "name": "投射物 無人機子彈",
-   "phases": [
-    "子彈尖朝右飛行",
-    "尾焰拖曳",
-    "飛行微旋",
-    "尾焰拉長",
-    "子彈續飛",
-    "尾焰收縮",
-    "飛行",
-    "子彈朝右"
-   ],
-   "align": "center"
-  },
-  "attack-combined": {
-   "atlas": "atlas-attack-combined-6144x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": false,
-   "name": "普攻合成預覽 射擊",
-   "phases": [
-    "懸浮待機",
-    "瞄準",
-    "鎖定",
-    "聚能",
-    "釋放子彈",
-    "子彈飛出",
-    "子彈續飛",
-    "收勢"
-   ],
-   "combined": {
-    "action": "attack",
-    "projectile": "projectile-drone",
-    "releaseFrame": 5,
-    "spawn": [
-     300,
-     240
-    ]
-   }
-  },
-  "death": {
-   "atlas": "atlas-death-4608x384.png",
-   "frames": 12,
-   "durationSec": 2.52,
-   "loop": false,
-   "name": "死亡",
-   "phases": [
-    "受擊、感應眼閃爍",
-    "旋翼停轉、黑煙冒起",
-    "機身傾斜下墜",
-    "翻滾墜落、火焰竄出",
-    "墜地彈跳、零件飛散",
-    "殘骸冒煙、炮管歪斜",
-    "燒焦殘骸、火勢減小",
-    "殘骸低伏餘煙",
-    "殘骸大半消散碎片左上飄",
-    "只剩輪廓與碎片",
-    "少量碎片",
-    "全空"
-   ],
-   "idleFirst": false
+  "id": "mech-drone",
+  "slug": "mech-drone",
+  "name": "無人機",
+  "family": "mech",
+  "frameSize": 384,
+  "points": "子單位",
+  "tier": "子單位",
+  "role": "母艦召喚子單位",
+  "notes": "子單位（無人機母艦機召喚）。定妝：小型四旋翼無人機、鋼灰機身、青藍感應眼、底部小炮管、紅警示燈，側面朝右。普攻射擊（釋放格5）。體型小但圖集仍384格、builder共用縮放。",
+  "actions": {
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "name": "靜態 懸浮",
+      "phases": [
+        "懸浮待機、旋翼轉動",
+        "微沉",
+        "紅警示燈亮、感應眼最亮",
+        "微升",
+        "感應眼轉暗",
+        "警示燈微光、機身微晃",
+        "收勢",
+        "回懸浮待機"
+      ]
+    },
+    "move": {
+      "atlas": "atlas-move-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.96,
+      "loop": true,
+      "name": "移動 飛行",
+      "phases": [
+        "前傾飛行、旋翼加速",
+        "下沉前進",
+        "上升、氣流後揚",
+        "機頭最右傾",
+        "水平飛行",
+        "微沉",
+        "上升",
+        "回飛行姿勢"
+      ]
+    },
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "name": "普攻 射擊",
+      "phases": [
+        "懸浮待機、炮管水平",
+        "機身微轉瞄準右方",
+        "炮管鎖定、感應眼亮",
+        "炮口聚能微光",
+        "釋放・子彈出膛炮口焰、機身後座",
+        "炮口煙散、機身回穩",
+        "炮管回水平",
+        "回懸浮待機"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7,
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "spawn": [
+          300,
+          240
+        ]
+      }
+    },
+    "projectile-drone": {
+      "atlas": "atlas-projectile-drone-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "name": "投射物 無人機子彈",
+      "phases": [
+        "子彈尖朝右飛行",
+        "尾焰拖曳",
+        "飛行微旋",
+        "尾焰拉長",
+        "子彈續飛",
+        "尾焰收縮",
+        "飛行",
+        "子彈朝右"
+      ],
+      "align": "center"
+    },
+    "attack-combined": {
+      "atlas": "atlas-attack-combined-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "name": "普攻合成預覽 射擊",
+      "phases": [
+        "懸浮待機",
+        "瞄準",
+        "鎖定",
+        "聚能",
+        "釋放子彈",
+        "子彈飛出",
+        "子彈續飛",
+        "收勢"
+      ],
+      "combined": {
+        "action": "attack",
+        "projectile": "projectile-drone",
+        "releaseFrame": 5,
+        "spawn": [
+          300,
+          240
+        ]
+      }
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "受擊、感應眼閃爍",
+        "旋翼停轉、黑煙冒起",
+        "機身傾斜下墜",
+        "翻滾墜落、火焰竄出",
+        "墜地彈跳、零件飛散",
+        "殘骸冒煙、炮管歪斜",
+        "燒焦殘骸、火勢減小",
+        "殘骸低伏餘煙",
+        "殘骸大半消散碎片左上飄",
+        "只剩輪廓與碎片",
+        "少量碎片",
+        "全空"
+      ],
+      "idleFirst": false
+    }
   }
- }
 }

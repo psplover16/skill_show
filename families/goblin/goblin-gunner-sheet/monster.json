@@ -106,7 +106,7 @@
     },
     "shoot-combined": {
       "name": "shoot-combined",
-      "atlas": "atlas-shoot-combined-6144x384.png",
+      "atlas": "atlas-shoot-combined-3072x384.png",
       "frames": 8,
       "durationSec": 1.4,
       "loop": false,

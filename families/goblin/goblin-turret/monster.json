@@ -72,6 +72,26 @@
         "只剩少量碎片",
         "全空"
       ]
+    },
+    "projectile-cannonball": {
+      "name": "投射物 炮彈",
+      "atlas": "atlas-projectile-cannonball-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.64,
+      "loop": true,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "attack-combined": {
+      "name": "攻擊合成預覽",
+      "atlas": "atlas-attack-combined-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.84,
+      "loop": false,
+      "releaseFrame": 4,
+      "releaseTimeSec": 0.315
     }
   }
 }
