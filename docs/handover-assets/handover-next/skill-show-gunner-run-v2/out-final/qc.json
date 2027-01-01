@@ -1,0 +1,172 @@
+{
+ "samples": [
+  37,
+  41,
+  45,
+  49,
+  53,
+  57,
+  61,
+  65
+ ],
+ "period": 32,
+ "scale": 0.43,
+ "offset": [
+  37,
+  85
+ ],
+ "durationMs": 100,
+ "sharpen": "UnsharpMask radius=2 percent=150 threshold=1 RGB only",
+ "adjacentDiffs": [
+  18.53,
+  14.05,
+  16.24,
+  17.52,
+  17.18,
+  13.31,
+  14.07
+ ],
+ "seamDiff": 17.72,
+ "seamRatioMax": 0.956,
+ "seamRatioMedian": 1.091,
+ "anchorStepMaxPx": 0.0,
+ "anchorNote": "fixed crop/scale/offset for all frames; body anchor identical placement",
+ "frames": [
+  {
+   "bbox": [
+    93,
+    120,
+    334,
+    374
+   ],
+   "w": 241,
+   "h": 254,
+   "marginL": 93,
+   "marginR": 50,
+   "marginT": 120,
+   "bottom": 374,
+   "cx": 213.5
+  },
+  {
+   "bbox": [
+    48,
+    106,
+    343,
+    373
+   ],
+   "w": 295,
+   "h": 267,
+   "marginL": 48,
+   "marginR": 41,
+   "marginT": 106,
+   "bottom": 373,
+   "cx": 195.5
+  },
+  {
+   "bbox": [
+    42,
+    112,
+    343,
+    371
+   ],
+   "w": 301,
+   "h": 259,
+   "marginL": 42,
+   "marginR": 41,
+   "marginT": 112,
+   "bottom": 371,
+   "cx": 192.5
+  },
+  {
+   "bbox": [
+    94,
+    117,
+    338,
+    370
+   ],
+   "w": 244,
+   "h": 253,
+   "marginL": 94,
+   "marginR": 46,
+   "marginT": 117,
+   "bottom": 370,
+   "cx": 216.0
+  },
+  {
+   "bbox": [
+    55,
+    104,
+    337,
+    362
+   ],
+   "w": 282,
+   "h": 258,
+   "marginL": 55,
+   "marginR": 47,
+   "marginT": 104,
+   "bottom": 362,
+   "cx": 196.0
+  },
+  {
+   "bbox": [
+    82,
+    118,
+    335,
+    374
+   ],
+   "w": 253,
+   "h": 256,
+   "marginL": 82,
+   "marginR": 49,
+   "marginT": 118,
+   "bottom": 374,
+   "cx": 208.5
+  },
+  {
+   "bbox": [
+    68,
+    109,
+    338,
+    370
+   ],
+   "w": 270,
+   "h": 261,
+   "marginL": 68,
+   "marginR": 46,
+   "marginT": 109,
+   "bottom": 370,
+   "cx": 203.0
+  },
+  {
+   "bbox": [
+    54,
+    105,
+    336,
+    365
+   ],
+   "w": 282,
+   "h": 260,
+   "marginL": 54,
+   "marginR": 48,
+   "marginT": 105,
+   "bottom": 365,
+   "cx": 195.0
+  }
+ ],
+ "hornPerFrame": [
+  "f37 腰前，喇叭口朝前上方，完整可見",
+  "f41 腰前，喇叭口朝上，完整可見",
+  "f45 腰前，喇叭口朝上，完整可見",
+  "f49 腰前，喇叭口朝前上方，完整可見",
+  "f53 腰前位置但大半被皮裙遮住，僅見小段",
+  "f57 腰前，喇叭口朝前，完整可見",
+  "f61 腰前但側轉變薄，喇叭口成窄環",
+  "f65 腰前但側轉變薄，喇叭口成窄環"
+ ],
+ "defects": [
+  "第5格號角大半被皮裙遮住",
+  "第7、8格號角側轉變薄",
+  "角色高253-267略小於idle 268-275",
+  "膚色略亮於idle"
+ ]
+}
