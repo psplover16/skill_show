@@ -29,7 +29,23 @@
       "durationSec": 1.12,
       "loop": false,
       "releaseFrame": 5,
-      "notes": "2027-01-01 普攻水球影片抽8格 scale0.40(杖端光球源圖貼頂縮小入格,本體高278較idle313小) 140ms/格 釋放格5 銳化v20 投射物待拆"
+      "notes": "2027-01-01 普攻水球影片抽8格 scale0.40(杖端光球源圖貼頂縮小入格,本體高278較idle313小) 140ms/格 釋放格5 銳化v20 投射物待拆",
+      "projectile": {
+        "atlas": "atlas-projectile-waterball-3072x384.png",
+        "frames": 8,
+        "bodyAtlas": "atlas-attack-body-3072x384.png",
+        "combinedAtlas": "atlas-attack-combined-3072x384.png",
+        "releaseFrame": 5,
+        "notes": "水球自普攻第5-6格擷取拆分三版"
+      }
+    },
+    "skill": {
+      "name": "skill",
+      "atlas": "atlas-skill-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-01 技能潮汐衝擊影片抽12格 scale0.468 140ms/格 銳化v20 水浪特效含本體未拆分"
     }
   },
   "selectedMove": {

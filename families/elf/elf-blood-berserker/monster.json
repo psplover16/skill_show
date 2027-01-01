@@ -21,6 +21,15 @@
       "durationSec": 0.8,
       "loop": true,
       "notes": "2027-01-01 跑步影片抽8格 scale0.45 100ms/格 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "notes": "2027-01-01 普攻雙斧下劈影片抽8格 scale0.451 140ms/格 接觸格5 銳化v20 瑕疵:第3格斧尖近上緣",
+      "contactFrame": 5
     }
   },
   "selectedMove": {

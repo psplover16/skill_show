@@ -37,6 +37,14 @@
       "loop": false,
       "contactFrame": 5,
       "notes": "2027-01-01 普攻彎刀斬擊影片抽8格 scale0.432 120ms/格 接觸格5紫色刀光 錨點max1.47px 銳化v20"
+    },
+    "skill": {
+      "name": "skill",
+      "atlas": "atlas-skill-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-01 技能召喚影豹影片抽12格 scale0.487 140ms/格 銳化v20 紫影霧豹影含本體"
     }
   },
   "slug": "elf-panther-tamer",

@@ -1,0 +1,32 @@
+{
+  "name": "影豹（召喚子單位）",
+  "displayName": "影豹",
+  "family": "elf",
+  "slug": "elf-shadow-panther",
+  "tier": "summon",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "notes": "2027-01-01 待機影片抽8格 scale0.491 175ms/格 銳化v20"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 scale0.46 100ms/格 銳化v20"
+    }
+  },
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
+}

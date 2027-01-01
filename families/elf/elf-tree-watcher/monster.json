@@ -37,6 +37,14 @@
       "loop": false,
       "contactFrame": 5,
       "notes": "2027-01-01 普攻枝臂砸地影片抽8格 scale0.456 140ms/格 接觸格5 銳化v20"
+    },
+    "skill": {
+      "name": "skill",
+      "atlas": "atlas-skill-4608x384.png",
+      "frames": 12,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-01 技能生命根鬚影片抽12格 scale0.463 140ms/格 銳化v20 特效含根鬚未拆分 瑕疵:第5-9格粉色光暈殘留、身體轉綠"
     }
   },
   "slug": "elf-tree-watcher",
