@@ -97,3 +97,9 @@
 - 中間產物/未採納/淘汰 take/重複副本/被取代舊圖集全部封存 `archive/liqiong-20270102/`（648 檔約 329MB，索引見該目錄 README）；專案架構見 `docs/專案架構.md`。
 - 展示頁五頁重建（血月5招/古樹8招/馴獸師5招/潮月12招/影豹4招，384 原尺寸全中文），`tools/verify-elf-high-20270102.py` 驗證通過。
 - 未完成：血月 death、馴獸師 death 未生成；吸血鬼高等 4 隻等麗瓊定攻擊距離/施法範圍；血月普攻/普攻2 命名待定；精靈高等尚未註冊 index/assets。
+
+## 2027-01-02 九濤交接大整理（Lin 接受檔案指示整合）
+- 九濤離開續做完整交接：血月 death 16格、馴獸師 death 短刀版16格、岩甲地龍全套（idle/move-a/attack前爪拍擊/skill地裂踐踏主版+備案/racial/death）經九濤確認，已整合 families/elf 與 families/dragon/dragon-rock-armor，展示頁更新（血月/馴獸師各6招、岩甲地龍10卡）。
+- 潮汐龍巫未完成：定妝A3選定+投射物預備版整合 families/dragon/dragon-tide-witch，六支動作0/6（影片額度耗盡）prompt已備待接手；舊A版未採納保留 archive。森語龍祭司、夜翼龍刺未開始；吸血鬼高等4隻等 Lin 決策。
+- 原檔/中間產物/不可取代素材包封存 archive/jiutao-20270102/（728檔約234MB），不刪除不裁減不破壞畫質。交付規範寫入 docs/交付規範.md，後續工程師照辦。
+- 驗證 tools/verify-jiutao-20270102.py 全過；未做真實瀏覽器點擊播放驗證。

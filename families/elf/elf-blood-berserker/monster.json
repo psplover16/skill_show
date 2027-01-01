@@ -54,6 +54,16 @@
       "loop": false,
       "status": "完成，待麗瓊最終確認",
       "notes": "2027-01-02 16格 105ms/格 scale0.48 來源無碰邊(最差L54/T22/R48/B22) 圖集邊距L/T/R>=46 基準370-374 錨點最大0.77px 瑕疵:站立高211px較idle小約30%、增益特效未與本體拆分"
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡（16格）",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "status": "完成，九濤確認OK（2027-01-02整合）",
+      "notes": "2027-01-02 九濤生成Take2 16格140ms/格 踉蹌捂胸→雙斧掉落留地不換手→向右倒地俯臥靜止不消散末格非空 來源96格最小邊距L36/T56/R12/B32無碰邊平切 scale0.49基準y=374 圖集邊距最小L27/R27 瑕疵:末段右斧多被頭/手臂遮住僅部分可辨識 Take1右緣碰邊未採納保留 原檔archive/jiutao-20270102/"
     }
   },
   "selectedMove": {
@@ -62,5 +72,5 @@
     "label": "移動A 跑步",
     "provisional": false
   },
-  "notes": "death 16格未生成（影片額度）；普攻/普攻2命名待定；原檔與中間產物見 archive/liqiong-20270102/"
+  "notes": "普攻/普攻2命名待定；技能待最終確認（麗瓊已離開，改Lin定）；原檔與中間產物見 archive/liqiong-20270102/ 與 archive/jiutao-20270102/"
 }

@@ -1,0 +1,113 @@
+{
+  "name": "龍族岩甲地龍",
+  "displayName": "岩甲地龍",
+  "family": "dragon",
+  "slug": "dragon-rock-armor",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "label": "靜態（8格）",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "notes": "2027-01-02 九濤全套 定妝A厚重岩甲+尾錘 175ms/格 九濤確認沒問題"
+    },
+    "move-a": {
+      "name": "move-a",
+      "label": "移動A（8格）",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "notes": "2027-01-02 140ms/格 九濤確認沒問題"
+    },
+    "attack": {
+      "name": "attack",
+      "label": "普攻 前爪拍擊（16格）",
+      "atlas": "atlas-attack-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.12,
+      "loop": false,
+      "contactFrame": 8,
+      "notes": "2027-01-02 take4貓科單爪拍擊加重版70ms/格接觸格8爪由上往下拍 九濤確認OK 舊斜揮take3/下踏take2未採納保留archive"
+    },
+    "skill": {
+      "name": "skill",
+      "label": "技能 地裂踐踏 選擇主版合成（16格）",
+      "atlas": "atlas-skill-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "contactFrame": 9,
+      "notes": "2027-01-02 主版take2下踏本體+震波特效煙塵石子無黃色地面105ms/格接觸格9 本體/特效拆分版skill-body/skill-effect 瑕疵:特效岩石程序切面感、本體比idle小約4-7%"
+    },
+    "skill-body": {
+      "name": "skill-body",
+      "label": "技能 地裂踐踏 本體（16格）",
+      "atlas": "atlas-skill-body-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "contactFrame": 9,
+      "notes": "主版拆分本體，遊戲用本體+特效"
+    },
+    "skill-effect": {
+      "name": "skill-effect",
+      "label": "技能 地裂踐踏 震波特效（16格）",
+      "atlas": "atlas-skill-effect-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "contactFrame": 9,
+      "notes": "主版拆分特效"
+    },
+    "skill-alt": {
+      "name": "skill-alt",
+      "label": "技能 地裂踐踏 備案合成（16格，保留）",
+      "atlas": "atlas-skill-alt-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "status": "備案保留，非主版",
+      "notes": "原v3保留；v4頭部抖動優化未採納，見archive"
+    },
+    "skill-alt-effect": {
+      "name": "skill-alt-effect",
+      "label": "技能 地裂踐踏 備案特效（16格，保留）",
+      "atlas": "atlas-skill-alt-effect-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "status": "備案保留",
+      "notes": "備案拆分特效"
+    },
+    "racial": {
+      "name": "racial",
+      "label": "種族技能 龍吼施放（16格）",
+      "atlas": "atlas-racial-6144x384.png",
+      "frames": 16,
+      "durationSec": 1.68,
+      "loop": false,
+      "notes": "2027-01-02 影片版龍吼105ms/格 九濤確認可接受 共用龍鱗/聲波特效沿用families/dragon/dragon-effects/不重做"
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡（16格）",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "notes": "2027-01-02 140ms/格 九濤確認沒問題 瑕疵:尾錘末段縮小"
+    }
+  },
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A",
+    "provisional": false
+  },
+  "notes": "2027-01-02 九濤全套完成經九濤確認，Lin指示整合。定妝A選定、B保留concept-b-preserved-1024.png.b64。已知瑕疵:多支本體比idle小約4-7%、skill特效岩石程序切面感、death尾錘末段縮小。原檔/未採納/中間產物 archive/jiutao-20270102/"
+}

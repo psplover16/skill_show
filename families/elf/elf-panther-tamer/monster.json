@@ -59,6 +59,16 @@
       "loop": false,
       "notes": "2027-01-01 技能召喚影豹影片抽12格 scale0.487 140ms/格 銳化v20 紫影霧豹影含本體",
       "label": "影豹馴獸師 主動技能 召喚影豹"
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡 短刀版（16格）",
+      "atlas": "atlas-death-6144x384.png",
+      "frames": 16,
+      "durationSec": 2.24,
+      "loop": false,
+      "status": "完成，九濤確認OK（2027-01-02整合，Lin定案短刀）",
+      "notes": "2027-01-02 九濤生成16格140ms/格 短刀掉落留地不換手→向右倒地靜止不消散 瑕疵:第10-12格披風上揚身體短暫騰空感、短刀圖集尺寸偏小但完整可見 原檔archive/jiutao-20270102/"
     }
   },
   "slug": "elf-panther-tamer",
@@ -70,5 +80,5 @@
     "label": "移動A 跑步",
     "provisional": false
   },
-  "notes": "武器不一致現況:普攻短鞭16格+短刀8格並存，idle/move/skill持短刀，全部保留現版；麗瓊傾向death/普攻改短刀統一，企劃定案前不改版、不生成death。原檔與中間產物見 archive/liqiong-20270102/"
+  "notes": "武器現況:普攻短鞭16格+短刀8格並存都是正式，idle/move/skill/death持短刀（Lin定案death短刀），全部保留現版。原檔與中間產物見 archive/liqiong-20270102/ 與 archive/jiutao-20270102/"
 }

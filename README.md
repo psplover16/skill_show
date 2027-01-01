@@ -33,6 +33,8 @@
 - `families/<family>/<monster-id>/` — 各家族原始交付（圖集、monster.json、對照圖與候選版本）
 - `docs/專案架構.md` — 專案架構與分類（遊戲用／原檔／中間產物，2027-01-02 麗瓊交付整理）
 - `archive/liqiong-20270102/` — 2027-01-02 麗瓊交付全部原檔與中間產物封存（不刪除，索引見該目錄 README）
+- `archive/jiutao-20270102/` — 2027-01-02 九濤交接全部原檔與中間產物封存（不刪除，索引見該目錄 README）
+- `docs/交付規範.md` — 交付規範（必讀）：source MP4／腳本／prompt／定妝輸入圖／metadata 決策紀錄／進度總覽必須一併交付
 - `tools/` — 圖集製作與檢查工具範本；單一家族展示頁用 `tools/build-<家族>-showcase.py` 產生（墮落精靈為範例，見 `docs/SDD_WORKFLOW.md`），不要自創版式或每次重作
 
 ## 規則摘要
