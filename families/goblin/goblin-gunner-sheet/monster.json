@@ -172,6 +172,24 @@
         "death"
       ],
       "notes": "2027-01-01 新增：抽f2/10/18/28/36/42/50/58/64/68/76/92，踉蹌捂胸、槍脫手落地、撲倒俯臥靜止；負責人定案哥布林跑步/death不要銳化，本圖未銳化。瑕疵：第6格槍已在地面右側（脫手跳變）、俯臥後號角被身體遮住不明顯、耳朵朝上呈三角。"
+    },
+    "move-wanjinyou-v2": {
+      "name": "萬金油版v2 (未選擇)",
+      "atlas": "atlas-move-wanjinyou-v2-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "phases": [
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2",
+        "move-wanjinyou-v2"
+      ],
+      "unselected": true
     }
   }
 }
