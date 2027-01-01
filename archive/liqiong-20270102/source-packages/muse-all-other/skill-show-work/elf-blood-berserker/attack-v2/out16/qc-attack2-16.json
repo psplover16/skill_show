@@ -1,0 +1,335 @@
+{
+ "samples": [
+  0,
+  10,
+  18,
+  26,
+  34,
+  40,
+  46,
+  50,
+  56,
+  62,
+  68,
+  74,
+  80,
+  86,
+  90,
+  95
+ ],
+ "scale": 0.6,
+ "crop": [
+  134,
+  30,
+  686,
+  610
+ ],
+ "baseline": 374,
+ "anchorSteps": [
+  0.06,
+  0.16,
+  0.21,
+  0.49,
+  0.04,
+  0.1,
+  0.09,
+  0.6,
+  0.2,
+  0.86,
+  0.54,
+  0.38,
+  0.2,
+  0.63,
+  0.06
+ ],
+ "frames": [
+  {
+   "src_frame": 0,
+   "final_shift_x": 9,
+   "bbox": [
+    70,
+    92,
+    267,
+    374
+   ],
+   "char_w": 197,
+   "char_h": 282,
+   "margin_l": 70,
+   "margin_t": 92,
+   "margin_r": 117,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.5
+  },
+  {
+   "src_frame": 10,
+   "final_shift_x": 2,
+   "bbox": [
+    61,
+    94,
+    289,
+    374
+   ],
+   "char_w": 228,
+   "char_h": 280,
+   "margin_l": 61,
+   "margin_t": 94,
+   "margin_r": 95,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.44
+  },
+  {
+   "src_frame": 18,
+   "final_shift_x": -14,
+   "bbox": [
+    44,
+    98,
+    326,
+    374
+   ],
+   "char_w": 282,
+   "char_h": 276,
+   "margin_l": 44,
+   "margin_t": 98,
+   "margin_r": 58,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.6
+  },
+  {
+   "src_frame": 26,
+   "final_shift_x": -9,
+   "bbox": [
+    53,
+    100,
+    319,
+    374
+   ],
+   "char_w": 266,
+   "char_h": 274,
+   "margin_l": 53,
+   "margin_t": 100,
+   "margin_r": 65,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.39
+  },
+  {
+   "src_frame": 34,
+   "final_shift_x": 1,
+   "bbox": [
+    48,
+    38,
+    291,
+    374
+   ],
+   "char_w": 243,
+   "char_h": 336,
+   "margin_l": 48,
+   "margin_t": 38,
+   "margin_r": 93,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.88
+  },
+  {
+   "src_frame": 40,
+   "final_shift_x": -2,
+   "bbox": [
+    33,
+    52,
+    293,
+    374
+   ],
+   "char_w": 260,
+   "char_h": 322,
+   "margin_l": 33,
+   "margin_t": 52,
+   "margin_r": 91,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.92
+  },
+  {
+   "src_frame": 46,
+   "final_shift_x": -14,
+   "bbox": [
+    19,
+    129,
+    336,
+    374
+   ],
+   "char_w": 317,
+   "char_h": 245,
+   "margin_l": 19,
+   "margin_t": 129,
+   "margin_r": 48,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.82
+  },
+  {
+   "src_frame": 50,
+   "final_shift_x": 0,
+   "bbox": [
+    38,
+    136,
+    326,
+    374
+   ],
+   "char_w": 288,
+   "char_h": 238,
+   "margin_l": 38,
+   "margin_t": 136,
+   "margin_r": 58,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.73
+  },
+  {
+   "src_frame": 56,
+   "final_shift_x": -5,
+   "bbox": [
+    47,
+    137,
+    322,
+    374
+   ],
+   "char_w": 275,
+   "char_h": 237,
+   "margin_l": 47,
+   "margin_t": 137,
+   "margin_r": 62,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.13
+  },
+  {
+   "src_frame": 62,
+   "final_shift_x": -4,
+   "bbox": [
+    59,
+    129,
+    316,
+    374
+   ],
+   "char_w": 257,
+   "char_h": 245,
+   "margin_l": 59,
+   "margin_t": 129,
+   "margin_r": 68,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 156.93
+  },
+  {
+   "src_frame": 68,
+   "final_shift_x": 0,
+   "bbox": [
+    65,
+    115,
+    300,
+    374
+   ],
+   "char_w": 235,
+   "char_h": 259,
+   "margin_l": 65,
+   "margin_t": 115,
+   "margin_r": 84,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.79
+  },
+  {
+   "src_frame": 74,
+   "final_shift_x": 0,
+   "bbox": [
+    68,
+    102,
+    282,
+    373
+   ],
+   "char_w": 214,
+   "char_h": 271,
+   "margin_l": 68,
+   "margin_t": 102,
+   "margin_r": 102,
+   "margin_b": 11,
+   "baseline_y": 373,
+   "anchor_x": 157.25
+  },
+  {
+   "src_frame": 80,
+   "final_shift_x": 3,
+   "bbox": [
+    74,
+    94,
+    271,
+    374
+   ],
+   "char_w": 197,
+   "char_h": 280,
+   "margin_l": 74,
+   "margin_t": 94,
+   "margin_r": 113,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.63
+  },
+  {
+   "src_frame": 86,
+   "final_shift_x": 8,
+   "bbox": [
+    77,
+    92,
+    266,
+    374
+   ],
+   "char_w": 189,
+   "char_h": 282,
+   "margin_l": 77,
+   "margin_t": 92,
+   "margin_r": 118,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.83
+  },
+  {
+   "src_frame": 90,
+   "final_shift_x": 9,
+   "bbox": [
+    75,
+    92,
+    265,
+    374
+   ],
+   "char_w": 190,
+   "char_h": 282,
+   "margin_l": 75,
+   "margin_t": 92,
+   "margin_r": 119,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.2
+  },
+  {
+   "src_frame": 95,
+   "final_shift_x": 9,
+   "bbox": [
+    71,
+    92,
+    267,
+    374
+   ],
+   "char_w": 196,
+   "char_h": 282,
+   "margin_l": 71,
+   "margin_t": 92,
+   "margin_r": 117,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 157.26
+  }
+ ]
+}

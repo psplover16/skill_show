@@ -1,0 +1,41 @@
+{
+  "name": "墮落精靈血月狂戰士",
+  "displayName": "血月狂戰士",
+  "family": "elf",
+  "slug": "elf-blood-berserker",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "notes": "2027-01-01 idle影片抽8格 scale0.45 175ms/格 銳化v20"
+    },
+    "move-a": {
+      "name": "move-a",
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "2027-01-01 跑步影片抽8格 scale0.45 100ms/格 銳化v20"
+    },
+    "attack": {
+      "name": "attack",
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "notes": "2027-01-01 普攻雙斧下劈重生影片抽8格 scale0.60 140ms/格 接觸格5 銳化v20 防裁切三關通過 瑕疵:第3格雙斧重疊略糊、站立高283較idle301小約6%",
+      "contactFrame": 5
+    }
+  },
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 跑步",
+    "provisional": false
+  }
+}

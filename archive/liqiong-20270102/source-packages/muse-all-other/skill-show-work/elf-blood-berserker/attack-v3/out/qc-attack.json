@@ -1,0 +1,175 @@
+{
+ "samples": [
+  0,
+  18,
+  30,
+  42,
+  60,
+  72,
+  84,
+  90
+ ],
+ "scale": 0.64,
+ "crop": [
+  106,
+  156,
+  652,
+  708
+ ],
+ "baseline": 374,
+ "anchorSteps": [
+  0.66,
+  0.89,
+  0.06,
+  0.44,
+  0.15,
+  0.02,
+  0.16
+ ],
+ "frames": [
+  {
+   "src_frame": 0,
+   "final_shift_x": 32,
+   "bbox": [
+    104,
+    147,
+    259,
+    371
+   ],
+   "char_w": 155,
+   "char_h": 224,
+   "margin_l": 104,
+   "margin_t": 147,
+   "margin_r": 125,
+   "margin_b": 13,
+   "baseline_y": 371,
+   "anchor_x": 171.74
+  },
+  {
+   "src_frame": 18,
+   "final_shift_x": 34,
+   "bbox": [
+    95,
+    151,
+    250,
+    370
+   ],
+   "char_w": 155,
+   "char_h": 219,
+   "margin_l": 95,
+   "margin_t": 151,
+   "margin_r": 134,
+   "margin_b": 14,
+   "baseline_y": 370,
+   "anchor_x": 172.4
+  },
+  {
+   "src_frame": 30,
+   "final_shift_x": 3,
+   "bbox": [
+    75,
+    152,
+    320,
+    370
+   ],
+   "char_w": 245,
+   "char_h": 218,
+   "margin_l": 75,
+   "margin_t": 152,
+   "margin_r": 64,
+   "margin_b": 14,
+   "baseline_y": 370,
+   "anchor_x": 171.51
+  },
+  {
+   "src_frame": 42,
+   "final_shift_x": 41,
+   "bbox": [
+    64,
+    33,
+    244,
+    370
+   ],
+   "char_w": 180,
+   "char_h": 337,
+   "margin_l": 64,
+   "margin_t": 33,
+   "margin_r": 140,
+   "margin_b": 14,
+   "baseline_y": 370,
+   "anchor_x": 171.45
+  },
+  {
+   "src_frame": 60,
+   "final_shift_x": -35,
+   "bbox": [
+    55,
+    182,
+    324,
+    374
+   ],
+   "char_w": 269,
+   "char_h": 192,
+   "margin_l": 55,
+   "margin_t": 182,
+   "margin_r": 60,
+   "margin_b": 10,
+   "baseline_y": 374,
+   "anchor_x": 171.89
+  },
+  {
+   "src_frame": 72,
+   "final_shift_x": -40,
+   "bbox": [
+    79,
+    195,
+    310,
+    370
+   ],
+   "char_w": 231,
+   "char_h": 175,
+   "margin_l": 79,
+   "margin_t": 195,
+   "margin_r": 74,
+   "margin_b": 14,
+   "baseline_y": 370,
+   "anchor_x": 172.04
+  },
+  {
+   "src_frame": 84,
+   "final_shift_x": 11,
+   "bbox": [
+    114,
+    152,
+    270,
+    370
+   ],
+   "char_w": 156,
+   "char_h": 218,
+   "margin_l": 114,
+   "margin_t": 152,
+   "margin_r": 114,
+   "margin_b": 14,
+   "baseline_y": 370,
+   "anchor_x": 172.02
+  },
+  {
+   "src_frame": 90,
+   "final_shift_x": 29,
+   "bbox": [
+    115,
+    147,
+    259,
+    371
+   ],
+   "char_w": 144,
+   "char_h": 224,
+   "margin_l": 115,
+   "margin_t": 147,
+   "margin_r": 125,
+   "margin_b": 13,
+   "baseline_y": 371,
+   "anchor_x": 171.86
+  }
+ ]
+}
