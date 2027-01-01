@@ -18,5 +18,5 @@
       "notes": "2027-01-02 程序預備版，正式attack拆本體/投射物/合成三版待接手生成"
     }
   },
-  "notes": "未完成（0/6）：定妝A3輕盈飄逸版選定（尾巴身體後方、法杖右手），input-a3-1024.png.b64；idle/move-a/attack/skill潮汐龍息/racial潮汐詠唱/death六支prompt與狀態檔已備在archive/jiutao-20270102/，影片近7天額度耗盡未生成，待Lin找人接手。舊A版idle/move-a/racial（尾巴繞前、龍吼）未採納保留archive，勿當正式版。racial規格:潮汐詠唱不龍吼，珠光第5格起亮第11格巔峰第12格起衰退第15格回原亮度，後製逐格定位珍珠產本體/珠光/合成三版。"
+  "notes": "未完成（0/6）：定妝A3輕盈飄逸版選定（尾巴身體後方、法杖右手），input-a3-1024.png.b64；idle/move-a/attack/skill潮汐龍息/racial潮汐詠唱/death六支prompt與狀態檔已備在archive/jiutao-20270102/，影片近7天額度耗盡未生成，待Lin找人接手。舊A版idle/move-a/racial（尾巴繞前、龍吼）未採納保留archive，勿當正式版。racial規格:潮汐詠唱不龍吼，珠光第5格起亮第11格巔峰第12格起衰退第15格回原亮度，後製逐格定位珍珠產本體/珠光/合成三版。潮汐龍巫A3 idle定案16格（atlas 6144x384，2027-01-02肥龜秘書同步，取代交付包README原寫8格）；move-a是否改16格待對方主人決定，不要自行推定，六支順序idle(16格)先行→move-a(格數待決定)→attack→skill→racial→death。"
 }

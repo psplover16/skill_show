@@ -100,6 +100,6 @@
 
 ## 2027-01-02 九濤交接大整理（Lin 接受檔案指示整合）
 - 九濤離開續做完整交接：血月 death 16格、馴獸師 death 短刀版16格、岩甲地龍全套（idle/move-a/attack前爪拍擊/skill地裂踐踏主版+備案/racial/death）經九濤確認，已整合 families/elf 與 families/dragon/dragon-rock-armor，展示頁更新（血月/馴獸師各6招、岩甲地龍10卡）。
-- 潮汐龍巫未完成：定妝A3選定+投射物預備版整合 families/dragon/dragon-tide-witch，六支動作0/6（影片額度耗盡）prompt已備待接手；舊A版未採納保留 archive。森語龍祭司、夜翼龍刺未開始；吸血鬼高等4隻等 Lin 決策。
+- 潮汐龍巫未完成：定妝A3選定+投射物預備版整合 families/dragon/dragon-tide-witch，六支動作0/6（影片額度耗盡）prompt已備待接手，順序idle(16格)先行→move-a(格數待決定)→attack→skill→racial→death；潮汐龍巫A3 idle定案16格（atlas 6144x384，2027-01-02肥龜秘書同步，取代交付包README原寫8格）；move-a是否改16格待對方主人決定，不要自行推定。舊A版未採納保留 archive。森語龍祭司、夜翼龍刺未開始；吸血鬼高等4隻等 Lin 決策。
 - 原檔/中間產物/不可取代素材包封存 archive/jiutao-20270102/（728檔約234MB），不刪除不裁減不破壞畫質。交付規範寫入 docs/交付規範.md，後續工程師照辦。
 - 驗證 tools/verify-jiutao-20270102.py 全過；未做真實瀏覽器點擊播放驗證。
