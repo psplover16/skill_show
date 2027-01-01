@@ -1,301 +1,301 @@
 {
- "id": "mech-drone-carrier",
- "slug": "mech-drone-carrier",
- "name": "無人機母艦機",
- "family": "mech",
- "frameSize": 384,
- "points": 6,
- "tier": "高等",
- "role": "召喚母艦／自衛炮塔",
- "notes": "高等（召喚母艦）。定妝：大型履帶母艦、鋼灰重裝甲車體、背部開放式機庫平台停一架小型無人機、車體前方青藍感應眼與紅警示燈、側面小型自衛炮塔（右側）、厚履帶、裝甲鉚釘青藍能量紋。普攻自衛炮射擊（釋放格5）；技能釋放無人機（機庫門開、兩架升空離艦）；種族過載觸發，過載版 idle/move-a/attack。子單位見 mech-drone。",
- "selectedMove": {
-  "atlas": "atlas-move-a-3072x384.png",
-  "key": "A",
-  "label": "移動A 履帶穩進",
-  "provisional": true,
-  "retainedCandidates": [
-   "A",
-   "B",
-   "C"
-  ]
- },
- "actions": {
-  "idle": {
-   "atlas": "atlas-idle-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.4,
-   "loop": true,
-   "name": "靜態",
-   "phases": [
-    "靜止待機、機庫停一架無人機、感應眼穩定",
-    "車體微沉、能量紋微亮",
-    "紅警示燈亮、感應眼最亮",
-    "微升回正",
-    "感應眼轉暗",
-    "警示燈微光、車體微震",
-    "收勢",
-    "回待機"
-   ]
-  },
-  "move-a": {
-   "atlas": "atlas-move-a-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": true,
-   "name": "移動A 履帶穩進（暫定定版）",
-   "phases": [
-    "履帶穩進、路輪轉動",
-    "車體微沉",
-    "回升、履帶塵後揚",
-    "車頭微右傾",
-    "水平穩進",
-    "微沉",
-    "回升",
-    "回穩進姿勢"
-   ]
-  },
-  "move-b": {
-   "atlas": "atlas-move-b-3072x384.png",
-   "frames": 8,
-   "durationSec": 0.88,
-   "loop": true,
-   "name": "移動B 履帶衝刺",
-   "phases": [
-    "前傾加速、履帶高速轉",
-    "深沉蓄勢",
-    "彈跳上升、塵爆後方",
-    "車頭最右傾、警示燈最亮",
-    "回彈履帶模糊",
-    "下沉",
-    "上升",
-    "回加速姿勢"
-   ]
-  },
-  "move-c": {
-   "atlas": "atlas-move-c-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.4,
-   "loop": true,
-   "name": "移動C 重型緩行掃描",
-   "phases": [
-    "車頭微抬緩行掃描",
-    "感應眼掃描右方",
-    "車體最高、履帶慢轉",
-    "車頭回水平",
-    "緩行、警示燈閃",
-    "微沉",
-    "回升",
-    "回緩行姿勢"
-   ]
-  },
-  "attack": {
-   "atlas": "atlas-attack-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": false,
-   "name": "普攻 自衛炮射擊",
-   "phases": [
-    "待機、炮塔水平",
-    "炮塔轉向右方瞄準",
-    "炮管微抬鎖定",
-    "炮口聚能微光",
-    "釋放・炮彈出膛炮口焰、車體後座",
-    "炮口煙散、炮塔後座",
-    "炮管回水平",
-    "回待機"
-   ],
-   "releaseFrame": 5,
-   "releaseTimeSec": 0.7,
-   "projectile": {
-    "direction": "right",
-    "pivot": [
-     0.5,
-     0.5
-    ],
-    "spawn": [
-     320,
-     190
+  "id": "mech-drone-carrier",
+  "slug": "mech-drone-carrier",
+  "name": "無人機母艦機",
+  "family": "mech",
+  "frameSize": 384,
+  "points": 6,
+  "tier": "高等",
+  "role": "召喚母艦／自衛炮塔",
+  "notes": "高等（召喚母艦）。定妝：大型履帶母艦、鋼灰重裝甲車體、背部開放式機庫平台停一架小型無人機、車體前方青藍感應眼與紅警示燈、側面小型自衛炮塔（右側）、厚履帶、裝甲鉚釘青藍能量紋。普攻自衛炮射擊（釋放格5）；技能釋放無人機（機庫門開、兩架升空離艦）；種族過載觸發，過載版 idle/move-a/attack。子單位見 mech-drone。 2027-01-01 放大修正：由原始src sheet(每格512、母艦寬約471)逐格裁切等比縮放重建至寬約300對標護盾/掘地，基準374置中，非放大舊圖集；合成預覽重新合成；投射物維持原尺寸。",
+  "selectedMove": {
+    "atlas": "atlas-move-a-3072x384.png",
+    "key": "A",
+    "label": "移動A 履帶穩進",
+    "provisional": true,
+    "retainedCandidates": [
+      "A",
+      "B",
+      "C"
     ]
-   }
   },
-  "projectile-shell": {
-   "atlas": "atlas-projectile-shell-3072x384.png",
-   "frames": 8,
-   "durationSec": 0.8,
-   "loop": true,
-   "name": "投射物 炮彈",
-   "phases": [
-    "炮彈尖朝右飛行",
-    "尾焰拖曳",
-    "飛行微旋",
-    "尾焰拉長",
-    "炮彈續飛",
-    "尾焰收縮",
-    "飛行",
-    "炮彈朝右"
-   ],
-   "align": "center"
-  },
-  "attack-combined": {
-   "atlas": "atlas-attack-combined-6144x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": false,
-   "name": "普攻合成預覽 自衛炮",
-   "phases": [
-    "待機",
-    "瞄準",
-    "鎖定",
-    "聚能",
-    "釋放炮彈",
-    "炮彈飛出",
-    "炮彈續飛",
-    "收勢"
-   ],
-   "combined": {
-    "action": "attack",
-    "projectile": "projectile-shell",
-    "releaseFrame": 5,
-    "spawn": [
-     320,
-     190
-    ]
-   }
-  },
-  "skill-launch": {
-   "atlas": "atlas-skill-launch-4608x384.png",
-   "frames": 12,
-   "durationSec": 2.4,
-   "loop": false,
-   "name": "技能 釋放無人機",
-   "phases": [
-    "待機、機庫停一架無人機",
-    "機庫側門開始開啟",
-    "機庫門全開、第二架無人機升起",
-    "兩架無人機旋翼加速",
-    "第一架升空離艦",
-    "第二架升空跟上",
-    "兩架在艦上方盤旋",
-    "兩架向右飛出",
-    "飛遠縮小",
-    "機庫門開始關閉",
-    "機庫門關閉、平台空",
-    "回待機、平台空"
-   ],
-   "releaseFrame": 5,
-   "releaseTimeSec": 1.0
-  },
-  "racial": {
-   "atlas": "atlas-racial-4608x384.png",
-   "frames": 12,
-   "durationSec": 2.4,
-   "loop": false,
-   "name": "種族 過載觸發",
-   "phases": [
-    "待機",
-    "核心眼驟亮、能量紋全亮",
-    "電弧竄遍車體、警示燈狂閃",
-    "車體震動、履帶火花",
-    "過載爆發青藍光環擴散",
-    "電弧最盛、炮塔充能",
-    "光環收縮、火花飛濺",
-    "能量紋保持高亮",
-    "電弧減弱",
-    "車體穩定過載態",
-    "警示燈規律閃爍",
-    "過載待機收勢"
-   ]
-  },
-  "idle-overload": {
-   "atlas": "atlas-idle-overload-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": true,
-   "name": "靜態（過載）",
-   "phases": [
-    "過載待機、能量紋高亮電弧",
-    "車體震動、火花",
-    "警示燈最亮、感應眼熾亮",
-    "微升電弧竄動",
-    "感應眼轉暗仍高亮",
-    "火花微光",
-    "收勢",
-    "回過載待機"
-   ],
-   "overload": true,
-   "idleFirst": false
-  },
-  "move-a-overload": {
-   "atlas": "atlas-move-a-overload-3072x384.png",
-   "frames": 8,
-   "durationSec": 0.96,
-   "loop": true,
-   "name": "移動A 履帶穩進（過載）",
-   "phases": [
-    "過載履帶穩進、電弧竄動",
-    "車體微沉火花",
-    "回升、履帶塵與火花後揚",
-    "車頭微右傾",
-    "水平穩進能量紋高亮",
-    "微沉",
-    "回升",
-    "回過載穩進姿勢"
-   ],
-   "overload": true
-  },
-  "attack-overload": {
-   "atlas": "atlas-attack-overload-3072x384.png",
-   "frames": 8,
-   "durationSec": 1.12,
-   "loop": false,
-   "name": "普攻 自衛炮射擊（過載）",
-   "phases": [
-    "過載待機、炮塔水平電弧",
-    "炮塔轉向右方瞄準充能",
-    "炮管微抬鎖定、炮口聚能",
-    "炮口青藍聚能最盛",
-    "釋放・強化炮彈出膛大炮口焰、車體後座",
-    "炮口煙與電弧散、炮塔後座",
-    "炮管回水平",
-    "回過載待機"
-   ],
-   "overload": true,
-   "idleFirst": false,
-   "releaseFrame": 5,
-   "releaseTimeSec": 0.7,
-   "projectile": {
-    "direction": "right",
-    "pivot": [
-     0.5,
-     0.5
-    ],
-    "spawn": [
-     320,
-     190
-    ]
-   }
-  },
-  "death": {
-   "atlas": "atlas-death-4608x384.png",
-   "frames": 12,
-   "durationSec": 2.52,
-   "loop": false,
-   "name": "死亡",
-   "phases": [
-    "受擊、感應眼閃爍",
-    "履帶斷裂、黑煙冒起",
-    "車體傾斜、機庫無人機墜落",
-    "機庫塌陷、炮塔歪斜",
-    "車體下沉、火焰竄出",
-    "裝甲開裂、濃煙",
-    "殘骸低伏、火勢減小",
-    "燒焦殘骸、餘煙",
-    "殘骸大半消散碎片左上飄",
-    "只剩輪廓與碎片",
-    "少量碎片",
-    "全空"
-   ],
-   "idleFirst": false
+  "actions": {
+    "idle": {
+      "atlas": "atlas-idle-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "name": "靜態",
+      "phases": [
+        "靜止待機、機庫停一架無人機、感應眼穩定",
+        "車體微沉、能量紋微亮",
+        "紅警示燈亮、感應眼最亮",
+        "微升回正",
+        "感應眼轉暗",
+        "警示燈微光、車體微震",
+        "收勢",
+        "回待機"
+      ]
+    },
+    "move-a": {
+      "atlas": "atlas-move-a-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "name": "移動A 履帶穩進（暫定定版）",
+      "phases": [
+        "履帶穩進、路輪轉動",
+        "車體微沉",
+        "回升、履帶塵後揚",
+        "車頭微右傾",
+        "水平穩進",
+        "微沉",
+        "回升",
+        "回穩進姿勢"
+      ]
+    },
+    "move-b": {
+      "atlas": "atlas-move-b-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.88,
+      "loop": true,
+      "name": "移動B 履帶衝刺",
+      "phases": [
+        "前傾加速、履帶高速轉",
+        "深沉蓄勢",
+        "彈跳上升、塵爆後方",
+        "車頭最右傾、警示燈最亮",
+        "回彈履帶模糊",
+        "下沉",
+        "上升",
+        "回加速姿勢"
+      ]
+    },
+    "move-c": {
+      "atlas": "atlas-move-c-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.4,
+      "loop": true,
+      "name": "移動C 重型緩行掃描",
+      "phases": [
+        "車頭微抬緩行掃描",
+        "感應眼掃描右方",
+        "車體最高、履帶慢轉",
+        "車頭回水平",
+        "緩行、警示燈閃",
+        "微沉",
+        "回升",
+        "回緩行姿勢"
+      ]
+    },
+    "attack": {
+      "atlas": "atlas-attack-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "name": "普攻 自衛炮射擊",
+      "phases": [
+        "待機、炮塔水平",
+        "炮塔轉向右方瞄準",
+        "炮管微抬鎖定",
+        "炮口聚能微光",
+        "釋放・炮彈出膛炮口焰、車體後座",
+        "炮口煙散、炮塔後座",
+        "炮管回水平",
+        "回待機"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7,
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "spawn": [
+          330,
+          250
+        ]
+      }
+    },
+    "projectile-shell": {
+      "atlas": "atlas-projectile-shell-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.8,
+      "loop": true,
+      "name": "投射物 炮彈",
+      "phases": [
+        "炮彈尖朝右飛行",
+        "尾焰拖曳",
+        "飛行微旋",
+        "尾焰拉長",
+        "炮彈續飛",
+        "尾焰收縮",
+        "飛行",
+        "炮彈朝右"
+      ],
+      "align": "center"
+    },
+    "attack-combined": {
+      "atlas": "atlas-attack-combined-6144x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "name": "普攻合成預覽 自衛炮",
+      "phases": [
+        "待機",
+        "瞄準",
+        "鎖定",
+        "聚能",
+        "釋放炮彈",
+        "炮彈飛出",
+        "炮彈續飛",
+        "收勢"
+      ],
+      "combined": {
+        "action": "attack",
+        "projectile": "projectile-shell",
+        "releaseFrame": 5,
+        "spawn": [
+          520,
+          250
+        ]
+      }
+    },
+    "skill-launch": {
+      "atlas": "atlas-skill-launch-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "name": "技能 釋放無人機",
+      "phases": [
+        "待機、機庫停一架無人機",
+        "機庫側門開始開啟",
+        "機庫門全開、第二架無人機升起",
+        "兩架無人機旋翼加速",
+        "第一架升空離艦",
+        "第二架升空跟上",
+        "兩架在艦上方盤旋",
+        "兩架向右飛出",
+        "飛遠縮小",
+        "機庫門開始關閉",
+        "機庫門關閉、平台空",
+        "回待機、平台空"
+      ],
+      "releaseFrame": 5,
+      "releaseTimeSec": 1.0
+    },
+    "racial": {
+      "atlas": "atlas-racial-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.4,
+      "loop": false,
+      "name": "種族 過載觸發",
+      "phases": [
+        "待機",
+        "核心眼驟亮、能量紋全亮",
+        "電弧竄遍車體、警示燈狂閃",
+        "車體震動、履帶火花",
+        "過載爆發青藍光環擴散",
+        "電弧最盛、炮塔充能",
+        "光環收縮、火花飛濺",
+        "能量紋保持高亮",
+        "電弧減弱",
+        "車體穩定過載態",
+        "警示燈規律閃爍",
+        "過載待機收勢"
+      ]
+    },
+    "idle-overload": {
+      "atlas": "atlas-idle-overload-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": true,
+      "name": "靜態（過載）",
+      "phases": [
+        "過載待機、能量紋高亮電弧",
+        "車體震動、火花",
+        "警示燈最亮、感應眼熾亮",
+        "微升電弧竄動",
+        "感應眼轉暗仍高亮",
+        "火花微光",
+        "收勢",
+        "回過載待機"
+      ],
+      "overload": true,
+      "idleFirst": false
+    },
+    "move-a-overload": {
+      "atlas": "atlas-move-a-overload-3072x384.png",
+      "frames": 8,
+      "durationSec": 0.96,
+      "loop": true,
+      "name": "移動A 履帶穩進（過載）",
+      "phases": [
+        "過載履帶穩進、電弧竄動",
+        "車體微沉火花",
+        "回升、履帶塵與火花後揚",
+        "車頭微右傾",
+        "水平穩進能量紋高亮",
+        "微沉",
+        "回升",
+        "回過載穩進姿勢"
+      ],
+      "overload": true
+    },
+    "attack-overload": {
+      "atlas": "atlas-attack-overload-3072x384.png",
+      "frames": 8,
+      "durationSec": 1.12,
+      "loop": false,
+      "name": "普攻 自衛炮射擊（過載）",
+      "phases": [
+        "過載待機、炮塔水平電弧",
+        "炮塔轉向右方瞄準充能",
+        "炮管微抬鎖定、炮口聚能",
+        "炮口青藍聚能最盛",
+        "釋放・強化炮彈出膛大炮口焰、車體後座",
+        "炮口煙與電弧散、炮塔後座",
+        "炮管回水平",
+        "回過載待機"
+      ],
+      "overload": true,
+      "idleFirst": false,
+      "releaseFrame": 5,
+      "releaseTimeSec": 0.7,
+      "projectile": {
+        "direction": "right",
+        "pivot": [
+          0.5,
+          0.5
+        ],
+        "spawn": [
+          330,
+          250
+        ]
+      }
+    },
+    "death": {
+      "atlas": "atlas-death-4608x384.png",
+      "frames": 12,
+      "durationSec": 2.52,
+      "loop": false,
+      "name": "死亡",
+      "phases": [
+        "受擊、感應眼閃爍",
+        "履帶斷裂、黑煙冒起",
+        "車體傾斜、機庫無人機墜落",
+        "機庫塌陷、炮塔歪斜",
+        "車體下沉、火焰竄出",
+        "裝甲開裂、濃煙",
+        "殘骸低伏、火勢減小",
+        "燒焦殘骸、餘煙",
+        "殘骸大半消散碎片左上飄",
+        "只剩輪廓與碎片",
+        "少量碎片",
+        "全空"
+      ],
+      "idleFirst": false
+    }
   }
- }
 }
