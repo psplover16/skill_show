@@ -1,0 +1,85 @@
+{
+ "method": "bright-green/cyan glow + disconnected particles = effect; rest = body; composite = original atlas unchanged",
+ "frames": [
+  {
+   "frame": 1,
+   "effect_px": 510,
+   "body_px": 11836
+  },
+  {
+   "frame": 2,
+   "effect_px": 541,
+   "body_px": 12086
+  },
+  {
+   "frame": 3,
+   "effect_px": 503,
+   "body_px": 12727
+  },
+  {
+   "frame": 4,
+   "effect_px": 2643,
+   "body_px": 13071
+  },
+  {
+   "frame": 5,
+   "effect_px": 5717,
+   "body_px": 14669
+  },
+  {
+   "frame": 6,
+   "effect_px": 9164,
+   "body_px": 16416
+  },
+  {
+   "frame": 7,
+   "effect_px": 12094,
+   "body_px": 16181
+  },
+  {
+   "frame": 8,
+   "effect_px": 12757,
+   "body_px": 12523
+  },
+  {
+   "frame": 9,
+   "effect_px": 6121,
+   "body_px": 13971
+  },
+  {
+   "frame": 10,
+   "effect_px": 2156,
+   "body_px": 12489
+  },
+  {
+   "frame": 11,
+   "effect_px": 1233,
+   "body_px": 12010
+  },
+  {
+   "frame": 12,
+   "effect_px": 955,
+   "body_px": 12126
+  },
+  {
+   "frame": 13,
+   "effect_px": 783,
+   "body_px": 11986
+  },
+  {
+   "frame": 14,
+   "effect_px": 628,
+   "body_px": 11723
+  },
+  {
+   "frame": 15,
+   "effect_px": 588,
+   "body_px": 11737
+  },
+  {
+   "frame": 16,
+   "effect_px": 477,
+   "body_px": 11858
+  }
+ ]
+}
