@@ -1,0 +1,306 @@
+[
+  {
+    "frame": 1,
+    "source": "上傳影片3(84)",
+    "source_frame": 6,
+    "scale": 0.6415,
+    "removed_arc_px": 22,
+    "cell_bbox": [
+      121,
+      59,
+      293,
+      367
+    ],
+    "margins": {
+      "left": 121,
+      "top": 59,
+      "right": 90,
+      "bottom": 16
+    }
+  },
+  {
+    "frame": 2,
+    "source": "上傳影片3(84)",
+    "source_frame": 15,
+    "scale": 0.6415,
+    "removed_arc_px": 24,
+    "cell_bbox": [
+      102,
+      68,
+      305,
+      367
+    ],
+    "margins": {
+      "left": 102,
+      "top": 68,
+      "right": 78,
+      "bottom": 16
+    }
+  },
+  {
+    "frame": 3,
+    "source": "上傳影片3(84)",
+    "source_frame": 21,
+    "scale": 0.6415,
+    "removed_arc_px": 4,
+    "cell_bbox": [
+      98,
+      90,
+      306,
+      369
+    ],
+    "margins": {
+      "left": 98,
+      "top": 90,
+      "right": 77,
+      "bottom": 14
+    }
+  },
+  {
+    "frame": 4,
+    "source": "上傳影片3(84)",
+    "source_frame": 26,
+    "scale": 0.6415,
+    "removed_arc_px": 6,
+    "cell_bbox": [
+      110,
+      97,
+      313,
+      372
+    ],
+    "margins": {
+      "left": 110,
+      "top": 97,
+      "right": 70,
+      "bottom": 11
+    }
+  },
+  {
+    "frame": 5,
+    "source": "上傳影片3(84)",
+    "source_frame": 30,
+    "scale": 0.6415,
+    "removed_arc_px": 6,
+    "cell_bbox": [
+      114,
+      65,
+      314,
+      373
+    ],
+    "margins": {
+      "left": 114,
+      "top": 65,
+      "right": 69,
+      "bottom": 10
+    }
+  },
+  {
+    "frame": 6,
+    "source": "上傳影片3(84)",
+    "source_frame": 34,
+    "scale": 0.6415,
+    "removed_arc_px": 9,
+    "cell_bbox": [
+      101,
+      47,
+      296,
+      373
+    ],
+    "margins": {
+      "left": 101,
+      "top": 47,
+      "right": 87,
+      "bottom": 10
+    }
+  },
+  {
+    "frame": 7,
+    "source": "上傳影片3(84)",
+    "source_frame": 38,
+    "scale": 0.6415,
+    "removed_arc_px": 0,
+    "cell_bbox": [
+      79,
+      98,
+      296,
+      373
+    ],
+    "margins": {
+      "left": 79,
+      "top": 98,
+      "right": 87,
+      "bottom": 10
+    }
+  },
+  {
+    "frame": 8,
+    "source": "上傳影片3(84)",
+    "source_frame": 46,
+    "scale": 0.6415,
+    "removed_arc_px": 12,
+    "cell_bbox": [
+      57,
+      102,
+      297,
+      373
+    ],
+    "margins": {
+      "left": 57,
+      "top": 102,
+      "right": 86,
+      "bottom": 10
+    }
+  },
+  {
+    "frame": 9,
+    "source": "上傳影片4(2b)",
+    "source_frame": 21,
+    "scale": 0.6535,
+    "removed_arc_px": 4,
+    "cell_bbox": [
+      101,
+      59,
+      334,
+      368
+    ],
+    "margins": {
+      "left": 101,
+      "top": 59,
+      "right": 49,
+      "bottom": 15
+    }
+  },
+  {
+    "frame": 10,
+    "source": "上傳影片4(2b)",
+    "source_frame": 24,
+    "scale": 0.6535,
+    "removed_arc_px": 8,
+    "cell_bbox": [
+      96,
+      51,
+      337,
+      368
+    ],
+    "margins": {
+      "left": 96,
+      "top": 51,
+      "right": 46,
+      "bottom": 15
+    }
+  },
+  {
+    "frame": 11,
+    "source": "上傳影片4(2b)",
+    "source_frame": 27,
+    "scale": 0.6535,
+    "removed_arc_px": 8,
+    "cell_bbox": [
+      93,
+      45,
+      338,
+      368
+    ],
+    "margins": {
+      "left": 93,
+      "top": 45,
+      "right": 45,
+      "bottom": 15
+    }
+  },
+  {
+    "frame": 12,
+    "source": "上傳影片4(2b)",
+    "source_frame": 30,
+    "scale": 0.6535,
+    "removed_arc_px": 1,
+    "cell_bbox": [
+      95,
+      56,
+      347,
+      367
+    ],
+    "margins": {
+      "left": 95,
+      "top": 56,
+      "right": 36,
+      "bottom": 16
+    }
+  },
+  {
+    "frame": 13,
+    "source": "上傳影片4(2b)",
+    "source_frame": 36,
+    "scale": 0.6535,
+    "removed_arc_px": 14,
+    "cell_bbox": [
+      105,
+      56,
+      359,
+      367
+    ],
+    "margins": {
+      "left": 105,
+      "top": 56,
+      "right": 24,
+      "bottom": 16
+    }
+  },
+  {
+    "frame": 14,
+    "source": "上傳影片4(2b)",
+    "source_frame": 42,
+    "scale": 0.6535,
+    "removed_arc_px": 5,
+    "cell_bbox": [
+      111,
+      55,
+      326,
+      368
+    ],
+    "margins": {
+      "left": 111,
+      "top": 55,
+      "right": 57,
+      "bottom": 15
+    }
+  },
+  {
+    "frame": 15,
+    "source": "上傳影片4(2b)",
+    "source_frame": 48,
+    "scale": 0.6535,
+    "removed_arc_px": 1,
+    "cell_bbox": [
+      111,
+      55,
+      314,
+      368
+    ],
+    "margins": {
+      "left": 111,
+      "top": 55,
+      "right": 69,
+      "bottom": 15
+    }
+  },
+  {
+    "frame": 16,
+    "source": "上傳影片4(2b)",
+    "source_frame": 57,
+    "scale": 0.6535,
+    "removed_arc_px": 12,
+    "cell_bbox": [
+      102,
+      55,
+      304,
+      368
+    ],
+    "margins": {
+      "left": 102,
+      "top": 55,
+      "right": 79,
+      "bottom": 15
+    }
+  }
+]
