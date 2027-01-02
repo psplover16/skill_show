@@ -1,0 +1,22 @@
+# 岩翼龍刺「龍嘯」關鍵格 prompts (Phase 1: F01/F04/F07/F10/F16)
+Route: Muse own image tool (media.generate_image) as painter, authorized by 人勳; Codex not signed in, no ChatGPT account. HD finish, 精緻手遊畫風. ASF generate2dsprite key drawings by image model without a clip; no video.
+Reference attached in every call: reference-master.png (定妝定版, converted from webp; original webp kept).
+Note on spec discrepancy: md 動作分段格號 vs 逐格動作句節奏略有位移 (e.g. segment F07-F10 = roar full, but per-frame F10 = weakening; segment F11-F13 weakening). Per parent instruction: follow 逐格動作句 until Lin corrects. Recorded here.
+
+## Shared prompt body (md 共用主體 + ASF prompt-rules framing/style, verbatim as sent except {ACTION})
+Create exactly ONE square image. Premium HD 2D game art, polished refined mobile-game art style (精緻手遊畫風): clean high-resolution hand-painted sprite illustration, crisp sharp edges, clean dark outline, rich but controlled colours, cel shading with soft highlights, fine readable detail, no blur, no photo-realism, no 3D render look. The attached image is the identity reference: this exact rock-winged dragon assassin girl, copy her exact outfit, dark brown rock armour, curved dragon horns, long dark braided ponytail, dragon wing on her back, rock claw gauntlets on both hands, scaly dragon legs with clawed feet, and long tail exactly. Single character, side view clearly FACING RIGHT: her face, gaze and chest turn toward the RIGHT edge, forward is RIGHT, her back and tail toward the LEFT. Full body in frame with generous empty margin on every side, nothing touching or crossing the edges, top of horns about 10 percent below top edge, feet about 8 percent above bottom edge, same character size and foot baseline as a standing idle sprite. Clean silhouette, no weapon in hands (only her rock claw gauntlets), no sound wave effects, no white slash effects, no text, no letters, no numbers, no logo, no watermark, no UI, no border, no frame, no grid. Tail red lines, very important: one long tail from her lower back, gradually tapering smoothly all the way to a pointed tip (never blunt-cut, never one segment suddenly thin), two-tone: dark brown upper/back side with ONE row of small spikes along the top edge shrinking gradually toward the tip, light tan underside, the whole tail one smooth continuous curve, fully inside frame, not cut off. Whole figure solid fully opaque pixels, no transparency, no glow, no aura. Background: solid flat pure magenta #FF00FF everywhere outside the character, no shadow, no ground, no gradient. Action: {ACTION}. Consistent character size and foot baseline across all frames.
+
+## Per-frame action sentences (md 逐格動作句 verbatim)
+- F01: standing ready, slight inhale, arms relaxed, tail hanging with gentle curl
+- F04: head thrown back, mouth wide open charging the roar, tail extended smooth
+- F07: full roar peak, head thrust right, arms spread wide, tail fully extended smooth curve
+- F10: roar weakening, mouth closing halfway, tail gradually curling back (small change from F09)
+- F16: idle stance matching F01 for loop, tail hanging gentle curl
+
+## Amendments actually sent (F04/F07/F10/F16)
+Shared body plus: "dragon wing folded small against her back exactly as in the reference (not spread large)"; F04 braid hanging down back, chest expanded/chin lifted/mouth wide open; F07 body leaning right, feet same baseline, mouth wide open roaring right, both claw arms spread wide; F10 tail still mostly extended LEFT, tip beginning to curl downward/inward, head slightly lower, mouth half open, arms beginning to lower; F16 mouth closed calm idle, arms relaxed. (F01 take1 sent without the folded-wing amendment; fixed by edit below.)
+
+## Edit prompts (verbatim substance)
+- F01 take2 edit: reproduce FIRST image (F01 take1) exactly; ONLY CHANGE fold dragon wing small/flat against back as in SECOND image (reference-master) instead of spread wide, braid hang down back instead of flying sideways, fill vacated area solid #FF00FF.
+- F10 take2 edit: reproduce F10 take1 exactly; ONLY CHANGE repaint tail: remove tight spiral snail curl, tail mostly extended LEFT at hip height gradually curling back, tip slightly down/inward, no spiral, gradual taper to point, two-tone, one row spikes shrinking to tip, tan underside.
+- F10 take3 edit: reproduce F10 take2 exactly; ONLY CHANGE remove small tight spiral hook at tail tip, simple pointed tip curving slightly downward, no spiral/hook/suddenly thin segment, two-tone/spikes/tan underside to tip.
