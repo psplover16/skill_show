@@ -1,0 +1,16 @@
+f01 media-generation-coral-guardian-racial-effect-f-0-81920958-a74d-482f-9d1d-2717fcc230d1.png
+f02 media-generation-coral-guardian-racial-effect-f-0-fe1135de-b305-4f67-8146-035e17d66e97.png
+f03 media-generation-coral-guardian-racial-effect-f-0-6326fe50-31a4-433d-bbb7-bcf9d5bc6e3d.png
+f04 media-generation-coral-guardian-racial-effect-f-0-516b5973-ce1f-41a7-81af-133a42a12dae.png
+f05 media-generation-coral-guardian-racial-effect-f-0-d4cd5e31-0b2c-4c9d-a3d5-9049da7e3b6f.png
+f06 media-generation-coral-guardian-racial-effect-f-0-bc5acf88-81df-4f9a-ae83-1c9f460f6f01.png
+f07 media-generation-coral-guardian-racial-effect-f-0-c4e8632c-75e1-4418-a8ed-b71636f59b38.png
+f08 media-generation-coral-guardian-racial-effect-f-0-c43dc178-6254-4ae5-af64-9820fa8041ca.png
+f09 media-generation-coral-guardian-racial-effect-f-0-fcfddcc3-9323-4046-b68e-4734afbe85ac.png
+f10 media-generation-coral-guardian-racial-effect-f-0-e4015a51-19be-4ba8-ac31-2150f004e59c.png
+f11 media-generation-coral-guardian-racial-effect-f-0-9444e3ea-3475-4c83-8453-08b7fa21f422.png
+f12 media-generation-coral-guardian-racial-effect-f-0-fa63b707-5088-4bf2-abc1-d5209a4883df.png
+f13 media-generation-coral-guardian-racial-effect-f-0-b2a81018-f23e-4f3d-9f4f-44c70720ae73.png
+f14 media-generation-coral-guardian-racial-effect-f-0-d5ce4ea0-0cbd-4b48-80b4-a35352a91717.png
+f15 media-generation-coral-guardian-racial-effect-f-0-b0d6b142-7f76-45cd-80a3-0888e865be87.png
+f16 media-generation-coral-guardian-racial-effect-f-0-a7b294f9-cc94-4a8a-8eb0-021434b76534.png
