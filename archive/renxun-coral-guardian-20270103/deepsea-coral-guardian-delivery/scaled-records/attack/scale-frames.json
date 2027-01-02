@@ -1,0 +1,1154 @@
+{
+  "schema": "generate2dsprite.scale_frames.v1",
+  "scale": 0.212,
+  "scale_from": "53/250",
+  "target_body_px": null,
+  "resampler": "lanczos",
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor_px": [
+    192,
+    374
+  ],
+  "padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "base_canvas": [
+    384,
+    384
+  ],
+  "base_anchor_px": [
+    192,
+    374
+  ],
+  "needed_padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "margin": null,
+  "anchor_mode": "bbox",
+  "source_anchor": [
+    819.0,
+    1519.0
+  ],
+  "reference_frame": 0,
+  "root_lock": "none",
+  "lock": [
+    "feet",
+    "x"
+  ],
+  "row_baseline": false,
+  "shift_quantum": 1,
+  "alpha_threshold": 16,
+  "frames_per_row": 16,
+  "torso": {
+    "colors": [],
+    "band": [
+      0.4,
+      0.6
+    ],
+    "method": "trunk"
+  },
+  "frames": [
+    {
+      "source": {
+        "path": "../../keyed/attack/f01.png",
+        "sha256": "3cd61796e8ff67a753879a412385802328425f63c8a8cd80b5d344ae66b8d0b0",
+        "bytes": 1492905
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f01.png",
+        "sha256": "83368c7ae5bd2cb6f17537ecd13d33dd7070a70a020439e7f6cb26779c9161a5",
+        "bytes": 103006
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        83,
+        73,
+        301,
+        374
+      ],
+      "turn_slide_px": 7.632,
+      "turn_slide_output_px": 7.0,
+      "measure": {
+        "bbox": [
+          307,
+          103,
+          1331,
+          1519
+        ],
+        "ground": 1519,
+        "body_height": 1416,
+        "stance_x": 801.0,
+        "torso_x": 818.58,
+        "centroid_x": 776.6,
+        "hip_x": 707.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f02.png",
+        "sha256": "337ea103343f834f872d6157cb56aee2fb8e557d3850f03ba37a3ed67b4777f7",
+        "bytes": 1623865
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f02.png",
+        "sha256": "91306e374f02c426dd2dfc5da263e0093cac3eb62877b08c3165105df27267c0",
+        "bytes": 112903
+      },
+      "shift": [
+        3,
+        13
+      ],
+      "output_bbox": [
+        46,
+        107,
+        300,
+        375
+      ],
+      "turn_slide_px": 90.248,
+      "turn_slide_output_px": 92.0,
+      "measure": {
+        "bbox": [
+          119,
+          199,
+          1312,
+          1460
+        ],
+        "ground": 1460,
+        "body_height": 1261,
+        "stance_x": 592.0,
+        "torso_x": 817.59,
+        "centroid_x": 761.77,
+        "hip_x": 816.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f03.png",
+        "sha256": "55e7ef9c605b02721fe992d1fb3238e909c0ac235b2e5d09e0344cd46b7580af",
+        "bytes": 1592055
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f03.png",
+        "sha256": "c541b57835513f02c41e6e9edcca7c26ada1dce68272b1f2d8411f589df2cb63",
+        "bytes": 110342
+      },
+      "shift": [
+        6,
+        13
+      ],
+      "output_bbox": [
+        47,
+        90,
+        323,
+        375
+      ],
+      "turn_slide_px": 57.368,
+      "turn_slide_output_px": 57.0,
+      "measure": {
+        "bbox": [
+          107,
+          120,
+          1406,
+          1459
+        ],
+        "ground": 1459,
+        "body_height": 1339,
+        "stance_x": 926.0,
+        "torso_x": 768.72,
+        "centroid_x": 747.5,
+        "hip_x": 815.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f04.png",
+        "sha256": "f4ffc045df6b79715ddb77b8f3499e77aaefc4f078c36715c247e79cf03e099e",
+        "bytes": 1511367
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f04.png",
+        "sha256": "35ee20041914019809e71a91393d0c4426ac2cfad8d8f2ae7a139f6a602ca09e",
+        "bytes": 110591
+      },
+      "shift": [
+        5,
+        -6
+      ],
+      "output_bbox": [
+        62,
+        53,
+        291,
+        374
+      ],
+      "turn_slide_px": 12.048,
+      "turn_slide_output_px": 13.0,
+      "measure": {
+        "bbox": [
+          183,
+          33,
+          1261,
+          1546
+        ],
+        "ground": 1546,
+        "body_height": 1512,
+        "stance_x": 767.0,
+        "torso_x": 811.54,
+        "centroid_x": 751.5,
+        "hip_x": 800.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f05.png",
+        "sha256": "d34f6f324643566f9d4b1b6fe5f701d6f886a48cfc0d94e31e51227d8e63fa66",
+        "bytes": 1394344
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f05.png",
+        "sha256": "f0f8357111300d2b1d322bd15aa59fb4fffab90e2c1ece01cfa0faac8532555d",
+        "bytes": 99050
+      },
+      "shift": [
+        5,
+        -8
+      ],
+      "output_bbox": [
+        86,
+        56,
+        295,
+        374
+      ],
+      "turn_slide_px": 135.292,
+      "turn_slide_output_px": 135.0,
+      "measure": {
+        "bbox": [
+          296,
+          60,
+          1281,
+          1555
+        ],
+        "ground": 1555,
+        "body_height": 1494,
+        "stance_x": 1114.5,
+        "torso_x": 788.92,
+        "centroid_x": 750.67,
+        "hip_x": 819.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f06.png",
+        "sha256": "40c1379592415ef401d5fa53234676cb8c58ca7eeca9f9b11a598e97daa78c58",
+        "bytes": 1453361
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f06.png",
+        "sha256": "8815a7f61ff746f631329aa389b929cded4216286b350b45b46de63fe354fcd1",
+        "bytes": 102649
+      },
+      "shift": [
+        -3,
+        -5
+      ],
+      "output_bbox": [
+        42,
+        56,
+        305,
+        374
+      ],
+      "turn_slide_px": 32.712,
+      "turn_slide_output_px": 32.0,
+      "measure": {
+        "bbox": [
+          129,
+          45,
+          1366,
+          1542
+        ],
+        "ground": 1542,
+        "body_height": 1497,
+        "stance_x": 756.0,
+        "torso_x": 793.52,
+        "centroid_x": 792.55,
+        "hip_x": 794.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f07.png",
+        "sha256": "c6849e26c113d33a42563231e011a7a3fba78905cdaea04f8a16cc0dc80efed9",
+        "bytes": 1568440
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f07.png",
+        "sha256": "bc9d7953b95e8904c24699ea3de3cb62b40b6223f9d8a3a6722aa31fbb8c85a8",
+        "bytes": 112449
+      },
+      "shift": [
+        -5,
+        17
+      ],
+      "output_bbox": [
+        31,
+        113,
+        335,
+        374
+      ],
+      "turn_slide_px": 84.2,
+      "turn_slide_output_px": 82.0,
+      "measure": {
+        "bbox": [
+          85,
+          208,
+          1516,
+          1438
+        ],
+        "ground": 1438,
+        "body_height": 1229,
+        "stance_x": 644.0,
+        "torso_x": 750.01,
+        "centroid_x": 798.03,
+        "hip_x": 762.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f08.png",
+        "sha256": "27ab8fd7d8e79c4eee3f7484e4cec04f570307c034cb7be7080b4b2ad1ac4372",
+        "bytes": 1625103
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f08.png",
+        "sha256": "9485922a142748c979363967235ebb2e867459b9295a81575152cc6468752107",
+        "bytes": 113561
+      },
+      "shift": [
+        -10,
+        22
+      ],
+      "output_bbox": [
+        25,
+        129,
+        328,
+        374
+      ],
+      "turn_slide_px": 91.868,
+      "turn_slide_output_px": 92.0,
+      "measure": {
+        "bbox": [
+          78,
+          260,
+          1504,
+          1415
+        ],
+        "ground": 1415,
+        "body_height": 1154,
+        "stance_x": 649.5,
+        "torso_x": 1023.34,
+        "centroid_x": 822.87,
+        "hip_x": 925.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f09.png",
+        "sha256": "c8a2159abe61409b75bf493eb9cd4426664c34f8387b184d308bc9e58f50a3ba",
+        "bytes": 1544385
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f09.png",
+        "sha256": "4ddf6aafa68cddf40e4b2c3ee463228ef041d5edf33674947ccea44b75979d9c",
+        "bytes": 111513
+      },
+      "shift": [
+        -10,
+        22
+      ],
+      "output_bbox": [
+        22,
+        127,
+        324,
+        374
+      ],
+      "turn_slide_px": 91.656,
+      "turn_slide_output_px": 92.0,
+      "measure": {
+        "bbox": [
+          67,
+          254,
+          1488,
+          1414
+        ],
+        "ground": 1414,
+        "body_height": 1158,
+        "stance_x": 650.0,
+        "torso_x": 867.59,
+        "centroid_x": 822.09,
+        "hip_x": 879.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f10.png",
+        "sha256": "ddf51594bb8f16b9f81ae13bfbd7f37bb30753812550fc8c5e6c6012c3636bbf",
+        "bytes": 1610438
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f10.png",
+        "sha256": "652132697a13ce1df780501d6b5bfc90a906f30e61b667b938830f66ea1cb4a6",
+        "bytes": 114090
+      },
+      "shift": [
+        -9,
+        17
+      ],
+      "output_bbox": [
+        26,
+        118,
+        325,
+        375
+      ],
+      "turn_slide_px": 38.14,
+      "turn_slide_output_px": 38.0,
+      "measure": {
+        "bbox": [
+          82,
+          234,
+          1489,
+          1440
+        ],
+        "ground": 1440,
+        "body_height": 1206,
+        "stance_x": 771.5,
+        "torso_x": 848.38,
+        "centroid_x": 818.21,
+        "hip_x": 799.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f11.png",
+        "sha256": "b2ef781fe72f289b23e005a3b818bc87acb34ed176432de7cd439ec66f39f26a",
+        "bytes": 1571410
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f11.png",
+        "sha256": "f7a1fb89e0d201e89b6913d7d8091061b2b334d0c4f11708c605bd55e7ceff6a",
+        "bytes": 113272
+      },
+      "shift": [
+        -9,
+        17
+      ],
+      "output_bbox": [
+        27,
+        119,
+        325,
+        375
+      ],
+      "turn_slide_px": 38.14,
+      "turn_slide_output_px": 39.0,
+      "measure": {
+        "bbox": [
+          84,
+          236,
+          1488,
+          1440
+        ],
+        "ground": 1440,
+        "body_height": 1204,
+        "stance_x": 771.5,
+        "torso_x": 851.25,
+        "centroid_x": 819.69,
+        "hip_x": 802.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f12.png",
+        "sha256": "80b0c0749f7533e581af5cc7f51dd134a068b47ab13216ef1d7a99d5367b6377",
+        "bytes": 1563625
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f12.png",
+        "sha256": "1efdfdfc24e7abb3b98b33f6b97dc22839a18ca516ce298c2d8f8771c2d728be",
+        "bytes": 112969
+      },
+      "shift": [
+        -9,
+        17
+      ],
+      "output_bbox": [
+        27,
+        119,
+        325,
+        374
+      ],
+      "turn_slide_px": 38.14,
+      "turn_slide_output_px": 39.0,
+      "measure": {
+        "bbox": [
+          84,
+          236,
+          1488,
+          1438
+        ],
+        "ground": 1438,
+        "body_height": 1201,
+        "stance_x": 771.5,
+        "torso_x": 850.35,
+        "centroid_x": 819.72,
+        "hip_x": 803.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f13.png",
+        "sha256": "45402769022e580aa676dade34aec1a365282a9532eb7713e21f9c61e2764180",
+        "bytes": 1616765
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f13.png",
+        "sha256": "cdb6d915592107f17cab54b6f252a4c463deee03af584a769d7f054e71e77ff5",
+        "bytes": 115642
+      },
+      "shift": [
+        -5,
+        18
+      ],
+      "output_bbox": [
+        28,
+        103,
+        332,
+        375
+      ],
+      "turn_slide_px": 81.232,
+      "turn_slide_output_px": 81.0,
+      "measure": {
+        "bbox": [
+          73,
+          160,
+          1499,
+          1435
+        ],
+        "ground": 1435,
+        "body_height": 1274,
+        "stance_x": 651.0,
+        "torso_x": 867.69,
+        "centroid_x": 798.84,
+        "hip_x": 933.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f14.png",
+        "sha256": "cb26f39b77cfee838d9980410079ca98bd5c809b8af3b679feb7cdaad510eb91",
+        "bytes": 1485494
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f14.png",
+        "sha256": "a4328651f4f7de5c9acec0489eacfcfccc9da97922e19b3660f62e3c005ed9e6",
+        "bytes": 105008
+      },
+      "shift": [
+        1,
+        20
+      ],
+      "output_bbox": [
+        37,
+        115,
+        335,
+        374
+      ],
+      "turn_slide_px": 15.172,
+      "turn_slide_output_px": 14.0,
+      "measure": {
+        "bbox": [
+          85,
+          204,
+          1485,
+          1425
+        ],
+        "ground": 1425,
+        "body_height": 1220,
+        "stance_x": 778.5,
+        "torso_x": 824.86,
+        "centroid_x": 771.08,
+        "hip_x": 806.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f15.png",
+        "sha256": "c20ed71b46433009212e7bb61a9c51003e7b76e0f4caa9a44f4703f27648ab0c",
+        "bytes": 1153820
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f15.png",
+        "sha256": "a9ad777af1a9b5f807997f853c482345019216ab553f39005a26a909a76cc166",
+        "bytes": 83605
+      },
+      "shift": [
+        5,
+        8
+      ],
+      "output_bbox": [
+        65,
+        90,
+        265,
+        374
+      ],
+      "turn_slide_px": 4.416,
+      "turn_slide_output_px": 3.0,
+      "measure": {
+        "bbox": [
+          200,
+          145,
+          1139,
+          1479
+        ],
+        "ground": 1479,
+        "body_height": 1334,
+        "stance_x": 785.0,
+        "torso_x": 749.54,
+        "centroid_x": 751.79,
+        "hip_x": 756.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/attack/f16.png",
+        "sha256": "55be54a5e627ae7f896b9670374a103b1c54ac58ba380dd84a91a9c660a1f2d9",
+        "bytes": 1428955
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f16.png",
+        "sha256": "8ee1714656d37957b0550c4e48002475e9c533a96345c514897bea1993ac615a",
+        "bytes": 99797
+      },
+      "shift": [
+        -1,
+        9
+      ],
+      "output_bbox": [
+        76,
+        107,
+        294,
+        375
+      ],
+      "turn_slide_px": 99.732,
+      "turn_slide_output_px": 99.0,
+      "measure": {
+        "bbox": [
+          280,
+          220,
+          1302,
+          1478
+        ],
+        "ground": 1478,
+        "body_height": 1258,
+        "stance_x": 588.5,
+        "torso_x": 635.49,
+        "centroid_x": 783.43,
+        "hip_x": 688.5
+      }
+    }
+  ],
+  "transitions": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ]
+    ],
+    "before": [
+      31.449,
+      32.019,
+      33.283,
+      21.716,
+      29.819,
+      34.411,
+      25.735,
+      18.1,
+      25.948,
+      2.495,
+      1.952,
+      30.796,
+      24.181,
+      30.671,
+      20.723,
+      21.482
+    ],
+    "after": [
+      31.75,
+      32.236,
+      33.928,
+      21.571,
+      31.407,
+      32.758,
+      26.805,
+      18.1,
+      27.267,
+      2.495,
+      1.952,
+      31.17,
+      24.2,
+      30.583,
+      22.203,
+      22.588
+    ],
+    "metric": "forge_core.transition_mae (premultiplied RGBA) on one shared crop"
+  },
+  "seam": {
+    "before": {
+      "frames": 16,
+      "seam": 21.482436847346996,
+      "adjacent_median": 25.947530296743345,
+      "adjacent_p95": 33.621322132225025,
+      "adjacent_max": 34.410893596030675,
+      "seam_over_median": 0.8279183645482915,
+      "seam_over_p95": 0.6389527682124293,
+      "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+    },
+    "after": {
+      "frames": 16,
+      "seam": 22.58751430453086,
+      "adjacent_median": 27.266928908590064,
+      "adjacent_p95": 33.1088590841127,
+      "adjacent_max": 33.92798803985665,
+      "seam_over_median": 0.8283849780169038,
+      "seam_over_p95": 0.6822196514578628,
+      "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+    }
+  },
+  "input": {
+    "frames": [
+      {
+        "sha256": "3cd61796e8ff67a753879a412385802328425f63c8a8cd80b5d344ae66b8d0b0",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "337ea103343f834f872d6157cb56aee2fb8e557d3850f03ba37a3ed67b4777f7",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "55e7ef9c605b02721fe992d1fb3238e909c0ac235b2e5d09e0344cd46b7580af",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "f4ffc045df6b79715ddb77b8f3499e77aaefc4f078c36715c247e79cf03e099e",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "d34f6f324643566f9d4b1b6fe5f701d6f886a48cfc0d94e31e51227d8e63fa66",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "40c1379592415ef401d5fa53234676cb8c58ca7eeca9f9b11a598e97daa78c58",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "c6849e26c113d33a42563231e011a7a3fba78905cdaea04f8a16cc0dc80efed9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "27ab8fd7d8e79c4eee3f7484e4cec04f570307c034cb7be7080b4b2ad1ac4372",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "c8a2159abe61409b75bf493eb9cd4426664c34f8387b184d308bc9e58f50a3ba",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "ddf51594bb8f16b9f81ae13bfbd7f37bb30753812550fc8c5e6c6012c3636bbf",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "b2ef781fe72f289b23e005a3b818bc87acb34ed176432de7cd439ec66f39f26a",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "80b0c0749f7533e581af5cc7f51dd134a068b47ab13216ef1d7a99d5367b6377",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "45402769022e580aa676dade34aec1a365282a9532eb7713e21f9c61e2764180",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "cb26f39b77cfee838d9980410079ca98bd5c809b8af3b679feb7cdaad510eb91",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "c20ed71b46433009212e7bb61a9c51003e7b76e0f4caa9a44f4703f27648ab0c",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "55be54a5e627ae7f896b9670374a103b1c54ac58ba380dd84a91a9c660a1f2d9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      }
+    ]
+  },
+  "profile": null,
+  "qa": {
+    "status": "pass",
+    "method": "one pinned resample per frame (forge_core.resample_rgba) on a work canvas holding every frame, then one crop; the crop is checked to keep every visible pixel",
+    "notProven": [
+      "That the locked feature (torso, stance, hip) is the right root for this action.",
+      "Pose quality and smoothness: review scale-review.png and play the clip."
+    ],
+    "checks": [
+      {
+        "id": "no_clipping",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "note": "every visible source pixel is on the canvas"
+      },
+      {
+        "id": "integer_nearest",
+        "status": "skipped",
+        "value": null,
+        "threshold": "N or 1/N"
+      },
+      {
+        "id": "registration",
+        "status": "pass",
+        "value": {
+          "horizontal": "x",
+          "vertical": "feet",
+          "row_grounds": {
+            "0": 1555
+          },
+          "feature_values": [
+            776.6,
+            761.77,
+            747.5,
+            751.5,
+            750.67,
+            792.55,
+            798.03,
+            822.87,
+            822.09,
+            818.21,
+            819.69,
+            819.72,
+            798.84,
+            771.08,
+            751.79,
+            783.43
+          ]
+        },
+        "threshold": null,
+        "note": "per-frame whole-pixel shifts against the reference frame"
+      },
+      {
+        "id": "turn_slide",
+        "status": "pass",
+        "value": {
+          "design": 135.292,
+          "output": 135.0
+        },
+        "threshold": null,
+        "note": "2 x |stance x - anchor x| in output px, before (design) and after pixel sampling (output); 0 means a mirrored turn keeps the feet in place"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../keyed/attack/f01.png",
+        "sha256": "3cd61796e8ff67a753879a412385802328425f63c8a8cd80b5d344ae66b8d0b0",
+        "bytes": 1492905
+      },
+      {
+        "path": "../../keyed/attack/f02.png",
+        "sha256": "337ea103343f834f872d6157cb56aee2fb8e557d3850f03ba37a3ed67b4777f7",
+        "bytes": 1623865
+      },
+      {
+        "path": "../../keyed/attack/f03.png",
+        "sha256": "55e7ef9c605b02721fe992d1fb3238e909c0ac235b2e5d09e0344cd46b7580af",
+        "bytes": 1592055
+      },
+      {
+        "path": "../../keyed/attack/f04.png",
+        "sha256": "f4ffc045df6b79715ddb77b8f3499e77aaefc4f078c36715c247e79cf03e099e",
+        "bytes": 1511367
+      },
+      {
+        "path": "../../keyed/attack/f05.png",
+        "sha256": "d34f6f324643566f9d4b1b6fe5f701d6f886a48cfc0d94e31e51227d8e63fa66",
+        "bytes": 1394344
+      },
+      {
+        "path": "../../keyed/attack/f06.png",
+        "sha256": "40c1379592415ef401d5fa53234676cb8c58ca7eeca9f9b11a598e97daa78c58",
+        "bytes": 1453361
+      },
+      {
+        "path": "../../keyed/attack/f07.png",
+        "sha256": "c6849e26c113d33a42563231e011a7a3fba78905cdaea04f8a16cc0dc80efed9",
+        "bytes": 1568440
+      },
+      {
+        "path": "../../keyed/attack/f08.png",
+        "sha256": "27ab8fd7d8e79c4eee3f7484e4cec04f570307c034cb7be7080b4b2ad1ac4372",
+        "bytes": 1625103
+      },
+      {
+        "path": "../../keyed/attack/f09.png",
+        "sha256": "c8a2159abe61409b75bf493eb9cd4426664c34f8387b184d308bc9e58f50a3ba",
+        "bytes": 1544385
+      },
+      {
+        "path": "../../keyed/attack/f10.png",
+        "sha256": "ddf51594bb8f16b9f81ae13bfbd7f37bb30753812550fc8c5e6c6012c3636bbf",
+        "bytes": 1610438
+      },
+      {
+        "path": "../../keyed/attack/f11.png",
+        "sha256": "b2ef781fe72f289b23e005a3b818bc87acb34ed176432de7cd439ec66f39f26a",
+        "bytes": 1571410
+      },
+      {
+        "path": "../../keyed/attack/f12.png",
+        "sha256": "80b0c0749f7533e581af5cc7f51dd134a068b47ab13216ef1d7a99d5367b6377",
+        "bytes": 1563625
+      },
+      {
+        "path": "../../keyed/attack/f13.png",
+        "sha256": "45402769022e580aa676dade34aec1a365282a9532eb7713e21f9c61e2764180",
+        "bytes": 1616765
+      },
+      {
+        "path": "../../keyed/attack/f14.png",
+        "sha256": "cb26f39b77cfee838d9980410079ca98bd5c809b8af3b679feb7cdaad510eb91",
+        "bytes": 1485494
+      },
+      {
+        "path": "../../keyed/attack/f15.png",
+        "sha256": "c20ed71b46433009212e7bb61a9c51003e7b76e0f4caa9a44f4703f27648ab0c",
+        "bytes": 1153820
+      },
+      {
+        "path": "../../keyed/attack/f16.png",
+        "sha256": "55be54a5e627ae7f896b9670374a103b1c54ac58ba380dd84a91a9c660a1f2d9",
+        "bytes": 1428955
+      }
+    ],
+    "outputs": [
+      {
+        "path": "scale-review.png",
+        "sha256": "e5497556a2094df5eca609b794a01716df85c0755de52c0a533ef70b8f5b8110",
+        "bytes": 1470430
+      }
+    ],
+    "tool": {
+      "name": "scale_frames.py",
+      "version": "1.2.2"
+    }
+  },
+  "tool": {
+    "name": "scale_frames.py",
+    "version": "1.2.2"
+  }
+}

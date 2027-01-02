@@ -1,0 +1,16 @@
+f01 media-generation-coral-guardian-attack-effect-f-0-0213792d-89c9-44b7-a088-45c090a9a0ba.png
+f02 media-generation-coral-guardian-attack-effect-f-0-7e3d9550-c318-4f1d-9ce9-38dbaf2ec1a9.png
+f03 media-generation-coral-guardian-attack-effect-f-0-87194bf7-a9c1-4f77-994a-e43e9ecb447c.png
+f04 media-generation-coral-guardian-attack-effect-f-0-10dff3ee-07c7-4409-8bb7-9528338ddf99.png
+f05 media-generation-coral-guardian-attack-effect-f-0-84d6c07c-b3d3-4b06-a2d4-bd95acae496e.png
+f06 media-generation-coral-guardian-attack-effect-f-0-ba2d0930-4cc4-4261-9219-e925232a13d2.png
+f07 media-generation-coral-guardian-attack-effect-f-0-7242378f-1d91-4a65-98db-6bff8e820c2b.png
+f08 media-generation-coral-guardian-attack-effect-f-0-b92659cf-eac3-4a9b-8219-76ab3d2d42af.png
+f09 media-generation-coral-guardian-attack-effect-f-0-e4ad78f1-92b6-43f9-bc11-75551e41041c.png
+f10 media-generation-coral-guardian-attack-effect-f-0-78e59551-6115-49c7-93ec-8ba444bb5395.png
+f11 media-generation-coral-guardian-attack-effect-f-0-2fc761e6-e759-41d1-a46d-05632e314914.png
+f12 media-generation-coral-guardian-attack-effect-f-0-25c2ce39-3de1-46af-a975-ba00bbadb000.png
+f13 media-generation-coral-guardian-attack-effect-f-0-2c15e7e7-28c2-4992-aeb4-2f36bee333cc.png
+f14 media-generation-coral-guardian-attack-effect-f-0-53b8c32e-128f-4588-a735-29385ccbd217.png
+f15 media-generation-coral-guardian-attack-effect-f-0-88d5bf65-d85d-41f3-95c0-96a3228e17a7.png
+f16 media-generation-coral-guardian-attack-effect-f-0-6d0167a1-bf72-4f6f-96dc-b1b2a5f36119.png

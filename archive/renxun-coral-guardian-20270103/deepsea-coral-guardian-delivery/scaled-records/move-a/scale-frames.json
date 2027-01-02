@@ -1,0 +1,1135 @@
+{
+  "schema": "generate2dsprite.scale_frames.v1",
+  "scale": 0.212,
+  "scale_from": "53/250",
+  "target_body_px": null,
+  "resampler": "lanczos",
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor_px": [
+    192,
+    374
+  ],
+  "padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "base_canvas": [
+    384,
+    384
+  ],
+  "base_anchor_px": [
+    192,
+    374
+  ],
+  "needed_padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "margin": null,
+  "anchor_mode": "bbox",
+  "source_anchor": [
+    777.5,
+    1474.0
+  ],
+  "reference_frame": 5,
+  "root_lock": "none",
+  "lock": [],
+  "row_baseline": false,
+  "shift_quantum": 1,
+  "alpha_threshold": 16,
+  "frames_per_row": 16,
+  "torso": {
+    "colors": [],
+    "band": [
+      0.4,
+      0.6
+    ],
+    "method": "trunk"
+  },
+  "frames": [
+    {
+      "source": {
+        "path": "../../keyed/move-a/f01.png",
+        "sha256": "5fdfb1b9217a80731a06361b4061ecef29918c48b166b3c7274f6d9d5b0e324f",
+        "bytes": 1333026
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f01.png",
+        "sha256": "79d6525c2d7e7a44de0da69c71c458d42f9fb74c8fb1863032bab4a9b26ef56d",
+        "bytes": 95353
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        41,
+        116,
+        357,
+        344
+      ],
+      "turn_slide_px": 41.552,
+      "turn_slide_output_px": 38.0,
+      "measure": {
+        "bbox": [
+          69,
+          261,
+          1554,
+          1332
+        ],
+        "ground": 1332,
+        "body_height": 1071,
+        "stance_x": 679.5,
+        "torso_x": 687.07,
+        "centroid_x": 725.95,
+        "hip_x": 664.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f02.png",
+        "sha256": "1f6205aadb72af015854c2391fad4ded5e872dcf031bf4f578a7d9eafe0cbe3f",
+        "bytes": 1487488
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f02.png",
+        "sha256": "fb5ea9ff6fd1a1ccf781908a536ab4d26637172f0eda4acf27593384c30caf5b",
+        "bytes": 106865
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        41,
+        111,
+        350,
+        365
+      ],
+      "turn_slide_px": 10.6,
+      "turn_slide_output_px": 12.0,
+      "measure": {
+        "bbox": [
+          68,
+          236,
+          1522,
+          1428
+        ],
+        "ground": 1428,
+        "body_height": 1192,
+        "stance_x": 752.5,
+        "torso_x": 727.28,
+        "centroid_x": 742.1,
+        "hip_x": 726.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f03.png",
+        "sha256": "eeff6da6edf02866f749a98a3e5f363a85c998c031b551c8e72cf611436031ce",
+        "bytes": 1497498
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f03.png",
+        "sha256": "bea85efdaa8aa10b8f4609b169934a00ba8680986f1b086af9ac8ee156edf9de",
+        "bytes": 107517
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        41,
+        111,
+        350,
+        365
+      ],
+      "turn_slide_px": 11.448,
+      "turn_slide_output_px": 12.0,
+      "measure": {
+        "bbox": [
+          66,
+          237,
+          1520,
+          1428
+        ],
+        "ground": 1428,
+        "body_height": 1191,
+        "stance_x": 750.5,
+        "torso_x": 724.76,
+        "centroid_x": 740.02,
+        "hip_x": 724.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f04.png",
+        "sha256": "3da6f15c43af428cccada3c7fad45801e72788bab4485513bee91dcbbe2c8ea4",
+        "bytes": 1638580
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f04.png",
+        "sha256": "7aa1658a1be05b0dd901d7dc98abc9b2d7e51a242259fe9d5c5fb7ef7c0a23c5",
+        "bytes": 115993
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        37,
+        110,
+        356,
+        369
+      ],
+      "turn_slide_px": 95.188,
+      "turn_slide_output_px": 96.0,
+      "measure": {
+        "bbox": [
+          47,
+          229,
+          1551,
+          1448
+        ],
+        "ground": 1448,
+        "body_height": 1219,
+        "stance_x": 1002.0,
+        "torso_x": 1225.02,
+        "centroid_x": 792.88,
+        "hip_x": 680.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f05.png",
+        "sha256": "57dd6afb51b1631d397bc179ac3c1c39b3bc2fd39bfc858b6822fb359b768418",
+        "bytes": 1491783
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f05.png",
+        "sha256": "86213027ff44da8b7665a532f421bf12954e6eabc26cbcf8d17abfe9ea736bb7",
+        "bytes": 107878
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        44,
+        110,
+        354,
+        354
+      ],
+      "turn_slide_px": 138.648,
+      "turn_slide_output_px": 139.0,
+      "measure": {
+        "bbox": [
+          80,
+          232,
+          1541,
+          1379
+        ],
+        "ground": 1379,
+        "body_height": 1147,
+        "stance_x": 1104.5,
+        "torso_x": 695.59,
+        "centroid_x": 783.65,
+        "hip_x": 692.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f06.png",
+        "sha256": "063819e2476f1ccb0931df0634a0c25ac68abfd43f4778d3f4003f23a17260df",
+        "bytes": 1704876
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f06.png",
+        "sha256": "9c249d82e5347087f81733e9dd8a96113a8ca6823d909e8dfb0b59f48512118d",
+        "bytes": 123032
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        40,
+        96,
+        344,
+        375
+      ],
+      "turn_slide_px": 148.612,
+      "turn_slide_output_px": 148.0,
+      "measure": {
+        "bbox": [
+          63,
+          165,
+          1492,
+          1474
+        ],
+        "ground": 1474,
+        "body_height": 1309,
+        "stance_x": 1128.0,
+        "torso_x": 994.02,
+        "centroid_x": 805.28,
+        "hip_x": 723.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f07.png",
+        "sha256": "3360debcb0a37bd99a3f6613f06d972f136a11c530df56d9f82b09af411d9fc9",
+        "bytes": 1380469
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f07.png",
+        "sha256": "b0e3e2c60a564aa7e127fff18b421c2dbf72a5e4aac615b46a4814c6d80a2e2d",
+        "bytes": 96971
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        65,
+        99,
+        313,
+        366
+      ],
+      "turn_slide_px": 6.784,
+      "turn_slide_output_px": 7.0,
+      "measure": {
+        "bbox": [
+          180,
+          180,
+          1346,
+          1436
+        ],
+        "ground": 1436,
+        "body_height": 1256,
+        "stance_x": 793.5,
+        "torso_x": 877.63,
+        "centroid_x": 791.55,
+        "hip_x": 747.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f08.png",
+        "sha256": "965e74e67c921f4cd84507e131ebdf52198e68fa38b0d904705c44390da386aa",
+        "bytes": 1462725
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f08.png",
+        "sha256": "df5bf382c3565d105e43ff639da858f406c7e3a3d1bf6ecb00e66502441d5dcf",
+        "bytes": 103524
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        43,
+        112,
+        344,
+        362
+      ],
+      "turn_slide_px": 118.508,
+      "turn_slide_output_px": 120.0,
+      "measure": {
+        "bbox": [
+          77,
+          240,
+          1493,
+          1417
+        ],
+        "ground": 1417,
+        "body_height": 1176,
+        "stance_x": 1057.0,
+        "torso_x": 723.86,
+        "centroid_x": 751.04,
+        "hip_x": 652.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f09.png",
+        "sha256": "e08dcbdaba6e5a414ef93f15525356f97bd6316cd8f66cc4f4e7fb5cf6feca20",
+        "bytes": 1373461
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f09.png",
+        "sha256": "6483b9d8d482ae06bc49735592e1eb149b86ba32a1e882ee919b42cd40b3052f",
+        "bytes": 99640
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        40,
+        114,
+        357,
+        353
+      ],
+      "turn_slide_px": 75.26,
+      "turn_slide_output_px": 71.0,
+      "measure": {
+        "bbox": [
+          62,
+          249,
+          1552,
+          1371
+        ],
+        "ground": 1371,
+        "body_height": 1121,
+        "stance_x": 600.0,
+        "torso_x": 686.62,
+        "centroid_x": 713.22,
+        "hip_x": 637.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f10.png",
+        "sha256": "e35806311b056c7e7e629a8633abb40d6465079f38a1de9f0c4ab6a6334b0839",
+        "bytes": 1518366
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f10.png",
+        "sha256": "c086ab856b764da412818ed174d5591ac4f6ea0d47fe267face11e9a548d87c3",
+        "bytes": 109155
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        40,
+        113,
+        351,
+        368
+      ],
+      "turn_slide_px": 106.636,
+      "turn_slide_output_px": 107.0,
+      "measure": {
+        "bbox": [
+          62,
+          243,
+          1525,
+          1444
+        ],
+        "ground": 1444,
+        "body_height": 1200,
+        "stance_x": 1029.0,
+        "torso_x": 719.95,
+        "centroid_x": 745.42,
+        "hip_x": 687.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f11.png",
+        "sha256": "72ca2f377e105339db687299fdaa27a631d4b3a64e6b5987f658214f64781aad",
+        "bytes": 1511806
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f11.png",
+        "sha256": "9088229caa475ad9fb32ca90976a125066161f9eaaf663f579d2a54f59857c7a",
+        "bytes": 107903
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        41,
+        111,
+        350,
+        365
+      ],
+      "turn_slide_px": 10.176,
+      "turn_slide_output_px": 10.0,
+      "measure": {
+        "bbox": [
+          69,
+          233,
+          1520,
+          1429
+        ],
+        "ground": 1429,
+        "body_height": 1196,
+        "stance_x": 753.5,
+        "torso_x": 727.39,
+        "centroid_x": 741.84,
+        "hip_x": 727.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f12.png",
+        "sha256": "44c86641402a6cc8025df79c0682729e9fc1430e4743bb03d816aefb061a66e5",
+        "bytes": 1638392
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f12.png",
+        "sha256": "a8da785a12f101e8b0ad7a9689b99bd2f0cf2036573e41ecf76f3a08934c30e1",
+        "bytes": 119446
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        43,
+        98,
+        346,
+        366
+      ],
+      "turn_slide_px": 56.604,
+      "turn_slide_output_px": 57.0,
+      "measure": {
+        "bbox": [
+          77,
+          172,
+          1503,
+          1436
+        ],
+        "ground": 1436,
+        "body_height": 1264,
+        "stance_x": 644.0,
+        "torso_x": 977.81,
+        "centroid_x": 815.84,
+        "hip_x": 777.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f13.png",
+        "sha256": "19cf4573c58db3840169bdf0ba0027570c98ce1aaebf37b60143ed1322d6e409",
+        "bytes": 1495789
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f13.png",
+        "sha256": "43b8fe2b248582bce695585e757be3887b61b1e81e4450bfa3aa75650ee0d357",
+        "bytes": 105879
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        47,
+        113,
+        345,
+        360
+      ],
+      "turn_slide_px": 149.248,
+      "turn_slide_output_px": 150.0,
+      "measure": {
+        "bbox": [
+          96,
+          243,
+          1498,
+          1407
+        ],
+        "ground": 1407,
+        "body_height": 1164,
+        "stance_x": 1129.5,
+        "torso_x": 1144.95,
+        "centroid_x": 819.97,
+        "hip_x": 660.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f14.png",
+        "sha256": "87d73ae6b3288110cb7ee6dc1356b1e94b799d995b8a17c088f229eefa5269f8",
+        "bytes": 1504247
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f14.png",
+        "sha256": "1ba1befbfa87441b5b7ab484101b75dbbd00f38ab165002d791eb2e75d24866c",
+        "bytes": 106033
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        40,
+        114,
+        350,
+        360
+      ],
+      "turn_slide_px": 140.132,
+      "turn_slide_output_px": 143.0,
+      "measure": {
+        "bbox": [
+          61,
+          249,
+          1520,
+          1408
+        ],
+        "ground": 1408,
+        "body_height": 1158,
+        "stance_x": 1108.0,
+        "torso_x": 761.98,
+        "centroid_x": 829.49,
+        "hip_x": 719.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f15.png",
+        "sha256": "1b0f3dd89d0d02742f34869145f628aaead0ea5035f4fa4e7753f91e493becd9",
+        "bytes": 1601492
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f15.png",
+        "sha256": "174937e124352037bd47f967282f405b421c996df0a4985a582c0957e66ac0fa",
+        "bytes": 118766
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        39,
+        92,
+        349,
+        373
+      ],
+      "turn_slide_px": 132.076,
+      "turn_slide_output_px": 129.0,
+      "measure": {
+        "bbox": [
+          60,
+          148,
+          1514,
+          1466
+        ],
+        "ground": 1466,
+        "body_height": 1318,
+        "stance_x": 1089.0,
+        "torso_x": 765.82,
+        "centroid_x": 814.51,
+        "hip_x": 712.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/move-a/f16.png",
+        "sha256": "ba66d18d255c66b8d4856f1891da16442a8cf40dd42a8d39b0136c4da288393d",
+        "bytes": 1470740
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f16.png",
+        "sha256": "91455db2943377904bfdd6502f6ed20eb06c351d4a545709d63aa1e258e7e4cb",
+        "bytes": 105478
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        43,
+        111,
+        351,
+        365
+      ],
+      "turn_slide_px": 111.936,
+      "turn_slide_output_px": 111.0,
+      "measure": {
+        "bbox": [
+          77,
+          236,
+          1525,
+          1428
+        ],
+        "ground": 1428,
+        "body_height": 1192,
+        "stance_x": 1041.5,
+        "torso_x": 704.09,
+        "centroid_x": 729.78,
+        "hip_x": 645.0
+      }
+    }
+  ],
+  "transitions": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ]
+    ],
+    "before": [
+      32.306,
+      3.176,
+      26.52,
+      27.739,
+      30.276,
+      28.855,
+      27.665,
+      24.471,
+      25.996,
+      22.761,
+      35.472,
+      26.901,
+      23.752,
+      24.858,
+      31.337,
+      21.672
+    ],
+    "after": [
+      32.306,
+      3.176,
+      26.52,
+      27.739,
+      30.276,
+      28.855,
+      27.665,
+      24.471,
+      25.996,
+      22.761,
+      35.472,
+      26.901,
+      23.752,
+      24.858,
+      31.337,
+      21.672
+    ],
+    "metric": "forge_core.transition_mae (premultiplied RGBA) on one shared crop"
+  },
+  "seam": {
+    "before": {
+      "frames": 16,
+      "seam": 21.672474699906463,
+      "adjacent_median": 26.901426115499202,
+      "adjacent_p95": 33.25546806255629,
+      "adjacent_max": 35.47200654533014,
+      "seam_over_median": 0.8056254938625692,
+      "seam_over_p95": 0.6516965769099609,
+      "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+    },
+    "after": {
+      "frames": 16,
+      "seam": 21.672474699906463,
+      "adjacent_median": 26.901426115499202,
+      "adjacent_p95": 33.25546806255629,
+      "adjacent_max": 35.47200654533014,
+      "seam_over_median": 0.8056254938625692,
+      "seam_over_p95": 0.6516965769099609,
+      "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+    }
+  },
+  "input": {
+    "frames": [
+      {
+        "sha256": "5fdfb1b9217a80731a06361b4061ecef29918c48b166b3c7274f6d9d5b0e324f",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "1f6205aadb72af015854c2391fad4ded5e872dcf031bf4f578a7d9eafe0cbe3f",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "eeff6da6edf02866f749a98a3e5f363a85c998c031b551c8e72cf611436031ce",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "3da6f15c43af428cccada3c7fad45801e72788bab4485513bee91dcbbe2c8ea4",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "57dd6afb51b1631d397bc179ac3c1c39b3bc2fd39bfc858b6822fb359b768418",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "063819e2476f1ccb0931df0634a0c25ac68abfd43f4778d3f4003f23a17260df",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "3360debcb0a37bd99a3f6613f06d972f136a11c530df56d9f82b09af411d9fc9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "965e74e67c921f4cd84507e131ebdf52198e68fa38b0d904705c44390da386aa",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "e08dcbdaba6e5a414ef93f15525356f97bd6316cd8f66cc4f4e7fb5cf6feca20",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "e35806311b056c7e7e629a8633abb40d6465079f38a1de9f0c4ab6a6334b0839",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "72ca2f377e105339db687299fdaa27a631d4b3a64e6b5987f658214f64781aad",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "44c86641402a6cc8025df79c0682729e9fc1430e4743bb03d816aefb061a66e5",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "19cf4573c58db3840169bdf0ba0027570c98ce1aaebf37b60143ed1322d6e409",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "87d73ae6b3288110cb7ee6dc1356b1e94b799d995b8a17c088f229eefa5269f8",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "1b0f3dd89d0d02742f34869145f628aaead0ea5035f4fa4e7753f91e493becd9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "ba66d18d255c66b8d4856f1891da16442a8cf40dd42a8d39b0136c4da288393d",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      }
+    ]
+  },
+  "profile": null,
+  "qa": {
+    "status": "pass",
+    "method": "one pinned resample per frame (forge_core.resample_rgba) on a work canvas holding every frame, then one crop; the crop is checked to keep every visible pixel",
+    "notProven": [
+      "That the locked feature (torso, stance, hip) is the right root for this action.",
+      "Pose quality and smoothness: review scale-review.png and play the clip."
+    ],
+    "checks": [
+      {
+        "id": "no_clipping",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "note": "every visible source pixel is on the canvas"
+      },
+      {
+        "id": "integer_nearest",
+        "status": "skipped",
+        "value": null,
+        "threshold": "N or 1/N"
+      },
+      {
+        "id": "registration",
+        "status": "pass",
+        "value": {
+          "horizontal": null,
+          "vertical": null,
+          "row_grounds": {
+            "0": 1474
+          },
+          "feature_values": null
+        },
+        "threshold": null,
+        "note": "per-frame whole-pixel shifts against the reference frame"
+      },
+      {
+        "id": "turn_slide",
+        "status": "pass",
+        "value": {
+          "design": 149.248,
+          "output": 150.0
+        },
+        "threshold": null,
+        "note": "2 x |stance x - anchor x| in output px, before (design) and after pixel sampling (output); 0 means a mirrored turn keeps the feet in place"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../keyed/move-a/f01.png",
+        "sha256": "5fdfb1b9217a80731a06361b4061ecef29918c48b166b3c7274f6d9d5b0e324f",
+        "bytes": 1333026
+      },
+      {
+        "path": "../../keyed/move-a/f02.png",
+        "sha256": "1f6205aadb72af015854c2391fad4ded5e872dcf031bf4f578a7d9eafe0cbe3f",
+        "bytes": 1487488
+      },
+      {
+        "path": "../../keyed/move-a/f03.png",
+        "sha256": "eeff6da6edf02866f749a98a3e5f363a85c998c031b551c8e72cf611436031ce",
+        "bytes": 1497498
+      },
+      {
+        "path": "../../keyed/move-a/f04.png",
+        "sha256": "3da6f15c43af428cccada3c7fad45801e72788bab4485513bee91dcbbe2c8ea4",
+        "bytes": 1638580
+      },
+      {
+        "path": "../../keyed/move-a/f05.png",
+        "sha256": "57dd6afb51b1631d397bc179ac3c1c39b3bc2fd39bfc858b6822fb359b768418",
+        "bytes": 1491783
+      },
+      {
+        "path": "../../keyed/move-a/f06.png",
+        "sha256": "063819e2476f1ccb0931df0634a0c25ac68abfd43f4778d3f4003f23a17260df",
+        "bytes": 1704876
+      },
+      {
+        "path": "../../keyed/move-a/f07.png",
+        "sha256": "3360debcb0a37bd99a3f6613f06d972f136a11c530df56d9f82b09af411d9fc9",
+        "bytes": 1380469
+      },
+      {
+        "path": "../../keyed/move-a/f08.png",
+        "sha256": "965e74e67c921f4cd84507e131ebdf52198e68fa38b0d904705c44390da386aa",
+        "bytes": 1462725
+      },
+      {
+        "path": "../../keyed/move-a/f09.png",
+        "sha256": "e08dcbdaba6e5a414ef93f15525356f97bd6316cd8f66cc4f4e7fb5cf6feca20",
+        "bytes": 1373461
+      },
+      {
+        "path": "../../keyed/move-a/f10.png",
+        "sha256": "e35806311b056c7e7e629a8633abb40d6465079f38a1de9f0c4ab6a6334b0839",
+        "bytes": 1518366
+      },
+      {
+        "path": "../../keyed/move-a/f11.png",
+        "sha256": "72ca2f377e105339db687299fdaa27a631d4b3a64e6b5987f658214f64781aad",
+        "bytes": 1511806
+      },
+      {
+        "path": "../../keyed/move-a/f12.png",
+        "sha256": "44c86641402a6cc8025df79c0682729e9fc1430e4743bb03d816aefb061a66e5",
+        "bytes": 1638392
+      },
+      {
+        "path": "../../keyed/move-a/f13.png",
+        "sha256": "19cf4573c58db3840169bdf0ba0027570c98ce1aaebf37b60143ed1322d6e409",
+        "bytes": 1495789
+      },
+      {
+        "path": "../../keyed/move-a/f14.png",
+        "sha256": "87d73ae6b3288110cb7ee6dc1356b1e94b799d995b8a17c088f229eefa5269f8",
+        "bytes": 1504247
+      },
+      {
+        "path": "../../keyed/move-a/f15.png",
+        "sha256": "1b0f3dd89d0d02742f34869145f628aaead0ea5035f4fa4e7753f91e493becd9",
+        "bytes": 1601492
+      },
+      {
+        "path": "../../keyed/move-a/f16.png",
+        "sha256": "ba66d18d255c66b8d4856f1891da16442a8cf40dd42a8d39b0136c4da288393d",
+        "bytes": 1470740
+      }
+    ],
+    "outputs": [
+      {
+        "path": "scale-review.png",
+        "sha256": "3b14454e08c7438abb8e4970c416dadcc7b5de28ab67fa48c9c2e762406c9d9a",
+        "bytes": 1475840
+      }
+    ],
+    "tool": {
+      "name": "scale_frames.py",
+      "version": "1.2.2"
+    }
+  },
+  "tool": {
+    "name": "scale_frames.py",
+    "version": "1.2.2"
+  },
+  "clips": "clips.json"
+}

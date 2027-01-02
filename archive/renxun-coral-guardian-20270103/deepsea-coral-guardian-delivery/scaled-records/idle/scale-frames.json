@@ -1,0 +1,1155 @@
+{
+  "schema": "generate2dsprite.scale_frames.v1",
+  "scale": 0.212,
+  "scale_from": "53/250",
+  "target_body_px": null,
+  "resampler": "lanczos",
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor_px": [
+    192,
+    374
+  ],
+  "padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "base_canvas": [
+    384,
+    384
+  ],
+  "base_anchor_px": [
+    192,
+    374
+  ],
+  "needed_padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "margin": null,
+  "anchor_mode": "bbox",
+  "source_anchor": [
+    800.0,
+    1475.0
+  ],
+  "reference_frame": 0,
+  "root_lock": "none",
+  "lock": [
+    "feet",
+    "x"
+  ],
+  "row_baseline": false,
+  "shift_quantum": 1,
+  "alpha_threshold": 16,
+  "frames_per_row": 16,
+  "torso": {
+    "colors": [],
+    "band": [
+      0.4,
+      0.6
+    ],
+    "method": "trunk"
+  },
+  "frames": [
+    {
+      "source": {
+        "path": "../../keyed/idle/f01.png",
+        "sha256": "ead7fd8a85b46cac096ec5ccd598b0bcb6d06073a299d8d5456210304764113b",
+        "bytes": 1395690
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f01.png",
+        "sha256": "fe43b81f74cb284b8454f7394389033516b81473d82f958e07068704c6e4a137",
+        "bytes": 100080
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        84,
+        106,
+        300,
+        374
+      ],
+      "turn_slide_px": 84.8,
+      "turn_slide_output_px": 85.0,
+      "measure": {
+        "bbox": [
+          293,
+          211,
+          1307,
+          1475
+        ],
+        "ground": 1475,
+        "body_height": 1264,
+        "stance_x": 600.0,
+        "torso_x": 645.99,
+        "centroid_x": 792.42,
+        "hip_x": 696.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f02.png",
+        "sha256": "9e3d7cc428dba132dfcfd65bc6f1d764ae04f6371718b8cd2954455a87eed0b0",
+        "bytes": 1512718
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f02.png",
+        "sha256": "a99776e9a3f39dd478e6002d779a290c60b48a3e1c60d97c52c61f834d6a44d2",
+        "bytes": 103992
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        80,
+        102,
+        304,
+        374
+      ],
+      "turn_slide_px": 88.404,
+      "turn_slide_output_px": 89.0,
+      "measure": {
+        "bbox": [
+          272,
+          195,
+          1326,
+          1474
+        ],
+        "ground": 1474,
+        "body_height": 1279,
+        "stance_x": 591.5,
+        "torso_x": 638.98,
+        "centroid_x": 791.31,
+        "hip_x": 689.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f03.png",
+        "sha256": "3320d834f6a68a92aa128fe0dc992b8b09f83c04b28635868508b42a0d463138",
+        "bytes": 1466392
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f03.png",
+        "sha256": "f038a4c785983b57863d7b0d3404e3de8e04d1b6c128d51df6edc6d2e8d797c3",
+        "bytes": 103483
+      },
+      "shift": [
+        2,
+        -2
+      ],
+      "output_bbox": [
+        80,
+        104,
+        304,
+        374
+      ],
+      "turn_slide_px": 87.796,
+      "turn_slide_output_px": 88.0,
+      "measure": {
+        "bbox": [
+          265,
+          211,
+          1317,
+          1484
+        ],
+        "ground": 1484,
+        "body_height": 1273,
+        "stance_x": 583.5,
+        "torso_x": 631.45,
+        "centroid_x": 783.31,
+        "hip_x": 684.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f04.png",
+        "sha256": "0ba48852a9339b5768434f8b54b3aaf36fe2532c716f7e11ee270a4333d63966",
+        "bytes": 1494522
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f04.png",
+        "sha256": "653f6ee255760ef4d671b03577cdcab9b94a1bf6e9d12df5c2871726d1cdabeb",
+        "bytes": 105762
+      },
+      "shift": [
+        3,
+        -4
+      ],
+      "output_bbox": [
+        79,
+        88,
+        306,
+        375
+      ],
+      "turn_slide_px": 86.644,
+      "turn_slide_output_px": 86.0,
+      "measure": {
+        "bbox": [
+          257,
+          148,
+          1324,
+          1496
+        ],
+        "ground": 1496,
+        "body_height": 1348,
+        "stance_x": 581.5,
+        "torso_x": 628.5,
+        "centroid_x": 780.37,
+        "hip_x": 681.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f05.png",
+        "sha256": "064966e65515146b85ecb6da3b2a04e0bb0cbcdfc23f3eb1e4efb24e101c7414",
+        "bytes": 1432057
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f05.png",
+        "sha256": "d41f3102a1bfc79d3e4841be0fca49dc845b9d3502246a8ff725219631bb2fc0",
+        "bytes": 100323
+      },
+      "shift": [
+        3,
+        -1
+      ],
+      "output_bbox": [
+        84,
+        90,
+        302,
+        375
+      ],
+      "turn_slide_px": 82.828,
+      "turn_slide_output_px": 83.0,
+      "measure": {
+        "bbox": [
+          278,
+          144,
+          1303,
+          1481
+        ],
+        "ground": 1481,
+        "body_height": 1336,
+        "stance_x": 590.5,
+        "torso_x": 634.46,
+        "centroid_x": 779.81,
+        "hip_x": 686.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f06.png",
+        "sha256": "f29fcc21da943e0090978349d5d73be8acc5ed307ecaea1471b7868d26ec245e",
+        "bytes": 1449353
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f06.png",
+        "sha256": "9bc1233fedac6d887459a557d81a9280fb7e55012b2059ed76645f07b2719ebd",
+        "bytes": 99028
+      },
+      "shift": [
+        1,
+        -1
+      ],
+      "output_bbox": [
+        84,
+        108,
+        291,
+        374
+      ],
+      "turn_slide_px": 84.284,
+      "turn_slide_output_px": 85.0,
+      "measure": {
+        "bbox": [
+          287,
+          228,
+          1259,
+          1479
+        ],
+        "ground": 1479,
+        "body_height": 1251,
+        "stance_x": 596.5,
+        "torso_x": 719.68,
+        "centroid_x": 787.01,
+        "hip_x": 696.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f07.png",
+        "sha256": "d043d278d33a28e7648fb2925bfd62a2f5d95ced99d8c8995c641cf9e21d3513",
+        "bytes": 1450026
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f07.png",
+        "sha256": "b72111d4463786058806c74d9d8cb5c66a1f0f8285ae41a983afc4548b2e7290",
+        "bytes": 100827
+      },
+      "shift": [
+        0,
+        1
+      ],
+      "output_bbox": [
+        82,
+        106,
+        302,
+        375
+      ],
+      "turn_slide_px": 86.92,
+      "turn_slide_output_px": 87.0,
+      "measure": {
+        "bbox": [
+          283,
+          208,
+          1317,
+          1472
+        ],
+        "ground": 1472,
+        "body_height": 1264,
+        "stance_x": 595.0,
+        "torso_x": 641.99,
+        "centroid_x": 791.53,
+        "hip_x": 692.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f08.png",
+        "sha256": "e6a03687d094844f66eaf9c08ba19a3a4ccda1673a37abbc3da79a3f6dc56a9b",
+        "bytes": 1486699
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f08.png",
+        "sha256": "5a1b0607f3d17e3da28a6b2258d08d95f9fffff987f837812ee7dbf55386fa0d",
+        "bytes": 102396
+      },
+      "shift": [
+        2,
+        0
+      ],
+      "output_bbox": [
+        81,
+        106,
+        303,
+        375
+      ],
+      "turn_slide_px": 87.584,
+      "turn_slide_output_px": 88.0,
+      "measure": {
+        "bbox": [
+          268,
+          213,
+          1312,
+          1477
+        ],
+        "ground": 1477,
+        "body_height": 1264,
+        "stance_x": 584.0,
+        "torso_x": 631.43,
+        "centroid_x": 782.22,
+        "hip_x": 683.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f09.png",
+        "sha256": "b2b52aa1e4f6c5305d6b12e732fe3512b92cdcd35095f2471d1862a66b39780f",
+        "bytes": 1324873
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f09.png",
+        "sha256": "0cde74aa774076d1de2f9074b2fc791d2c9406b5d77a9c38c7eaedd881c393b5",
+        "bytes": 96090
+      },
+      "shift": [
+        2,
+        1
+      ],
+      "output_bbox": [
+        85,
+        118,
+        288,
+        375
+      ],
+      "turn_slide_px": 84.404,
+      "turn_slide_output_px": 84.0,
+      "measure": {
+        "bbox": [
+          287,
+          266,
+          1241,
+          1471
+        ],
+        "ground": 1471,
+        "body_height": 1205,
+        "stance_x": 591.5,
+        "torso_x": 713.94,
+        "centroid_x": 781.62,
+        "hip_x": 690.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f10.png",
+        "sha256": "8809c06c9a8a906fb90e0004b2f0beeb6083db9cc01766f684a5a93c716e99ec",
+        "bytes": 1517350
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f10.png",
+        "sha256": "c62f6e1f8a255e5a046d6cf23d416b3c73a762d521da5c0f62dacceffff3388e",
+        "bytes": 104622
+      },
+      "shift": [
+        3,
+        -2
+      ],
+      "output_bbox": [
+        78,
+        113,
+        306,
+        374
+      ],
+      "turn_slide_px": 85.584,
+      "turn_slide_output_px": 86.0,
+      "measure": {
+        "bbox": [
+          248,
+          254,
+          1324,
+          1483
+        ],
+        "ground": 1483,
+        "body_height": 1229,
+        "stance_x": 584.0,
+        "torso_x": 616.77,
+        "centroid_x": 776.27,
+        "hip_x": 677.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f11.png",
+        "sha256": "b202720c2a71186470df53a174b9aff4fcf0eec77f6c78046cdb0a9a29d8acb2",
+        "bytes": 1472037
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f11.png",
+        "sha256": "7540e36a76984b06794bca8e8ff43b24ad582221f5e9c4b9dc7f29c24232b49c",
+        "bytes": 100785
+      },
+      "shift": [
+        1,
+        0
+      ],
+      "output_bbox": [
+        81,
+        113,
+        299,
+        374
+      ],
+      "turn_slide_px": 84.496,
+      "turn_slide_output_px": 85.0,
+      "measure": {
+        "bbox": [
+          275,
+          246,
+          1298,
+          1473
+        ],
+        "ground": 1473,
+        "body_height": 1225,
+        "stance_x": 596.0,
+        "torso_x": 717.61,
+        "centroid_x": 786.66,
+        "hip_x": 692.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f12.png",
+        "sha256": "16ed5401959188e5d9e76c05dc1f90fb49ab39b61f65187f7d1a30dffa5796ed",
+        "bytes": 1482381
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f12.png",
+        "sha256": "5a55596626a9bc23c240d5ed0d4f6831f8e348fc18b2399937eaa28127202be9",
+        "bytes": 101115
+      },
+      "shift": [
+        1,
+        1
+      ],
+      "output_bbox": [
+        83,
+        106,
+        302,
+        374
+      ],
+      "turn_slide_px": 85.768,
+      "turn_slide_output_px": 86.0,
+      "measure": {
+        "bbox": [
+          281,
+          208,
+          1311,
+          1470
+        ],
+        "ground": 1470,
+        "body_height": 1262,
+        "stance_x": 593.0,
+        "torso_x": 639.49,
+        "centroid_x": 789.52,
+        "hip_x": 692.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f13.png",
+        "sha256": "806a7f1c0f40cfc7cba28af97e29ac97bb7e31a4f33e59daf4a94d70b37c41f1",
+        "bytes": 1480372
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f13.png",
+        "sha256": "69eabc658970db6afd62d86bd9b9502061a100ba4e9a5b50b4bdb154dfeb45f8",
+        "bytes": 101367
+      },
+      "shift": [
+        2,
+        -1
+      ],
+      "output_bbox": [
+        82,
+        106,
+        302,
+        375
+      ],
+      "turn_slide_px": 86.312,
+      "turn_slide_output_px": 86.0,
+      "measure": {
+        "bbox": [
+          275,
+          216,
+          1308,
+          1481
+        ],
+        "ground": 1481,
+        "body_height": 1265,
+        "stance_x": 587.0,
+        "torso_x": 634.06,
+        "centroid_x": 783.52,
+        "hip_x": 685.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f14.png",
+        "sha256": "4b5bb57ac2de573f6b1533c915412b08517b13b7ec6adaea432f203c617a84d5",
+        "bytes": 1503190
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f14.png",
+        "sha256": "1e2b2825a7f6148429cbbf65358efa5c139f60fcd08704a30cfec7c888531a7a",
+        "bytes": 106481
+      },
+      "shift": [
+        2,
+        -4
+      ],
+      "output_bbox": [
+        80,
+        84,
+        307,
+        374
+      ],
+      "turn_slide_px": 86.736,
+      "turn_slide_output_px": 86.0,
+      "measure": {
+        "bbox": [
+          265,
+          130,
+          1330,
+          1493
+        ],
+        "ground": 1493,
+        "body_height": 1363,
+        "stance_x": 586.0,
+        "torso_x": 633.04,
+        "centroid_x": 783.28,
+        "hip_x": 685.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f15.png",
+        "sha256": "d5b288c57aa848e9f3a1276183f2a88117a3fd74e7160af4f34ebc17fed1cee9",
+        "bytes": 1479039
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f15.png",
+        "sha256": "7f49aa84531587dfdd4e7ec5ff8f1314912126bc320b768596e104b40e03373f",
+        "bytes": 101658
+      },
+      "shift": [
+        4,
+        1
+      ],
+      "output_bbox": [
+        82,
+        105,
+        303,
+        375
+      ],
+      "turn_slide_px": 86.34,
+      "turn_slide_output_px": 86.0,
+      "measure": {
+        "bbox": [
+          264,
+          204,
+          1302,
+          1471
+        ],
+        "ground": 1471,
+        "body_height": 1267,
+        "stance_x": 577.5,
+        "torso_x": 624.96,
+        "centroid_x": 774.87,
+        "hip_x": 674.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/idle/f16.png",
+        "sha256": "a70689b2c3658544e289aa446223673f4ea3385b41a7907200b0a59aeb25421e",
+        "bytes": 1443672
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f16.png",
+        "sha256": "bd3744bf0b28c8e0cd3dbc305328ed0b4fa160ca02fbb21b2c1a13b24c0a3429",
+        "bytes": 98651
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        83,
+        108,
+        300,
+        374
+      ],
+      "turn_slide_px": 85.648,
+      "turn_slide_output_px": 85.0,
+      "measure": {
+        "bbox": [
+          290,
+          225,
+          1308,
+          1473
+        ],
+        "ground": 1473,
+        "body_height": 1248,
+        "stance_x": 598.0,
+        "torso_x": 643.96,
+        "centroid_x": 790.97,
+        "hip_x": 695.0
+      }
+    }
+  ],
+  "transitions": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        0
+      ]
+    ],
+    "before": [
+      14.976,
+      16.674,
+      13.494,
+      15.546,
+      17.215,
+      16.404,
+      13.685,
+      18.058,
+      21.426,
+      17.32,
+      15.067,
+      13.515,
+      18.336,
+      19.664,
+      18.089,
+      8.743
+    ],
+    "after": [
+      14.976,
+      6.697,
+      14.489,
+      17.362,
+      15.976,
+      11.484,
+      4.099,
+      18.188,
+      21.816,
+      15.182,
+      13.364,
+      4.01,
+      20.734,
+      19.798,
+      11.443,
+      8.743
+    ],
+    "metric": "forge_core.transition_mae (premultiplied RGBA) on one shared crop"
+  },
+  "seam": {
+    "before": {
+      "frames": 16,
+      "seam": 8.743000509964359,
+      "adjacent_median": 16.673517908916928,
+      "adjacent_p95": 20.192354810568293,
+      "adjacent_max": 21.425519762551428,
+      "seam_over_median": 0.5243644777140065,
+      "seam_over_p95": 0.43298568156045075,
+      "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+    },
+    "after": {
+      "frames": 16,
+      "seam": 8.743000509964359,
+      "adjacent_median": 14.976200951742474,
+      "adjacent_p95": 21.05884404258489,
+      "adjacent_max": 21.81594320486816,
+      "seam_over_median": 0.583792948434437,
+      "seam_over_p95": 0.4151700108650023,
+      "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first"
+    }
+  },
+  "input": {
+    "frames": [
+      {
+        "sha256": "ead7fd8a85b46cac096ec5ccd598b0bcb6d06073a299d8d5456210304764113b",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "9e3d7cc428dba132dfcfd65bc6f1d764ae04f6371718b8cd2954455a87eed0b0",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "3320d834f6a68a92aa128fe0dc992b8b09f83c04b28635868508b42a0d463138",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "0ba48852a9339b5768434f8b54b3aaf36fe2532c716f7e11ee270a4333d63966",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "064966e65515146b85ecb6da3b2a04e0bb0cbcdfc23f3eb1e4efb24e101c7414",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "f29fcc21da943e0090978349d5d73be8acc5ed307ecaea1471b7868d26ec245e",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "d043d278d33a28e7648fb2925bfd62a2f5d95ced99d8c8995c641cf9e21d3513",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "e6a03687d094844f66eaf9c08ba19a3a4ccda1673a37abbc3da79a3f6dc56a9b",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "b2b52aa1e4f6c5305d6b12e732fe3512b92cdcd35095f2471d1862a66b39780f",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "8809c06c9a8a906fb90e0004b2f0beeb6083db9cc01766f684a5a93c716e99ec",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "b202720c2a71186470df53a174b9aff4fcf0eec77f6c78046cdb0a9a29d8acb2",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "16ed5401959188e5d9e76c05dc1f90fb49ab39b61f65187f7d1a30dffa5796ed",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "806a7f1c0f40cfc7cba28af97e29ac97bb7e31a4f33e59daf4a94d70b37c41f1",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "4b5bb57ac2de573f6b1533c915412b08517b13b7ec6adaea432f203c617a84d5",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "d5b288c57aa848e9f3a1276183f2a88117a3fd74e7160af4f34ebc17fed1cee9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "a70689b2c3658544e289aa446223673f4ea3385b41a7907200b0a59aeb25421e",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      }
+    ]
+  },
+  "profile": null,
+  "qa": {
+    "status": "pass",
+    "method": "one pinned resample per frame (forge_core.resample_rgba) on a work canvas holding every frame, then one crop; the crop is checked to keep every visible pixel",
+    "notProven": [
+      "That the locked feature (torso, stance, hip) is the right root for this action.",
+      "Pose quality and smoothness: review scale-review.png and play the clip."
+    ],
+    "checks": [
+      {
+        "id": "no_clipping",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "note": "every visible source pixel is on the canvas"
+      },
+      {
+        "id": "integer_nearest",
+        "status": "skipped",
+        "value": null,
+        "threshold": "N or 1/N"
+      },
+      {
+        "id": "registration",
+        "status": "pass",
+        "value": {
+          "horizontal": "x",
+          "vertical": "feet",
+          "row_grounds": {
+            "0": 1496
+          },
+          "feature_values": [
+            792.42,
+            791.31,
+            783.31,
+            780.37,
+            779.81,
+            787.01,
+            791.53,
+            782.22,
+            781.62,
+            776.27,
+            786.66,
+            789.52,
+            783.52,
+            783.28,
+            774.87,
+            790.97
+          ]
+        },
+        "threshold": null,
+        "note": "per-frame whole-pixel shifts against the reference frame"
+      },
+      {
+        "id": "turn_slide",
+        "status": "pass",
+        "value": {
+          "design": 88.404,
+          "output": 89.0
+        },
+        "threshold": null,
+        "note": "2 x |stance x - anchor x| in output px, before (design) and after pixel sampling (output); 0 means a mirrored turn keeps the feet in place"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../keyed/idle/f01.png",
+        "sha256": "ead7fd8a85b46cac096ec5ccd598b0bcb6d06073a299d8d5456210304764113b",
+        "bytes": 1395690
+      },
+      {
+        "path": "../../keyed/idle/f02.png",
+        "sha256": "9e3d7cc428dba132dfcfd65bc6f1d764ae04f6371718b8cd2954455a87eed0b0",
+        "bytes": 1512718
+      },
+      {
+        "path": "../../keyed/idle/f03.png",
+        "sha256": "3320d834f6a68a92aa128fe0dc992b8b09f83c04b28635868508b42a0d463138",
+        "bytes": 1466392
+      },
+      {
+        "path": "../../keyed/idle/f04.png",
+        "sha256": "0ba48852a9339b5768434f8b54b3aaf36fe2532c716f7e11ee270a4333d63966",
+        "bytes": 1494522
+      },
+      {
+        "path": "../../keyed/idle/f05.png",
+        "sha256": "064966e65515146b85ecb6da3b2a04e0bb0cbcdfc23f3eb1e4efb24e101c7414",
+        "bytes": 1432057
+      },
+      {
+        "path": "../../keyed/idle/f06.png",
+        "sha256": "f29fcc21da943e0090978349d5d73be8acc5ed307ecaea1471b7868d26ec245e",
+        "bytes": 1449353
+      },
+      {
+        "path": "../../keyed/idle/f07.png",
+        "sha256": "d043d278d33a28e7648fb2925bfd62a2f5d95ced99d8c8995c641cf9e21d3513",
+        "bytes": 1450026
+      },
+      {
+        "path": "../../keyed/idle/f08.png",
+        "sha256": "e6a03687d094844f66eaf9c08ba19a3a4ccda1673a37abbc3da79a3f6dc56a9b",
+        "bytes": 1486699
+      },
+      {
+        "path": "../../keyed/idle/f09.png",
+        "sha256": "b2b52aa1e4f6c5305d6b12e732fe3512b92cdcd35095f2471d1862a66b39780f",
+        "bytes": 1324873
+      },
+      {
+        "path": "../../keyed/idle/f10.png",
+        "sha256": "8809c06c9a8a906fb90e0004b2f0beeb6083db9cc01766f684a5a93c716e99ec",
+        "bytes": 1517350
+      },
+      {
+        "path": "../../keyed/idle/f11.png",
+        "sha256": "b202720c2a71186470df53a174b9aff4fcf0eec77f6c78046cdb0a9a29d8acb2",
+        "bytes": 1472037
+      },
+      {
+        "path": "../../keyed/idle/f12.png",
+        "sha256": "16ed5401959188e5d9e76c05dc1f90fb49ab39b61f65187f7d1a30dffa5796ed",
+        "bytes": 1482381
+      },
+      {
+        "path": "../../keyed/idle/f13.png",
+        "sha256": "806a7f1c0f40cfc7cba28af97e29ac97bb7e31a4f33e59daf4a94d70b37c41f1",
+        "bytes": 1480372
+      },
+      {
+        "path": "../../keyed/idle/f14.png",
+        "sha256": "4b5bb57ac2de573f6b1533c915412b08517b13b7ec6adaea432f203c617a84d5",
+        "bytes": 1503190
+      },
+      {
+        "path": "../../keyed/idle/f15.png",
+        "sha256": "d5b288c57aa848e9f3a1276183f2a88117a3fd74e7160af4f34ebc17fed1cee9",
+        "bytes": 1479039
+      },
+      {
+        "path": "../../keyed/idle/f16.png",
+        "sha256": "a70689b2c3658544e289aa446223673f4ea3385b41a7907200b0a59aeb25421e",
+        "bytes": 1443672
+      }
+    ],
+    "outputs": [
+      {
+        "path": "scale-review.png",
+        "sha256": "fa4109b50fa7b815d9296c8918079d4ac1ba98db087a1758dcd6b746e8b3f138",
+        "bytes": 1382303
+      }
+    ],
+    "tool": {
+      "name": "scale_frames.py",
+      "version": "1.2.2"
+    }
+  },
+  "tool": {
+    "name": "scale_frames.py",
+    "version": "1.2.2"
+  },
+  "clips": "clips.json"
+}
