@@ -1,0 +1,1128 @@
+{
+  "schema": "generate2dsprite.scale_frames.v1",
+  "scale": 0.212,
+  "scale_from": "53/250",
+  "target_body_px": null,
+  "resampler": "lanczos",
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor_px": [
+    192,
+    374
+  ],
+  "padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "base_canvas": [
+    384,
+    384
+  ],
+  "base_anchor_px": [
+    192,
+    374
+  ],
+  "needed_padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "margin": null,
+  "anchor_mode": "bbox",
+  "source_anchor": [
+    854.5,
+    1419.0
+  ],
+  "reference_frame": 8,
+  "root_lock": "none",
+  "lock": [
+    "feet",
+    "x"
+  ],
+  "row_baseline": false,
+  "shift_quantum": 1,
+  "alpha_threshold": 16,
+  "frames_per_row": 16,
+  "torso": {
+    "colors": [],
+    "band": [
+      0.4,
+      0.6
+    ],
+    "method": "trunk"
+  },
+  "frames": [
+    {
+      "source": {
+        "path": "../../keyed/racial/f01.png",
+        "sha256": "2aec0296a288f5e732d3eaf4db3635e8c4b3102e294da0e675c38ba1d2de32e5",
+        "bytes": 1335655
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f01.png",
+        "sha256": "1a3cb1504736b7d1ad09fa2b707a109854fffa15b0f89861ca67599248821f86",
+        "bytes": 96293
+      },
+      "shift": [
+        -4,
+        -8
+      ],
+      "output_bbox": [
+        53,
+        114,
+        269,
+        375
+      ],
+      "turn_slide_px": 147.072,
+      "turn_slide_output_px": 146.0,
+      "measure": {
+        "bbox": [
+          221,
+          234,
+          1233,
+          1459
+        ],
+        "ground": 1459,
+        "body_height": 1225,
+        "stance_x": 526.5,
+        "torso_x": 573.01,
+        "centroid_x": 719.06,
+        "hip_x": 623.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f02.png",
+        "sha256": "d9c7b89f60459939b441de4f74272d557312db3769d7ab77669de17229f929d6",
+        "bytes": 1251110
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f02.png",
+        "sha256": "ac3e2f632beafbc15c8d9575c6bd4690c3ccd6ce658abcf2462685b393e223bf",
+        "bytes": 89826
+      },
+      "shift": [
+        0,
+        -5
+      ],
+      "output_bbox": [
+        39,
+        117,
+        261,
+        374
+      ],
+      "turn_slide_px": 184.228,
+      "turn_slide_output_px": 184.0,
+      "measure": {
+        "bbox": [
+          137,
+          232,
+          1176,
+          1443
+        ],
+        "ground": 1443,
+        "body_height": 1211,
+        "stance_x": 420.0,
+        "torso_x": 664.9,
+        "centroid_x": 700.62,
+        "hip_x": 710.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f03.png",
+        "sha256": "d6462dc688813a9efc88a0a1f5381e9b1bd6e7e8ff7d5653639efaf1b82b2be9",
+        "bytes": 1191860
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f03.png",
+        "sha256": "9a4c85ad8f44edbc1f292cd58df71645cee80675e25c35f73127ef39f59faabc",
+        "bytes": 86453
+      },
+      "shift": [
+        -4,
+        -4
+      ],
+      "output_bbox": [
+        61,
+        118,
+        257,
+        375
+      ],
+      "turn_slide_px": 190.956,
+      "turn_slide_output_px": 190.0,
+      "measure": {
+        "bbox": [
+          255,
+          230,
+          1179,
+          1440
+        ],
+        "ground": 1440,
+        "body_height": 1210,
+        "stance_x": 423.0,
+        "torso_x": 662.04,
+        "centroid_x": 720.51,
+        "hip_x": 708.25
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f04.png",
+        "sha256": "2eb70c991a628a8d49eef809f3df2dc0ec6539c36a0cc2c2f5114ddacc116fc3",
+        "bytes": 1371583
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f04.png",
+        "sha256": "c95cb8cd9e16245d0f6faab02cff5434d5b2642b39efff5f633921c5e961d8a7",
+        "bytes": 95896
+      },
+      "shift": [
+        -10,
+        -13
+      ],
+      "output_bbox": [
+        54,
+        101,
+        253,
+        375
+      ],
+      "turn_slide_px": 154.408,
+      "turn_slide_output_px": 149.0,
+      "measure": {
+        "bbox": [
+          253,
+          196,
+          1188,
+          1482
+        ],
+        "ground": 1482,
+        "body_height": 1286,
+        "stance_x": 537.5,
+        "torso_x": 625.05,
+        "centroid_x": 751.45,
+        "hip_x": 703.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f05.png",
+        "sha256": "824158abef7677c4b090752008335273c721bf24beb22c2cf70fecedb593f90b",
+        "bytes": 1364773
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f05.png",
+        "sha256": "789a63bfa65e7db96cf6407b05378a8a65693d6c6ad22d8a6e4842d2eaa638a6",
+        "bytes": 95680
+      },
+      "shift": [
+        4,
+        -1
+      ],
+      "output_bbox": [
+        48,
+        127,
+        315,
+        375
+      ],
+      "turn_slide_px": 98.0,
+      "turn_slide_output_px": 98.0,
+      "measure": {
+        "bbox": [
+          156,
+          261,
+          1412,
+          1425
+        ],
+        "ground": 1425,
+        "body_height": 1163,
+        "stance_x": 604.5,
+        "torso_x": 577.12,
+        "centroid_x": 685.4,
+        "hip_x": 607.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f06.png",
+        "sha256": "1822500ebc026a8816382ba4ccf464f7f6524094f16abbb6561c9385b40efb60",
+        "bytes": 1310741
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f06.png",
+        "sha256": "4101160856bd825aaa8d34e49490f7c221f80853c742f7c32e001d0b34a8f552",
+        "bytes": 91596
+      },
+      "shift": [
+        6,
+        1
+      ],
+      "output_bbox": [
+        44,
+        141,
+        341,
+        375
+      ],
+      "turn_slide_px": 222.26,
+      "turn_slide_output_px": 222.0,
+      "measure": {
+        "bbox": [
+          128,
+          317,
+          1527,
+          1416
+        ],
+        "ground": 1416,
+        "body_height": 1099,
+        "stance_x": 302.0,
+        "torso_x": 522.9,
+        "centroid_x": 672.29,
+        "hip_x": 590.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f07.png",
+        "sha256": "63d00fab64cd2cb98dd576583b4f7d2a5ae5e54a67259262119c244ab990d6b5",
+        "bytes": 1370360
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f07.png",
+        "sha256": "e92c4629e93424ac8b8f15688c520540151624a58e13f1c8b6ac17d1204cb73d",
+        "bytes": 94664
+      },
+      "shift": [
+        14,
+        -6
+      ],
+      "output_bbox": [
+        47,
+        121,
+        354,
+        375
+      ],
+      "turn_slide_px": 161.104,
+      "turn_slide_output_px": 160.0,
+      "measure": {
+        "bbox": [
+          107,
+          254,
+          1553,
+          1449
+        ],
+        "ground": 1449,
+        "body_height": 1195,
+        "stance_x": 408.5,
+        "torso_x": 448.39,
+        "centroid_x": 636.82,
+        "hip_x": 466.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f08.png",
+        "sha256": "a4e6dd4d0b928c879d717b0198e24011e3a433527d25284ba14c8162cbc10748",
+        "bytes": 1465869
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f08.png",
+        "sha256": "9dace16a202630e1f397ffad929d7ab88676abe68674d9bb2661eebbade357fe",
+        "bytes": 105086
+      },
+      "shift": [
+        9,
+        0
+      ],
+      "output_bbox": [
+        36,
+        140,
+        348,
+        374
+      ],
+      "turn_slide_px": 103.688,
+      "turn_slide_output_px": 103.0,
+      "measure": {
+        "bbox": [
+          80,
+          316,
+          1548,
+          1417
+        ],
+        "ground": 1417,
+        "body_height": 1101,
+        "stance_x": 567.5,
+        "torso_x": 615.62,
+        "centroid_x": 661.42,
+        "hip_x": 545.75
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f09.png",
+        "sha256": "0b9fb6c539555cd91aca2d2f269d8630c53f65d065c0024992561304af955d81",
+        "bytes": 1306263
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f09.png",
+        "sha256": "62ed7460c88b7cb1582d1602478e25c59f2b42105ac467af2abff8a5bacff569",
+        "bytes": 90350
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        45,
+        134,
+        339,
+        374
+      ],
+      "turn_slide_px": 234.048,
+      "turn_slide_output_px": 109.0,
+      "measure": {
+        "bbox": [
+          164,
+          287,
+          1545,
+          1419
+        ],
+        "ground": 1419,
+        "body_height": 1131,
+        "stance_x": 302.5,
+        "torso_x": 556.35,
+        "centroid_x": 702.03,
+        "hip_x": 598.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f10.png",
+        "sha256": "969b9fd3935c4bf614cfb674fac787fceb60ac80588ec5e1f1bb08b88ae8ba46",
+        "bytes": 1311323
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f10.png",
+        "sha256": "4e937afb0d459acb5b4165901dad346d3c03300cea8e4d12f74f7b40eb2c5c15",
+        "bytes": 94473
+      },
+      "shift": [
+        8,
+        -1
+      ],
+      "output_bbox": [
+        38,
+        129,
+        347,
+        375
+      ],
+      "turn_slide_px": 107.808,
+      "turn_slide_output_px": 219.0,
+      "measure": {
+        "bbox": [
+          91,
+          269,
+          1545,
+          1425
+        ],
+        "ground": 1425,
+        "body_height": 1156,
+        "stance_x": 562.5,
+        "torso_x": 497.13,
+        "centroid_x": 665.35,
+        "hip_x": 569.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f11.png",
+        "sha256": "fb12abc0f1f8a9558c15d64234e33c99f52d0e283a138bf721cd9ac81c871a1d",
+        "bytes": 1257439
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f11.png",
+        "sha256": "57a3fa48da48ad34c7bb23dba5e7b37c6b80bd8eb1c9b86013d80b3b8c97f17d",
+        "bytes": 88195
+      },
+      "shift": [
+        5,
+        0
+      ],
+      "output_bbox": [
+        50,
+        134,
+        324,
+        374
+      ],
+      "turn_slide_px": 103.208,
+      "turn_slide_output_px": 226.0,
+      "measure": {
+        "bbox": [
+          162,
+          287,
+          1454,
+          1417
+        ],
+        "ground": 1417,
+        "body_height": 1129,
+        "stance_x": 587.5,
+        "torso_x": 554.4,
+        "centroid_x": 677.3,
+        "hip_x": 596.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f12.png",
+        "sha256": "283892352fd7c70115d76823d414fd5e57ebbecceada91e0199c6129f89278e3",
+        "bytes": 1249777
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f12.png",
+        "sha256": "c7c70638dd1dc76a97d3cda143e21913b982a141171520e9e4511d14cac35e0a",
+        "bytes": 90468
+      },
+      "shift": [
+        -13,
+        -10
+      ],
+      "output_bbox": [
+        57,
+        98,
+        279,
+        374
+      ],
+      "turn_slide_px": 147.264,
+      "turn_slide_output_px": 142.0,
+      "measure": {
+        "bbox": [
+          280,
+          164,
+          1324,
+          1465
+        ],
+        "ground": 1465,
+        "body_height": 1301,
+        "stance_x": 568.5,
+        "torso_x": 694.89,
+        "centroid_x": 765.7,
+        "hip_x": 746.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f13.png",
+        "sha256": "17c61263cac09f2790a4e9b3beb662dd2a7828639e8eecacd6a166418d545362",
+        "bytes": 1337012
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f13.png",
+        "sha256": "5237ff57ccc64302de6694c4d42a99a2d199a7e3bc0c3f057cf3946b9b890d63",
+        "bytes": 96187
+      },
+      "shift": [
+        -7,
+        -18
+      ],
+      "output_bbox": [
+        65,
+        76,
+        250,
+        374
+      ],
+      "turn_slide_px": 117.032,
+      "turn_slide_output_px": 113.0,
+      "measure": {
+        "bbox": [
+          289,
+          99,
+          1159,
+          1503
+        ],
+        "ground": 1503,
+        "body_height": 1404,
+        "stance_x": 611.5,
+        "torso_x": 685.69,
+        "centroid_x": 737.37,
+        "hip_x": 715.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f14.png",
+        "sha256": "3a6f8be3c19bf37cab025ada22cc85575ab31eaf56c74ba8c1c958ced7573eac",
+        "bytes": 1401396
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f14.png",
+        "sha256": "3f0101f5bf8bb86ce5e3ac3a9b489df599d84f27a6dc74b0b270e63868a08d46",
+        "bytes": 97999
+      },
+      "shift": [
+        -6,
+        -16
+      ],
+      "output_bbox": [
+        58,
+        82,
+        262,
+        374
+      ],
+      "turn_slide_px": 58.216,
+      "turn_slide_output_px": 128.0,
+      "measure": {
+        "bbox": [
+          254,
+          120,
+          1210,
+          1493
+        ],
+        "ground": 1493,
+        "body_height": 1373,
+        "stance_x": 745.5,
+        "torso_x": 808.34,
+        "centroid_x": 728.61,
+        "hip_x": 675.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f15.png",
+        "sha256": "cad50423e525e6aca840814c741c4b500800d32749e1279fe30f589056dccc55",
+        "bytes": 1390343
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f15.png",
+        "sha256": "5159619b82385653294bad3efe8988b03925c0c9468c9320dd67d972c1bc0bad",
+        "bytes": 100528
+      },
+      "shift": [
+        -1,
+        -20
+      ],
+      "output_bbox": [
+        61,
+        76,
+        258,
+        374
+      ],
+      "turn_slide_px": 116.268,
+      "turn_slide_output_px": 114.0,
+      "measure": {
+        "bbox": [
+          241,
+          108,
+          1170,
+          1513
+        ],
+        "ground": 1513,
+        "body_height": 1405,
+        "stance_x": 585.0,
+        "torso_x": 649.69,
+        "centroid_x": 705.93,
+        "hip_x": 694.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial/f16.png",
+        "sha256": "44b7b8ef7adf31017c05a6e4e663ac763229a90bb138341bf84ef86b75816410",
+        "bytes": 1406829
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f16.png",
+        "sha256": "f9b7e3794fd03ae79181315ca98c472f329b1f4f35d792b416cf8a3ef60da8da",
+        "bytes": 98307
+      },
+      "shift": [
+        -6,
+        -9
+      ],
+      "output_bbox": [
+        56,
+        98,
+        261,
+        375
+      ],
+      "turn_slide_px": 140.472,
+      "turn_slide_output_px": 139.0,
+      "measure": {
+        "bbox": [
+          245,
+          162,
+          1204,
+          1462
+        ],
+        "ground": 1462,
+        "body_height": 1300,
+        "stance_x": 551.5,
+        "torso_x": 594.09,
+        "centroid_x": 729.9,
+        "hip_x": 623.75
+      }
+    }
+  ],
+  "transitions": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "before": [
+      18.407,
+      5.586,
+      19.773,
+      26.087,
+      15.393,
+      19.474,
+      25.952,
+      22.293,
+      13.877,
+      15.909,
+      25.242,
+      19.069,
+      11.76,
+      14.231,
+      18.489
+    ],
+    "after": [
+      19.082,
+      10.24,
+      20.521,
+      21.642,
+      14.355,
+      20.295,
+      26.415,
+      23.505,
+      13.322,
+      15.098,
+      23.229,
+      19.797,
+      12.853,
+      12.693,
+      17.471
+    ],
+    "metric": "forge_core.transition_mae (premultiplied RGBA) on one shared crop"
+  },
+  "seam": null,
+  "input": {
+    "frames": [
+      {
+        "sha256": "2aec0296a288f5e732d3eaf4db3635e8c4b3102e294da0e675c38ba1d2de32e5",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "d9c7b89f60459939b441de4f74272d557312db3769d7ab77669de17229f929d6",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "d6462dc688813a9efc88a0a1f5381e9b1bd6e7e8ff7d5653639efaf1b82b2be9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "2eb70c991a628a8d49eef809f3df2dc0ec6539c36a0cc2c2f5114ddacc116fc3",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "824158abef7677c4b090752008335273c721bf24beb22c2cf70fecedb593f90b",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "1822500ebc026a8816382ba4ccf464f7f6524094f16abbb6561c9385b40efb60",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "63d00fab64cd2cb98dd576583b4f7d2a5ae5e54a67259262119c244ab990d6b5",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "a4e6dd4d0b928c879d717b0198e24011e3a433527d25284ba14c8162cbc10748",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "0b9fb6c539555cd91aca2d2f269d8630c53f65d065c0024992561304af955d81",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "969b9fd3935c4bf614cfb674fac787fceb60ac80588ec5e1f1bb08b88ae8ba46",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "fb12abc0f1f8a9558c15d64234e33c99f52d0e283a138bf721cd9ac81c871a1d",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "283892352fd7c70115d76823d414fd5e57ebbecceada91e0199c6129f89278e3",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "17c61263cac09f2790a4e9b3beb662dd2a7828639e8eecacd6a166418d545362",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "3a6f8be3c19bf37cab025ada22cc85575ab31eaf56c74ba8c1c958ced7573eac",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "cad50423e525e6aca840814c741c4b500800d32749e1279fe30f589056dccc55",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "44b7b8ef7adf31017c05a6e4e663ac763229a90bb138341bf84ef86b75816410",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      }
+    ]
+  },
+  "profile": null,
+  "qa": {
+    "status": "pass",
+    "method": "one pinned resample per frame (forge_core.resample_rgba) on a work canvas holding every frame, then one crop; the crop is checked to keep every visible pixel",
+    "notProven": [
+      "That the locked feature (torso, stance, hip) is the right root for this action.",
+      "Pose quality and smoothness: review scale-review.png and play the clip."
+    ],
+    "checks": [
+      {
+        "id": "no_clipping",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "note": "every visible source pixel is on the canvas"
+      },
+      {
+        "id": "integer_nearest",
+        "status": "skipped",
+        "value": null,
+        "threshold": "N or 1/N"
+      },
+      {
+        "id": "registration",
+        "status": "pass",
+        "value": {
+          "horizontal": "x",
+          "vertical": "feet",
+          "row_grounds": {
+            "0": 1513
+          },
+          "feature_values": [
+            719.06,
+            700.62,
+            720.51,
+            751.45,
+            685.4,
+            672.29,
+            636.82,
+            661.42,
+            702.03,
+            665.35,
+            677.3,
+            765.7,
+            737.37,
+            728.61,
+            705.93,
+            729.9
+          ]
+        },
+        "threshold": null,
+        "note": "per-frame whole-pixel shifts against the reference frame"
+      },
+      {
+        "id": "turn_slide",
+        "status": "pass",
+        "value": {
+          "design": 234.048,
+          "output": 226.0
+        },
+        "threshold": null,
+        "note": "2 x |stance x - anchor x| in output px, before (design) and after pixel sampling (output); 0 means a mirrored turn keeps the feet in place"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../keyed/racial/f01.png",
+        "sha256": "2aec0296a288f5e732d3eaf4db3635e8c4b3102e294da0e675c38ba1d2de32e5",
+        "bytes": 1335655
+      },
+      {
+        "path": "../../keyed/racial/f02.png",
+        "sha256": "d9c7b89f60459939b441de4f74272d557312db3769d7ab77669de17229f929d6",
+        "bytes": 1251110
+      },
+      {
+        "path": "../../keyed/racial/f03.png",
+        "sha256": "d6462dc688813a9efc88a0a1f5381e9b1bd6e7e8ff7d5653639efaf1b82b2be9",
+        "bytes": 1191860
+      },
+      {
+        "path": "../../keyed/racial/f04.png",
+        "sha256": "2eb70c991a628a8d49eef809f3df2dc0ec6539c36a0cc2c2f5114ddacc116fc3",
+        "bytes": 1371583
+      },
+      {
+        "path": "../../keyed/racial/f05.png",
+        "sha256": "824158abef7677c4b090752008335273c721bf24beb22c2cf70fecedb593f90b",
+        "bytes": 1364773
+      },
+      {
+        "path": "../../keyed/racial/f06.png",
+        "sha256": "1822500ebc026a8816382ba4ccf464f7f6524094f16abbb6561c9385b40efb60",
+        "bytes": 1310741
+      },
+      {
+        "path": "../../keyed/racial/f07.png",
+        "sha256": "63d00fab64cd2cb98dd576583b4f7d2a5ae5e54a67259262119c244ab990d6b5",
+        "bytes": 1370360
+      },
+      {
+        "path": "../../keyed/racial/f08.png",
+        "sha256": "a4e6dd4d0b928c879d717b0198e24011e3a433527d25284ba14c8162cbc10748",
+        "bytes": 1465869
+      },
+      {
+        "path": "../../keyed/racial/f09.png",
+        "sha256": "0b9fb6c539555cd91aca2d2f269d8630c53f65d065c0024992561304af955d81",
+        "bytes": 1306263
+      },
+      {
+        "path": "../../keyed/racial/f10.png",
+        "sha256": "969b9fd3935c4bf614cfb674fac787fceb60ac80588ec5e1f1bb08b88ae8ba46",
+        "bytes": 1311323
+      },
+      {
+        "path": "../../keyed/racial/f11.png",
+        "sha256": "fb12abc0f1f8a9558c15d64234e33c99f52d0e283a138bf721cd9ac81c871a1d",
+        "bytes": 1257439
+      },
+      {
+        "path": "../../keyed/racial/f12.png",
+        "sha256": "283892352fd7c70115d76823d414fd5e57ebbecceada91e0199c6129f89278e3",
+        "bytes": 1249777
+      },
+      {
+        "path": "../../keyed/racial/f13.png",
+        "sha256": "17c61263cac09f2790a4e9b3beb662dd2a7828639e8eecacd6a166418d545362",
+        "bytes": 1337012
+      },
+      {
+        "path": "../../keyed/racial/f14.png",
+        "sha256": "3a6f8be3c19bf37cab025ada22cc85575ab31eaf56c74ba8c1c958ced7573eac",
+        "bytes": 1401396
+      },
+      {
+        "path": "../../keyed/racial/f15.png",
+        "sha256": "cad50423e525e6aca840814c741c4b500800d32749e1279fe30f589056dccc55",
+        "bytes": 1390343
+      },
+      {
+        "path": "../../keyed/racial/f16.png",
+        "sha256": "44b7b8ef7adf31017c05a6e4e663ac763229a90bb138341bf84ef86b75816410",
+        "bytes": 1406829
+      }
+    ],
+    "outputs": [
+      {
+        "path": "scale-review.png",
+        "sha256": "df99e82e1e1e202b2ae98fbeb4079c9c204a42ca3938ca977be6ef2536e79ffc",
+        "bytes": 1291384
+      }
+    ],
+    "tool": {
+      "name": "scale_frames.py",
+      "version": "1.2.2"
+    }
+  },
+  "tool": {
+    "name": "scale_frames.py",
+    "version": "1.2.2"
+  },
+  "clips": "clips.json"
+}

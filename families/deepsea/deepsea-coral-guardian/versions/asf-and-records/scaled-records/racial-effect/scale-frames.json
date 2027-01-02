@@ -1,0 +1,1127 @@
+{
+  "schema": "generate2dsprite.scale_frames.v1",
+  "scale": 0.2339,
+  "scale_from": "454/1941",
+  "target_body_px": null,
+  "resampler": "lanczos",
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor_px": [
+    192,
+    352
+  ],
+  "padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "base_canvas": [
+    384,
+    384
+  ],
+  "base_anchor_px": [
+    192,
+    352
+  ],
+  "needed_padding": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "margin": null,
+  "anchor_mode": "bbox",
+  "source_anchor": [
+    800.0,
+    1429.0
+  ],
+  "reference_frame": 8,
+  "root_lock": "none",
+  "lock": [
+    "x"
+  ],
+  "row_baseline": false,
+  "shift_quantum": 1,
+  "alpha_threshold": 16,
+  "frames_per_row": 16,
+  "torso": {
+    "colors": [],
+    "band": [
+      0.4,
+      0.6
+    ],
+    "method": "trunk"
+  },
+  "frames": [
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f01.png",
+        "sha256": "1cec8d2770b71612a5ef76d9eb2d94d71e5d62650d1672c5c650e667f7ae9e78",
+        "bytes": 100982
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f01.png",
+        "sha256": "c5137d37baf94f6ce2e90a918f3bb78765ee812d64f32eacb8fdb8a395d7ba83",
+        "bytes": 9582
+      },
+      "shift": [
+        -1,
+        0
+      ],
+      "output_bbox": [
+        160,
+        176,
+        224,
+        239
+      ],
+      "turn_slide_px": 0.831,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          669,
+          677,
+          937,
+          946
+        ],
+        "ground": 946,
+        "body_height": 268,
+        "stance_x": 802.5,
+        "torso_x": 904.95,
+        "centroid_x": 803.75,
+        "hip_x": 803.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f02.png",
+        "sha256": "61cba325a551fa26d3344373d05fa369a67b27dcb25c47057d91cd3f09c60a67",
+        "bytes": 172762
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f02.png",
+        "sha256": "71e744ef657ee9f524889003de2affc31db66ec6a1d3fb6433806638904d7978",
+        "bytes": 19229
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        140,
+        155,
+        244,
+        259
+      ],
+      "turn_slide_px": 0.234,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          580,
+          587,
+          1020,
+          1029
+        ],
+        "ground": 1029,
+        "body_height": 441,
+        "stance_x": 799.5,
+        "torso_x": 799.98,
+        "centroid_x": 799.77,
+        "hip_x": 800.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f03.png",
+        "sha256": "a95c4f9791565b4b2b8aca4235b236e3cd4462611ab68afdf453b1f230eaa2b9",
+        "bytes": 420132
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f03.png",
+        "sha256": "4cfd6d7b458cb2bcd43253467da25de7b2bc85344383ea1706307eca1ba41a6f",
+        "bytes": 37939
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        122,
+        137,
+        262,
+        278
+      ],
+      "turn_slide_px": 0.702,
+      "turn_slide_output_px": 1.0,
+      "measure": {
+        "bbox": [
+          504,
+          510,
+          1098,
+          1109
+        ],
+        "ground": 1109,
+        "body_height": 598,
+        "stance_x": 801.5,
+        "torso_x": 801.2,
+        "centroid_x": 801.38,
+        "hip_x": 801.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f04.png",
+        "sha256": "c1d2a5ccca46b352249b3031f90c9d577859b88474fd855908f1c10d3ea9b40a",
+        "bytes": 616749
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f04.png",
+        "sha256": "ff1d80d7ba069493f5141ebba3400a9cfa8c7ab81d61c331cc34a7b82343f48b",
+        "bytes": 61147
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        99,
+        114,
+        286,
+        303
+      ],
+      "turn_slide_px": 0.468,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          404,
+          414,
+          1199,
+          1217
+        ],
+        "ground": 1217,
+        "body_height": 802,
+        "stance_x": 801.0,
+        "torso_x": 511.18,
+        "centroid_x": 801.14,
+        "hip_x": 801.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f05.png",
+        "sha256": "49c5a931e659eceeed724873a6392f70be47333550282d85ba50f7c3ab5093b0",
+        "bytes": 923924
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f05.png",
+        "sha256": "090b14f6dd2d69e56b3f934b1cef9a5323066d07a1502347ad796fd09a7f7a06",
+        "bytes": 90358
+      },
+      "shift": [
+        -1,
+        0
+      ],
+      "output_bbox": [
+        74,
+        88,
+        310,
+        325
+      ],
+      "turn_slide_px": 0.363,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          300,
+          300,
+          1308,
+          1313
+        ],
+        "ground": 1313,
+        "body_height": 1013,
+        "stance_x": 803.5,
+        "torso_x": 1114.48,
+        "centroid_x": 804.06,
+        "hip_x": 804.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f06.png",
+        "sha256": "1bb9bfa8c0166e0548eaf6686f13bd4467fdbbbeea2d898def0ef2e9256af227",
+        "bytes": 1152802
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f06.png",
+        "sha256": "97c6828025cc8412ef07ca4fcc660a0923bb169bca3a7b996872c047d4f0b718",
+        "bytes": 108176
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        62,
+        76,
+        322,
+        337
+      ],
+      "turn_slide_px": 0.234,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          246,
+          250,
+          1354,
+          1364
+        ],
+        "ground": 1364,
+        "body_height": 1114,
+        "stance_x": 799.5,
+        "torso_x": 799.99,
+        "centroid_x": 800.04,
+        "hip_x": 800.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f07.png",
+        "sha256": "72f0f7f0241a86ff083effd769abc53ff2f21baf66be026125822c25f66d1297",
+        "bytes": 1686720
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f07.png",
+        "sha256": "a014ff45663489dbd847fd2a6b27157a0f7d6f1f9e1dcd3c8eab13ccf05797d0",
+        "bytes": 163289
+      },
+      "shift": [
+        -2,
+        0
+      ],
+      "output_bbox": [
+        37,
+        52,
+        346,
+        360
+      ],
+      "turn_slide_px": 0.912,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          148,
+          148,
+          1463,
+          1462
+        ],
+        "ground": 1462,
+        "body_height": 1313,
+        "stance_x": 810.5,
+        "torso_x": 330.93,
+        "centroid_x": 808.34,
+        "hip_x": 804.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f08.png",
+        "sha256": "f1f114a50457683a73ae17fe9c43864d8a5bda35e7cded00096fc7d037fbf3bc",
+        "bytes": 1560614
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f08.png",
+        "sha256": "63afa951d1ec621bbb2d897d527f0b77e61d9006959153ab6739200a907345f4",
+        "bytes": 142859
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        39,
+        52,
+        345,
+        361
+      ],
+      "turn_slide_px": 0.234,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          149,
+          148,
+          1452,
+          1464
+        ],
+        "ground": 1464,
+        "body_height": 1316,
+        "stance_x": 799.5,
+        "torso_x": 800.01,
+        "centroid_x": 800.12,
+        "hip_x": 800.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f09.png",
+        "sha256": "90b9aef8d109e629df6c1d0971d6af2c6e43d12a12e218093a0929c4b8eb1d26",
+        "bytes": 1127981
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f09.png",
+        "sha256": "0c4d2752ebb6ab16b5d5315a76bbd71c7e301e08aee2660219477f2596e5efb2",
+        "bytes": 117413
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        48,
+        61,
+        336,
+        352
+      ],
+      "turn_slide_px": 0.0,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          186,
+          187,
+          1414,
+          1429
+        ],
+        "ground": 1429,
+        "body_height": 1242,
+        "stance_x": 800.0,
+        "torso_x": 799.98,
+        "centroid_x": 800.02,
+        "hip_x": 800.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f10.png",
+        "sha256": "70d635cee887dbe6a581db17a8265ad3e1205b842c7ee43b86eceec71e6c0a83",
+        "bytes": 1030726
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f10.png",
+        "sha256": "dd069954d101ea5822ebb8cdc61f89b23b1084bf8539373f131c50dfdca99c54",
+        "bytes": 106698
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        54,
+        68,
+        331,
+        345
+      ],
+      "turn_slide_px": 0.702,
+      "turn_slide_output_px": 1.0,
+      "measure": {
+        "bbox": [
+          211,
+          215,
+          1392,
+          1396
+        ],
+        "ground": 1396,
+        "body_height": 1181,
+        "stance_x": 801.5,
+        "torso_x": 801.51,
+        "centroid_x": 801.53,
+        "hip_x": 801.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f11.png",
+        "sha256": "450c399f1a08cbe62e2c71ce7de52218190ec9762275716be003ca45414187da",
+        "bytes": 1058521
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f11.png",
+        "sha256": "3c389b3dcb52ac552db4433b40ff0698ab69d6c14f61fbe33cabc93cd63281b2",
+        "bytes": 128020
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        31,
+        45,
+        353,
+        366
+      ],
+      "turn_slide_px": 0.0,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          115,
+          117,
+          1485,
+          1489
+        ],
+        "ground": 1489,
+        "body_height": 1372,
+        "stance_x": 800.0,
+        "torso_x": 800.01,
+        "centroid_x": 800.17,
+        "hip_x": 800.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f12.png",
+        "sha256": "0a71cbe533fd81c24ebdc0e8b8e2409ecc281a2fc2e62814df2985c8c9a6b2cf",
+        "bytes": 1045255
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f12.png",
+        "sha256": "0bed1fe43c871f62ba0fb64ee20c6f2c7d799dc5df01f03235ea32e82d0232bc",
+        "bytes": 107104
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        57,
+        71,
+        328,
+        342
+      ],
+      "turn_slide_px": 0.936,
+      "turn_slide_output_px": 1.0,
+      "measure": {
+        "bbox": [
+          226,
+          229,
+          1377,
+          1384
+        ],
+        "ground": 1384,
+        "body_height": 1155,
+        "stance_x": 802.0,
+        "torso_x": 801.94,
+        "centroid_x": 801.92,
+        "hip_x": 802.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f13.png",
+        "sha256": "0e9ff8a185449ebfdac0c887158e06bea62a95bfe5adb4bc1742c23e4a132057",
+        "bytes": 686123
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f13.png",
+        "sha256": "61ab2820dc2e5b6bb798d90fcc1ee5ae81ec2f8222eb3565e445cc3220702378",
+        "bytes": 77105
+      },
+      "shift": [
+        0,
+        0
+      ],
+      "output_bbox": [
+        80,
+        94,
+        304,
+        320
+      ],
+      "turn_slide_px": 0.468,
+      "turn_slide_output_px": 1.0,
+      "measure": {
+        "bbox": [
+          322,
+          327,
+          1279,
+          1289
+        ],
+        "ground": 1289,
+        "body_height": 960,
+        "stance_x": 801.0,
+        "torso_x": 1111.86,
+        "centroid_x": 800.92,
+        "hip_x": 801.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f14.png",
+        "sha256": "9abb0092993ccd3ced4a6136fc2540a5be0085609a30562518d8c2d0e02e0a14",
+        "bytes": 440293
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f14.png",
+        "sha256": "434d9c994a71c7c14ee2b42555aa8975ae5e4b21116d9839cac17b2102ab70b9",
+        "bytes": 52512
+      },
+      "shift": [
+        -1,
+        0
+      ],
+      "output_bbox": [
+        99,
+        105,
+        284,
+        303
+      ],
+      "turn_slide_px": 1.742,
+      "turn_slide_output_px": 2.0,
+      "measure": {
+        "bbox": [
+          408,
+          373,
+          1196,
+          1216
+        ],
+        "ground": 1216,
+        "body_height": 843,
+        "stance_x": 808.0,
+        "torso_x": 544.17,
+        "centroid_x": 802.49,
+        "hip_x": 802.5
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f15.png",
+        "sha256": "6811c6c86f8450caf31a9073f20de743d365db3ccdab22b39de1c0956ad2d67c",
+        "bytes": 314315
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f15.png",
+        "sha256": "83155e7af411378a6e5807902d8a0f3908e59b1f939262f7fd774bb9b25cff1c",
+        "bytes": 29412
+      },
+      "shift": [
+        3,
+        0
+      ],
+      "output_bbox": [
+        112,
+        135,
+        264,
+        284
+      ],
+      "turn_slide_px": 13.953,
+      "turn_slide_output_px": 7.0,
+      "measure": {
+        "bbox": [
+          449,
+          503,
+          1095,
+          1136
+        ],
+        "ground": 1136,
+        "body_height": 632,
+        "stance_x": 817.0,
+        "torso_x": 886.66,
+        "centroid_x": 786.89,
+        "hip_x": 785.0
+      }
+    },
+    {
+      "source": {
+        "path": "../../keyed/racial-effect/f16.png",
+        "sha256": "3d70f64282efd1de0843b3c0ee1a98eba89d695c9ed1cb96d35fad060fda35dc",
+        "bytes": 35424
+      },
+      "cell": null,
+      "output": {
+        "path": "frames/f16.png",
+        "sha256": "21d6e49b2c3319783000c230e349d21b69145d9088dc0f7f0e4d7fce63664956",
+        "bytes": 3094
+      },
+      "shift": [
+        -1,
+        0
+      ],
+      "output_bbox": [
+        176,
+        184,
+        209,
+        221
+      ],
+      "turn_slide_px": 23.963,
+      "turn_slide_output_px": 0.0,
+      "measure": {
+        "bbox": [
+          739,
+          715,
+          874,
+          866
+        ],
+        "ground": 866,
+        "body_height": 150,
+        "stance_x": 855.5,
+        "torso_x": 831.94,
+        "centroid_x": 802.46,
+        "hip_x": 799.0
+      }
+    }
+  ],
+  "transitions": {
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "before": [
+      12.429,
+      17.428,
+      34.864,
+      42.014,
+      32.628,
+      76.765,
+      35.733,
+      31.167,
+      24.562,
+      59.886,
+      62.551,
+      50.746,
+      36.475,
+      43.914,
+      13.742
+    ],
+    "after": [
+      12.437,
+      17.428,
+      34.864,
+      42.092,
+      32.633,
+      76.819,
+      36.672,
+      31.167,
+      24.562,
+      59.886,
+      62.551,
+      50.746,
+      36.396,
+      43.906,
+      13.624
+    ],
+    "metric": "forge_core.transition_mae (premultiplied RGBA) on one shared crop"
+  },
+  "seam": null,
+  "input": {
+    "frames": [
+      {
+        "sha256": "1cec8d2770b71612a5ef76d9eb2d94d71e5d62650d1672c5c650e667f7ae9e78",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "61cba325a551fa26d3344373d05fa369a67b27dcb25c47057d91cd3f09c60a67",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "a95c4f9791565b4b2b8aca4235b236e3cd4462611ab68afdf453b1f230eaa2b9",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "c1d2a5ccca46b352249b3031f90c9d577859b88474fd855908f1c10d3ea9b40a",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "49c5a931e659eceeed724873a6392f70be47333550282d85ba50f7c3ab5093b0",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "1bb9bfa8c0166e0548eaf6686f13bd4467fdbbbeea2d898def0ef2e9256af227",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "72f0f7f0241a86ff083effd769abc53ff2f21baf66be026125822c25f66d1297",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "f1f114a50457683a73ae17fe9c43864d8a5bda35e7cded00096fc7d037fbf3bc",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "90b9aef8d109e629df6c1d0971d6af2c6e43d12a12e218093a0929c4b8eb1d26",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "70d635cee887dbe6a581db17a8265ad3e1205b842c7ee43b86eceec71e6c0a83",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "450c399f1a08cbe62e2c71ce7de52218190ec9762275716be003ca45414187da",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "0a71cbe533fd81c24ebdc0e8b8e2409ecc281a2fc2e62814df2985c8c9a6b2cf",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "0e9ff8a185449ebfdac0c887158e06bea62a95bfe5adb4bc1742c23e4a132057",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "9abb0092993ccd3ced4a6136fc2540a5be0085609a30562518d8c2d0e02e0a14",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "6811c6c86f8450caf31a9073f20de743d365db3ccdab22b39de1c0956ad2d67c",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      },
+      {
+        "sha256": "3d70f64282efd1de0843b3c0ee1a98eba89d695c9ed1cb96d35fad060fda35dc",
+        "size": [
+          1600,
+          1600
+        ],
+        "source_mode": "RGBA",
+        "bit_depth": 8,
+        "conversion": "none",
+        "keyed": null
+      }
+    ]
+  },
+  "profile": null,
+  "qa": {
+    "status": "pass",
+    "method": "one pinned resample per frame (forge_core.resample_rgba) on a work canvas holding every frame, then one crop; the crop is checked to keep every visible pixel",
+    "notProven": [
+      "That the locked feature (torso, stance, hip) is the right root for this action.",
+      "Pose quality and smoothness: review scale-review.png and play the clip."
+    ],
+    "checks": [
+      {
+        "id": "no_clipping",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0,
+        "note": "every visible source pixel is on the canvas"
+      },
+      {
+        "id": "integer_nearest",
+        "status": "skipped",
+        "value": null,
+        "threshold": "N or 1/N"
+      },
+      {
+        "id": "registration",
+        "status": "pass",
+        "value": {
+          "horizontal": "x",
+          "vertical": null,
+          "row_grounds": {
+            "0": 1489
+          },
+          "feature_values": [
+            803.75,
+            799.77,
+            801.38,
+            801.14,
+            804.06,
+            800.04,
+            808.34,
+            800.12,
+            800.02,
+            801.53,
+            800.17,
+            801.92,
+            800.92,
+            802.49,
+            786.89,
+            802.46
+          ]
+        },
+        "threshold": null,
+        "note": "per-frame whole-pixel shifts against the reference frame"
+      },
+      {
+        "id": "turn_slide",
+        "status": "pass",
+        "value": {
+          "design": 23.963,
+          "output": 7.0
+        },
+        "threshold": null,
+        "note": "2 x |stance x - anchor x| in output px, before (design) and after pixel sampling (output); 0 means a mirrored turn keeps the feet in place"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../keyed/racial-effect/f01.png",
+        "sha256": "1cec8d2770b71612a5ef76d9eb2d94d71e5d62650d1672c5c650e667f7ae9e78",
+        "bytes": 100982
+      },
+      {
+        "path": "../../keyed/racial-effect/f02.png",
+        "sha256": "61cba325a551fa26d3344373d05fa369a67b27dcb25c47057d91cd3f09c60a67",
+        "bytes": 172762
+      },
+      {
+        "path": "../../keyed/racial-effect/f03.png",
+        "sha256": "a95c4f9791565b4b2b8aca4235b236e3cd4462611ab68afdf453b1f230eaa2b9",
+        "bytes": 420132
+      },
+      {
+        "path": "../../keyed/racial-effect/f04.png",
+        "sha256": "c1d2a5ccca46b352249b3031f90c9d577859b88474fd855908f1c10d3ea9b40a",
+        "bytes": 616749
+      },
+      {
+        "path": "../../keyed/racial-effect/f05.png",
+        "sha256": "49c5a931e659eceeed724873a6392f70be47333550282d85ba50f7c3ab5093b0",
+        "bytes": 923924
+      },
+      {
+        "path": "../../keyed/racial-effect/f06.png",
+        "sha256": "1bb9bfa8c0166e0548eaf6686f13bd4467fdbbbeea2d898def0ef2e9256af227",
+        "bytes": 1152802
+      },
+      {
+        "path": "../../keyed/racial-effect/f07.png",
+        "sha256": "72f0f7f0241a86ff083effd769abc53ff2f21baf66be026125822c25f66d1297",
+        "bytes": 1686720
+      },
+      {
+        "path": "../../keyed/racial-effect/f08.png",
+        "sha256": "f1f114a50457683a73ae17fe9c43864d8a5bda35e7cded00096fc7d037fbf3bc",
+        "bytes": 1560614
+      },
+      {
+        "path": "../../keyed/racial-effect/f09.png",
+        "sha256": "90b9aef8d109e629df6c1d0971d6af2c6e43d12a12e218093a0929c4b8eb1d26",
+        "bytes": 1127981
+      },
+      {
+        "path": "../../keyed/racial-effect/f10.png",
+        "sha256": "70d635cee887dbe6a581db17a8265ad3e1205b842c7ee43b86eceec71e6c0a83",
+        "bytes": 1030726
+      },
+      {
+        "path": "../../keyed/racial-effect/f11.png",
+        "sha256": "450c399f1a08cbe62e2c71ce7de52218190ec9762275716be003ca45414187da",
+        "bytes": 1058521
+      },
+      {
+        "path": "../../keyed/racial-effect/f12.png",
+        "sha256": "0a71cbe533fd81c24ebdc0e8b8e2409ecc281a2fc2e62814df2985c8c9a6b2cf",
+        "bytes": 1045255
+      },
+      {
+        "path": "../../keyed/racial-effect/f13.png",
+        "sha256": "0e9ff8a185449ebfdac0c887158e06bea62a95bfe5adb4bc1742c23e4a132057",
+        "bytes": 686123
+      },
+      {
+        "path": "../../keyed/racial-effect/f14.png",
+        "sha256": "9abb0092993ccd3ced4a6136fc2540a5be0085609a30562518d8c2d0e02e0a14",
+        "bytes": 440293
+      },
+      {
+        "path": "../../keyed/racial-effect/f15.png",
+        "sha256": "6811c6c86f8450caf31a9073f20de743d365db3ccdab22b39de1c0956ad2d67c",
+        "bytes": 314315
+      },
+      {
+        "path": "../../keyed/racial-effect/f16.png",
+        "sha256": "3d70f64282efd1de0843b3c0ee1a98eba89d695c9ed1cb96d35fad060fda35dc",
+        "bytes": 35424
+      }
+    ],
+    "outputs": [
+      {
+        "path": "scale-review.png",
+        "sha256": "25c20aabccc2daaa3e5a08cb738fee3795c6fe1a7f280da008bba0faee1a0a57",
+        "bytes": 1026574
+      }
+    ],
+    "tool": {
+      "name": "scale_frames.py",
+      "version": "1.2.2"
+    }
+  },
+  "tool": {
+    "name": "scale_frames.py",
+    "version": "1.2.2"
+  },
+  "clips": "clips.json"
+}
