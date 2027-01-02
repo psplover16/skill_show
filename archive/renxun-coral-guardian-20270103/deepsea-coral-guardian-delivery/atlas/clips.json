@@ -1,0 +1,802 @@
+{
+  "schema": "generate2dsprite.animation_clips.v2",
+  "frames": [
+    {
+      "name": "idle-f01",
+      "file": "scaled/idle/frames/f01.png"
+    },
+    {
+      "name": "idle-f02",
+      "file": "scaled/idle/frames/f02.png"
+    },
+    {
+      "name": "idle-f03",
+      "file": "scaled/idle/frames/f03.png"
+    },
+    {
+      "name": "idle-f04",
+      "file": "scaled/idle/frames/f04.png"
+    },
+    {
+      "name": "idle-f05",
+      "file": "scaled/idle/frames/f05.png"
+    },
+    {
+      "name": "idle-f06",
+      "file": "scaled/idle/frames/f06.png"
+    },
+    {
+      "name": "idle-f07",
+      "file": "scaled/idle/frames/f07.png"
+    },
+    {
+      "name": "idle-f08",
+      "file": "scaled/idle/frames/f08.png"
+    },
+    {
+      "name": "idle-f09",
+      "file": "scaled/idle/frames/f09.png"
+    },
+    {
+      "name": "idle-f10",
+      "file": "scaled/idle/frames/f10.png"
+    },
+    {
+      "name": "idle-f11",
+      "file": "scaled/idle/frames/f11.png"
+    },
+    {
+      "name": "idle-f12",
+      "file": "scaled/idle/frames/f12.png"
+    },
+    {
+      "name": "idle-f13",
+      "file": "scaled/idle/frames/f13.png"
+    },
+    {
+      "name": "idle-f14",
+      "file": "scaled/idle/frames/f14.png"
+    },
+    {
+      "name": "idle-f15",
+      "file": "scaled/idle/frames/f15.png"
+    },
+    {
+      "name": "idle-f16",
+      "file": "scaled/idle/frames/f16.png"
+    },
+    {
+      "name": "move-a-f01",
+      "file": "scaled/move-a/frames/f01.png"
+    },
+    {
+      "name": "move-a-f02",
+      "file": "scaled/move-a/frames/f02.png"
+    },
+    {
+      "name": "move-a-f03",
+      "file": "scaled/move-a/frames/f03.png"
+    },
+    {
+      "name": "move-a-f04",
+      "file": "scaled/move-a/frames/f04.png"
+    },
+    {
+      "name": "move-a-f05",
+      "file": "scaled/move-a/frames/f05.png"
+    },
+    {
+      "name": "move-a-f06",
+      "file": "scaled/move-a/frames/f06.png"
+    },
+    {
+      "name": "move-a-f07",
+      "file": "scaled/move-a/frames/f07.png"
+    },
+    {
+      "name": "move-a-f08",
+      "file": "scaled/move-a/frames/f08.png"
+    },
+    {
+      "name": "move-a-f09",
+      "file": "scaled/move-a/frames/f09.png"
+    },
+    {
+      "name": "move-a-f10",
+      "file": "scaled/move-a/frames/f10.png"
+    },
+    {
+      "name": "move-a-f11",
+      "file": "scaled/move-a/frames/f11.png"
+    },
+    {
+      "name": "move-a-f12",
+      "file": "scaled/move-a/frames/f12.png"
+    },
+    {
+      "name": "move-a-f13",
+      "file": "scaled/move-a/frames/f13.png"
+    },
+    {
+      "name": "move-a-f14",
+      "file": "scaled/move-a/frames/f14.png"
+    },
+    {
+      "name": "move-a-f15",
+      "file": "scaled/move-a/frames/f15.png"
+    },
+    {
+      "name": "move-a-f16",
+      "file": "scaled/move-a/frames/f16.png"
+    },
+    {
+      "name": "attack-f01",
+      "file": "scaled/attack/frames/f01.png"
+    },
+    {
+      "name": "attack-f02",
+      "file": "scaled/attack/frames/f02.png"
+    },
+    {
+      "name": "attack-f03",
+      "file": "scaled/attack/frames/f03.png"
+    },
+    {
+      "name": "attack-f04",
+      "file": "scaled/attack/frames/f04.png"
+    },
+    {
+      "name": "attack-f05",
+      "file": "scaled/attack/frames/f05.png"
+    },
+    {
+      "name": "attack-f06",
+      "file": "scaled/attack/frames/f06.png"
+    },
+    {
+      "name": "attack-f07",
+      "file": "scaled/attack/frames/f07.png"
+    },
+    {
+      "name": "attack-f08",
+      "file": "scaled/attack/frames/f08.png"
+    },
+    {
+      "name": "attack-f09",
+      "file": "scaled/attack/frames/f09.png"
+    },
+    {
+      "name": "attack-f10",
+      "file": "scaled/attack/frames/f10.png"
+    },
+    {
+      "name": "attack-f11",
+      "file": "scaled/attack/frames/f11.png"
+    },
+    {
+      "name": "attack-f12",
+      "file": "scaled/attack/frames/f12.png"
+    },
+    {
+      "name": "attack-f13",
+      "file": "scaled/attack/frames/f13.png"
+    },
+    {
+      "name": "attack-f14",
+      "file": "scaled/attack/frames/f14.png"
+    },
+    {
+      "name": "attack-f15",
+      "file": "scaled/attack/frames/f15.png"
+    },
+    {
+      "name": "attack-f16",
+      "file": "scaled/attack/frames/f16.png"
+    },
+    {
+      "name": "skill-f01",
+      "file": "scaled/skill/frames/f01.png"
+    },
+    {
+      "name": "skill-f02",
+      "file": "scaled/skill/frames/f02.png"
+    },
+    {
+      "name": "skill-f03",
+      "file": "scaled/skill/frames/f03.png"
+    },
+    {
+      "name": "skill-f04",
+      "file": "scaled/skill/frames/f04.png"
+    },
+    {
+      "name": "skill-f05",
+      "file": "scaled/skill/frames/f05.png"
+    },
+    {
+      "name": "skill-f06",
+      "file": "scaled/skill/frames/f06.png"
+    },
+    {
+      "name": "skill-f07",
+      "file": "scaled/skill/frames/f07.png"
+    },
+    {
+      "name": "skill-f08",
+      "file": "scaled/skill/frames/f08.png"
+    },
+    {
+      "name": "skill-f09",
+      "file": "scaled/skill/frames/f09.png"
+    },
+    {
+      "name": "skill-f10",
+      "file": "scaled/skill/frames/f10.png"
+    },
+    {
+      "name": "skill-f11",
+      "file": "scaled/skill/frames/f11.png"
+    },
+    {
+      "name": "skill-f12",
+      "file": "scaled/skill/frames/f12.png"
+    },
+    {
+      "name": "skill-f13",
+      "file": "scaled/skill/frames/f13.png"
+    },
+    {
+      "name": "skill-f14",
+      "file": "scaled/skill/frames/f14.png"
+    },
+    {
+      "name": "skill-f15",
+      "file": "scaled/skill/frames/f15.png"
+    },
+    {
+      "name": "skill-f16",
+      "file": "scaled/skill/frames/f16.png"
+    },
+    {
+      "name": "racial-f01",
+      "file": "scaled/racial/frames/f01.png"
+    },
+    {
+      "name": "racial-f02",
+      "file": "scaled/racial/frames/f02.png"
+    },
+    {
+      "name": "racial-f03",
+      "file": "scaled/racial/frames/f03.png"
+    },
+    {
+      "name": "racial-f04",
+      "file": "scaled/racial/frames/f04.png"
+    },
+    {
+      "name": "racial-f05",
+      "file": "scaled/racial/frames/f05.png"
+    },
+    {
+      "name": "racial-f06",
+      "file": "scaled/racial/frames/f06.png"
+    },
+    {
+      "name": "racial-f07",
+      "file": "scaled/racial/frames/f07.png"
+    },
+    {
+      "name": "racial-f08",
+      "file": "scaled/racial/frames/f08.png"
+    },
+    {
+      "name": "racial-f09",
+      "file": "scaled/racial/frames/f09.png"
+    },
+    {
+      "name": "racial-f10",
+      "file": "scaled/racial/frames/f10.png"
+    },
+    {
+      "name": "racial-f11",
+      "file": "scaled/racial/frames/f11.png"
+    },
+    {
+      "name": "racial-f12",
+      "file": "scaled/racial/frames/f12.png"
+    },
+    {
+      "name": "racial-f13",
+      "file": "scaled/racial/frames/f13.png"
+    },
+    {
+      "name": "racial-f14",
+      "file": "scaled/racial/frames/f14.png"
+    },
+    {
+      "name": "racial-f15",
+      "file": "scaled/racial/frames/f15.png"
+    },
+    {
+      "name": "racial-f16",
+      "file": "scaled/racial/frames/f16.png"
+    },
+    {
+      "name": "death-f01",
+      "file": "scaled/death/frames/f01.png"
+    },
+    {
+      "name": "death-f02",
+      "file": "scaled/death/frames/f02.png"
+    },
+    {
+      "name": "death-f03",
+      "file": "scaled/death/frames/f03.png"
+    },
+    {
+      "name": "death-f04",
+      "file": "scaled/death/frames/f04.png"
+    },
+    {
+      "name": "death-f05",
+      "file": "scaled/death/frames/f05.png"
+    },
+    {
+      "name": "death-f06",
+      "file": "scaled/death/frames/f06.png"
+    },
+    {
+      "name": "death-f07",
+      "file": "scaled/death/frames/f07.png"
+    },
+    {
+      "name": "death-f08",
+      "file": "scaled/death/frames/f08.png"
+    },
+    {
+      "name": "death-f09",
+      "file": "scaled/death/frames/f09.png"
+    },
+    {
+      "name": "death-f10",
+      "file": "scaled/death/frames/f10.png"
+    },
+    {
+      "name": "death-f11",
+      "file": "scaled/death/frames/f11.png"
+    },
+    {
+      "name": "death-f12",
+      "file": "scaled/death/frames/f12.png"
+    },
+    {
+      "name": "death-f13",
+      "file": "scaled/death/frames/f13.png"
+    },
+    {
+      "name": "death-f14",
+      "file": "scaled/death/frames/f14.png"
+    },
+    {
+      "name": "death-f15",
+      "file": "scaled/death/frames/f15.png"
+    },
+    {
+      "name": "death-f16",
+      "file": "scaled/death/frames/f16.png"
+    },
+    {
+      "name": "skill-effect-f01",
+      "file": "scaled/skill-effect/frames/f01.png"
+    },
+    {
+      "name": "skill-effect-f02",
+      "file": "scaled/skill-effect/frames/f02.png"
+    },
+    {
+      "name": "skill-effect-f03",
+      "file": "scaled/skill-effect/frames/f03.png"
+    },
+    {
+      "name": "skill-effect-f04",
+      "file": "scaled/skill-effect/frames/f04.png"
+    },
+    {
+      "name": "skill-effect-f05",
+      "file": "scaled/skill-effect/frames/f05.png"
+    },
+    {
+      "name": "skill-effect-f06",
+      "file": "scaled/skill-effect/frames/f06.png"
+    },
+    {
+      "name": "skill-effect-f07",
+      "file": "scaled/skill-effect/frames/f07.png"
+    },
+    {
+      "name": "skill-effect-f08",
+      "file": "scaled/skill-effect/frames/f08.png"
+    },
+    {
+      "name": "skill-effect-f09",
+      "file": "scaled/skill-effect/frames/f09.png"
+    },
+    {
+      "name": "skill-effect-f10",
+      "file": "scaled/skill-effect/frames/f10.png"
+    },
+    {
+      "name": "skill-effect-f11",
+      "file": "scaled/skill-effect/frames/f11.png"
+    },
+    {
+      "name": "skill-effect-f12",
+      "file": "scaled/skill-effect/frames/f12.png"
+    },
+    {
+      "name": "skill-effect-f13",
+      "file": "scaled/skill-effect/frames/f13.png"
+    },
+    {
+      "name": "skill-effect-f14",
+      "file": "scaled/skill-effect/frames/f14.png"
+    },
+    {
+      "name": "skill-effect-f15",
+      "file": "scaled/skill-effect/frames/f15.png"
+    },
+    {
+      "name": "skill-effect-f16",
+      "file": "scaled/skill-effect/frames/f16.png"
+    },
+    {
+      "name": "racial-effect-f01",
+      "file": "scaled/racial-effect/frames/f01.png"
+    },
+    {
+      "name": "racial-effect-f02",
+      "file": "scaled/racial-effect/frames/f02.png"
+    },
+    {
+      "name": "racial-effect-f03",
+      "file": "scaled/racial-effect/frames/f03.png"
+    },
+    {
+      "name": "racial-effect-f04",
+      "file": "scaled/racial-effect/frames/f04.png"
+    },
+    {
+      "name": "racial-effect-f05",
+      "file": "scaled/racial-effect/frames/f05.png"
+    },
+    {
+      "name": "racial-effect-f06",
+      "file": "scaled/racial-effect/frames/f06.png"
+    },
+    {
+      "name": "racial-effect-f07",
+      "file": "scaled/racial-effect/frames/f07.png"
+    },
+    {
+      "name": "racial-effect-f08",
+      "file": "scaled/racial-effect/frames/f08.png"
+    },
+    {
+      "name": "racial-effect-f09",
+      "file": "scaled/racial-effect/frames/f09.png"
+    },
+    {
+      "name": "racial-effect-f10",
+      "file": "scaled/racial-effect/frames/f10.png"
+    },
+    {
+      "name": "racial-effect-f11",
+      "file": "scaled/racial-effect/frames/f11.png"
+    },
+    {
+      "name": "racial-effect-f12",
+      "file": "scaled/racial-effect/frames/f12.png"
+    },
+    {
+      "name": "racial-effect-f13",
+      "file": "scaled/racial-effect/frames/f13.png"
+    },
+    {
+      "name": "racial-effect-f14",
+      "file": "scaled/racial-effect/frames/f14.png"
+    },
+    {
+      "name": "racial-effect-f15",
+      "file": "scaled/racial-effect/frames/f15.png"
+    },
+    {
+      "name": "racial-effect-f16",
+      "file": "scaled/racial-effect/frames/f16.png"
+    },
+    {
+      "name": "attack-effect-f01",
+      "file": "scaled/attack-effect/frames/f01.png"
+    },
+    {
+      "name": "attack-effect-f02",
+      "file": "scaled/attack-effect/frames/f02.png"
+    },
+    {
+      "name": "attack-effect-f03",
+      "file": "scaled/attack-effect/frames/f03.png"
+    },
+    {
+      "name": "attack-effect-f04",
+      "file": "scaled/attack-effect/frames/f04.png"
+    },
+    {
+      "name": "attack-effect-f05",
+      "file": "scaled/attack-effect/frames/f05.png"
+    },
+    {
+      "name": "attack-effect-f06",
+      "file": "scaled/attack-effect/frames/f06.png"
+    },
+    {
+      "name": "attack-effect-f07",
+      "file": "scaled/attack-effect/frames/f07.png"
+    },
+    {
+      "name": "attack-effect-f08",
+      "file": "scaled/attack-effect/frames/f08.png"
+    },
+    {
+      "name": "attack-effect-f09",
+      "file": "scaled/attack-effect/frames/f09.png"
+    },
+    {
+      "name": "attack-effect-f10",
+      "file": "scaled/attack-effect/frames/f10.png"
+    },
+    {
+      "name": "attack-effect-f11",
+      "file": "scaled/attack-effect/frames/f11.png"
+    },
+    {
+      "name": "attack-effect-f12",
+      "file": "scaled/attack-effect/frames/f12.png"
+    },
+    {
+      "name": "attack-effect-f13",
+      "file": "scaled/attack-effect/frames/f13.png"
+    },
+    {
+      "name": "attack-effect-f14",
+      "file": "scaled/attack-effect/frames/f14.png"
+    },
+    {
+      "name": "attack-effect-f15",
+      "file": "scaled/attack-effect/frames/f15.png"
+    },
+    {
+      "name": "attack-effect-f16",
+      "file": "scaled/attack-effect/frames/f16.png"
+    }
+  ],
+  "anchor_px": [
+    192,
+    374
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "duration_ms": 88,
+      "loop_policy": "cycle",
+      "role": "enemy"
+    },
+    "move-a": {
+      "frames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "duration_ms": 70,
+      "loop_policy": "cycle",
+      "role": "enemy"
+    },
+    "attack": {
+      "frames": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "duration_ms": 70,
+      "loop_policy": "oneshot",
+      "role": "enemy"
+    },
+    "skill": {
+      "frames": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "duration_ms": 105,
+      "loop_policy": "oneshot",
+      "role": "enemy"
+    },
+    "racial": {
+      "frames": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "duration_ms": 105,
+      "loop_policy": "oneshot",
+      "role": "enemy"
+    },
+    "death": {
+      "frames": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "duration_ms": 140,
+      "loop_policy": "oneshot",
+      "role": "enemy"
+    },
+    "skill-effect": {
+      "frames": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "duration_ms": 105,
+      "loop_policy": "oneshot",
+      "role": "fx"
+    },
+    "racial-effect": {
+      "frames": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "duration_ms": 105,
+      "loop_policy": "oneshot",
+      "role": "fx"
+    },
+    "attack-effect": {
+      "frames": [
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "duration_ms": 70,
+      "loop_policy": "oneshot",
+      "role": "fx"
+    }
+  },
+  "states": {
+    "idle": "idle",
+    "moving": "move-a"
+  },
+  "sampling": "linear",
+  "pixel_art": false,
+  "art_source": "host_image",
+  "body_height_px": 268
+}
