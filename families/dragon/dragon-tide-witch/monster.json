@@ -6,17 +6,48 @@
   "tier": "high",
   "frameSize": 384,
   "actions": {
-    "attack-projectile-prep": {
-      "name": "attack-projectile-prep",
-      "label": "普攻水彈投射物 預備版（16格，未完成）",
-      "atlas": "atlas-attack-projectile-prep-6144x384.png",
+    "idle": {
+      "name": "idle",
+      "label": "待機 v7",
       "frames": 16,
-      "durationSec": 1.12,
-      "loop": false,
-      "releaseFrame": 8,
-      "status": "預備版，未完成：本體attack未生成，完成後需對齊杖尖發射點重跑",
-      "notes": "2027-01-02 程序預備版，正式attack拆本體/投射物/合成三版待接手生成"
+      "msPerFrame": 88,
+      "durationSec": 1.408
+    },
+    "move-a": {
+      "name": "move-a",
+      "label": "移動 v2",
+      "frames": 16,
+      "msPerFrame": 70,
+      "durationSec": 1.12
+    },
+    "attack": {
+      "name": "attack",
+      "label": "普攻 composite v3+投射物",
+      "frames": 16,
+      "msPerFrame": 70,
+      "durationSec": 1.12
+    },
+    "skill": {
+      "name": "skill",
+      "label": "技能 潮汐龍息",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68
+    },
+    "racial": {
+      "name": "racial",
+      "label": "種族 珍珠光暈",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡",
+      "frames": 16,
+      "msPerFrame": 140,
+      "durationSec": 2.24
     }
   },
-  "notes": "未完成（0/6）：定妝A3輕盈飄逸版選定（尾巴身體後方、法杖右手），input-a3-1024.png.b64；idle/move-a/attack/skill潮汐龍息/racial潮汐詠唱/death六支prompt與狀態檔已備在archive/jiutao-20270102/，影片近7天額度耗盡未生成，待Lin找人接手。舊A版idle/move-a/racial（尾巴繞前、龍吼）未採納保留archive，勿當正式版。racial規格:潮汐詠唱不龍吼，珠光第5格起亮第11格巔峰第12格起衰退第15格回原亮度，後製逐格定位珍珠產本體/珠光/合成三版。2027-01-02肥龜秘書同步最終定案：所有動作一律16格，不再逐支確認；idle 16格（atlas 6144x384）；move-a 16格、70ms/格、總長1.12秒（不是原規格8格）；attack 70ms/格、skill 105ms/格、death 140ms/格維持。最終範圍定案：全動作16格只管潮汐龍巫與後續新動作，已完成舊素材不重做。六支順序idle→move-a→attack→skill→racial→death，全部16格。"
+  "notes": "2027-01-02正式完成6/6,2027-01-03整合families。未量化版優先,量化版光暈色帶。MP4製作版無ASF無銳化兩版,來源全在archive/delivery-20270102/潮汐龍巫-交付包-20270102/。舊投射物預備版b64保留作廢。"
 }

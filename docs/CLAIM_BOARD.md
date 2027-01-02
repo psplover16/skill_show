@@ -29,3 +29,4 @@
 | 岩翼龍刺全套整合（families＋Pages＋文件） | Lin（萬金油整合） | 完成 | 2027-01-02 | 岩翼龍刺全套完成（2027-01-02 Lin驗收OK整合）：待機/奔跑v3完全貼地/普攻/裂地突襲+FX1-FX3煙塵/龍鱗+金光A金鱗護體預設B護盾泡備選保留/龍嘯+音波/死亡v4，全部16格、銳化+無銳化兩版進families/dragon/dragon-rockwing/，Pages主頁龍族清單22支（含兩版）；裂地F09/F10已384格縮放基線對齊，原格封存archive/rockwing-crack-20270102/；銳化強度裂地percent90（人勳）其餘150（萬金油）照原樣收勿疊加。 |
 
 - 2027-01-03 岩翼龍刺全套整合定版：待機/奔跑MP4重做、龍嘯人勳圖片生成版（Lin驗收通過）、龍鱗金光A預設B備選、銳化強度人勳90/萬金油150照原樣收、展示頁原圖內嵌不縮小不有損壓縮。
+| 珊瑚守衛全套＋潮汐龍巫/森語龍祭司 families 整合（各種版本全收入） | Lin（萬金油整合） | 完成 | 2027-01-03 | 珊瑚守衛 families/deepsea/deepsea-coral-guardian＋封存 archive/renxun-coral-guardian-20270103；潮汐/森語 families/dragon/ 正式目錄；深海其餘3隻等Lin指示通知人勳 |

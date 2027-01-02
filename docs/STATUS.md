@@ -115,3 +115,8 @@
 - 第 1 批剩餘高等：深海／熔岩／虛空各 4 隻未動；第 2 批 7 家族 105 隻、第 3 批史萊姆＋女王、第 4 批三神＋創世神未開始。
 
 - 2027-01-03 岩翼龍刺全套整合定版：待機/奔跑MP4重做、龍嘯人勳圖片生成版（Lin驗收通過）、龍鱗金光A預設B備選、銳化強度人勳90/萬金油150照原樣收、展示頁原圖內嵌不縮小不有損壓縮。
+
+## 2027-01-03 珊瑚守衛/潮汐龍巫/森語龍祭司整合（Lin指示全部整合、各種版本全收入）
+- 珊瑚守衛全套定版進 families/deepsea/deepsea-coral-guardian/：9支×銳化/無銳化，attack v4、idle v2為定版，原交付版、ASF建置/引擎匯出/QC、無ASF對照紀錄全收入 versions/；完整原交付1,636檔與修正版全檔封存 archive/renxun-coral-guardian-20270103/。Pages主頁深海新增珊瑚守衛18支。
+- 潮汐龍巫進 families/dragon/dragon-tide-witch/、森語龍祭司進 families/dragon/dragon-forest-priestess/：未量化/量化、composite/body/projectile/effect/glow/置中版全收入，森語未採用版在 versions/unadopted/；MP4製作版無ASF無銳化兩版，來源MP4/frames/prompt/QC/腳本在 archive/delivery-20270102/ 交付包。每隻README為版本挑選說明。
+- 深海其餘3隻（暗影燈籠魚/熔口管蟲/珍珠蚌祭司）未開工，等Lin指示通知人勳。

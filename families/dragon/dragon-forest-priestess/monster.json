@@ -1,0 +1,53 @@
+{
+  "name": "龍族森語龍祭司",
+  "displayName": "森語龍祭司",
+  "family": "dragon",
+  "slug": "dragon-forest-priestess",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "label": "待機 重生版",
+      "frames": 16,
+      "msPerFrame": 88,
+      "durationSec": 1.408
+    },
+    "move-a": {
+      "name": "move-a",
+      "label": "移動 v2",
+      "frames": 16,
+      "msPerFrame": 55,
+      "durationSec": 0.88
+    },
+    "attack": {
+      "name": "attack",
+      "label": "普攻 本體+飛葉快刀/composite v4",
+      "frames": 16,
+      "msPerFrame": 70,
+      "durationSec": 1.12
+    },
+    "skill": {
+      "name": "skill",
+      "label": "技能 森語祝福",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68
+    },
+    "racial": {
+      "name": "racial",
+      "label": "種族 綠光暈",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡 v2",
+      "frames": 16,
+      "msPerFrame": 140,
+      "durationSec": 2.24
+    }
+  },
+  "notes": "2027-01-02正式完成6/6,2027-01-03整合families。未量化版優先。未採用版在versions/unadopted。MP4製作版無ASF無銳化兩版,來源全在archive/delivery-20270102/森語龍祭司-交付包-20270102/。"
+}
