@@ -1,0 +1,11 @@
+Create exactly ONE square image. The first reference image is the master image: it defines the character identity, size, art style, and standing pose. The second reference image is the K5 keyframe: it is only the casting peak reference for this action; this frame is the recovery tail end, so the pose must be close to the master standing pose, NOT the K5 extended-arm pose.
+
+Same single monster: navy-blue reef rock body, amber eye, glowing cyan core on the chest with glowing cracks, seaweed and shell skirt, branching tree-like pink coral (3 small clusters on the head crown / 2-3 small branches near the shoulder / 2 small branches on the back / 3 branch spikes near the right fist, absolutely never finger-like or tube-like coral).
+
+Strict side view facing right, single visible eye, solid pure blue background #0000FF, character about 72% of image height, margins on all four sides, no cropping, clean body, polished refined mobile-game art style (精緻手遊畫風).
+
+Arms (the monster's own left/right): near-side right arm is a thick rock fist held in front and low; far-side left arm is a thin empty hand behind and low. Never swap them; the left hand never touches the right fist.
+
+Absolutely no bubbles, no shield sphere, no particles, no effects, no text, no weapons.
+
+Frame f15 of the racial "bubble shield" casting sequence, recovery tail: almost back to the standing master pose, both arms hanging down at the sides, body fully upright and facing right in side view, only slightly different from the master in skirt sway and breathing feel. This is a gradual return to standing, just after f14 and just before the final standing pose, no jump in position.
