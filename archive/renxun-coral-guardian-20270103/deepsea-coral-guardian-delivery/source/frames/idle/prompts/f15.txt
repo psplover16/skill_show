@@ -1,0 +1,19 @@
+Generate one single sprite frame (idle f15 of 16) of the exact same deep-sea coral guardian character shown in the reference master image. 精緻手遊畫風, polished refined mobile-game art style, clean cel shading with detailed rendering, exactly matching the master image's art style, proportions, colors and line work.
+
+POSE — idle breathing cycle, frame f15 "接近定版站姿" (almost back to the settled standing pose): The character stands in place, feet planted in exactly the same positions as the master, knees straight as in the master. The breath has nearly settled: chest and shoulders are almost exactly at the master standing height, with only the faintest remaining hint of the inhale — a barely perceptible difference from the master pose, head level and calm. This is a small, continuous breathing motion, NOT a big movement: overall silhouette, height, position and size must stay almost identical to the master image, even closer to it than a mid-breath frame. Both arms hang relaxed and lowered for the whole idle cycle, shifting only a tiny amount with the breath; no arm raising, no gesturing, no walking, no stepping.
+
+IDENTITY LOCK (must match the master exactly, never swap sides):
+- Dark navy-blue reef-rock humanoid body with rocky segmented plates.
+- One visible amber-orange glowing eye (strict side view, only one eye visible).
+- Glowing cyan orb core on the chest, with glowing cyan cracks running across the rock body.
+- Seaweed-and-seashell skirt around the waist.
+- Branching tree-like pink-orange coral ONLY (never finger-like, never tube-like): 3 small branching clusters on the head crown, 2-3 small branches on the near shoulder, 2 small branches on the back, and 3 branching coral spikes on the near right fist.
+- Near-side right arm: thick, massive rock arm ending in a huge rock fist, hanging low in front of / on the near side of the body (身前下方), exactly as in the master image's layering.
+- Far-side left arm: thinner rock arm ending in an open empty hand with long fingers, hanging low behind / on the far side of the body (身後下方), exactly as in the master image.
+- Left and right arms must NEVER swap; the left hand must NEVER touch the right fist. No weapon, nothing held in either hand.
+
+GENERAL RULES:
+- Strict side profile facing RIGHT, head in profile, single eye visible.
+- Solid pure blue background #0000FF, completely flat and uniform, no gradient, no ground, no shadow, no scenery.
+- Character about 72% of the image height, same size and same position in frame as the master image, centered the same way, with clear margin on all four sides, nothing cropped or touching the edges.
+- The body itself is clean: no effects, no particles, no bubbles, no glow aura, no motion lines, no text, no watermark, no extra characters, no extra limbs.
