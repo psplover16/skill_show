@@ -1,0 +1,49 @@
+{
+  "monster": "deepsea-coral-guardian",
+  "monster_name_zh": "珊瑚守衛",
+  "clip": "attack",
+  "clip_name_zh": "普攻",
+  "version": "v4-20270103",
+  "variant": "無銳化版",
+  "atlas": "珊瑚守衛-普攻-無銳化版-v4-圖集-6144x384.png",
+  "atlas_size": [
+    6144,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "atlas_frames_total": 16,
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16
+  ],
+  "frame_ms": 70,
+  "total_ms": 980,
+  "loop": false,
+  "removed_frames": [
+    5,
+    13
+  ],
+  "removed_note_zh": "第5、13格圖檔保留在圖集與逐格資料夾中，僅由本播放序列排除，不刪除任何格子圖。",
+  "anchor_left_foot_sole_center": [
+    262.0,
+    367
+  ],
+  "anchor_note_zh": "所有格怪物左腳（遠側前方支撐腳）腳底中心共同對齊點；v2錨點(232,372)統一右移30px、上移5px後為(262,367)，第10格腳完整不裁切（左邊距1px），第2/16格底邊距4/3px無底裁。",
+  "uniform_shift_right_px": 30,
+  "uniform_shift_up_px": 5
+}
