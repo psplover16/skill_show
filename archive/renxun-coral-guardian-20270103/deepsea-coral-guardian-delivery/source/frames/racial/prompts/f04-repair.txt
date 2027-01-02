@@ -1,0 +1,29 @@
+REGEN v2 from f04.txt, repair 2027-01-02
+Create exactly ONE square image. Frame f04 of a sprite animation (racial cast, but NO bubble shown).
+
+FIRST reference image = master design: identity, size, proportions, art style, match exactly. SECOND reference image = keyframe K5, the peak casting pose far later in this action: reference only for identity/endpoint; this frame is a much earlier progressive pose, do NOT copy K5, the casting arm is NOT extended in this frame.
+
+Same single monster: dark navy-blue reef-rock body, one glowing amber eye, glowing cyan chest crystal core with cyan cracks, seaweed-and-seashell skirt, BRANCHING tree-like pink coral (never finger-like, never tube-like): 3 small branching clusters on head crown, 2-3 small branching twigs near shoulder, 2 small branching twigs on back, 3 branching coral spikes on near right fist.
+
+Strict side profile facing RIGHT, only ONE eye visible, solid pure blue background #0000FF flat and uniform, character about 72% of image height, clear margins on all four sides, nothing cropped, clean body only, polished refined mobile-game art style (精緻手遊畫風), same size as master.
+
+Arms, never swapped: NEAR-side RIGHT arm = thick heavy rock arm with big rock fist (guarding arm). FAR-side LEFT arm = thin arm with small empty open hand (casting hand). Left hand never touches right fist.
+
+Absolutely NO bubble, NO shield sphere/dome, NO particles, NO effects, NO text, NO weapon.
+
+THIS FRAME f04, pose exactly: body leaning slightly forward, knees slightly bent, head facing right. The thin LEFT casting hand has just pushed forward to CLOSE IN FRONT OF THE CHEST: the hand is at CHEST HEIGHT, immediately to the right of / just in front of the cyan chest core, only a short distance from the chest, like the start of a palm-push or a "stop" gesture held close to the body. The left ELBOW IS BENT ABOUT 90 DEGREES and tucked low near the waist, the forearm is roughly VERTICAL, open palm facing RIGHT (forward), fingers pointing UP. CRITICAL: the left arm must NOT be straight, must NOT reach far to the right, the hand must NOT be far in front of the body and must NOT be up at head height — full extension only happens many frames later. Meanwhile the thick RIGHT rock fist guards IN FRONT OF THE WAIST/BELLY, lower than the left hand, clearly separate from it with a visible gap.
+
+--- repair2 (first repair rejected in QC: far left hand reached far to the right at face/chest height, forearm horizontal, palm toward camera; strengthened prompt below is the final text used) ---
+Create exactly ONE square image. Frame f04 of a sprite animation (racial cast, but NO bubble shown).
+
+FIRST reference image = master design: identity, size, proportions, art style, match exactly. SECOND reference image = keyframe K5, the peak casting pose far later in this action: reference only for identity/endpoint; this frame is a much earlier progressive pose, do NOT copy K5, the casting arm is NOT extended in this frame.
+
+Same single monster: dark navy-blue reef-rock body, one glowing amber eye, glowing cyan chest crystal core with cyan cracks, seaweed-and-seashell skirt, BRANCHING tree-like pink coral (never finger-like, never tube-like, never cone spikes): 3 small branching clusters on head crown, 2-3 small branching twigs near shoulder, 2 small branching twigs on back, 3 branching coral spikes on near right fist.
+
+Strict side profile facing RIGHT, only ONE eye visible, solid pure blue background #0000FF flat and uniform, character about 72% of image height, clear margins on all four sides, nothing cropped, clean body only, polished refined mobile-game art style (精緻手遊畫風), same size as master.
+
+Arms, never swapped: NEAR-side RIGHT arm = thick heavy rock arm with big rock fist (guarding arm). FAR-side LEFT arm = thin arm with small empty open hand (casting hand), partly behind the torso. Left hand never touches right fist.
+
+Absolutely NO bubble, NO shield sphere/dome, NO particles, NO effects, NO text, NO weapon.
+
+THIS FRAME f04, pose exactly, VERY EARLY push, hand still glued close to the body: body leaning slightly forward, knees slightly bent, head facing right. The thin FAR-side LEFT casting hand is CLOSE IN FRONT OF THE CHEST, almost touching the chest: at CHEST HEIGHT, immediately beside / just in front of the cyan chest core, with a gap from the chest SMALLER THAN ONE HAND-WIDTH. The left upper arm hangs DOWN along the torso, the left ELBOW IS BENT ABOUT 90 DEGREES and tucked low near the waist close to the body, and ONLY the forearm rises VERTICALLY from that low elbow, so the small open hand sits right in front of the chest core like a "stop" sign held against the chest. Open palm in strict side profile facing RIGHT (forward), fingers pointing UP, palm NOT facing the camera. CRITICAL: the left arm must NOT be straight, must NOT reach to the right, there must be NO horizontal forearm and NO arm stretching into the empty blue space on the right side of the image; the hand must NOT be far in front of the body and must NOT be up at head height — full extension only happens many frames later. Meanwhile the thick NEAR-side RIGHT rock fist guards IN FRONT OF THE WAIST/BELLY, lower than the left hand, clearly separate from it with a visible gap.

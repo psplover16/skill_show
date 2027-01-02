@@ -1,0 +1,13 @@
+Create exactly ONE square image. This is frame f01 of a sprite animation sequence (racial cast: bubble shield, but NO bubble is shown in this frame).
+
+Reference images: the FIRST reference image is the master design — it defines the character identity, size, proportions and art style; match it exactly. The SECOND reference image is keyframe K5, the peak casting pose of this same action — it is only a reference for where the action eventually leads; this frame is an early progressive pose BEFORE that peak, do NOT copy the K5 pose.
+
+Same single monster, identical identity to the master: dark navy-blue reef-rock body, one glowing amber eye, glowing cyan crystal core in the chest with glowing cyan cracks spreading from it, seaweed-and-seashell skirt, and BRANCHING tree-like pink coral (never finger-like, never tube-like): 3 small branching clusters on the head crown, 2-3 small branching twigs near the shoulder, 2 small branching twigs on the back, and 3 branching coral spikes on the near right fist.
+
+Strict side profile facing RIGHT, only ONE eye visible, solid pure blue background #0000FF (flat, uniform, no gradient, no scenery), character about 72% of the image height, centered with clear margins on all four sides, nothing cropped or cut off, clean character body only, polished refined mobile-game art style (精緻手遊畫風), same size as the master.
+
+Arms (the monster's own left/right, never swapped): the NEAR-side (camera-side) RIGHT arm is a thick heavy rock arm ending in a big rock fist — this is the guarding arm, kept guarding at the body's side / in front of the waist for the whole action. The FAR-side LEFT arm is a thin arm ending in a small empty open hand — this is the casting hand, responsible for the forward push. Never swap them; the left hand never touches the right fist.
+
+Absolutely NO bubble, NO shield sphere or dome, NO particles, NO effects, NO glow trails, NO text, NO weapon (effects are made separately later).
+
+THIS FRAME f01 — standing default pose, almost identical to the master image: standing upright and still, both arms hanging down relaxed. The far-side thin LEFT hand hangs low BEHIND the body (rear-low position, start of its trajectory). The near-side thick RIGHT rock fist hangs low in FRONT (front-low position). Feet planted, neutral stance, head facing right. This is the calm starting pose before any casting motion begins.
