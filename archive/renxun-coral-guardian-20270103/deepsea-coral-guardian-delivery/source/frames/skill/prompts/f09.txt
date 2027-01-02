@@ -1,0 +1,1 @@
+f09 沿用 K4 關鍵格原圖 keyframes/source/media-generation-coral-guardian-k4-skill-0-31c69afa-3f65-4219-a54e-3fdb9f40ef37.png，未重新生成。原 prompt 見 keyframes/prompts/K4-skill.txt
