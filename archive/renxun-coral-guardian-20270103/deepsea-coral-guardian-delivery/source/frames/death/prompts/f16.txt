@@ -1,0 +1,1 @@
+f16 沿用新版 K6 定版 v5b: keyframes/source/media-generation-coral-guardian-k6-death-v5b-0-2105d29e-e9e0-4888-a47c-e396999ab7de.png (複製為 frames/death/source/f16-key.png, 未重新生成). 姿勢標準: 前景只有近側右拳一隻手, 遠左臂藏身體後方不出現第二隻手. v4a作廢未採納保留 source/f16-key-v4a-unadopted.png.
