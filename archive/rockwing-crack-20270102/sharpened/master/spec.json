@@ -1,0 +1,22 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "rockwing",
+  "subject": "a female dragon assassin, full body",
+  "identity": "A female dragon assassin in polished refined mobile-game HD illustration style: long dark brown hair in one long braided ponytail, two curved dark dragon horns, sharp beautiful face in side profile, dark brown and black rock-like spiked armor dress with gold trim, one dark dragon wing folded on her back, a long thick scaly dragon tail curling to the left with a spiked tip, both forearms covered in dark rock armor ending in large curved rock claws that are part of her body (no held weapon), scaly dark brown legs and clawed dragon feet. Side view facing right.",
+  "pose": null,
+  "recap": "female dragon assassin, full body (A female dragon assassin in polished refined mobile-game HD illustration style: long dark brown hair in one long braided ponytail, two curved dark dragon horns, sharp beautiful face in side profile, dark brown and black rock-like spiked armor dress with gold trim, one dark dragon wing folded on her back, a long thick scaly dragon tail curling to the left with a spiked tip, both forearms covered in dark rock armor ending in large curved rock claws that are part of her body (no held weapon), scaly dark brown legs and clawed dragon feet. Side view facing right)",
+  "facing": "right",
+  "facing_parts": null,
+  "view": null,
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": null,
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

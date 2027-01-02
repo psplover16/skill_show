@@ -1,0 +1,159 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.2.2"
+  },
+  "created": "2027-01-02T11:46:37.066Z",
+  "name": "rockwing",
+  "subject": "a female dragon assassin, full body",
+  "identity_recap": "female dragon assassin, full body (A female dragon assassin in polished refined mobile-game HD illustration style: long dark brown hair in one long braided ponytail, two curved dark dragon horns, sharp beautiful face in side profile, dark brown and black rock-like spiked armor dress with gold trim, one dark dragon wing folded on her back, a long thick scaly dragon tail curling to the left with a spiked tip, both forearms covered in dark rock armor ending in large curved rock claws that are part of her body (no held weapon), scaly dark brown legs and clawed dragon feet. Side view facing right)",
+  "facing": "right",
+  "view": "side view (profile to three-quarter)",
+  "finish": "hd",
+  "class": "hero",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 788,
+    "top_margin_px": 138,
+    "lead_px": 0,
+    "preset": "hero",
+    "subject_bbox": [
+      301,
+      138,
+      723,
+      927
+    ],
+    "anchor": [
+      555.0,
+      927.0
+    ],
+    "opaque_area_px": 132322,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "e233aa0d36bb3fdb108a1d667f50de155ce9c3b1786aa53370f5f031bcca5356",
+      "bytes": 332260,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "1241e05587a6721798de43626cbae10d1cdc05e8bac4fb908273f912145348e1",
+      "bytes": 403162,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "79bc31d73f350f896b6c1f37948e35951bbde5070b1ca623aee9ce921317dd9c",
+      "bytes": 266526,
+      "size": [
+        720,
+        720
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "16117ad9d515760715a9481003ef4958b3d15774b61cd94a2b2d8bd56f4a3fa3",
+      "bytes": 1622
+    },
+    "prompt": null
+  },
+  "references": [],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      720,
+      720
+    ],
+    "source_subject_bbox": [
+      200,
+      60,
+      520,
+      660
+    ],
+    "crop_box": [
+      194,
+      54,
+      526,
+      666
+    ],
+    "crop_margin_px": 6,
+    "scale": 1.3133333333333332,
+    "offset": [
+      39.200000000000045,
+      59.2
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 4650,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "external",
+  "provenance": {
+    "command": "external",
+    "run": null,
+    "take": null,
+    "source_name": "輸入圖-rockwing-idle-padded.png",
+    "source_sha256": "79bc31d73f350f896b6c1f37948e35951bbde5070b1ca623aee9ce921317dd9c",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "border_median",
+      "valid": true,
+      "ring_share": 1.0,
+      "coverage": 0.8454648919753086,
+      "distance_from_declared": 0.0
+    },
+    "quality": "soft",
+    "interior_despill": true,
+    "qa": {
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.1415329677983057,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 78971
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": [
+    "the subject is upscaled x1.31 (600 px source height): detail will be soft; ask the route for a larger figure"
+  ]
+}
