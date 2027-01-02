@@ -1,0 +1,82 @@
+{
+  "schema": "generate2dsprite.godot_sprite3d.v1",
+  "clip": "death",
+  "frame_size": [
+    384,
+    384
+  ],
+  "output_origin": [
+    192.0,
+    374.0
+  ],
+  "sprite3d_offset": [
+    0.0,
+    182.0
+  ],
+  "reference_subject_height_px": 268.0,
+  "world_height": 2.68,
+  "recommended_pixel_size": 0.01,
+  "rendered_subject_height_world": 2.68,
+  "scale_source": "Godot default pixel size",
+  "billboard": "enabled",
+  "texture_filter": "linear",
+  "duration_ms": 140,
+  "fps": 7.142857142857143,
+  "frames": [
+    "frames/frame-080.png",
+    "frames/frame-081.png",
+    "frames/frame-082.png",
+    "frames/frame-083.png",
+    "frames/frame-084.png",
+    "frames/frame-085.png",
+    "frames/frame-086.png",
+    "frames/frame-087.png",
+    "frames/frame-088.png",
+    "frames/frame-089.png",
+    "frames/frame-090.png",
+    "frames/frame-091.png",
+    "frames/frame-092.png",
+    "frames/frame-093.png",
+    "frames/frame-094.png",
+    "frames/frame-095.png"
+  ],
+  "frame_sha256": [
+    "39f2c87979e8ff72a8e70d7ff4f37b37361b62cc4e674ed9c099ded88f58782d",
+    "b321b3819c81bf77957a63062041186b17f80d764f9a11a4f8334ae9e81a5289",
+    "c0df393d3e83ccce08d2dadc8ebb7e0c093a34dcde89a640225c11cf59cd2c88",
+    "696e8ded6f3ceb81a47bf5aa417f49fe8311f933b469b31050bbad0a5cf15b4e",
+    "64136aa75797a09dfb3cd026c3f5888e4fca59680b3ed4d8ccdd6600c432219d",
+    "bfd45989c8e4221ed34be86aece0fd4b4f94c0f24e64d90033f55fae737a1a06",
+    "1dc8d55528e01dbb4a74a280db44af70fa9694374389112f1a3190df87f900bb",
+    "3b3bff8c327d407db9cc6631de168a9f884d4512cbd33fdcd7cc95e4def40632",
+    "9a6defa0f0962ae2152b886e5a418ce06c108bfee6ca83cd7c0d53ba312fa3ee",
+    "0cae579552823087d92e3a943eff6579ac569c0ae964f16fb6a0b777b061029a",
+    "0487e93d49323d6744802495ed4850fc763dc4f5bb0f98d864a33d2feaf6f433",
+    "6c9a4a520d2ec7377b0c2eec7bf97ecdb50520a8c978fb707afab8b144c83647",
+    "de0f417357114d4eb673250b87bfdde2766a7c1241b856582d452b0c621bafda",
+    "c624b7fae78ef548d3df6baaaedc47f0062159bba3cc53302b16608954046ebe",
+    "fc455449e6fe6eee7e855cf9104347726de958931dda0219aa3035d6a70ff361",
+    "b352512d9637234b433a44d72a165ec94ff2ca25afe4bc0e180eead7e254e5ea"
+  ],
+  "durations_ms": [
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140,
+    140
+  ],
+  "loop": false,
+  "loop_policy": "oneshot",
+  "events_ms": []
+}
