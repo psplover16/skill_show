@@ -1,0 +1,101 @@
+{
+  "name": "深海珊瑚守衛",
+  "displayName": "珊瑚守衛",
+  "family": "deepsea",
+  "slug": "deepsea-coral-guardian",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "label": "待機 v2修正版",
+      "atlas": "atlas-idle-6144x384.png",
+      "atlasSharpened": "atlas-idle-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 88,
+      "durationSec": 1.408,
+      "loop": true
+    },
+    "move-a": {
+      "name": "move-a",
+      "label": "移動 騰空保留",
+      "atlas": "atlas-move-a-6144x384.png",
+      "atlasSharpened": "atlas-move-a-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 70,
+      "durationSec": 1.12,
+      "loop": true
+    },
+    "attack": {
+      "name": "attack",
+      "label": "普攻 v4定版 14格播放",
+      "atlas": "atlas-attack-6144x384.png",
+      "atlasSharpened": "atlas-attack-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 70,
+      "durationSec": 1.12,
+      "loop": false
+    },
+    "attack-effect": {
+      "name": "attack-effect",
+      "label": "普攻特效 上層",
+      "atlas": "atlas-attack-effect-6144x384.png",
+      "atlasSharpened": "atlas-attack-effect-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 70,
+      "durationSec": 1.12,
+      "loop": false
+    },
+    "skill": {
+      "name": "skill",
+      "label": "技能 珊瑚再生",
+      "atlas": "atlas-skill-6144x384.png",
+      "atlasSharpened": "atlas-skill-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68,
+      "loop": false
+    },
+    "skill-effect": {
+      "name": "skill-effect",
+      "label": "珊瑚再生特效 下層",
+      "atlas": "atlas-skill-effect-6144x384.png",
+      "atlasSharpened": "atlas-skill-effect-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68,
+      "loop": false
+    },
+    "racial": {
+      "name": "racial",
+      "label": "種族 泡泡護盾施放",
+      "atlas": "atlas-racial-6144x384.png",
+      "atlasSharpened": "atlas-racial-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68,
+      "loop": false
+    },
+    "racial-effect": {
+      "name": "racial-effect",
+      "label": "泡泡護盾特效 下層",
+      "atlas": "atlas-racial-effect-6144x384.png",
+      "atlasSharpened": "atlas-racial-effect-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 105,
+      "durationSec": 1.68,
+      "loop": false
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡",
+      "atlas": "atlas-death-6144x384.png",
+      "atlasSharpened": "atlas-death-6144x384-sharpened.png",
+      "frames": 16,
+      "msPerFrame": 140,
+      "durationSec": 2.24,
+      "loop": false
+    }
+  },
+  "notes": "2027-01-03 Lin驗收通過全套整合。attack v4左腳錨點(262,367)第5/13格JSON移除不播放圖保留14格序列;idle v2腳寬腳X統一。ASF共用scale0.212站姿約268,無ASF舊版僅COMPARE紀錄。銳化radius2 percent90 threshold2,兩版都收。全部版本見README與archive/renxun-coral-guardian-20270103/"
+}
