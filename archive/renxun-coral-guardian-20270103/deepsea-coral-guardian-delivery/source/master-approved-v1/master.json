@@ -1,0 +1,171 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.2.2"
+  },
+  "created": "2027-01-02T13:22:38.530Z",
+  "name": "deepsea-coral-guardian",
+  "subject": "a bulky coral reef guardian humanoid monster, full body, standing idle",
+  "identity_recap": "bulky coral reef guardian humanoid monster with deep navy reef-rock armour, one glowing cyan chest core, compact thick salmon-pink coral branch crown and shoulder pauldrons, a much thicker NEAR right arm ending in a large salmon-pink coral gauntlet fist, a slimmer FAR left arm ending in an empty open casting hand, seaweed-and-shell waist skirt, glowing cyan cracks, warm amber eye, no weapon",
+  "facing": "right",
+  "view": "side view (profile to three-quarter)",
+  "finish": "hd",
+  "class": "hero",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 788,
+    "top_margin_px": 138,
+    "lead_px": 0,
+    "preset": "hero",
+    "subject_bbox": [
+      196,
+      138,
+      828,
+      926
+    ],
+    "anchor": [
+      387.0,
+      926.0
+    ],
+    "opaque_area_px": 305105,
+    "width_limited": false
+  },
+  "key": "#0000FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "08afb38784f25fc65a0965e4c9021096f578ac0bbb6f069a778b103af0b756ec",
+      "bytes": 550100,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "6b35bb50b57333bc269ee1044f7d8071c29b6735d50ec3872e2a0b1fa15687fb",
+      "bytes": 646970,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "d82f150dac973e825d6b0879dd1016ab6bfa7f5cdb03dfdd0fbb5c8c05704734",
+      "bytes": 1716257,
+      "size": [
+        1600,
+        1600
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "b4cb18c154a98b86ecf4f679d82bb7eb1fccbf779366355b95cf8a3527b82609",
+      "bytes": 3601
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "b6545dca926c0ce192f430c85b0d6fe9979b4e40a4560ba25fb4097015e2228c",
+      "bytes": 4029
+    }
+  },
+  "references": [
+    {
+      "role": "style",
+      "path": "../refs/deepsea-witch-idle-f01.png",
+      "sha256": "f8931246dd86e4ad6e967ba0b4c7c8bdcd0390e2bccf440cdd97e22d2eeb6551",
+      "bytes": 40742,
+      "what": "an approved deep-sea family monster sprite from the same game"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1600,
+      1600
+    ],
+    "source_subject_bbox": [
+      190,
+      91,
+      1375,
+      1570
+    ],
+    "crop_box": [
+      184,
+      85,
+      1381,
+      1576
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.5327924273157539,
+    "offset": [
+      95.08992562542255,
+      89.5158891142664
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 4420,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      0,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "prompt",
+    "run": "../master-prompt-v2",
+    "take": null,
+    "source_name": "media-generation-coral-guardian-master-cfix2-0-323a08c3-e771-4ca3-9432-2e76fd79a39d.png",
+    "source_sha256": "d82f150dac973e825d6b0879dd1016ab6bfa7f5cdb03dfdd0fbb5c8c05704734",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        1.0,
+        4.0,
+        244.0
+      ],
+      "source": "border_median",
+      "valid": true,
+      "ring_share": 1.0,
+      "coverage": 0.57571953125,
+      "distance_from_declared": 11.75
+    },
+    "quality": "soft",
+    "interior_despill": false,
+    "qa": {
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.566249856602042,
+      "semitransparent_fraction": 0.03030120966362903,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 38,
+      "visible_px": 1081871
+    },
+    "key_choice": {
+      "status": "conflict",
+      "overlap_share": 0.102981,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": [
+    "10.3% of the subject's colours lean to the key #0000FF (more than 0.5%): check that those parts survive keying; for purple or pink designs use --key green or blue"
+  ]
+}

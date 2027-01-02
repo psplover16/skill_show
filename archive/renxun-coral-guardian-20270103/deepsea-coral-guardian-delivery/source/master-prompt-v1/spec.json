@@ -1,0 +1,40 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "deepsea-coral-guardian",
+  "subject": "a bulky coral reef guardian humanoid monster, full body, standing idle",
+  "identity": "a compact heroic reef-guardian humanoid about four heads tall, clearly a monster not a human: deep navy-blue reef-rock skin and torso armour plates in dark navy and teal, a broad chest with one round glowing cyan core gem in the centre, thick sturdy arms and short powerful legs ending in flat three-toed reef-rock feet planted on the ground. The head is a dark navy rocky face in profile with a strong brow, a short blunt snout-like jaw, one visible warm amber glowing eye, and a compact crown of thick salmon-pink coral branches on top of the head, only a few thick branches tucked close together with very little forking, never a wide antler spread. Matching thick salmon-pink coral branches, few and compact, form both shoulder pauldrons and a small tucked cluster on the upper back. The NEAR arm (the monster's own right arm, in front of the body, normal brightness) is much thicker and ends in a large salmon-pink coral-branch gauntlet fist, its main striking arm. The FAR arm (the monster's own left arm, one shade darker, partly behind the torso) is slimmer, ends in an empty open rocky hand with no weapon, its casting hand. A skirt of dark teal seaweed strips and small pale shells hangs from the waist. Thin glowing cyan bioluminescent cracks run across the chest, arms and legs. Small pale barnacles dot the shoulders and shins. No weapon, no staff, no shield, no wings, no tail, no cape, no hair",
+  "pose": "standing idle guard stance, feet planted apart, knees slightly bent, NEAR coral gauntlet fist held low in front of the thigh, FAR open hand held low behind the torso, head up looking forward",
+  "recap": "bulky coral reef guardian humanoid monster with deep navy reef-rock armour, one glowing cyan chest core, compact thick salmon-pink coral branch crown and shoulder pauldrons, a much thicker NEAR right arm ending in a large salmon-pink coral gauntlet fist, a slimmer FAR left arm ending in an empty open casting hand, seaweed-and-shell waist skirt, glowing cyan cracks, warm amber eye, no weapon",
+  "facing": "right",
+  "facing_parts": "face, gaze, chest and toes",
+  "view": "side view (profile to three-quarter)",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#0000FF",
+  "genre": "for a side-scrolling deep-sea monster battle game, polished refined mobile-game art style",
+  "pronoun": "it",
+  "identity_ref": null,
+  "style_ref": {
+    "path": "../refs/deepsea-witch-idle-f01.png",
+    "sha256": "f8931246dd86e4ad6e967ba0b4c7c8bdcd0390e2bccf440cdd97e22d2eeb6551",
+    "what": "an approved deep-sea family monster sprite from the same game",
+    "do_not_copy": "her face, hair, robe, coral crown shape or staff; copy only the painterly rendering, outline weight, navy-and-cyan palette and level of detail"
+  },
+  "allowed_text": null,
+  "extra_bans": [
+    "weapon",
+    "staff",
+    "shield",
+    "wings",
+    "tail",
+    "cape",
+    "extra arms",
+    "extra legs",
+    "wide branching antlers",
+    "thin twiggy coral",
+    "pure black body",
+    "magenta or purple-red anywhere on the character"
+  ],
+  "opaque_parts": "coral branches, cyan core, seaweed skirt",
+  "extra": "The coral is salmon-pink to coral-orange, clearly different from the pure blue background. Keep every coral branch thick, short and tucked close to the body so the silhouette stays compact and readable at small size, with generous empty margin around the whole figure and nothing touching the canvas edges."
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "generate2dsprite.master_run.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.2.2"
+  },
+  "command": "prompt",
+  "created": "2027-01-02T13:18:59.874Z",
+  "name": "deepsea-coral-guardian",
+  "class": "hero",
+  "finish": "hd",
+  "facing": "right",
+  "key": "#0000FF",
+  "prompt": {
+    "path": "prompt.txt",
+    "sha256": "b6545dca926c0ce192f430c85b0d6fe9979b4e40a4560ba25fb4097015e2228c",
+    "bytes": 4029
+  },
+  "spec": {
+    "path": "spec.json",
+    "sha256": "b4cb18c154a98b86ecf4f679d82bb7eb1fccbf779366355b95cf8a3527b82609",
+    "bytes": 3601
+  },
+  "references": [
+    {
+      "role": "style",
+      "ordinal": "FIRST",
+      "path": "../refs/deepsea-witch-idle-f01.png",
+      "sha256": "f8931246dd86e4ad6e967ba0b4c7c8bdcd0390e2bccf440cdd97e22d2eeb6551",
+      "bytes": 40742
+    }
+  ],
+  "media": null,
+  "takes": [],
+  "status": "ok",
+  "warnings": []
+}
