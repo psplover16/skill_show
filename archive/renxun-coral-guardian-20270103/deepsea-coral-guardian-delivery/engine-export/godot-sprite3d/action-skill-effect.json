@@ -1,0 +1,82 @@
+{
+  "schema": "generate2dsprite.godot_sprite3d.v1",
+  "clip": "skill-effect",
+  "frame_size": [
+    384,
+    384
+  ],
+  "output_origin": [
+    192.0,
+    374.0
+  ],
+  "sprite3d_offset": [
+    0.0,
+    182.0
+  ],
+  "reference_subject_height_px": 268.0,
+  "world_height": 2.68,
+  "recommended_pixel_size": 0.01,
+  "rendered_subject_height_world": 2.68,
+  "scale_source": "Godot default pixel size",
+  "billboard": "enabled",
+  "texture_filter": "linear",
+  "duration_ms": 105,
+  "fps": 9.523809523809524,
+  "frames": [
+    "frames/frame-096.png",
+    "frames/frame-097.png",
+    "frames/frame-098.png",
+    "frames/frame-099.png",
+    "frames/frame-100.png",
+    "frames/frame-101.png",
+    "frames/frame-102.png",
+    "frames/frame-103.png",
+    "frames/frame-104.png",
+    "frames/frame-105.png",
+    "frames/frame-106.png",
+    "frames/frame-107.png",
+    "frames/frame-108.png",
+    "frames/frame-109.png",
+    "frames/frame-110.png",
+    "frames/frame-111.png"
+  ],
+  "frame_sha256": [
+    "bc13b6e9f44ff28109cc903c08a1563061090ecfb3955203de1fdf0bc2891079",
+    "894f694fd2ed30173b5c7acfa821deedfc4c5c63232b290df203af30890a66f1",
+    "446a6c8a9c9a82e7cac44b37b2ebad1268ff9eb03f90b528d730d0673c8d8435",
+    "7953dadfef27aaf52e6aa1bd6b9b919a4268258ac2fd32fd296a6ec4d033c514",
+    "0c49df972590d2a2f1729857693d72feee94f7c2fa91d5abf68343a5d7a1dd00",
+    "93ac739bc66da4b8ad8d435e38c68962a56206fb1f98d6c43bb04751a9a5fb69",
+    "efacf8c97c7680e970e19abb7e64ab28f557c7bee75af65332d24ae6cf9d027d",
+    "49726e624d446635c1911d69ac212792714f17f321e4bde415e64655a1fa1f1f",
+    "2c5b3658f9b2d8c0c6bf9ac15de3c7f8a70520b364a4e0fd8ad778bafce4ce2e",
+    "d9d27f8aa81468fcc4e50aa6d8de29c329d4bdf0b4ea1a70c6a7c49bfd226748",
+    "db1d4a94485de8e98c4d7f7b489ad3136e6179ce87fcd9c74639fcb8ae95da65",
+    "989855e41200a3f006076cfc78343c8aee6f0eefbff77b423643353447fa4366",
+    "21b457d1362dce9807a03df227b5fb119950bacb9cd1cebb16c371b631d83d1a",
+    "6427d1ab61435e2549f714dd326d801f0fad85a9e79a8010f220bb4325454013",
+    "59ed82b0a73c1d1c5c1adc133af4d03e14413b74f5bddd598aabcf7e438f7d51",
+    "a3298949a483dbc295b1e5752dec7ebe05503872241408b7c76257159312ab37"
+  ],
+  "durations_ms": [
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105,
+    105
+  ],
+  "loop": false,
+  "loop_policy": "oneshot",
+  "events_ms": []
+}
