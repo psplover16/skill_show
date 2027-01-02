@@ -1,0 +1,11 @@
+# edit repair 2027-01-02 base: media-generation-coral-guardian-move-a-f06-repa-0-c6ddc4b1-46be-49ad-97c0-b9f4f2918ed2.png
+
+Edit this exact image. Keep the pose, composition, character design, art style, proportions, and background identical. Do not redraw, reposition, resize, or crop anything. Change ONLY the following three things:
+
+1. FRONT landing leg (the leg on the RIGHT side of the image, extended forward/down with the large foot at bottom-right): remove ALL white barnacles, white shells, and white spots from its shin / lower leg, including the shell near the ankle. Repaint that shin as plain dark navy reef-rock with glowing cyan cracks only — no white, cream, or pale markings of any kind on that shin.
+
+2. REAR trailing leg (the leg on the LEFT side of the image, stretched back with the foot at bottom-left): add a clear, visible cluster of small white barnacles on its shin / lower leg, in the same painted style as the barnacles removed from the front leg. The barnacle cluster belongs ONLY on this rear left-side leg shin.
+
+3. Remove the water droplets and splash specks floating on the left side of the image (near the seaweed skirt). Replace them with clean solid background.
+
+Keep everything else exactly unchanged: the solid pure blue #0000FF background, both arms and hands, all pink-orange coral growths, the seaweed skirt and its shells, the glowing cyan chest core, the head and eye, and all cyan cracks elsewhere. Exactly one square image, full character visible, no cropping, no text, no border.

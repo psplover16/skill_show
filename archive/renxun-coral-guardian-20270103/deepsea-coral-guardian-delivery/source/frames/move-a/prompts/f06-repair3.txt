@@ -1,0 +1,21 @@
+Create exactly ONE square image, one character only, no panels, no grid, no contact sheet.
+
+Use the attached master image as the SOLE character reference and redraw the exact same coral guardian monster in a new running pose: deep navy reef-rock bulky body, small tree-branch salmon-pink coral growing from the head crown, the near shoulder and the back, a seaweed-and-shell waist skirt, a glowing cyan chest core, glowing cyan cracks across the rock body, and one glowing amber eye. Keep the same proportions, navy rock texture, coral shape and colour, skirt, amber eye, cyan core and cracks. Polished refined mobile-game art style, clean detailed rendering, crisp silhouette.
+
+Strict side view facing RIGHT, exactly one visible eye. Pure solid blue background #0000FF, completely flat and empty. The whole character occupies about 75-80% of the frame height, centred, clear blue margins on all sides, nothing cropped, no body part touching the frame edge. No text, no letters, no numbers, no watermark, no effects, no particles, no motion blur, no speed lines, no dust, no splashes, no glow trails, no ground, no shadow, no weapon, no extra characters, no extra limbs.
+
+RUN gait, never a slow walk: torso leaning clearly forward to the right, dynamic big stride, fast running energy, seaweed skirt streaming backward to the left.
+
+POSE — run-cycle frame f06, far-foot landing stride, correct opposite arm-leg counter-swing:
+
+LEGS:
+- FAR leg (the darker, more distant leg, plain dark shin with NO barnacles): striding FORWARD to the right, in front of the body, foot planted flat on the ground bearing the weight, knee bent. Its shin is completely plain dark navy rock with cyan cracks only — zero white barnacles, zero white shells, zero white spots anywhere on this front leg.
+- NEAR leg (the closer leg, with a white barnacle cluster on its shin): trailing BEHIND the body to the back-left, extended backward, toe pushing off behind. The white barnacle cluster is on this back trailing shin only, clearly visible.
+Barnacles belong ONLY on the back leg. Never on the front leg, never on both, never on neither.
+
+ARMS — THE CRITICAL POINT OF THIS FRAME, read carefully:
+- NEAR arm = the thick bulky RIGHT arm ending in the large thick rocky fist with salmon-pink coral branch spikes on the knuckles. This coral-spiked right fist is swung FORWARD, on the RIGHT side of the image, in front of the chest and belly, at mid-forward position: elbow bent, fist clearly ahead of the torso but not fully extended to maximum reach. The coral-spiked fist must be in the front half of the image, to the right of the chest core. It must NEVER be behind the body or on the left side of the image.
+- FAR arm = the thinner, slimmer LEFT arm ending in a small plain hand with fingers, NO coral spikes. This slim left hand is swung BACK, on the LEFT side of the image, behind the hip and buttocks, clearly separated behind the torso. It must NEVER be in front of the chest or on the right side of the image.
+So the coral-spiked thick right fist and the plain far leg are BOTH forward on the right; the slim left hand and the barnacled near leg are BOTH back on the left. Correct opposite counter-swing. The two hands are far apart, never touching, never merging, no fused arms.
+
+FINAL SELF-CHECK BEFORE FINISHING: coral-spiked fist = front-right in front of chest/belly; slim plain hand = back-left behind hip; front leg shin = plain dark, no white; back leg shin = white barnacle cluster. If the coral-spiked fist is behind the body, the image is wrong — redraw with it forward.

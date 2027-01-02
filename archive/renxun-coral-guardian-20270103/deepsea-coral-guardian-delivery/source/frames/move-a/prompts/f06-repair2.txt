@@ -1,0 +1,21 @@
+leg-phase repair master only 2027-01-02
+Generate ONE single square image only, one character only, no panels, no grid, no contact sheet.
+
+Use the attached master image as the sole character reference and redraw the exact same monster in a new running pose: a bulky navy reef-rock monster with one glowing amber eye, a glowing cyan chest core with cyan cracks radiating across its chest and torso, a trailing seaweed-and-shell skirt, and branching tree-like pink coral growing from its back and shoulders like antlers. Keep the same proportions, same navy rock texture, same coral shape and color, same skirt, same amber eye, same cyan core and cracks.
+
+Strict side view, facing RIGHT, exactly one visible eye. Pure solid blue background #0000FF, completely flat and empty. The whole character occupies about 72% of the frame height, centered, with clear margins on all sides; nothing cropped, no body part touching or leaving the frame edge. Polished, refined mobile-game art style, clean detailed rendering, crisp silhouette. No effects, no motion blur, no speed lines, no dust, no splashes, no glow trails, no text, no letters, no numbers, no watermark, no weapon, no extra characters, no extra limbs.
+
+RUN gait, never a slow walk: torso leaning clearly forward to the right, dynamic big stride, fast running energy, skirt and seaweed streaming backward to the left.
+
+POSE — far-foot landing stride, this exact leg phase:
+- FAR leg (the darker, more distant leg, plain dark shin with NO barnacles): landed FORWARD-RIGHT in front of the body, heel down on the ground, knee bent, bearing the body's weight. Its shin is completely plain dark navy rock, smooth and clean, with zero white spots, zero barnacles, zero shells, zero pale clusters anywhere on that front landing leg.
+- NEAR leg (the closer leg, with a white barnacle cluster on its shin): trailing BEHIND the body to the back-left, toe pushing off the ground behind, leg extended backward. The white barnacle cluster is on this back trailing shin only, clearly visible.
+
+CRITICAL LEG RULE: the barnacle-covered shin is the BACK trailing leg only. The front landing shin is completely plain dark with zero white spots. Never put barnacles on the front leg, never swap the legs, never put barnacles on both legs, never leave both legs plain.
+
+Arms counter-swinging against the legs, never swapped:
+- NEAR arm (right arm, thick and bulky, ending in a large thick fist): swung FORWARD to the right, in front of the body.
+- FAR arm (left arm, thin and slender, ending in a small thin hand with fingers): swung BACK behind the body to the left, clearly separated behind the torso.
+The thin left hand never touches, holds, or merges with the thick right fist; keep a wide clear gap between the two hands at all times. No merged arms, no fused hands.
+
+REPAIR REINFORCEMENT — CHECK THE SHINS BEFORE FINISHING: Look at the two shins in your image. The FRONT shin on the right side of the image, above the forward landing foot, must be 100% bare plain dark navy rock: absolutely no white barnacles, no white shells, no white dots, no pale spots of any kind on that front shin, front ankle, or front foot. The BACK shin on the left side of the image, above the trailing toe pushing off behind, must carry one obvious dense cluster of large white barnacles. If any white barnacle appears on the front leg, the image is wrong — move every barnacle to the back leg only. Front leg plain, back leg barnacled. Also remove all water droplets and splash effects; background must be pure flat #0000FF with nothing else. Keep the character smaller, about 72% of frame height, with generous blue margins on every side.

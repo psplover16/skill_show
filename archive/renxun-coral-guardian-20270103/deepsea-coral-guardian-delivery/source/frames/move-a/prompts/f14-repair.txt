@@ -1,0 +1,13 @@
+leg-phase repair master only 2027-01-02
+ONE square image only, a single full-body sprite frame. The exact same monster as the attached master image: navy reef-rock body, one amber eye, glowing cyan core and cyan cracks, seaweed-and-shell skirt, trailing branching pink coral. Strict side view facing RIGHT, one eye only. Pure solid blue #0000FF background, character about 72% of frame height, generous margins on all sides, nothing cropped. Refined polished mobile-game art. No effects, no text, no weapon, no ground, no shadow.
+
+POSE — RUN, forward lean, big stride, far-foot landing moment (not standing, not slow walk):
+- FAR leg (the far-side leg, dark plain shin with NO barnacles at all): landed far forward to the RIGHT, heel down flat on the ground line, knee bent, bearing the body weight. Its shin is clean dark navy rock, completely free of white barnacles.
+- NEAR leg (the near-side leg, white barnacles on its shin): trailing far behind to the back-LEFT, toe pushing off, heel lifted, leg extended back. ALL white barnacles in the image belong ONLY on this trailing back leg's shin.
+- Barnacle rule: barnacles = BACK leg only. The forward landed leg must have zero barnacles.
+- The two legs are widely separated in a big running stride, clearly one forward-right and one back-left, never together, never swapped.
+
+ARMS — never swapped:
+- NEAR arm on the RIGHT/front side: the thick massive arm ending in the big coral fist, swung FORWARD in front of the body.
+- FAR arm on the LEFT/back side: the thin arm ending in the thin hand, swung BACK behind the body.
+- Big coral fist = front arm; thin hand = back arm. Do not swap them.
