@@ -1,0 +1,432 @@
+{
+ "action": "tide-witch-move-a",
+ "version": "v2 循環修正版（未重生影片，walk版保留）",
+ "msPerFrame": 70,
+ "selected": [
+  42,
+  45,
+  47,
+  50,
+  52,
+  55,
+  57,
+  60,
+  62,
+  65,
+  68,
+  70,
+  73,
+  75,
+  78,
+  80
+ ],
+ "scale": 0.5832,
+ "offset": [
+  9.5,
+  -4.5
+ ],
+ "feetBaselineY": 374,
+ "atlasMinMargins": [
+  47,
+  26,
+  45,
+  8
+ ],
+ "method": "96格步態相位分析：頭段0-4近靜止、尾段93-95靜止且92->93跳格；腿部區域(y500-655,x250-580)遮罩自相關週期約41-42格。取完整步態週期 start=42、週期長41格，16格等相位間距(41/16=2.5625格)選格，避開頭尾停頓段，使16->1與其他格同一步幅。",
+ "phaseAnalysis": {
+  "cycleStart": 42,
+  "cycleLength": 41,
+  "phaseStep": 2.5625,
+  "legMaskXorSteps": [
+   6924,
+   5280,
+   5756,
+   4272,
+   6280,
+   7008,
+   9988,
+   5896,
+   6836,
+   10252,
+   6984,
+   7828,
+   6536,
+   8188,
+   8036,
+   7120
+  ],
+  "avgStep": 7074.0,
+  "wrapStep16to1": 7120,
+  "wrapVsAvgPct": 0.7,
+  "stepCV": 0.214,
+  "samePhaseXor42vs83": 3376,
+  "v1": {
+   "selected": [
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36,
+    42,
+    48,
+    54,
+    60,
+    66,
+    72,
+    78,
+    84,
+    90
+   ],
+   "legMaskXorSteps": [
+    3364,
+    5716,
+    9632,
+    10960,
+    10864,
+    8036,
+    9220,
+    9716,
+    7044,
+    10084,
+    8236,
+    11172,
+    8552,
+    8680,
+    7576,
+    7748
+   ],
+   "avgStep": 8537.5,
+   "wrapStep16to1": 7748,
+   "stepCV": 0.232
+  }
+ },
+ "frames": [
+  {
+   "frame": 1,
+   "src": 42,
+   "srcMargins": [
+    100,
+    82,
+    175,
+    74
+   ],
+   "atlasMargins": [
+    69,
+    45,
+    61,
+    11
+   ],
+   "contentW": 254,
+   "contentH": 328,
+   "bboxBottom": 372,
+   "feetBottom": 371
+  },
+  {
+   "frame": 2,
+   "src": 45,
+   "srcMargins": [
+    98,
+    86,
+    164,
+    70
+   ],
+   "atlasMargins": [
+    68,
+    48,
+    53,
+    10
+   ],
+   "contentW": 263,
+   "contentH": 326,
+   "bboxBottom": 373,
+   "feetBottom": 373
+  },
+  {
+   "frame": 3,
+   "src": 47,
+   "srcMargins": [
+    98,
+    88,
+    155,
+    70
+   ],
+   "atlasMargins": [
+    67,
+    48,
+    47,
+    9
+   ],
+   "contentW": 270,
+   "contentH": 327,
+   "bboxBottom": 374,
+   "feetBottom": 374
+  },
+  {
+   "frame": 4,
+   "src": 50,
+   "srcMargins": [
+    100,
+    76,
+    156,
+    70
+   ],
+   "atlasMargins": [
+    69,
+    41,
+    47,
+    9
+   ],
+   "contentW": 268,
+   "contentH": 334,
+   "bboxBottom": 374,
+   "feetBottom": 374
+  },
+  {
+   "frame": 5,
+   "src": 52,
+   "srcMargins": [
+    106,
+    64,
+    160,
+    70
+   ],
+   "atlasMargins": [
+    72,
+    36,
+    51,
+    9
+   ],
+   "contentW": 261,
+   "contentH": 339,
+   "bboxBottom": 374,
+   "feetBottom": 374
+  },
+  {
+   "frame": 6,
+   "src": 55,
+   "srcMargins": [
+    110,
+    52,
+    174,
+    70
+   ],
+   "atlasMargins": [
+    75,
+    27,
+    59,
+    9
+   ],
+   "contentW": 250,
+   "contentH": 348,
+   "bboxBottom": 374,
+   "feetBottom": 374
+  },
+  {
+   "frame": 7,
+   "src": 57,
+   "srcMargins": [
+    110,
+    48,
+    185,
+    70
+   ],
+   "atlasMargins": [
+    74,
+    26,
+    63,
+    9
+   ],
+   "contentW": 247,
+   "contentH": 349,
+   "bboxBottom": 374,
+   "feetBottom": 374
+  },
+  {
+   "frame": 8,
+   "src": 60,
+   "srcMargins": [
+    102,
+    54,
+    172,
+    70
+   ],
+   "atlasMargins": [
+    69,
+    29,
+    54,
+    9
+   ],
+   "contentW": 261,
+   "contentH": 346,
+   "bboxBottom": 374,
+   "feetBottom": 374
+  },
+  {
+   "frame": 9,
+   "src": 62,
+   "srcMargins": [
+    94,
+    63,
+    158,
+    68
+   ],
+   "atlasMargins": [
+    65,
+    35,
+    46,
+    8
+   ],
+   "contentW": 273,
+   "contentH": 341,
+   "bboxBottom": 375,
+   "feetBottom": 373
+  },
+  {
+   "frame": 10,
+   "src": 65,
+   "srcMargins": [
+    78,
+    78,
+    156,
+    68
+   ],
+   "atlasMargins": [
+    57,
+    45,
+    45,
+    9
+   ],
+   "contentW": 282,
+   "contentH": 330,
+   "bboxBottom": 374,
+   "feetBottom": 373
+  },
+  {
+   "frame": 11,
+   "src": 68,
+   "srcMargins": [
+    66,
+    75,
+    176,
+    72
+   ],
+   "atlasMargins": [
+    51,
+    41,
+    56,
+    11
+   ],
+   "contentW": 277,
+   "contentH": 332,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  },
+  {
+   "frame": 12,
+   "src": 70,
+   "srcMargins": [
+    64,
+    74,
+    186,
+    72
+   ],
+   "atlasMargins": [
+    47,
+    42,
+    64,
+    11
+   ],
+   "contentW": 273,
+   "contentH": 331,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  },
+  {
+   "frame": 13,
+   "src": 73,
+   "srcMargins": [
+    66,
+    72,
+    186,
+    72
+   ],
+   "atlasMargins": [
+    48,
+    41,
+    64,
+    11
+   ],
+   "contentW": 272,
+   "contentH": 332,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  },
+  {
+   "frame": 14,
+   "src": 75,
+   "srcMargins": [
+    70,
+    71,
+    187,
+    74
+   ],
+   "atlasMargins": [
+    53,
+    38,
+    65,
+    11
+   ],
+   "contentW": 266,
+   "contentH": 335,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  },
+  {
+   "frame": 15,
+   "src": 78,
+   "srcMargins": [
+    86,
+    72,
+    186,
+    74
+   ],
+   "atlasMargins": [
+    60,
+    41,
+    65,
+    11
+   ],
+   "contentW": 259,
+   "contentH": 332,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  },
+  {
+   "frame": 16,
+   "src": 80,
+   "srcMargins": [
+    96,
+    76,
+    186,
+    74
+   ],
+   "atlasMargins": [
+    66,
+    42,
+    66,
+    11
+   ],
+   "contentW": 252,
+   "contentH": 331,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  }
+ ],
+ "knownDefects": [
+  "來源為walk步態（使用者定案保留，RUN後續另出）",
+  "長袍遮腿，步態主要靠露出的腿與袍擺判讀",
+  "循環接點以腿部遮罩量測與平均步幅差異見phaseAnalysis；髮絲/袍擺相位不保證與腿完全同週期"
+ ]
+}

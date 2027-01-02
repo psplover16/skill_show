@@ -1,0 +1,692 @@
+{
+ "action": "attack",
+ "version": "v2 razor-leaf style (original drawing, style similar to Pokemon Razor Leaf)",
+ "ms_per_frame": 70,
+ "atlases": {
+  "projectile-v2": "atlas-forest-priestess-attack-projectile-v2-6144x384-16f.png",
+  "composite-v2": "atlas-forest-priestess-attack-composite-v2-6144x384-16f.png",
+  "projectile-centered-v2": "atlas-forest-priestess-attack-projectile-centered-v2-6144x384-16f.png"
+ },
+ "leaf_count": 6,
+ "leaves": [
+  {
+   "y_offset": -36,
+   "x_offset": -16,
+   "length": 42,
+   "speed_factor": 0.88,
+   "spin_phase_rad": 0.2,
+   "spin_rate_rad_per_16px": 1.55
+  },
+  {
+   "y_offset": -22,
+   "x_offset": -4,
+   "length": 50,
+   "speed_factor": 1.05,
+   "spin_phase_rad": 1.4,
+   "spin_rate_rad_per_16px": 1.85
+  },
+  {
+   "y_offset": -8,
+   "x_offset": 10,
+   "length": 54,
+   "speed_factor": 1.15,
+   "spin_phase_rad": 2.6,
+   "spin_rate_rad_per_16px": 1.65
+  },
+  {
+   "y_offset": 8,
+   "x_offset": 16,
+   "length": 48,
+   "speed_factor": 1.0,
+   "spin_phase_rad": 0.9,
+   "spin_rate_rad_per_16px": 1.95
+  },
+  {
+   "y_offset": 22,
+   "x_offset": 2,
+   "length": 52,
+   "speed_factor": 1.1,
+   "spin_phase_rad": 2.0,
+   "spin_rate_rad_per_16px": 1.75
+  },
+  {
+   "y_offset": 36,
+   "x_offset": -12,
+   "length": 40,
+   "speed_factor": 0.92,
+   "spin_phase_rad": 3.1,
+   "spin_rate_rad_per_16px": 1.45
+  }
+ ],
+ "frames": {
+  "1": null,
+  "2": null,
+  "3": null,
+  "4": null,
+  "5": {
+   "type": "charge_glow",
+   "center": [
+    290,
+    125
+   ]
+  },
+  "6": {
+   "type": "charge_glow",
+   "center": [
+    310,
+    140
+   ]
+  },
+  "7": {
+   "type": "charge_glow",
+   "center": [
+    330,
+    135
+   ]
+  },
+  "8": {
+   "type": "charge_glow",
+   "center": [
+    340,
+    125
+   ]
+  },
+  "9": {
+   "type": "razor_leaf_x6",
+   "launch": [
+    336,
+    149
+   ],
+   "step": 0,
+   "spread": 0.35,
+   "strength": 1.0
+  },
+  "10": {
+   "type": "razor_leaf_x6",
+   "launch": [
+    336,
+    149
+   ],
+   "step": 16,
+   "spread": 0.7,
+   "strength": 0.97
+  },
+  "11": {
+   "type": "razor_leaf_x6",
+   "launch": [
+    336,
+    149
+   ],
+   "step": 30,
+   "spread": 0.95,
+   "strength": 0.85
+  },
+  "12": {
+   "type": "razor_leaf_x6",
+   "launch": [
+    336,
+    149
+   ],
+   "step": 42,
+   "spread": 1.1,
+   "strength": 0.55
+  },
+  "13": {
+   "type": "particles",
+   "center": [
+    368,
+    149
+   ]
+  },
+  "14": null,
+  "15": null,
+  "16": null
+ },
+ "centered_frames": {
+  "1": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "2": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "3": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "4": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "5": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "6": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "7": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "8": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "9": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "10": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "11": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "12": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "13": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "14": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "15": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  },
+  "16": {
+   "type": "razor_leaf_x6_static_hover",
+   "center": [
+    192,
+    192
+   ],
+   "leaf_positions": [
+    [
+     120,
+     146
+    ],
+    [
+     168,
+     120
+    ],
+    [
+     230,
+     136
+    ],
+    [
+     266,
+     194
+    ],
+    [
+     220,
+     254
+    ],
+    [
+     144,
+     244
+    ]
+   ],
+   "motion": "positions fixed, rotation 45deg/frame (2 turns/16f loop) + slight bob"
+  }
+ },
+ "notes": "6 sharp spinning leaves scatter horizontal, trajectory 24px below orb y=149 aligned / y=192 centered; rotation afterimages + speed lines; composite unquantized preferred"
+}

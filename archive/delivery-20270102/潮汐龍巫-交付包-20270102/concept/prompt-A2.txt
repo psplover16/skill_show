@@ -1,0 +1,7 @@
+Edit A concept with ONE change only: move dragon tail behind body.
+Remove front-wrapping tail ending beside staff at bottom right.
+Tail emerges from lower back, trails behind robe hem and legs toward left side, translucent fin tip behind heels (lower-left behind robe).
+Tail never wraps to front, never crosses front of legs/robe, never touches staff.
+Keep unchanged: face, golden horns, fin ear, deep-blue sea hair, robe teal/gold trim, pose, scaled arms/legs, pearl-coral staff in right hand, colors, art style.
+1024x1024, pure magenta #FF00FF background, right-facing side profile, full body, margins all sides, no ground/shadow/text/effects.
+Attempt 1 selected. Background normalized to pure #FF00FF (near-magenta distance<70 snapped).

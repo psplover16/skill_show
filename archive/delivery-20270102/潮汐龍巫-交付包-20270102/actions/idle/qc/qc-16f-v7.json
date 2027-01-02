@@ -1,0 +1,724 @@
+{
+  "character": "潮汐龍巫",
+  "action": "idle",
+  "version": "A3 16f v7",
+  "method": "軟性key excess<=25不透明/>=90透明, 暗色保護min(R,B)<90 alpha>=200, despill g+excess*(0.25+0.75*alpha/255), 連通域<40px清雜點, 720原尺寸去背後LANCZOS縮放, 銳化只套RGB r2/p150/t1, 透明區RGB歸零, x bbox中心65%補償, y平滑偏移",
+  "source_frames": 96,
+  "source_size": [
+    720,
+    720
+  ],
+  "source_fps": 24,
+  "all_source_min_margins_LTRB": [
+    42,
+    46,
+    147,
+    40
+  ],
+  "touch_frames": [],
+  "selected_source_frames": [
+    0,
+    9,
+    16,
+    21,
+    26,
+    31,
+    37,
+    44,
+    51,
+    58,
+    63,
+    67,
+    72,
+    77,
+    82,
+    88
+  ],
+  "scale": 0.538,
+  "baseline_y": 374,
+  "atlas_size": [
+    6144,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": 16,
+  "ms_per_frame": 88,
+  "loop": true,
+  "atlas_min_margins_LTRB": [
+    45,
+    36,
+    56,
+    6
+  ],
+  "content_height_px": {
+    "min": 337,
+    "max": 341
+  },
+  "content_width_px": {
+    "min": 254,
+    "max": 281
+  },
+  "centroid_steps_px": [
+    0.72,
+    1.01,
+    0.84,
+    0.87,
+    0.78,
+    0.7,
+    0.83,
+    0.84,
+    1.17,
+    1.01,
+    0.84,
+    0.97,
+    0.94,
+    0.49,
+    0.26,
+    0.6
+  ],
+  "rows": [
+    {
+      "atlas_frame": 1,
+      "source_frame": 0,
+      "source_bbox": [
+        92,
+        50,
+        563,
+        673
+      ],
+      "source_margins_LTRB": [
+        92,
+        50,
+        156,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        69,
+        38,
+        323,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        69,
+        38,
+        60,
+        9
+      ],
+      "content_width_px": 255,
+      "content_height_px": 337,
+      "content_centroid": [
+        204.71,
+        223.78
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.72
+    },
+    {
+      "atlas_frame": 2,
+      "source_frame": 9,
+      "source_bbox": [
+        96,
+        47,
+        565,
+        673
+      ],
+      "source_margins_LTRB": [
+        96,
+        47,
+        154,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        71,
+        37,
+        324,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        71,
+        37,
+        59,
+        9
+      ],
+      "content_width_px": 254,
+      "content_height_px": 338,
+      "content_centroid": [
+        205.17,
+        224.33
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 1.01
+    },
+    {
+      "atlas_frame": 3,
+      "source_frame": 16,
+      "source_bbox": [
+        96,
+        47,
+        566,
+        673
+      ],
+      "source_margins_LTRB": [
+        96,
+        47,
+        153,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        71,
+        37,
+        324,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        71,
+        37,
+        59,
+        9
+      ],
+      "content_width_px": 254,
+      "content_height_px": 338,
+      "content_centroid": [
+        205.87,
+        225.06
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.84
+    },
+    {
+      "atlas_frame": 4,
+      "source_frame": 21,
+      "source_bbox": [
+        94,
+        48,
+        567,
+        673
+      ],
+      "source_margins_LTRB": [
+        94,
+        48,
+        152,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        70,
+        38,
+        325,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        70,
+        38,
+        58,
+        9
+      ],
+      "content_width_px": 256,
+      "content_height_px": 337,
+      "content_centroid": [
+        206.4,
+        225.71
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.87
+    },
+    {
+      "atlas_frame": 5,
+      "source_frame": 26,
+      "source_bbox": [
+        92,
+        50,
+        569,
+        673
+      ],
+      "source_margins_LTRB": [
+        92,
+        50,
+        150,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        69,
+        38,
+        326,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        69,
+        38,
+        57,
+        9
+      ],
+      "content_width_px": 258,
+      "content_height_px": 337,
+      "content_centroid": [
+        207.05,
+        226.29
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.78
+    },
+    {
+      "atlas_frame": 6,
+      "source_frame": 31,
+      "source_bbox": [
+        88,
+        48,
+        571,
+        673
+      ],
+      "source_margins_LTRB": [
+        88,
+        48,
+        148,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        67,
+        38,
+        327,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        67,
+        38,
+        56,
+        9
+      ],
+      "content_width_px": 261,
+      "content_height_px": 337,
+      "content_centroid": [
+        207.69,
+        226.74
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.7
+    },
+    {
+      "atlas_frame": 7,
+      "source_frame": 37,
+      "source_bbox": [
+        80,
+        48,
+        572,
+        673
+      ],
+      "source_margins_LTRB": [
+        80,
+        48,
+        147,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        62,
+        37,
+        327,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        62,
+        37,
+        56,
+        9
+      ],
+      "content_width_px": 266,
+      "content_height_px": 338,
+      "content_centroid": [
+        208.29,
+        227.11
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.83
+    },
+    {
+      "atlas_frame": 8,
+      "source_frame": 44,
+      "source_bbox": [
+        72,
+        48,
+        572,
+        675
+      ],
+      "source_margins_LTRB": [
+        72,
+        48,
+        147,
+        44
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        58,
+        38,
+        327,
+        375
+      ],
+      "atlas_margins_LTRB": [
+        58,
+        38,
+        56,
+        8
+      ],
+      "content_width_px": 270,
+      "content_height_px": 338,
+      "content_centroid": [
+        208.9,
+        226.55
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 375,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.84
+    },
+    {
+      "atlas_frame": 9,
+      "source_frame": 51,
+      "source_bbox": [
+        64,
+        48,
+        570,
+        677
+      ],
+      "source_margins_LTRB": [
+        64,
+        48,
+        149,
+        42
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        54,
+        37,
+        326,
+        376
+      ],
+      "atlas_margins_LTRB": [
+        54,
+        37,
+        57,
+        7
+      ],
+      "content_width_px": 273,
+      "content_height_px": 340,
+      "content_centroid": [
+        208.93,
+        225.71
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 376,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 1.17
+    },
+    {
+      "atlas_frame": 10,
+      "source_frame": 58,
+      "source_bbox": [
+        50,
+        48,
+        566,
+        679
+      ],
+      "source_margins_LTRB": [
+        50,
+        48,
+        153,
+        40
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        47,
+        37,
+        324,
+        377
+      ],
+      "atlas_margins_LTRB": [
+        47,
+        37,
+        59,
+        6
+      ],
+      "content_width_px": 278,
+      "content_height_px": 341,
+      "content_centroid": [
+        208.2,
+        224.79
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 377,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 1.01
+    },
+    {
+      "atlas_frame": 11,
+      "source_frame": 63,
+      "source_bbox": [
+        48,
+        50,
+        567,
+        679
+      ],
+      "source_margins_LTRB": [
+        48,
+        50,
+        152,
+        40
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        45,
+        38,
+        325,
+        377
+      ],
+      "atlas_margins_LTRB": [
+        45,
+        38,
+        58,
+        6
+      ],
+      "content_width_px": 281,
+      "content_height_px": 340,
+      "content_centroid": [
+        207.27,
+        224.4
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 377,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.84
+    },
+    {
+      "atlas_frame": 12,
+      "source_frame": 67,
+      "source_bbox": [
+        48,
+        48,
+        567,
+        677
+      ],
+      "source_margins_LTRB": [
+        48,
+        48,
+        152,
+        42
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        45,
+        37,
+        325,
+        376
+      ],
+      "atlas_margins_LTRB": [
+        45,
+        37,
+        58,
+        7
+      ],
+      "content_width_px": 281,
+      "content_height_px": 340,
+      "content_centroid": [
+        206.43,
+        224.31
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 376,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.97
+    },
+    {
+      "atlas_frame": 13,
+      "source_frame": 72,
+      "source_bbox": [
+        54,
+        48,
+        565,
+        675
+      ],
+      "source_margins_LTRB": [
+        54,
+        48,
+        154,
+        44
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        49,
+        37,
+        324,
+        375
+      ],
+      "atlas_margins_LTRB": [
+        49,
+        37,
+        59,
+        8
+      ],
+      "content_width_px": 276,
+      "content_height_px": 339,
+      "content_centroid": [
+        205.48,
+        224.14
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 375,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.94
+    },
+    {
+      "atlas_frame": 14,
+      "source_frame": 77,
+      "source_bbox": [
+        58,
+        50,
+        564,
+        673
+      ],
+      "source_margins_LTRB": [
+        58,
+        50,
+        155,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        51,
+        38,
+        323,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        51,
+        38,
+        60,
+        9
+      ],
+      "content_width_px": 273,
+      "content_height_px": 337,
+      "content_centroid": [
+        204.55,
+        224.04
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.49
+    },
+    {
+      "atlas_frame": 15,
+      "source_frame": 82,
+      "source_bbox": [
+        66,
+        46,
+        563,
+        673
+      ],
+      "source_margins_LTRB": [
+        66,
+        46,
+        156,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        55,
+        36,
+        323,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        55,
+        36,
+        60,
+        9
+      ],
+      "content_width_px": 269,
+      "content_height_px": 339,
+      "content_centroid": [
+        204.13,
+        223.79
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.26
+    },
+    {
+      "atlas_frame": 16,
+      "source_frame": 88,
+      "source_bbox": [
+        80,
+        46,
+        563,
+        673
+      ],
+      "source_margins_LTRB": [
+        80,
+        46,
+        156,
+        46
+      ],
+      "source_touch_edge": false,
+      "atlas_bbox": [
+        63,
+        37,
+        323,
+        374
+      ],
+      "atlas_margins_LTRB": [
+        63,
+        37,
+        60,
+        9
+      ],
+      "content_width_px": 261,
+      "content_height_px": 338,
+      "content_centroid": [
+        204.17,
+        223.53
+      ],
+      "x_offset": 20,
+      "y_offset": 12,
+      "bottom_y": 374,
+      "known_defects": "待使用者驗收",
+      "centroid_step_to_next_px": 0.6
+    }
+  ]
+}

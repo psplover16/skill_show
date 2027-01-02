@@ -1,0 +1,360 @@
+{
+ "action": "idle",
+ "msPerFrame": 88,
+ "selected": [
+  0,
+  6,
+  12,
+  18,
+  24,
+  30,
+  36,
+  42,
+  48,
+  54,
+  60,
+  66,
+  72,
+  78,
+  84,
+  90
+ ],
+ "scale": 0.5945,
+ "offset": [
+  -6.0,
+  -13.1
+ ],
+ "feetBaselineY": 374,
+ "sourceFeetY": 651,
+ "atlasMinMargins": [
+  50,
+  28,
+  50,
+  9
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "src": 0,
+   "srcMargins": [
+    122,
+    64,
+    158,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    69,
+    28,
+    56,
+    10
+   ],
+   "contentW": 259,
+   "contentH": 346,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 2,
+   "src": 6,
+   "srcMargins": [
+    122,
+    64,
+    158,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    69,
+    28,
+    56,
+    10
+   ],
+   "contentW": 259,
+   "contentH": 346,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 3,
+   "src": 12,
+   "srcMargins": [
+    121,
+    66,
+    158,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    69,
+    30,
+    56,
+    10
+   ],
+   "contentW": 259,
+   "contentH": 344,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 4,
+   "src": 18,
+   "srcMargins": [
+    122,
+    70,
+    156,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    69,
+    31,
+    55,
+    10
+   ],
+   "contentW": 260,
+   "contentH": 343,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 5,
+   "src": 24,
+   "srcMargins": [
+    122,
+    72,
+    154,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    69,
+    31,
+    53,
+    10
+   ],
+   "contentW": 262,
+   "contentH": 343,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 6,
+   "src": 30,
+   "srcMargins": [
+    122,
+    74,
+    152,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    68,
+    32,
+    52,
+    10
+   ],
+   "contentW": 264,
+   "contentH": 342,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 7,
+   "src": 36,
+   "srcMargins": [
+    116,
+    74,
+    150,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    64,
+    31,
+    51,
+    10
+   ],
+   "contentW": 269,
+   "contentH": 343,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 8,
+   "src": 42,
+   "srcMargins": [
+    106,
+    74,
+    148,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    58,
+    32,
+    50,
+    10
+   ],
+   "contentW": 276,
+   "contentH": 342,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 9,
+   "src": 48,
+   "srcMargins": [
+    96,
+    74,
+    148,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    55,
+    32,
+    50,
+    10
+   ],
+   "contentW": 279,
+   "contentH": 342,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 10,
+   "src": 54,
+   "srcMargins": [
+    96,
+    74,
+    148,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    52,
+    32,
+    51,
+    10
+   ],
+   "contentW": 281,
+   "contentH": 342,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 11,
+   "src": 60,
+   "srcMargins": [
+    98,
+    74,
+    150,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    53,
+    33,
+    51,
+    9
+   ],
+   "contentW": 280,
+   "contentH": 342,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 12,
+   "src": 66,
+   "srcMargins": [
+    96,
+    74,
+    152,
+    66
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    54,
+    31,
+    52,
+    10
+   ],
+   "contentW": 278,
+   "contentH": 343,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 13,
+   "src": 72,
+   "srcMargins": [
+    96,
+    72,
+    154,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    52,
+    31,
+    53,
+    10
+   ],
+   "contentW": 279,
+   "contentH": 343,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 14,
+   "src": 78,
+   "srcMargins": [
+    94,
+    68,
+    156,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    50,
+    30,
+    55,
+    10
+   ],
+   "contentW": 279,
+   "contentH": 344,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 15,
+   "src": 84,
+   "srcMargins": [
+    96,
+    66,
+    158,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    52,
+    30,
+    59,
+    10
+   ],
+   "contentW": 273,
+   "contentH": 344,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 16,
+   "src": 90,
+   "srcMargins": [
+    108,
+    64,
+    158,
+    68
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    59,
+    30,
+    56,
+    10
+   ],
+   "contentW": 269,
+   "contentH": 344,
+   "bboxBottom": 373
+  }
+ ],
+ "knownDefects": [
+  "重生版idle：雙腳不踏步，腳底來源y651全程固定"
+ ]
+}

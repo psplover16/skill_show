@@ -1,0 +1,36 @@
+{
+  "A": {
+    "scale_applied": 0.931,
+    "bbox": [
+      220,
+      60,
+      804,
+      964
+    ],
+    "margins": {
+      "left": 220,
+      "top": 60,
+      "right": 220,
+      "bottom": 60
+    },
+    "png": "/home/hatch/workspace/skill-show-20270102/task4-dragon-tide-witch/concept/tide-witch-concept-A-1024.png",
+    "your_files": "/home/hatch/workspace/your_files/潮汐龍巫-定妝圖-A.png"
+  },
+  "B": {
+    "scale_applied": 0.883,
+    "bbox": [
+      60,
+      60,
+      964,
+      963
+    ],
+    "margins": {
+      "left": 60,
+      "top": 60,
+      "right": 60,
+      "bottom": 61
+    },
+    "png": "/home/hatch/workspace/skill-show-20270102/task4-dragon-tide-witch/concept/tide-witch-concept-B-1024.png",
+    "your_files": "/home/hatch/workspace/your_files/潮汐龍巫-定妝圖-B.png"
+  }
+}

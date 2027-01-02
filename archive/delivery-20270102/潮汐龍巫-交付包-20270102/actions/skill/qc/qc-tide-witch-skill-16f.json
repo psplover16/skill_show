@@ -1,0 +1,360 @@
+{
+ "action": "tide-witch-skill",
+ "msPerFrame": 105,
+ "selected": [
+  0,
+  8,
+  16,
+  24,
+  32,
+  40,
+  46,
+  52,
+  58,
+  64,
+  70,
+  76,
+  82,
+  88,
+  92,
+  95
+ ],
+ "scale": 0.57,
+ "offset": [
+  -13.8,
+  22.2
+ ],
+ "feetBaselineY": 374,
+ "sourceFeetY": 619.0,
+ "atlasMinMargins": [
+  25,
+  66,
+  26,
+  9
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "src": 0,
+   "srcMargins": [
+    100,
+    105,
+    232,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    43,
+    82,
+    123,
+    9
+   ],
+   "contentW": 218,
+   "contentH": 293,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 2,
+   "src": 8,
+   "srcMargins": [
+    98,
+    105,
+    232,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    43,
+    82,
+    123,
+    9
+   ],
+   "contentW": 218,
+   "contentH": 293,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 3,
+   "src": 16,
+   "srcMargins": [
+    98,
+    84,
+    194,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    42,
+    70,
+    98,
+    9
+   ],
+   "contentW": 244,
+   "contentH": 305,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 4,
+   "src": 24,
+   "srcMargins": [
+    84,
+    76,
+    112,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    34,
+    66,
+    52,
+    9
+   ],
+   "contentW": 298,
+   "contentH": 309,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 5,
+   "src": 32,
+   "srcMargins": [
+    68,
+    106,
+    68,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    25,
+    85,
+    28,
+    9
+   ],
+   "contentW": 331,
+   "contentH": 290,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 6,
+   "src": 40,
+   "srcMargins": [
+    74,
+    106,
+    66,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    28,
+    84,
+    26,
+    9
+   ],
+   "contentW": 330,
+   "contentH": 291,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 7,
+   "src": 46,
+   "srcMargins": [
+    88,
+    110,
+    66,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    36,
+    87,
+    26,
+    9
+   ],
+   "contentW": 322,
+   "contentH": 288,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 8,
+   "src": 52,
+   "srcMargins": [
+    104,
+    111,
+    66,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    45,
+    88,
+    26,
+    9
+   ],
+   "contentW": 313,
+   "contentH": 287,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 9,
+   "src": 58,
+   "srcMargins": [
+    108,
+    111,
+    66,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    47,
+    87,
+    26,
+    9
+   ],
+   "contentW": 311,
+   "contentH": 288,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 10,
+   "src": 64,
+   "srcMargins": [
+    102,
+    107,
+    68,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    45,
+    84,
+    33,
+    9
+   ],
+   "contentW": 306,
+   "contentH": 291,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 11,
+   "src": 70,
+   "srcMargins": [
+    88,
+    90,
+    102,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    36,
+    73,
+    49,
+    9
+   ],
+   "contentW": 299,
+   "contentH": 302,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 12,
+   "src": 76,
+   "srcMargins": [
+    76,
+    80,
+    150,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    29,
+    68,
+    74,
+    9
+   ],
+   "contentW": 281,
+   "contentH": 307,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 13,
+   "src": 82,
+   "srcMargins": [
+    74,
+    92,
+    190,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    29,
+    74,
+    96,
+    9
+   ],
+   "contentW": 259,
+   "contentH": 301,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 14,
+   "src": 88,
+   "srcMargins": [
+    86,
+    106,
+    218,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    35,
+    83,
+    112,
+    9
+   ],
+   "contentW": 237,
+   "contentH": 292,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 15,
+   "src": 92,
+   "srcMargins": [
+    94,
+    105,
+    230,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    40,
+    83,
+    120,
+    9
+   ],
+   "contentW": 224,
+   "contentH": 292,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 16,
+   "src": 95,
+   "srcMargins": [
+    100,
+    105,
+    234,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    43,
+    82,
+    121,
+    9
+   ],
+   "contentW": 220,
+   "contentH": 293,
+   "bboxBottom": 374
+  }
+ ],
+ "knownDefects": [
+  "本體版：水柱/投射物後製未加。"
+ ]
+}

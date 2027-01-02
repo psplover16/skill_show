@@ -1,0 +1,266 @@
+{
+ "action": "forest-priestess-move-a",
+ "version": "v2 程式修正版（未重生影片）",
+ "msPerFrame": 55,
+ "selected": [
+  8,
+  13,
+  17,
+  22,
+  26,
+  31,
+  35,
+  40,
+  44,
+  49,
+  53,
+  58,
+  62,
+  67,
+  71,
+  76
+ ],
+ "scale": 0.5772,
+ "offset": [
+  -6.0,
+  -1.8
+ ],
+ "feetBaselineY": 374,
+ "atlasMinMargins": [
+  49,
+  32,
+  51,
+  9
+ ],
+ "method": "去停頓+加速：96格步態分析停頓在頭段(0-7)與尾段(77-95)；選格只取8-76連續移動相位不等距取16格，播放70ms改55ms/格",
+ "frames": [
+  {
+   "frame": 1,
+   "src": 8,
+   "atlasMargins": [
+    60,
+    39,
+    65,
+    10
+   ],
+   "contentW": 259,
+   "contentH": 335,
+   "bboxBottom": 373,
+   "feetBottom": 372
+  },
+  {
+   "frame": 2,
+   "src": 13,
+   "atlasMargins": [
+    58,
+    41,
+    65,
+    11
+   ],
+   "contentW": 261,
+   "contentH": 332,
+   "bboxBottom": 372,
+   "feetBottom": 371
+  },
+  {
+   "frame": 3,
+   "src": 17,
+   "atlasMargins": [
+    53,
+    44,
+    63,
+    11
+   ],
+   "contentW": 268,
+   "contentH": 329,
+   "bboxBottom": 372,
+   "feetBottom": 371
+  },
+  {
+   "frame": 4,
+   "src": 22,
+   "atlasMargins": [
+    49,
+    48,
+    54,
+    12
+   ],
+   "contentW": 281,
+   "contentH": 324,
+   "bboxBottom": 371,
+   "feetBottom": 370
+  },
+  {
+   "frame": 5,
+   "src": 26,
+   "atlasMargins": [
+    55,
+    44,
+    51,
+    13
+   ],
+   "contentW": 278,
+   "contentH": 327,
+   "bboxBottom": 370,
+   "feetBottom": 370
+  },
+  {
+   "frame": 6,
+   "src": 31,
+   "atlasMargins": [
+    58,
+    35,
+    61,
+    13
+   ],
+   "contentW": 265,
+   "contentH": 336,
+   "bboxBottom": 370,
+   "feetBottom": 370
+  },
+  {
+   "frame": 7,
+   "src": 35,
+   "atlasMargins": [
+    60,
+    32,
+    69,
+    13
+   ],
+   "contentW": 255,
+   "contentH": 339,
+   "bboxBottom": 370,
+   "feetBottom": 369
+  },
+  {
+   "frame": 8,
+   "src": 40,
+   "atlasMargins": [
+    60,
+    40,
+    73,
+    11
+   ],
+   "contentW": 251,
+   "contentH": 333,
+   "bboxBottom": 372,
+   "feetBottom": 369
+  },
+  {
+   "frame": 9,
+   "src": 44,
+   "atlasMargins": [
+    55,
+    45,
+    70,
+    9
+   ],
+   "contentW": 259,
+   "contentH": 330,
+   "bboxBottom": 374,
+   "feetBottom": 373
+  },
+  {
+   "frame": 10,
+   "src": 49,
+   "atlasMargins": [
+    55,
+    44,
+    64,
+    10
+   ],
+   "contentW": 265,
+   "contentH": 330,
+   "bboxBottom": 373,
+   "feetBottom": 372
+  },
+  {
+   "frame": 11,
+   "src": 53,
+   "atlasMargins": [
+    57,
+    44,
+    64,
+    11
+   ],
+   "contentW": 263,
+   "contentH": 329,
+   "bboxBottom": 372,
+   "feetBottom": 372
+  },
+  {
+   "frame": 12,
+   "src": 58,
+   "atlasMargins": [
+    59,
+    39,
+    64,
+    10
+   ],
+   "contentW": 261,
+   "contentH": 335,
+   "bboxBottom": 373,
+   "feetBottom": 372
+  },
+  {
+   "frame": 13,
+   "src": 62,
+   "atlasMargins": [
+    57,
+    45,
+    63,
+    11
+   ],
+   "contentW": 264,
+   "contentH": 328,
+   "bboxBottom": 372,
+   "feetBottom": 371
+  },
+  {
+   "frame": 14,
+   "src": 67,
+   "atlasMargins": [
+    52,
+    48,
+    54,
+    13
+   ],
+   "contentW": 278,
+   "contentH": 323,
+   "bboxBottom": 370,
+   "feetBottom": 370
+  },
+  {
+   "frame": 15,
+   "src": 71,
+   "atlasMargins": [
+    54,
+    45,
+    54,
+    13
+   ],
+   "contentW": 276,
+   "contentH": 326,
+   "bboxBottom": 370,
+   "feetBottom": 370
+  },
+  {
+   "frame": 16,
+   "src": 76,
+   "atlasMargins": [
+    59,
+    36,
+    62,
+    13
+   ],
+   "contentW": 263,
+   "contentH": 335,
+   "bboxBottom": 370,
+   "feetBottom": 370
+  }
+ ],
+ "knownDefects": [
+  "來源是走路步態，程式只能去停頓+加速，無法變成真正跑步騰空步態；要真跑需重生MP4",
+  "循環接點src76->src8相位接近但非完全一致"
+ ]
+}

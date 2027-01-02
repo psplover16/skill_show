@@ -1,0 +1,119 @@
+{
+ "action": "skill",
+ "ms_per_frame": 105,
+ "atlases": {
+  "body": "atlas-tide-witch-skill-body-6144x384-16f.png",
+  "effect": "atlas-tide-witch-skill-effect-6144x384-16f.png",
+  "composite": "atlas-tide-witch-skill-composite-6144x384-16f.png"
+ },
+ "launch_frame": 9,
+ "frames": {
+  "1": null,
+  "2": null,
+  "3": {
+   "kind": "orb",
+   "center": [
+    266,
+    94
+   ],
+   "radius_or_halfheight": 9,
+   "strength": 0.45,
+   "trail": 0
+  },
+  "4": {
+   "kind": "orb",
+   "center": [
+    318,
+    88
+   ],
+   "radius_or_halfheight": 12,
+   "strength": 0.6,
+   "trail": 0
+  },
+  "5": {
+   "kind": "orb",
+   "center": [
+    338,
+    104
+   ],
+   "radius_or_halfheight": 14,
+   "strength": 0.7,
+   "trail": 0
+  },
+  "6": {
+   "kind": "orb",
+   "center": [
+    338,
+    104
+   ],
+   "radius_or_halfheight": 15,
+   "strength": 0.8,
+   "trail": 0
+  },
+  "7": {
+   "kind": "orb",
+   "center": [
+    338,
+    104
+   ],
+   "radius_or_halfheight": 16,
+   "strength": 0.9,
+   "trail": 0
+  },
+  "8": {
+   "kind": "orb",
+   "center": [
+    338,
+    104
+   ],
+   "radius_or_halfheight": 18,
+   "strength": 1.0,
+   "trail": 0
+  },
+  "9": {
+   "kind": "col",
+   "center": [
+    336,
+    104
+   ],
+   "radius_or_halfheight": 13,
+   "strength": 0.95,
+   "trail": 0
+  },
+  "10": {
+   "kind": "col",
+   "center": [
+    332,
+    103
+   ],
+   "radius_or_halfheight": 18,
+   "strength": 1.0,
+   "trail": 0
+  },
+  "11": {
+   "kind": "col",
+   "center": [
+    324,
+    92
+   ],
+   "radius_or_halfheight": 11,
+   "strength": 0.75,
+   "trail": 0
+  },
+  "12": {
+   "kind": "drop",
+   "center": [
+    340,
+    100
+   ],
+   "radius_or_halfheight": 0,
+   "strength": 0.6,
+   "trail": 0
+  },
+  "13": null,
+  "14": null,
+  "15": null,
+  "16": null
+ },
+ "notes": "procedural PIL/numpy, supersample2x, soft edge, composite unquantized preferred (quantized alpha banding)"
+}

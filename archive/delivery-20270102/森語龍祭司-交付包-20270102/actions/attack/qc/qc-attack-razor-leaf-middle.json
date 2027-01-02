@@ -1,0 +1,77 @@
+{
+  "label": "attack 飛葉快刀特效單獨版(中) 第10-16格",
+  "source": "atlas-forest-priestess-attack-razor-leaf-appear-ready-6144x384-16f.png",
+  "source_frames_1based": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "frames": 7,
+  "cell": 384,
+  "ms_per_frame": 70,
+  "atlas": "atlas-forest-priestess-attack-razor-leaf-middle-2688x384-7f.png",
+  "atlas_size": [
+    2688,
+    384
+  ],
+  "quantized": "atlas-forest-priestess-attack-razor-leaf-middle-2688x384-7f-quantized.png",
+  "gif": "preview-forest-priestess-attack-razor-leaf-middle-7f-70ms.gif",
+  "cells_pixel_identical_to_source": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "sha256": "8c420cc680fd2a2078f40c2f2a9e46724abb9cbd0b66a87ed3488c640741edd3",
+  "alpha_bbox_per_frame": [
+    [
+      38,
+      56,
+      329,
+      329
+    ],
+    [
+      35,
+      56,
+      329,
+      329
+    ],
+    [
+      33,
+      56,
+      329,
+      329
+    ],
+    [
+      43,
+      53,
+      331,
+      331
+    ],
+    [
+      35,
+      47,
+      329,
+      329
+    ],
+    [
+      35,
+      52,
+      333,
+      333
+    ],
+    [
+      31,
+      56,
+      329,
+      329
+    ]
+  ]
+}

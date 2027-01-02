@@ -1,0 +1,124 @@
+{
+ "action": "attack",
+ "variant": "centered standalone game effect",
+ "ms_per_frame": 70,
+ "atlas": "atlas-tide-witch-attack-projectile-centered-6144x384-16f.png",
+ "cell": [
+  384,
+  384
+ ],
+ "frames": {
+  "1": null,
+  "2": null,
+  "3": null,
+  "4": null,
+  "5": {
+   "kind": "orb",
+   "center": [
+    60,
+    192
+   ],
+   "radius": 10,
+   "strength": 0.55,
+   "trail": 0
+  },
+  "6": {
+   "kind": "orb",
+   "center": [
+    60,
+    192
+   ],
+   "radius": 14,
+   "strength": 0.75,
+   "trail": 0
+  },
+  "7": {
+   "kind": "orb",
+   "center": [
+    60,
+    192
+   ],
+   "radius": 17,
+   "strength": 0.95,
+   "trail": 0
+  },
+  "8": {
+   "kind": "orb",
+   "center": [
+    92,
+    192
+   ],
+   "radius": 20,
+   "strength": 1.0,
+   "trail": 42
+  },
+  "9": {
+   "kind": "orb",
+   "center": [
+    140,
+    192
+   ],
+   "radius": 19,
+   "strength": 1.0,
+   "trail": 64
+  },
+  "10": {
+   "kind": "orb",
+   "center": [
+    190,
+    192
+   ],
+   "radius": 18,
+   "strength": 0.97,
+   "trail": 72
+  },
+  "11": {
+   "kind": "orb",
+   "center": [
+    240,
+    192
+   ],
+   "radius": 17,
+   "strength": 0.92,
+   "trail": 72
+  },
+  "12": {
+   "kind": "orb",
+   "center": [
+    286,
+    192
+   ],
+   "radius": 15,
+   "strength": 0.82,
+   "trail": 64
+  },
+  "13": {
+   "kind": "orb",
+   "center": [
+    330,
+    192
+   ],
+   "radius": 12,
+   "strength": 0.62,
+   "trail": 52
+  },
+  "14": {
+   "kind": "droplets",
+   "center": [
+    318,
+    194
+   ],
+   "strength": 0.5
+  },
+  "15": {
+   "kind": "droplets",
+   "center": [
+    312,
+    198
+   ],
+   "strength": 0.28
+  },
+  "16": null
+ },
+ "notes": "centered y=192, full flight/column length, soft edges both ends, unquantized preferred"
+}

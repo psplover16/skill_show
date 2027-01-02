@@ -1,0 +1,110 @@
+{
+ "action": "attack",
+ "ms_per_frame": 70,
+ "atlases": {
+  "body": "atlas-tide-witch-attack-body-6144x384-16f.png",
+  "projectile": "atlas-tide-witch-attack-projectile-6144x384-16f.png",
+  "composite": "atlas-tide-witch-attack-composite-6144x384-16f.png"
+ },
+ "launch_frame": 8,
+ "frames": {
+  "1": null,
+  "2": null,
+  "3": null,
+  "4": null,
+  "5": {
+   "kind": "orb",
+   "center": [
+    92,
+    120
+   ],
+   "radius_or_halfheight": 10,
+   "strength": 0.55,
+   "trail": 0
+  },
+  "6": {
+   "kind": "orb",
+   "center": [
+    160,
+    86
+   ],
+   "radius_or_halfheight": 14,
+   "strength": 0.75,
+   "trail": 0
+  },
+  "7": {
+   "kind": "orb",
+   "center": [
+    330,
+    80
+   ],
+   "radius_or_halfheight": 17,
+   "strength": 0.95,
+   "trail": 0
+  },
+  "8": {
+   "kind": "orb",
+   "center": [
+    346,
+    80
+   ],
+   "radius_or_halfheight": 20,
+   "strength": 1.0,
+   "trail": 34
+  },
+  "9": {
+   "kind": "orb",
+   "center": [
+    362,
+    74
+   ],
+   "radius_or_halfheight": 18,
+   "strength": 0.95,
+   "trail": 56
+  },
+  "10": {
+   "kind": "orb",
+   "center": [
+    374,
+    68
+   ],
+   "radius_or_halfheight": 15,
+   "strength": 0.85,
+   "trail": 60
+  },
+  "11": {
+   "kind": "orb",
+   "center": [
+    382,
+    64
+   ],
+   "radius_or_halfheight": 11,
+   "strength": 0.6,
+   "trail": 52
+  },
+  "12": {
+   "kind": "drop",
+   "center": [
+    366,
+    72
+   ],
+   "radius_or_halfheight": 0,
+   "strength": 0.55,
+   "trail": 0
+  },
+  "13": {
+   "kind": "drop",
+   "center": [
+    350,
+    78
+   ],
+   "radius_or_halfheight": 0,
+   "strength": 0.3,
+   "trail": 0
+  },
+  "14": null,
+  "15": null,
+  "16": null
+ },
+ "notes": "procedural PIL/numpy, supersample2x, soft edge, composite unquantized preferred (quantized alpha banding)"
+}

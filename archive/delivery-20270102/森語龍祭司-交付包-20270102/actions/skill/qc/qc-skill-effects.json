@@ -1,0 +1,197 @@
+{
+ "action": "skill",
+ "ms_per_frame": 105,
+ "atlases": {
+  "body": "atlas-forest-priestess-skill-body-6144x384-16f.png",
+  "effect": "atlas-forest-priestess-skill-effect-6144x384-16f.png",
+  "composite": "atlas-forest-priestess-skill-composite-6144x384-16f.png",
+  "effect-centered": "atlas-forest-priestess-skill-effect-centered-6144x384-16f.png"
+ },
+ "frames": {
+  "1": null,
+  "2": null,
+  "3": null,
+  "4": null,
+  "5": [
+   "glowp",
+   290,
+   100,
+   38.6,
+   0.35
+  ],
+  "6": [
+   "glowp",
+   300,
+   100,
+   44.0,
+   0.5
+  ],
+  "7": [
+   "glowp",
+   318,
+   98,
+   49.400000000000006,
+   0.65
+  ],
+  "8": [
+   "glowp",
+   332,
+   92,
+   54.8,
+   0.8
+  ],
+  "9": [
+   "glowp",
+   338,
+   85,
+   62.0,
+   1.0
+  ],
+  "10": [
+   "glowp",
+   338,
+   82,
+   62.0,
+   1.0
+  ],
+  "11": [
+   "glowp",
+   333,
+   88,
+   56.599999999999994,
+   0.85
+  ],
+  "12": [
+   "glowp",
+   322,
+   95,
+   45.8,
+   0.55
+  ],
+  "13": [
+   "glowp",
+   305,
+   102,
+   36.8,
+   0.3
+  ],
+  "14": null,
+  "15": null,
+  "16": null
+ },
+ "notes": "procedural PIL/numpy supersample2x, warm gold-green glow, soft edge; composite unquantized preferred (quantized alpha banding)",
+ "glow_centers": {
+  "5": [
+   290,
+   100
+  ],
+  "6": [
+   300,
+   100
+  ],
+  "7": [
+   318,
+   98
+  ],
+  "8": [
+   332,
+   92
+  ],
+  "9": [
+   338,
+   85
+  ],
+  "10": [
+   338,
+   82
+  ],
+  "11": [
+   333,
+   88
+  ],
+  "12": [
+   322,
+   95
+  ],
+  "13": [
+   305,
+   102
+  ]
+ },
+ "peak_frames": [
+  9,
+  10
+ ],
+ "centered_frames": {
+  "1": null,
+  "2": null,
+  "3": null,
+  "4": null,
+  "5": [
+   "glowp",
+   192,
+   192,
+   38.6,
+   0.35
+  ],
+  "6": [
+   "glowp",
+   192,
+   192,
+   44.0,
+   0.5
+  ],
+  "7": [
+   "glowp",
+   192,
+   192,
+   49.400000000000006,
+   0.65
+  ],
+  "8": [
+   "glowp",
+   192,
+   192,
+   54.8,
+   0.8
+  ],
+  "9": [
+   "glowp",
+   192,
+   192,
+   62.0,
+   1.0
+  ],
+  "10": [
+   "glowp",
+   192,
+   192,
+   62.0,
+   1.0
+  ],
+  "11": [
+   "glowp",
+   192,
+   192,
+   56.599999999999994,
+   0.85
+  ],
+  "12": [
+   "glowp",
+   192,
+   192,
+   45.8,
+   0.55
+  ],
+  "13": [
+   "glowp",
+   192,
+   192,
+   36.8,
+   0.3
+  ],
+  "14": null,
+  "15": null,
+  "16": null
+ }
+}

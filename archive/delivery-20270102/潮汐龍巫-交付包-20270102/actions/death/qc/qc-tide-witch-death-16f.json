@@ -1,0 +1,361 @@
+{
+ "action": "tide-witch-death",
+ "msPerFrame": 140,
+ "selected": [
+  0,
+  8,
+  16,
+  24,
+  32,
+  38,
+  44,
+  50,
+  56,
+  62,
+  68,
+  74,
+  79,
+  89,
+  93,
+  95
+ ],
+ "scale": 0.4678,
+ "offset": [
+  24.1,
+  68.4
+ ],
+ "feetBaselineY": 374,
+ "sourceFeetY": 617.0,
+ "atlasMinMargins": [
+  25,
+  120,
+  26,
+  9
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "src": 0,
+   "srcMargins": [
+    88,
+    104,
+    242,
+    102
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    66,
+    120,
+    137,
+    27
+   ],
+   "contentW": 181,
+   "contentH": 237,
+   "bboxBottom": 356
+  },
+  {
+   "frame": 2,
+   "src": 8,
+   "srcMargins": [
+    86,
+    108,
+    243,
+    102
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    64,
+    120,
+    139,
+    27
+   ],
+   "contentW": 181,
+   "contentH": 237,
+   "bboxBottom": 356
+  },
+  {
+   "frame": 3,
+   "src": 16,
+   "srcMargins": [
+    74,
+    114,
+    220,
+    102
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    59,
+    125,
+    129,
+    27
+   ],
+   "contentW": 196,
+   "contentH": 232,
+   "bboxBottom": 356
+  },
+  {
+   "frame": 4,
+   "src": 24,
+   "srcMargins": [
+    60,
+    116,
+    202,
+    102
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    52,
+    123,
+    120,
+    27
+   ],
+   "contentW": 212,
+   "contentH": 234,
+   "bboxBottom": 356
+  },
+  {
+   "frame": 5,
+   "src": 32,
+   "srcMargins": [
+    32,
+    122,
+    186,
+    102
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    40,
+    126,
+    114,
+    27
+   ],
+   "contentW": 230,
+   "contentH": 231,
+   "bboxBottom": 356
+  },
+  {
+   "frame": 6,
+   "src": 38,
+   "srcMargins": [
+    38,
+    136,
+    162,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    43,
+    133,
+    100,
+    26
+   ],
+   "contentW": 241,
+   "contentH": 225,
+   "bboxBottom": 357
+  },
+  {
+   "frame": 7,
+   "src": 44,
+   "srcMargins": [
+    38,
+    168,
+    120,
+    102
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    42,
+    148,
+    80,
+    27
+   ],
+   "contentW": 262,
+   "contentH": 209,
+   "bboxBottom": 356
+  },
+  {
+   "frame": 8,
+   "src": 50,
+   "srcMargins": [
+    24,
+    240,
+    42,
+    100
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    35,
+    185,
+    43,
+    26
+   ],
+   "contentW": 306,
+   "contentH": 173,
+   "bboxBottom": 357
+  },
+  {
+   "frame": 9,
+   "src": 56,
+   "srcMargins": [
+    28,
+    304,
+    4,
+    72
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    39,
+    212,
+    26,
+    15
+   ],
+   "contentW": 319,
+   "contentH": 157,
+   "bboxBottom": 368
+  },
+  {
+   "frame": 10,
+   "src": 62,
+   "srcMargins": [
+    58,
+    360,
+    10,
+    72
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    51,
+    237,
+    28,
+    13
+   ],
+   "contentW": 305,
+   "contentH": 134,
+   "bboxBottom": 370
+  },
+  {
+   "frame": 11,
+   "src": 68,
+   "srcMargins": [
+    38,
+    406,
+    26,
+    66
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    43,
+    258,
+    35,
+    10
+   ],
+   "contentW": 306,
+   "contentH": 116,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 12,
+   "src": 74,
+   "srcMargins": [
+    24,
+    430,
+    40,
+    64
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    36,
+    269,
+    42,
+    9
+   ],
+   "contentW": 306,
+   "contentH": 106,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 13,
+   "src": 79,
+   "srcMargins": [
+    6,
+    446,
+    46,
+    64
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    27,
+    277,
+    45,
+    9
+   ],
+   "contentW": 312,
+   "contentH": 98,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 14,
+   "src": 89,
+   "srcMargins": [
+    2,
+    456,
+    50,
+    66
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    25,
+    281,
+    47,
+    10
+   ],
+   "contentW": 312,
+   "contentH": 93,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 15,
+   "src": 93,
+   "srcMargins": [
+    6,
+    457,
+    50,
+    66
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    27,
+    282,
+    47,
+    10
+   ],
+   "contentW": 310,
+   "contentH": 92,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 16,
+   "src": 95,
+   "srcMargins": [
+    6,
+    458,
+    50,
+    66
+   ],
+   "srcTouch": false,
+   "atlasMargins": [
+    27,
+    282,
+    47,
+    10
+   ],
+   "contentW": 310,
+   "contentH": 92,
+   "bboxBottom": 373
+  }
+ ],
+ "knownDefects": [
+  "來源碰邊格(全96): [57, 82, 83, 84, 85, 86, 87]；選格中碰邊: []；躺下後內容寬接近/達格寬，左右邊距不足25，內容可能被來源裁切",
+  "來源左右碰邊，見QC。"
+ ]
+}

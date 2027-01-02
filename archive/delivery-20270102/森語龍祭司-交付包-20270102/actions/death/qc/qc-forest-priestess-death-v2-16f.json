@@ -1,0 +1,413 @@
+{
+ "action": "death",
+ "version": "v2",
+ "msPerFrame": 140,
+ "selected": [
+  0,
+  10,
+  20,
+  30,
+  38,
+  44,
+  48,
+  52,
+  56,
+  60,
+  64,
+  68,
+  71,
+  76,
+  84,
+  92
+ ],
+ "scale": 0.5056,
+ "offset": [
+  10.0,
+  13.5
+ ],
+ "feetBaselineY": 374,
+ "sourceFeetY": 713,
+ "atlasMinMargins": [
+  10,
+  35,
+  10,
+  9
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "src": 0,
+   "srcMargins": [
+    90,
+    32,
+    134,
+    36
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    58,
+    35,
+    78,
+    25
+   ],
+   "contentW": 248,
+   "contentH": 324,
+   "bboxBottom": 358
+  },
+  {
+   "frame": 2,
+   "src": 10,
+   "srcMargins": [
+    88,
+    42,
+    140,
+    36
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    58,
+    39,
+    81,
+    25
+   ],
+   "contentW": 245,
+   "contentH": 320,
+   "bboxBottom": 358
+  },
+  {
+   "frame": 3,
+   "src": 20,
+   "srcMargins": [
+    76,
+    42,
+    160,
+    36
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    51,
+    36,
+    91,
+    25
+   ],
+   "contentW": 242,
+   "contentH": 323,
+   "bboxBottom": 358
+  },
+  {
+   "frame": 4,
+   "src": 30,
+   "srcMargins": [
+    48,
+    34,
+    152,
+    36
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    34,
+    38,
+    87,
+    25
+   ],
+   "contentW": 263,
+   "contentH": 321,
+   "bboxBottom": 358
+  },
+  {
+   "frame": 5,
+   "src": 38,
+   "srcMargins": [
+    18,
+    44,
+    114,
+    38
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    20,
+    36,
+    72,
+    25
+   ],
+   "contentW": 292,
+   "contentH": 323,
+   "bboxBottom": 358
+  },
+  {
+   "frame": 6,
+   "src": 44,
+   "srcMargins": [
+    0,
+    60,
+    60,
+    29
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    11,
+    44,
+    41,
+    21
+   ],
+   "contentW": 332,
+   "contentH": 319,
+   "bboxBottom": 362
+  },
+  {
+   "frame": 7,
+   "src": 48,
+   "srcMargins": [
+    0,
+    82,
+    10,
+    18
+   ],
+   "srcEdgeColPx": [
+    6,
+    0
+   ],
+   "atlasMargins": [
+    10,
+    64,
+    15,
+    15
+   ],
+   "contentW": 359,
+   "contentH": 305,
+   "bboxBottom": 368
+  },
+  {
+   "frame": 8,
+   "src": 52,
+   "srcMargins": [
+    0,
+    112,
+    0,
+    16
+   ],
+   "srcEdgeColPx": [
+    10,
+    8
+   ],
+   "atlasMargins": [
+    10,
+    79,
+    10,
+    14
+   ],
+   "contentW": 364,
+   "contentH": 291,
+   "bboxBottom": 369
+  },
+  {
+   "frame": 9,
+   "src": 56,
+   "srcMargins": [
+    0,
+    158,
+    0,
+    30
+   ],
+   "srcEdgeColPx": [
+    20,
+    6
+   ],
+   "atlasMargins": [
+    10,
+    104,
+    10,
+    21
+   ],
+   "contentW": 364,
+   "contentH": 259,
+   "bboxBottom": 362
+  },
+  {
+   "frame": 10,
+   "src": 60,
+   "srcMargins": [
+    0,
+    228,
+    0,
+    9
+   ],
+   "srcEdgeColPx": [
+    22,
+    12
+   ],
+   "atlasMargins": [
+    10,
+    137,
+    10,
+    11
+   ],
+   "contentW": 364,
+   "contentH": 236,
+   "bboxBottom": 372
+  },
+  {
+   "frame": 11,
+   "src": 64,
+   "srcMargins": [
+    0,
+    298,
+    0,
+    14
+   ],
+   "srcEdgeColPx": [
+    14,
+    24
+   ],
+   "atlasMargins": [
+    10,
+    168,
+    10,
+    13
+   ],
+   "contentW": 364,
+   "contentH": 203,
+   "bboxBottom": 370
+  },
+  {
+   "frame": 12,
+   "src": 68,
+   "srcMargins": [
+    0,
+    344,
+    0,
+    8
+   ],
+   "srcEdgeColPx": [
+    6,
+    4
+   ],
+   "atlasMargins": [
+    10,
+    188,
+    10,
+    10
+   ],
+   "contentW": 364,
+   "contentH": 186,
+   "bboxBottom": 373
+  },
+  {
+   "frame": 13,
+   "src": 71,
+   "srcMargins": [
+    0,
+    390,
+    4,
+    6
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    13,
+    225,
+    12,
+    9
+   ],
+   "contentW": 359,
+   "contentH": 150,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 14,
+   "src": 76,
+   "srcMargins": [
+    2,
+    394,
+    10,
+    7
+   ],
+   "srcEdgeColPx": [
+    0,
+    0
+   ],
+   "atlasMargins": [
+    14,
+    213,
+    16,
+    9
+   ],
+   "contentW": 354,
+   "contentH": 162,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 15,
+   "src": 84,
+   "srcMargins": [
+    0,
+    398,
+    12,
+    6
+   ],
+   "srcEdgeColPx": [
+    2,
+    0
+   ],
+   "atlasMargins": [
+    10,
+    216,
+    16,
+    9
+   ],
+   "contentW": 358,
+   "contentH": 159,
+   "bboxBottom": 374
+  },
+  {
+   "frame": 16,
+   "src": 92,
+   "srcMargins": [
+    0,
+    398,
+    12,
+    6
+   ],
+   "srcEdgeColPx": [
+    2,
+    0
+   ],
+   "atlasMargins": [
+    10,
+    216,
+    16,
+    9
+   ],
+   "contentW": 358,
+   "contentH": 159,
+   "bboxBottom": 374
+  }
+ ],
+ "knownDefects": [
+  "v2納入倒下中段44-71，完整站立->踉蹌捂胸->法杖脫手->倒下->躺下，無跳格",
+  "scale由最寬格(內容貼滿720)決定，邊距吃緊約10px，轉換不裁切內容",
+  "來源實況：倒下中段尾尖貼左緣、杖頭貼右緣，來源本身已裁掉尖端少許(src52/56/60/64左緣10-22px高、右緣6-12px高)，縮小無法還原",
+  "躺下底y713對齊374；站立內容高約329px，人物仍比idle(約365)小",
+  "倒下中段來源較模糊(sharp值低)，屬動態模糊無法修復"
+ ]
+}

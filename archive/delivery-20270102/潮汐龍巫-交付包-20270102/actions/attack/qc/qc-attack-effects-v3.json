@@ -1,0 +1,119 @@
+{
+ "action": "attack",
+ "version": "v3-orb-down-24px",
+ "ms_per_frame": 70,
+ "launch_frame": 8,
+ "atlases": {
+  "projectile": "atlas-tide-witch-attack-projectile-v3-6144x384-16f.png",
+  "composite": "atlas-tide-witch-attack-composite-v3-6144x384-16f.png"
+ },
+ "frames": {
+  "1": null,
+  "2": null,
+  "3": null,
+  "4": null,
+  "5": {
+   "kind": "orb",
+   "center": [
+    92,
+    120
+   ],
+   "radius": 10,
+   "strength": 0.55,
+   "trail": 0,
+   "angle": -0.25
+  },
+  "6": {
+   "kind": "orb",
+   "center": [
+    160,
+    86
+   ],
+   "radius": 14,
+   "strength": 0.75,
+   "trail": 0,
+   "angle": -0.25
+  },
+  "7": {
+   "kind": "orb",
+   "center": [
+    330,
+    80
+   ],
+   "radius": 17,
+   "strength": 0.95,
+   "trail": 0,
+   "angle": -0.25
+  },
+  "8": {
+   "kind": "orb",
+   "center": [
+    346,
+    104
+   ],
+   "radius": 20,
+   "strength": 1.0,
+   "trail": 34,
+   "angle": 0
+  },
+  "9": {
+   "kind": "orb",
+   "center": [
+    362,
+    104
+   ],
+   "radius": 18,
+   "strength": 0.95,
+   "trail": 56,
+   "angle": 0
+  },
+  "10": {
+   "kind": "orb",
+   "center": [
+    374,
+    104
+   ],
+   "radius": 15,
+   "strength": 0.85,
+   "trail": 60,
+   "angle": 0
+  },
+  "11": {
+   "kind": "orb",
+   "center": [
+    382,
+    104
+   ],
+   "radius": 11,
+   "strength": 0.6,
+   "trail": 52,
+   "angle": 0
+  },
+  "12": {
+   "kind": "drop",
+   "center": [
+    366,
+    104
+   ],
+   "radius": 0,
+   "strength": 0.55,
+   "trail": 0,
+   "angle": 0
+  },
+  "13": {
+   "kind": "drop",
+   "center": [
+    350,
+    104
+   ],
+   "radius": 0,
+   "strength": 0.3,
+   "trail": 0,
+   "angle": 0
+  },
+  "14": null,
+  "15": null,
+  "16": null
+ },
+ "notes": "orb shifted down 24px: y=104 fixed frames 8-13 horizontal, angle=0; charge 5-7 unchanged at staff tip; composite unquantized preferred"
+}
