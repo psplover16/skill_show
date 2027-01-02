@@ -1,0 +1,121 @@
+{
+  "name": "岩翼龍刺",
+  "displayName": "岩翼龍刺",
+  "family": "dragon",
+  "slug": "dragon-rockwing",
+  "tier": "high",
+  "frameSize": 384,
+  "actions": {
+    "idle": {
+      "name": "idle",
+      "label": "待機",
+      "atlas": "atlas-idle-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-idle-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "88ms/格規格，展示預設50ms/格 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "move-a": {
+      "name": "move-a",
+      "label": "奔跑（移動A，v3完全貼地定版）",
+      "atlas": "atlas-move-a-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-move-a-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "70ms/格規格 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "attack": {
+      "name": "attack",
+      "label": "普攻 右爪連續斜抓",
+      "atlas": "atlas-attack-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-attack-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "接觸格6/14 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "crack": {
+      "name": "crack",
+      "label": "技能 裂地突襲",
+      "atlas": "atlas-crack-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-crack-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": false,
+      "notes": "人勳交付，F09/F10已縮放對齊 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "dragon-scale": {
+      "name": "dragon-scale",
+      "label": "龍鱗（種族技能施放）",
+      "atlas": "atlas-dragon-scale-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-dragon-scale-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": false,
+      "notes": "單次施放 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "dragon-scale-fx-a": {
+      "name": "dragon-scale-fx-a",
+      "label": "龍鱗金光A 金鱗護體（預設）",
+      "atlas": "atlas-dragon-scale-fx-a-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-dragon-scale-fx-a-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": false,
+      "notes": "程式繪製特效，置中單獨版 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "dragon-scale-fx-b": {
+      "name": "dragon-scale-fx-b",
+      "label": "龍鱗金光B 金光護盾泡（備選保留）",
+      "atlas": "atlas-dragon-scale-fx-b-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-dragon-scale-fx-b-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": false,
+      "notes": "程式繪製特效，置中單獨版 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "dragon-roar": {
+      "name": "dragon-roar",
+      "label": "龍嘯（種族技能施放）",
+      "atlas": "atlas-dragon-roar-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-dragon-roar-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": " 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "dragon-roar-fx": {
+      "name": "dragon-roar-fx",
+      "label": "龍嘯音波特效",
+      "atlas": "atlas-dragon-roar-fx-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-dragon-roar-fx-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": true,
+      "notes": "程式繪製，無口部圓圈 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "death": {
+      "name": "death",
+      "label": "死亡（v4）",
+      "atlas": "atlas-death-sharpened-6144x384.png",
+      "atlasUnsharpened": "atlas-death-unsharpened-6144x384.png",
+      "frames": 16,
+      "durationSec": 0.8,
+      "loop": false,
+      "notes": "140ms/格規格，不循環 展示預設50ms/格(0.8秒/圈)可調"
+    },
+    "crack-fx": {
+      "name": "crack-fx",
+      "label": "裂地突襲煙塵特效FX1-FX3（置中單獨版）",
+      "atlas": "atlas-crack-fx-sharpened-1152x384.png",
+      "atlasUnsharpened": "atlas-crack-fx-unsharpened-1152x384.png",
+      "frames": 3,
+      "durationSec": 0.15,
+      "loop": false,
+      "notes": "突進段拼角色腳下"
+    }
+  },
+  "notes": "2027-01-02 Lin驗收OK全套整合。全部動作16格、銳化+無銳化兩版都收；龍鱗金光A預設、B備選保留。銳化強度不一致照原樣收：裂地突襲人勳UnsharpMask radius2 percent90 threshold2，其餘萬金油radius2 percent150，勿疊加二次銳化。裂地原格1600x1600兩版封存archive/rockwing-crack-20270102/，atlas已做384格縮放基線y=374對齊（F09放大、F10正常化）。來源MP4與未採用素材在archive/delivery-20270102/岩翼龍刺-交付包-20270102/。"
+}
