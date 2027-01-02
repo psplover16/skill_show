@@ -1,0 +1,1197 @@
+{
+  "before": [
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        106,
+        300,
+        374
+      ],
+      "body_height": 268,
+      "margins": [
+        84,
+        106,
+        84,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 112,
+        "toe_x": 179,
+        "width": 68,
+        "center_x": 145.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 261,
+        "width": 70,
+        "center_x": 226.5,
+        "bottom_y": 360
+      },
+      "stance_width": 150,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        80,
+        102,
+        304,
+        374
+      ],
+      "body_height": 272,
+      "margins": [
+        80,
+        102,
+        80,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 112,
+        "toe_x": 179,
+        "width": 68,
+        "center_x": 145.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 261,
+        "width": 69,
+        "center_x": 227.0,
+        "bottom_y": 361
+      },
+      "stance_width": 150,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        80,
+        104,
+        304,
+        374
+      ],
+      "body_height": 270,
+      "margins": [
+        80,
+        104,
+        80,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 112,
+        "toe_x": 180,
+        "width": 69,
+        "center_x": 146.0,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 194,
+        "toe_x": 263,
+        "width": 70,
+        "center_x": 228.5,
+        "bottom_y": 361
+      },
+      "stance_width": 152,
+      "stance_center_x": 187.5,
+      "ground_y": 375,
+      "bbox": [
+        79,
+        88,
+        306,
+        375
+      ],
+      "body_height": 287,
+      "margins": [
+        79,
+        88,
+        78,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 116,
+        "toe_x": 181,
+        "width": 66,
+        "center_x": 148.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 194,
+        "toe_x": 261,
+        "width": 68,
+        "center_x": 227.5,
+        "bottom_y": 361
+      },
+      "stance_width": 146,
+      "stance_center_x": 188.5,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        90,
+        302,
+        374
+      ],
+      "body_height": 284,
+      "margins": [
+        84,
+        90,
+        82,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 260,
+        "width": 68,
+        "center_x": 226.5,
+        "bottom_y": 361
+      },
+      "stance_width": 146,
+      "stance_center_x": 187.5,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        108,
+        290,
+        374
+      ],
+      "body_height": 266,
+      "margins": [
+        84,
+        108,
+        94,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 113,
+        "toe_x": 179,
+        "width": 67,
+        "center_x": 146.0,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 259,
+        "width": 68,
+        "center_x": 225.5,
+        "bottom_y": 361
+      },
+      "stance_width": 147,
+      "stance_center_x": 186.0,
+      "ground_y": 375,
+      "bbox": [
+        82,
+        106,
+        302,
+        375
+      ],
+      "body_height": 269,
+      "margins": [
+        82,
+        106,
+        82,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 113,
+        "toe_x": 179,
+        "width": 67,
+        "center_x": 146.0,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 260,
+        "width": 68,
+        "center_x": 226.5,
+        "bottom_y": 361
+      },
+      "stance_width": 148,
+      "stance_center_x": 186.5,
+      "ground_y": 375,
+      "bbox": [
+        81,
+        106,
+        303,
+        375
+      ],
+      "body_height": 269,
+      "margins": [
+        81,
+        106,
+        81,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 375,
+      "bbox": [
+        85,
+        119,
+        288,
+        375
+      ],
+      "body_height": 256,
+      "margins": [
+        85,
+        119,
+        96,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 113,
+        "toe_x": 180,
+        "width": 68,
+        "center_x": 146.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 194,
+        "toe_x": 262,
+        "width": 69,
+        "center_x": 228.0,
+        "bottom_y": 360
+      },
+      "stance_width": 150,
+      "stance_center_x": 187.5,
+      "ground_y": 374,
+      "bbox": [
+        78,
+        113,
+        306,
+        374
+      ],
+      "body_height": 261,
+      "margins": [
+        78,
+        113,
+        78,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 180,
+        "width": 67,
+        "center_x": 147.0,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 260,
+        "width": 68,
+        "center_x": 226.5,
+        "bottom_y": 360
+      },
+      "stance_width": 147,
+      "stance_center_x": 187.0,
+      "ground_y": 374,
+      "bbox": [
+        82,
+        113,
+        299,
+        374
+      ],
+      "body_height": 261,
+      "margins": [
+        82,
+        113,
+        85,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 180,
+        "width": 67,
+        "center_x": 147.0,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 259,
+        "width": 67,
+        "center_x": 226.0,
+        "bottom_y": 361
+      },
+      "stance_width": 146,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        83,
+        106,
+        302,
+        374
+      ],
+      "body_height": 268,
+      "margins": [
+        83,
+        106,
+        82,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 180,
+        "width": 67,
+        "center_x": 147.0,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 260,
+        "width": 68,
+        "center_x": 226.5,
+        "bottom_y": 361
+      },
+      "stance_width": 147,
+      "stance_center_x": 187.0,
+      "ground_y": 374,
+      "bbox": [
+        83,
+        106,
+        302,
+        374
+      ],
+      "body_height": 268,
+      "margins": [
+        83,
+        106,
+        82,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 113,
+        "toe_x": 180,
+        "width": 68,
+        "center_x": 146.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 194,
+        "toe_x": 263,
+        "width": 70,
+        "center_x": 228.5,
+        "bottom_y": 360
+      },
+      "stance_width": 151,
+      "stance_center_x": 188.0,
+      "ground_y": 374,
+      "bbox": [
+        80,
+        85,
+        307,
+        374
+      ],
+      "body_height": 289,
+      "margins": [
+        80,
+        85,
+        77,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 180,
+        "width": 67,
+        "center_x": 147.0,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 260,
+        "width": 68,
+        "center_x": 226.5,
+        "bottom_y": 361
+      },
+      "stance_width": 147,
+      "stance_center_x": 187.0,
+      "ground_y": 374,
+      "bbox": [
+        82,
+        105,
+        303,
+        374
+      ],
+      "body_height": 269,
+      "margins": [
+        82,
+        105,
+        81,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 180,
+        "width": 67,
+        "center_x": 147.0,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 258,
+        "width": 67,
+        "center_x": 225.0,
+        "bottom_y": 360
+      },
+      "stance_width": 145,
+      "stance_center_x": 186.0,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        109,
+        300,
+        374
+      ],
+      "body_height": 265,
+      "margins": [
+        84,
+        109,
+        84,
+        10
+      ]
+    }
+  ],
+  "after": [
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        106,
+        300,
+        374
+      ],
+      "body_height": 268,
+      "margins": [
+        84,
+        106,
+        84,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 258,
+        "width": 67,
+        "center_x": 225.0,
+        "bottom_y": 362
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 375,
+      "bbox": [
+        84,
+        113,
+        299,
+        375
+      ],
+      "body_height": 262,
+      "margins": [
+        84,
+        113,
+        85,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 362
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 375,
+      "bbox": [
+        85,
+        115,
+        300,
+        375
+      ],
+      "body_height": 260,
+      "margins": [
+        85,
+        115,
+        84,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 372
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 360
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 373,
+      "bbox": [
+        84,
+        102,
+        299,
+        373
+      ],
+      "body_height": 271,
+      "margins": [
+        84,
+        102,
+        85,
+        11
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 259,
+        "width": 67,
+        "center_x": 226.0,
+        "bottom_y": 362
+      },
+      "stance_width": 145,
+      "stance_center_x": 187.0,
+      "ground_y": 375,
+      "bbox": [
+        84,
+        95,
+        299,
+        375
+      ],
+      "body_height": 280,
+      "margins": [
+        84,
+        95,
+        85,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 362
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 375,
+      "bbox": [
+        85,
+        112,
+        289,
+        375
+      ],
+      "body_height": 263,
+      "margins": [
+        85,
+        112,
+        95,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 258,
+        "width": 67,
+        "center_x": 225.0,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        111,
+        300,
+        374
+      ],
+      "body_height": 263,
+      "margins": [
+        84,
+        111,
+        84,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        84,
+        113,
+        300,
+        374
+      ],
+      "body_height": 261,
+      "margins": [
+        84,
+        113,
+        84,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 179,
+        "width": 66,
+        "center_x": 146.5,
+        "bottom_y": 372
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 257,
+        "width": 66,
+        "center_x": 224.5,
+        "bottom_y": 360
+      },
+      "stance_width": 144,
+      "stance_center_x": 185.5,
+      "ground_y": 373,
+      "bbox": [
+        84,
+        117,
+        287,
+        373
+      ],
+      "body_height": 256,
+      "margins": [
+        84,
+        117,
+        97,
+        11
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 258,
+        "width": 67,
+        "center_x": 225.0,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        81,
+        124,
+        301,
+        374
+      ],
+      "body_height": 250,
+      "margins": [
+        81,
+        124,
+        83,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 258,
+        "width": 67,
+        "center_x": 225.0,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        83,
+        119,
+        296,
+        374
+      ],
+      "body_height": 255,
+      "margins": [
+        83,
+        119,
+        88,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 259,
+        "width": 67,
+        "center_x": 226.0,
+        "bottom_y": 362
+      },
+      "stance_width": 145,
+      "stance_center_x": 187.0,
+      "ground_y": 375,
+      "bbox": [
+        85,
+        110,
+        301,
+        375
+      ],
+      "body_height": 265,
+      "margins": [
+        85,
+        110,
+        83,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 179,
+        "width": 66,
+        "center_x": 146.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 257,
+        "width": 66,
+        "center_x": 224.5,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 185.5,
+      "ground_y": 375,
+      "bbox": [
+        84,
+        111,
+        299,
+        375
+      ],
+      "body_height": 264,
+      "margins": [
+        84,
+        111,
+        85,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 179,
+        "width": 66,
+        "center_x": 146.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 191,
+        "toe_x": 257,
+        "width": 67,
+        "center_x": 224.0,
+        "bottom_y": 361
+      },
+      "stance_width": 144,
+      "stance_center_x": 185.5,
+      "ground_y": 374,
+      "bbox": [
+        83,
+        98,
+        299,
+        374
+      ],
+      "body_height": 276,
+      "margins": [
+        83,
+        98,
+        85,
+        10
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 114,
+        "toe_x": 179,
+        "width": 66,
+        "center_x": 146.5,
+        "bottom_y": 374
+      },
+      "left_foot_far": {
+        "heel_x": 192,
+        "toe_x": 258,
+        "width": 67,
+        "center_x": 225.0,
+        "bottom_y": 361
+      },
+      "stance_width": 145,
+      "stance_center_x": 186.0,
+      "ground_y": 375,
+      "bbox": [
+        84,
+        111,
+        299,
+        375
+      ],
+      "body_height": 264,
+      "margins": [
+        84,
+        111,
+        85,
+        9
+      ]
+    },
+    {
+      "right_foot_near": {
+        "heel_x": 115,
+        "toe_x": 180,
+        "width": 66,
+        "center_x": 147.5,
+        "bottom_y": 373
+      },
+      "left_foot_far": {
+        "heel_x": 193,
+        "toe_x": 258,
+        "width": 66,
+        "center_x": 225.5,
+        "bottom_y": 360
+      },
+      "stance_width": 144,
+      "stance_center_x": 186.5,
+      "ground_y": 374,
+      "bbox": [
+        85,
+        110,
+        300,
+        374
+      ],
+      "body_height": 264,
+      "margins": [
+        85,
+        110,
+        84,
+        10
+      ]
+    }
+  ],
+  "transforms": [
+    {
+      "frame": 1,
+      "k": 1.0,
+      "scale": 0.212,
+      "shift": [
+        0,
+        0
+      ],
+      "note": "基準格，沿用原格未動"
+    },
+    {
+      "frame": 2,
+      "k": 0.96,
+      "scale": 0.20352,
+      "paste_offset": [
+        29,
+        74
+      ],
+      "stance_before": 150
+    },
+    {
+      "frame": 3,
+      "k": 0.96,
+      "scale": 0.20352,
+      "paste_offset": [
+        31,
+        72
+      ],
+      "stance_before": 150
+    },
+    {
+      "frame": 4,
+      "k": 0.94737,
+      "scale": 0.200842,
+      "paste_offset": [
+        33,
+        73
+      ],
+      "stance_before": 152
+    },
+    {
+      "frame": 5,
+      "k": 0.9863,
+      "scale": 0.209096,
+      "paste_offset": [
+        26,
+        65
+      ],
+      "stance_before": 146
+    },
+    {
+      "frame": 6,
+      "k": 0.9863,
+      "scale": 0.209096,
+      "paste_offset": [
+        25,
+        65
+      ],
+      "stance_before": 146
+    },
+    {
+      "frame": 7,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        26,
+        68
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 8,
+      "k": 0.97297,
+      "scale": 0.20627,
+      "paste_offset": [
+        29,
+        69
+      ],
+      "stance_before": 148
+    },
+    {
+      "frame": 9,
+      "k": 1.0,
+      "scale": 0.212,
+      "paste_offset": [
+        24,
+        61
+      ],
+      "stance_before": 144
+    },
+    {
+      "frame": 10,
+      "k": 0.96,
+      "scale": 0.20352,
+      "paste_offset": [
+        31,
+        72
+      ],
+      "stance_before": 150
+    },
+    {
+      "frame": 11,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        26,
+        68
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 12,
+      "k": 0.9863,
+      "scale": 0.209096,
+      "paste_offset": [
+        26,
+        67
+      ],
+      "stance_before": 146
+    },
+    {
+      "frame": 13,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        27,
+        67
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 14,
+      "k": 0.95364,
+      "scale": 0.202172,
+      "paste_offset": [
+        30,
+        72
+      ],
+      "stance_before": 151
+    },
+    {
+      "frame": 15,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        29,
+        69
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 16,
+      "k": 0.9931,
+      "scale": 0.210538,
+      "paste_offset": [
+        24,
+        63
+      ],
+      "stance_before": 145
+    }
+  ],
+  "reference": {
+    "stance_width": 144,
+    "center_x": 186.5,
+    "ground_y": 374
+  }
+}

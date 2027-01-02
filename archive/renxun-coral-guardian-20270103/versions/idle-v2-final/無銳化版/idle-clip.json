@@ -1,0 +1,207 @@
+{
+  "monster": "deepsea-coral-guardian",
+  "monster_name_zh": "珊瑚守衛",
+  "clip": "idle",
+  "clip_name_zh": "待機",
+  "version": "v2-20270103",
+  "variant": "無銳化版",
+  "atlas": "珊瑚守衛-待機-無銳化版-v2-圖集-6144x384.png",
+  "atlas_size": [
+    6144,
+    384
+  ],
+  "cell_size": [
+    384,
+    384
+  ],
+  "frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "frame_ms": 88,
+  "total_ms": 1408,
+  "loop": true,
+  "anchor_stance_center": [
+    186.5,
+    374
+  ],
+  "anchor_note_zh": "雙腳站距中心X與腳底Y共同對齊點（第1格基準）；每格等比縮放使雙腳站距與第1格相同",
+  "reference_frame": 1,
+  "reference_stance_width": 144,
+  "transforms": [
+    {
+      "frame": 1,
+      "k": 1.0,
+      "scale": 0.212,
+      "shift": [
+        0,
+        0
+      ],
+      "note": "基準格，沿用原格未動"
+    },
+    {
+      "frame": 2,
+      "k": 0.96,
+      "scale": 0.20352,
+      "paste_offset": [
+        29,
+        74
+      ],
+      "stance_before": 150
+    },
+    {
+      "frame": 3,
+      "k": 0.96,
+      "scale": 0.20352,
+      "paste_offset": [
+        31,
+        72
+      ],
+      "stance_before": 150
+    },
+    {
+      "frame": 4,
+      "k": 0.94737,
+      "scale": 0.200842,
+      "paste_offset": [
+        33,
+        73
+      ],
+      "stance_before": 152
+    },
+    {
+      "frame": 5,
+      "k": 0.9863,
+      "scale": 0.209096,
+      "paste_offset": [
+        26,
+        65
+      ],
+      "stance_before": 146
+    },
+    {
+      "frame": 6,
+      "k": 0.9863,
+      "scale": 0.209096,
+      "paste_offset": [
+        25,
+        65
+      ],
+      "stance_before": 146
+    },
+    {
+      "frame": 7,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        26,
+        68
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 8,
+      "k": 0.97297,
+      "scale": 0.20627,
+      "paste_offset": [
+        29,
+        69
+      ],
+      "stance_before": 148
+    },
+    {
+      "frame": 9,
+      "k": 1.0,
+      "scale": 0.212,
+      "paste_offset": [
+        24,
+        61
+      ],
+      "stance_before": 144
+    },
+    {
+      "frame": 10,
+      "k": 0.96,
+      "scale": 0.20352,
+      "paste_offset": [
+        31,
+        72
+      ],
+      "stance_before": 150
+    },
+    {
+      "frame": 11,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        26,
+        68
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 12,
+      "k": 0.9863,
+      "scale": 0.209096,
+      "paste_offset": [
+        26,
+        67
+      ],
+      "stance_before": 146
+    },
+    {
+      "frame": 13,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        27,
+        67
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 14,
+      "k": 0.95364,
+      "scale": 0.202172,
+      "paste_offset": [
+        30,
+        72
+      ],
+      "stance_before": 151
+    },
+    {
+      "frame": 15,
+      "k": 0.97959,
+      "scale": 0.207673,
+      "paste_offset": [
+        29,
+        69
+      ],
+      "stance_before": 147
+    },
+    {
+      "frame": 16,
+      "k": 0.9931,
+      "scale": 0.210538,
+      "paste_offset": [
+        24,
+        63
+      ],
+      "stance_before": 145
+    }
+  ]
+}
