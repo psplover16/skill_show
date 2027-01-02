@@ -1,0 +1,2 @@
+沿用 K2 關鍵格原圖: keyframes/source/media-generation-coral-guardian-k2-move-a-0-b886506a-15ff-40d9-bd09-0b46ae6a93b9.png
+prompt 原文見 keyframes/prompts/K2-move-a.txt
